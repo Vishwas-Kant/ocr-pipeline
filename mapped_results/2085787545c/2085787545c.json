@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085787545c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Maggio",
+      "Melinda K."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: SAL's Availability",
+    "date_sent": "",
+    "summary": "Marlene Baldaino informs Melinda Maggio about scheduling availability for SAL after a brief absence. The message is logistical.",
+    "body_preview": "RE: SAL's Availability\nSorry but SAL's out of the office tomorrow through Friday re: at the Ranch. I can schedule some\nHi Melindatime on Monday, 1/14. Pls. let me know what works for you. Thanks.\nKelly (covering for Marlene)\nMarlene Baldaino\nX3004",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Marlene Baldaino",
+        "Melinda Maggio"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Scheduling"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 08, 2002"
+    ]
+  },
+  "raw_text": ".Original MessageFrom:\nBaldaino, Marlene M.\nSent:\nTuesday, January 08, 2002 12:29 PM\nTo:\nMaggio, Melinda K.\nSubject:\nRE: SAL's Availability\nSorry but SAL's out of the office tomorrow through Friday re: at the Ranch. I can schedule some\nHi Melindatime on Monday, 1/14. Pls. let me know what works for you. Thanks.\nKelly (covering for Marlene)\nMarlene Baldaino\nX3004"
+}

@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085797332a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Tuesday",
+      "February 12",
+      "2002 6:22 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Woiwode, Michaela",
+    "date_sent": "",
+    "summary": "Joy Bugg apologizes for delayed submission due to medical leave and provides updates on travel and accommodation needs for a symposium. The message is personal and logistical.",
+    "body_preview": "Woiwode, Michaela\nSymposium\nMichaela, apologies for tardiness in submiting info. I was out for surgery last week and just realized Feb. 11\nthat meeting date had changed. I literally had hundreds of emails to go through and piece together everything\nthat happened during the week. Note that Rick is ar",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joy Bugg",
+        "Michaela Woiwode"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Symposium arrangements"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 12, 2002",
+      "2/13/2002"
+    ]
+  },
+  "raw_text": "Original Message-----\nFrom:\nSent:\nBugg, Joy 3.\nTo:\nTuesday, February 12, 2002 6:22 PM\nSubject:\nWoiwode, Michaela\nSymposium\nMichaela, apologies for tardiness in submiting info. I was out for surgery last week and just realized Feb. 11\nthat meeting date had changed. I literally had hundreds of emails to go through and piece together everything\nthat happened during the week. Note that Rick is arriving ~1-1/2 hrs late. I will bring that to his attention\ntormorrow a.m. (2/13). So, rather than a room for one night (2/27), I may need to ask for two (2/26 and 2/27).\nI'm at home at the moment, but will be in the office tomorrow morning.\nThanks, j\nTracking:\nRecipient\nRead\nWoiwode, Michaoia\nRoad: 2/13/2002 10:00 AM"
+}

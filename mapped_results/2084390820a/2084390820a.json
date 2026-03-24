@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2084390820a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Fernandez, Henry L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Mao, Yuqian Y.",
+    "date_sent": "",
+    "summary": "Henry Fernandez shares a memo for a luncheon event in Detroit and asks for printing and distribution. The email reflects coordination.",
+    "body_preview": "Mao, Yuqian Y.\nDetroit letter\nhere is the memo for the luncheon in Detroit\n<<File: Detroit meeting 9-00.doc >>\nplease print and send it\nHenry L. Fernandez, Ed.D.\nYouth Smoking Prevention Programs\nPhilip Morris U.S.A.\n120 Park Avenue; 100/4\nNew York, NY 10017\n(917) 663-3695; (917) 663-0449fax; Henry.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Yuqian Mao"
+      ],
+      "ORG": [
+        "Philip Morris USA"
+      ],
+      "GPE": [
+        "Detroit",
+        "New York"
+      ],
+      "PRODUCT": [
+        "Luncheon Memo"
+      ]
+    },
+    "action_items": [
+      "print and send it"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "-Oriqinal Message\nFrom:\nFernandez, Henry L.\nSent:\nWednesday. September13, 2000 11:34 AM\nTo:\nSubject:\nMao, Yuqian Y.\nDetroit letter\nhere is the memo for the luncheon in Detroit\n<<File: Detroit meeting 9-00.doc >>\nplease print and send it\nHenry L. Fernandez, Ed.D.\nYouth Smoking Prevention Programs\nPhilip Morris U.S.A.\n120 Park Avenue; 100/4\nNew York, NY 10017\n(917) 663-3695; (917) 663-0449fax; Henry.L.Fernandez@PMUSA.COM"
+}

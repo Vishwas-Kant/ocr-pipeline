@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085773927.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind. Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Cc:"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Firestone.Marc"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Fawlk, Michael; Moy, Ned; Dreymueller, Bernd",
+    "date_sent": "",
+    "summary": "Mark Berlind discusses expanding an internal reporting hotline internationally and suggests preparing a proposal with pilot countries. The message is strategic.",
+    "body_preview": "Fawlk, Michael; Moy, Ned; Dreymueller, Bernd\nRE:\nThaniks for your inquiry on this.\nOver the past year or so, lve had a couple of conversations with the people at The Network, which is the outside vendor\nthat provides the toll-free reporting line here in the U.S. They have indicated several times tha",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Marc Firestone"
+      ],
+      "ORG": [
+        "The Network"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Reporting hotline service"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 03, 2001"
+    ]
+  },
+  "raw_text": "2085773927\nBerlind, Mark\nFrom:\nBerlind. Mark\nSent:\nTuesday, July 03, 2001 9:17 AM\nTo:\nCc:\nFirestone.Marc\nSubject:\nFawlk, Michael; Moy, Ned; Dreymueller, Bernd\nRE:\nThaniks for your inquiry on this.\nOver the past year or so, lve had a couple of conversations with the people at The Network, which is the outside vendor\nthat provides the toll-free reporting line here in the U.S. They have indicated several times that theycan-and doprovide the same service internationally, through the establishment of intenational\"tollfree\"phone linesThey claim that\nmany of their muttinational clients utize thisservice, and have successfully overcome thecultural and other barriers that\nexist. They also offer translation services in a number of languages for employees who are not comfortable reporting in\nEnglish.\nIf you think it would be helpful, I can ask them,concurrently with your review of the legal issues,to prepare a detailed\nproposal of the nature of the service and its costs. it might be helpful-and add clarity to their proposal -- if we name\nseveral key countries to start out as a pilot. Let me know if you'd liko me to do this, along with your tnoughts for which\ncountries could be the initial focus of this effort.\n(FyiOn relatedpoint, Michael Berndandare curenty discussingpotential messages forinterational employes\nbased \"8oo\" ine, but also to make it clear that there are other ways for them to report misconduct, and that they are\nencouraged to do so.)"
+}

@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/2501262420.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Minister Zdrowia i Opieki Spalcznej",
+    "product": "Smoking",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2501262420"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Poland",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "pale",
+      "sobie",
+      "anl",
+      "sobieski",
+      "wysmienity",
+      "smak",
+      "tytoniu",
+      "nie",
+      "musi",
+      "byc"
+    ],
+    "summary": "Sobieski, a former Polish President, warns against smoking and advises on diet and health.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Sobieski"
+      ],
+      "ORG": [
+        "Minister Zdrowia i Opieki Spalcznej"
+      ],
+      "GPE": [
+        "Poland"
+      ],
+      "PRODUCT": [
+        "Smoking"
+      ]
+    }
+  },
+  "raw_text": "2501262420\npale Sobie.\n7\nanl\nSobieski\nWysmienity smak tytoniu\nnie musi byc kosztowy\nPalenie albo zdrowie: wyb\u00f3r nalezy do Ciebie. Minister Zdrowia i Opieki Spolccznej."
+}

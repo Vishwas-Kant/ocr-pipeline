@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2083648049a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Balgley, Annemarie",
+    "sender_email": "",
+    "recipient_name": [
+      "'Lundgren",
+      "Eric'"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: IN We Card Training Seminars",
+    "date_sent": "",
+    "summary": "Annemarie Balgley shares an Excel file containing participant details for IN training seminars and asks for distribution. The email reflects coordination.",
+    "body_preview": "FW: IN We Card Training Seminars\nEric: Below is an Excel file with names and addresses for the Nov. IN training seminars. Please distribute accordingly. In\nadvance, Thanks.\nAnnemarie Baigley\nYouth Smoking Prevention\nx=\nCOE\nC00",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Annemarie Balgley",
+        "Eric Lundgren"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Training Seminar List"
+      ]
+    },
+    "action_items": [
+      "distribute accordingly"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 09, 2000"
+    ]
+  },
+  "raw_text": "Balgley, Annemarie\nFrom:\nBalgley, Annemarie\nSent:\nMonday, October 09, 2000 9:19 AM\nTo:\n'Lundgren, Eric'\nSubject:\nFW: IN We Card Training Seminars\nEric: Below is an Excel file with names and addresses for the Nov. IN training seminars. Please distribute accordingly. In\nadvance, Thanks.\nAnnemarie Baigley\nYouth Smoking Prevention\nx=\nCOE\nC00"
+}

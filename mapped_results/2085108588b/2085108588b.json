@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085108588b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Oslem",
+      "Eric; McFadden",
+      "Ben N."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Manning. Michelle P."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "John Hyde confirms tentative scheduling for YSP staff meetings on specific dates and awaits final confirmation. The email is brief and logistical. It reflects coordination.",
+    "body_preview": "Manning. Michelle P.\nSubjoct:\nRE:YSPStaff Meetings\nImportance:\nHigh\nSounds good. I have penciled in 7/20 and 8/15 to meet with Programs. Let me know when it is official and at what time.\nJohn",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hyde",
+        "Eric Ostern",
+        "Ben McFadden"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Staff Meetings"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 09, 2001"
+    ]
+  },
+  "raw_text": "OriqinalMessageFrom:\nHyde, John K.\nSent:\nMonday, July 09, 2001 10:40 AM\nTo:\nOslem, Eric; McFadden, Ben N.\nCc:\nManning. Michelle P.\nSubjoct:\nRE:YSPStaff Meetings\nImportance:\nHigh\nSounds good. I have penciled in 7/20 and 8/15 to meet with Programs. Let me know when it is official and at what time.\nJohn"
+}

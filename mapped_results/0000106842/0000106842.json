@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/0000106842.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "CIGAITTIES",
+    "product": "SlERRA",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "660101471"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "SIERRA",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "sierra",
+      "taste",
+      "menthol",
+      "new",
+      "tar",
+      "cigarette",
+      "low",
+      "they",
+      "give",
+      "satisfaction"
+    ],
+    "summary": "Introducing SlERRA, the new menthol cigarette with a fully satisfying taste because it burns slower.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "SIERRA"
+      ],
+      "ORG": [
+        "CIGAITTIES"
+      ],
+      "GPE": [
+        "SIERRA"
+      ],
+      "PRODUCT": [
+        "SlERRA"
+      ]
+    }
+  },
+  "raw_text": "70 C14SS A\nCIGAITTIES :\nSIERRA\n70.\nt 01 5\nc 12% =\nMENTHOL\nIntroducing SlERRA, the new menthol\ncigarette with a fully satisfying taste\nbecause it burns slower.\n660101471\nSIERRA's are smoothed with menThe problem with today's low'tar\"\nthol to taste cooler than other low'tar'\ncigarettes is that they burn so fast,\nbrands.\nthey don't give much taste satisfaction.\nSIERRA: Now you can settle back\nBut new SIERRA is packed tight\nwith a full tasting new menthol\nand firm with fine tobaccos to give\ncigarette.\nyou a full measure of taste satisfaction\nwith an easy draw every time.\n8 mg.\"tar\".8 mg.nicotine"
+}

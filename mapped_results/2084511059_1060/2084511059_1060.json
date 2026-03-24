@@ -1,0 +1,60 @@
+{
+  "file_path": "data/advertisement/2084511059_1060.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Curt Caris",
+    "product": "Champagne",
+    "tagline": "GROUP DiSCOUNTS for parties of 20 or more.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2084511059",
+      "(512)559-1212",
+      "(312)266-7842"
+    ],
+    "contact_email": [],
+    "website": [
+      "www.tickelmaster.com"
+    ],
+    "address": "Chicago Reader, North Beach",
+    "cta": [],
+    "valid_until": [
+      "11.27.99",
+      "11/26/99"
+    ],
+    "keywords": [
+      "chicago",
+      "champagne",
+      "live",
+      "music",
+      "saturday",
+      "interactive",
+      "openear",
+      "saturoays",
+      "teribristoland",
+      "psycho"
+    ],
+    "summary": "Saturation event with Champagne, free admission to all-night entertainment, and live music.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "TeriBristol",
+        "Psycho-Bitch"
+      ],
+      "ORG": [
+        "Curt Caris",
+        "Tickel Master"
+      ],
+      "GPE": [
+        "Chicago Reader",
+        "North Beach"
+      ],
+      "PRODUCT": [
+        "Champagne",
+        "Live Music"
+      ]
+    }
+  },
+  "raw_text": "SATURDAY\nINTEraCTIVE\nOPENEAR\nSaTuroays\nCHAMPAGNE\nTORSTAT12\nWith TeriBristoland\nPsycho-Bitch\n1/2\nCurt Caris in the Mezz\nfuilleveningoffuin\n2084511059\nand libation\n80\nLIVE MUSIC\nFREE ADMISSION\nTickel includes open bar\nFOR YOU AND A GUEST WITH THIS AD\nChampagne toast at midnight. All-night food\nFRIDAYS OR SATURDAYS-EXPIRES 11.27.99\nbuiffets, live music, 2 Dl's, 2 Dancefloors\nDJ's\nCROBAR THE NIGHTCLUB\nTickets available through Ticketmasler\n1543 N KINGSBURY\n(512)559-1212orwww.tickelmaster.com\nPRVATEPART\nLUCKY STRIKE B/W #237\nGROUP DiSCOUNTS for parties of 20 or more.\nCHICAGO READER\nCall(312)266-7842for moreimformation.\nCHICAGO, IL.\nCOMING\n11/26/99\nNorth Beach ~ Chicago ~ 1551 N. Shelield\n1445washing\nDANCING"
+}

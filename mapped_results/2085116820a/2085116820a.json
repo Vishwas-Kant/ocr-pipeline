@@ -1,0 +1,53 @@
+{
+  "file_path": "data/email/2085116820a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem,Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Cc:"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Curi",
+      "Ali T."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Marfin Follow-up",
+    "date_sent": "",
+    "summary": "Eric Ostern schedules a meeting with Neal Frank from Marlin Entertainment to review a revised process and budget for an ESPN-related concept. He asks recipients to confirm availability and requests assistance in checking Karen Daragan\u2019s calendar.",
+    "body_preview": "Marfin Follow-up\nHi GangI just spoke w/ Neal Frank from Marlin Entertainment He and I set-up a meeting tentatively for Thursday, September\n28th from 3:30-4:30pm to review his revised detailed process and budget for developing the ESPN concept you\ndiscussed with him last week.\nPlease let me know if y",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Neal Frank",
+        "Carolyn Levy",
+        "Karen Daragan",
+        "Denise Cohen",
+        "Jeanne Bonhomme",
+        "Ali Curi"
+      ],
+      "ORG": [
+        "Marlin Entertainment",
+        "ESPN"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "ESPN concept"
+      ]
+    },
+    "action_items": [
+      "let me know if you are available and would like to attend",
+      "check KD's calendar and let me know if she is available"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 21, 2000"
+    ]
+  },
+  "raw_text": "Orniginal Message\nFrom:\nOstem,Eric\nSent:\nLevy, Carolyn J.; Daragan, Karen M.; Cohen, Denise A.; Bonhomme, Jeanne V.\nThursday, September 21, 2000 5:07 PM\nTo:\nCc:\nCuri, Ali T.\nSubject:\nMarfin Follow-up\nHi GangI just spoke w/ Neal Frank from Marlin Entertainment He and I set-up a meeting tentatively for Thursday, September\n28th from 3:30-4:30pm to review his revised detailed process and budget for developing the ESPN concept you\ndiscussed with him last week.\nPlease let me know if you are available and would like to attend.\nThanks in advance.\nAli: By way of this e-mail, can you check KD's calendar and let me know if she is available. ThanksEric\n741"
+}

@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085753277a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Hoel",
+      "John; Giles",
+      "Betsy; Beauchemin",
+      "Ed; Ashford",
+      "Milt"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: HHs Awards $27 Milion For Youth Anti-Drug Programs In Eight States, Puerto Rico",
+    "date_sent": "",
+    "summary": "Molly Walsh forwards information about federal funding for youth anti-drug programs and asks for feedback. The message is informational.",
+    "body_preview": "FW: HHs Awards $27 Milion For Youth Anti-Drug Programs In Eight States, Puerto Rico\nFYI -folks - let me know!",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Molly Walsh",
+        "John Hoel",
+        "Betsy Giles"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Puerto Rico"
+      ],
+      "PRODUCT": [
+        "Youth anti-drug programs"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 03, 2001"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nWalsh, Molly\nSent:\nWednesday, October 03, 2001 12:28 PM\nTo:\nHoel, John; Giles, Betsy; Beauchemin, Ed; Ashford, Milt\nSubject:\nFW: HHs Awards $27 Milion For Youth Anti-Drug Programs In Eight States, Puerto Rico\nFYI -folks - let me know!"
+}

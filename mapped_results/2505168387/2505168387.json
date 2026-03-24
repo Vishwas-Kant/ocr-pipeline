@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2505168387.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Carmines, Edward L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Reininghaus",
+      "Wolf: Terpstra",
+      "Piter"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Edward Carmines forwards a media briefing notice intended for PM USA employees. The message is brief.",
+    "body_preview": "Reininghaus, Wolf: Terpstra, Piter\nCe:\nSubjeet:\nFW: ATTN: PM USA EMPLOYEES: Media briefing\nSent:\n1/11/00 3:17 PM\nImportance:\nNormal",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Edward Carmines"
+      ],
+      "ORG": [
+        "PM USA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Media briefing"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "1/11/00"
+    ]
+  },
+  "raw_text": "FW: ATIN: PM USA EMPI.OYEES: Media brieting\n2505168387\nPagc 1 of2\n|\u00d7?\nCopy\nFrom:\nCarmines, Edward L.\nTo:\nReininghaus, Wolf: Terpstra, Piter\nCe:\nSubjeet:\nFW: ATTN: PM USA EMPLOYEES: Media briefing\nSent:\n1/11/00 3:17 PM\nImportance:\nNormal"
+}

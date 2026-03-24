@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085786922a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Wilson, Tim J",
+    "sender_email": "",
+    "recipient_name": [
+      "Baldaino",
+      "Marlene M."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Wilson",
+      "Timothy"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Timothy Wilson clarifies that a message was sent to the wrong recipient regarding an organizational issues meeting. The message is brief.",
+    "body_preview": "Wilson, Timothy\nSubjact:\nRE: Organizational Issues Mtg.-2/7/02\nWrong Tim",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Timothy Wilson",
+        "Marlene Baldaino"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting clarification"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "2/7/02",
+      "Februany 01, 2002"
+    ]
+  },
+  "raw_text": "\u2026Original Message-.\nFrom:\nWilson, Tim J\nSent:\nFriday, Februany 01, 2002 12:00 PM\nTo:\nBaldaino, Marlene M.\nCc:\nWilson, Timothy\nSubjact:\nRE: Organizational Issues Mtg.-2/7/02\nWrong Tim"
+}

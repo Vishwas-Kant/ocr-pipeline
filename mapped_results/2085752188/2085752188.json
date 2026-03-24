@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085752188.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Hoel",
+      "John; Griffin",
+      "Leanne; Smith",
+      "Dan (PMMC)"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Ashford",
+      "Milt; Turmer",
+      "Henry"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Public Policy Groups",
+    "date_sent": "",
+    "summary": "John Hoel advises colleagues to ensure policy directives are prepared and shared to address future issues effectively. The message emphasizes proactive planning.",
+    "body_preview": "RE: Public Policy Groups\nMr. Smith,\nIt is my suggestion that unless the policy directive Ms. Griffin is seeking already exists, it\nwould be in your \"box's\" best interest to put something together as soon as possible. If it\ndoes, then make sure all RA's have it.\nMr. Ashford,\nIt is my hope your RA wou",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Leanne Griffin",
+        "Dan Smith",
+        "Milt Ashford"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Policy directive"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 25, 2001"
+    ]
+  },
+  "raw_text": "2085752188\nHoel, John\nFrom:\nHoel, John\nSent:\nMonday, June 25, 2001 10:58 PM\nTo:\nHoel, John; Griffin, Leanne; Smith, Dan (PMMC)\nCc:\nAshford, Milt; Turmer, Henry\nSubject:\nRE: Public Policy Groups\nMr. Smith,\nIt is my suggestion that unless the policy directive Ms. Griffin is seeking already exists, it\nwould be in your \"box's\" best interest to put something together as soon as possible. If it\ndoes, then make sure all RA's have it.\nMr. Ashford,\nIt is my hope your RA would have ALL of the information she needs BEFORE she endeavors to\nreconcile future issues of this nature.\nJohn"
+}

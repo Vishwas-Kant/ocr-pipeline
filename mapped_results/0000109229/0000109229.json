@@ -1,0 +1,60 @@
+{
+  "file_path": "data/advertisement/0000109229.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "we",
+    "product": "arcctic lights cigarettes",
+    "tagline": "Several weeks ago. we left you samples of Arctic Lights.",
+    "offer": "coupon good",
+    "discount": [
+      "coupon good",
+      "save\n$2",
+      "COUPON\n50c"
+    ],
+    "price": [
+      "$2",
+      "660112118\nOFF"
+    ],
+    "contact_phone": [
+      "27200101650",
+      "660112118",
+      "29.4950\n27200101650"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "samples, arcctic lights, cigarettes",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "arctic",
+      "lights",
+      "carton",
+      "them",
+      "end",
+      "store",
+      "good",
+      "off",
+      "two",
+      "several"
+    ],
+    "summary": "We sent you samples of Arctic Lights cigarettes. We hope you enjoyed them and would like to try them again.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "you"
+      ],
+      "ORG": [
+        "we"
+      ],
+      "GPE": [
+        "samples",
+        "arcctic lights",
+        "cigarettes"
+      ],
+      "PRODUCT": [
+        "arcctic lights cigarettes"
+      ]
+    }
+  },
+  "raw_text": "Several weeks ago. we left you samples of Arctic Lights.\ncigarettes. We hope you enjoyed them and would like to\ntry them again.\nTo that end, we're enclosing a store coupon good for 50$\noff on a carton purchase of Arctic Lights Kings or 100's.\nThen, if you mail us the two end panels from the carton along\nwith the certificate enclosed\u2014we'll send you two store\ncoupons, each good tor S1.oo offfuture carton purchases.\nThank you for trying Arctic Lights.\nsave\n$2\non\ncartons of\nARCTIC\nLIGHTS\nUP TO\nBuY-uC:artonofAnc:igts\nMAH::-scoTe\"An CorIIalO OcrG\nwrnocoerdrhor\nC\nArcIs (X.ngs0t\nA1\n:C1\nARCTIEHTS\n532826\nC-HLII\nerA\nka e PmVT\n534\n1\nRECiVE:Io\nS\nCC.E5\nSeu detc=s c\" txacv.\nSTORECOUPON\n50c\n27200101650\n5O$\nARCTIS\nLIYHTS\nSH\n660112118\nOFF\nArctCLrs(kmgs O1oO's\nw:antn.txo oaroro\nxo1Fxcesetruarv29.4950\n27200101650\n50c"
+}

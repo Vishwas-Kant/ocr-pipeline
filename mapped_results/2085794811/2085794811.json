@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085794811.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Solana, Rick P.",
+    "sender_email": "",
+    "recipient_name": [
+      "Walk",
+      "Roger A."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Walntz@msn.com'",
+    "date_sent": "",
+    "summary": "Rick Solana agrees with a colleague\u2019s point and suggests further consideration regarding updates to groups in New York. The message is brief.",
+    "body_preview": "Walntz@msn.com'\nFW:\nI very much agree with you.\nRoger,\nThis is more to consider re. our updates to groups in ny.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana",
+        "Roger Walk"
+      ],
+      "ORG": [],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "Group updates"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 18, 2001"
+    ]
+  },
+  "raw_text": "2085794811\nBugg, Joy J.\nFrom:\nSolana, Rick P.\nSent:\nThursday. October 18, 2001 7:20 AM\nTo:\nWalk, Roger A.\nCc:\nSubject:\nWalntz@msn.com'\nFW:\nI very much agree with you.\nRoger,\nThis is more to consider re. our updates to groups in ny."
+}

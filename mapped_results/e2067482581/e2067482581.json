@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/e2067482581.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Nelson, Bettie L",
+    "sender_email": "",
+    "recipient_name": [
+      "Bob Johnson (E-mail); Gennings (E-mail): Gomm",
+      "Willy: Hans Carter"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "REVISED TABLE",
+    "date_sent": "",
+    "summary": "This email shares a revised statistical table with recipients. It is a brief communication related to data analysis. The tone is formal.",
+    "body_preview": "REVISED TABLE\nDearAll:\nrhe revised table sent by Radchid is attached\nVith bestregards,\nSettie\n\u56fd\nDescriptive\ntatistics by Gend...\n1",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Bettie Nelson"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [
+      "Vith bestregards,"
+    ],
+    "mentioned_dates": [
+      "April 16, 2002"
+    ]
+  },
+  "raw_text": "From:\nNelson, Bettie L\nSent:\nTuesday, April 16, 2002 9:49 AM\nTo:\nBob Johnson (E-mail); Gennings (E-mail): Gomm, Willy: Hans Carter\nSubject:\nREVISED TABLE\nDearAll:\nrhe revised table sent by Radchid is attached\nVith bestregards,\nSettie\n\u56fd\nDescriptive\ntatistics by Gend...\n1"
+}

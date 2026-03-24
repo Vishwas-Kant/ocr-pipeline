@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085765441a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Blaszkowski, Gayle",
+    "sender_email": "",
+    "recipient_name": [
+      "Fisher",
+      "Scott;Hoei",
+      "John"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Gayle Blaszkowski forwards a list of TAC contacts for Region 5 states, including Wisconsin and Minnesota, for FDA-related coordination.",
+    "body_preview": "Fisher, Scott;Hoei,John\nCe:\nLucas, Paul\nSubjoct:\nFW: FDA-TAC\nImportance: High\nAttached is Region 5 list of TAC contacts for Wisconsin, Minnesota, North Dakota and South Dakota.\n<<File:LUCAS1501.doc >>\nGayle Blaszkowski\nX 3116 - State Government Affairs\nPhilip Morris Management Corp.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Gayle Blaszkowski",
+        "Scott Fisher",
+        "John Hoel",
+        "Paul Lucas"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [
+        "Wisconsin",
+        "Minnesota",
+        "North Dakota",
+        "South Dakota"
+      ],
+      "PRODUCT": [
+        "TAC contact list"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "Region 5 list of TAC contacts for Wisconsin, Minnesota, North Dakota and South D"
+    ],
+    "mentioned_dates": [
+      "January 05, 2001"
+    ]
+  },
+  "raw_text": "-Original Message\nFrom:\nBlaszkowski, Gayle\nSent:\nFriday, January 05, 2001 3:52 PM\nTo:\nFisher, Scott;Hoei,John\nCe:\nLucas, Paul\nSubjoct:\nFW: FDA-TAC\nImportance: High\nAttached is Region 5 list of TAC contacts for Wisconsin, Minnesota, North Dakota and South Dakota.\n<<File:LUCAS1501.doc >>\nGayle Blaszkowski\nX 3116 - State Government Affairs\nPhilip Morris Management Corp."
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085053788.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Ostern. Eric;Chaikin",
+      "Karen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Update on Cause Effective's YSP Warkshop Series",
+    "date_sent": "",
+    "summary": "Henry Fernandez forwards an update about a YSP workshop series conducted by Cause Effective in model communities. The email is brief and informational. It reflects coordination.",
+    "body_preview": "FW: Update on Cause Effective's YSP Warkshop Series\nI just opened this 10/1 e-mail from Cause Effective. As you know, the org. will be conducting workshops in the model\ncommunities.\nHenry",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Eric Ostern",
+        "Karen Chaikin"
+      ],
+      "ORG": [
+        "Cause Effective"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Workshop Series"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085053788\nFernandez, Henry L.\nTo:\nOstern. Eric;Chaikin, Karen\nSubject:\nFW: Update on Cause Effective's YSP Warkshop Series\nI just opened this 10/1 e-mail from Cause Effective. As you know, the org. will be conducting workshops in the model\ncommunities.\nHenry"
+}

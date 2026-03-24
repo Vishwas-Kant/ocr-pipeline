@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085103862.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy",
+      "CarolynJ."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: your presentation",
+    "date_sent": "",
+    "summary": "Jeanne Bonhomme confirms she will bring presentation materials, including charts and packets, to a meeting with Carolyn Levy. The email is brief and logistical. It reflects coordination.",
+    "body_preview": "Nancy and I wil come to your office with a copy of your AG charts and the parent packet. J",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jeanne Bonhomme",
+        "Carolyn Levy"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Presentation Materials"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Original MessageFrom:\nBonhomme, Jeanne V.\nSont:\nTuesday. Qctober 09, 2001 3:45 PM\n2085103862\nTo:\nLevy, CarolynJ.\nSubject: RE: your presentation\nNancy and I wil come to your office with a copy of your AG charts and the parent packet. J"
+}

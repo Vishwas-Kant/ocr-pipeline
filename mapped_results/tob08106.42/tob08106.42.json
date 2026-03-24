@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob08106.42.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "FamiliY",
+    "product": "smoking",
+    "tagline": "Wite todyryor frce copyof\"TobaccocHelpingYouth SeyNo,\"or.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "18003420089"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "child",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "growing",
+      "not",
+      "minnesota",
+      "tobacco",
+      "litigation",
+      "confidential",
+      "snty",
+      "its",
+      "tough",
+      "kids"
+    ],
+    "summary": "A parent's guide to helping children make good choices about smoking.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "parent"
+      ],
+      "ORG": [
+        "FamiliY"
+      ],
+      "GPE": [
+        "child"
+      ],
+      "PRODUCT": [
+        "smoking"
+      ]
+    }
+  },
+  "raw_text": "MINNESOTA TOBACCO LITIGATION\nCONFIDENTIAL:\n1sd\nn\n$sk$\nwith\nui'snty\nIts Tough Growing Up\nKids face a tot of choices every day. Here's a parent's gucide\nto heiping them make the right one about mot smohing.\nZCDURSE\nKdseyo thastoghoct there.Theycedecisionsererydy,\n5\nTORACOOSIUE\nca copicbodbypcorpreoeane.Ksoodsomconcto takto,somoonc\nenshaveto tke thelenditallito theirchildrenao\nas\ncetheyhcegrowingtpYourvoioeisthe onethoywatto\nDbe\niadnstrydoes not wtyoung peopketo sole.Together\ngopoleducdonswboormtheFamiyOOORSECosortiumWeae\nodtobelpperengietheirchiiren\nctocsth need toresistpocrprcaeure.\nWite todyryor frce copyof\"TobaccocHelpingYouth SeyNo,\"or.\nN\ncadtoee18003420089.\nSnoling hould not beaprtdf growing up"
+}

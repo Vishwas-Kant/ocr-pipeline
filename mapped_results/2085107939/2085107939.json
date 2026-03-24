@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085107939.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "theme in the induslry. On Octobcr 1, talk of the",
+    "sender_email": "",
+    "recipient_name": [
+      "Ostern",
+      "Eric"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Paris, legal headguarlcrs in Madrid and slock",
+    "date_sent": "",
+    "summary": "The email discusses scheduling concerns for departmental meetings and emphasizes prior coordination before organizing sessions. It references international business developments. The email reflects coordination.",
+    "body_preview": "Paris, legal headguarlcrs in Madrid and slock\nYou need to speak to me prlor to setting up meetings for our entire department first, please! This one is fine but we need\nto discuss it.\nas salcs arc predicied io improve by five pcrccnt\nParis-based analyst on the Seita/l'abacalera merger",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Paris",
+        "Madrid"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 15, 2001"
+    ]
+  },
+  "raw_text": "million 1o US$ 107 million) pcr ycar over thc\nwas suspcnded in Paris following the companics'\nFrom:\ntheme in the induslry. On Octobcr 1, talk of the\nSent:\nWednesday, August 15, 2001 8:21 AM\nTo:\nOstern, Eric\nSubject:\nParis, legal headguarlcrs in Madrid and slock\nYou need to speak to me prlor to setting up meetings for our entire department first, please! This one is fine but we need\nto discuss it.\nas salcs arc predicied io improve by five pcrccnt\nParis-based analyst on the Seita/l'abacalera merger"
+}

@@ -1,0 +1,36 @@
+{
+  "file_path": "data/advertisement/tob02905.13_tob02905.16.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Timn 0070879",
+    "product": "new product launch",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0070879"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "timn"
+    ],
+    "summary": "A tweet about a new product launch",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "TIMN"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "new product launch"
+      ]
+    }
+  },
+  "raw_text": "T13265\nTIMN 0070879"
+}

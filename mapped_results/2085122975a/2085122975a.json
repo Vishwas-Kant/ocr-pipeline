@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085122975a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Hopkins Hadel",
+      "LInda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "YAP Modcl Legislation",
+    "date_sent": "",
+    "summary": "Andrea Heller requests an electronic copy of a final presentation for use at an upcoming tax conference in Alaska. She compliments the previous presentation and confirms its success.",
+    "body_preview": "YAP Modcl Legislation\nLinda\nMay I have an electronic version of the final presentation you presented to NACs last week. I belleve Theresa or myself\nwill be presenting it at the Tax Conference in Alaska and i wanted to make sure we had the final epproved copy.\nHeard it went great, good job.\n31",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Andrea Heller",
+        "Linda Hopkins Hadel",
+        "Theresa"
+      ],
+      "ORG": [
+        "PMUSA"
+      ],
+      "GPE": [
+        "Alaska"
+      ],
+      "PRODUCT": [
+        "YAP Model Legislation presentation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 05, 2001"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nHeller, Andrea (PMUSA)\nSont:\nWednesday. September 05, 2001 9:03 AM\nTo:\nHopkins Hadel, LInda L.\nSubject:\nYAP Modcl Legislation\nLinda\nMay I have an electronic version of the final presentation you presented to NACs last week. I belleve Theresa or myself\nwill be presenting it at the Tax Conference in Alaska and i wanted to make sure we had the final epproved copy.\nHeard it went great, good job.\n31"
+}

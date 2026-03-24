@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085036004.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hopkins Hadel, Linda L.",
+    "sender_email": "",
+    "recipient_name": [
+      "'Read deButts'"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Revised Rules of Use Reflecting Herge Modifications",
+    "date_sent": "",
+    "summary": "Linda Hopkins provides feedback on revised rules of use related to service marks and fixture placements, highlighting inconsistencies in the wording. She requests clarification and assistance in resolving the issue. The email reflects policy review and coordination.",
+    "body_preview": "RE: Revised Rules of Use Reflecting Herge Modifications\nChaikin, Karen\nRead.\nI tried to reach you by phone today but you were not in. I would like to provide the foilowing feedback regarding changes\nthatCurtismade:\nThe revised rules of use contain the following statement that does not make sense to",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins",
+        "Karen Chaikin"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Rules of Use"
+      ]
+    },
+    "action_items": [
+      "call me if you have any questions"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 09, 2001"
+    ]
+  },
+  "raw_text": "2085036004\nHopkins Hadel, Linda L.\nFrom:\nHopkins Hadel, Linda L.\nSent:\nTuesday, October 09, 2001 8:42 AM\nTo:\n'Read deButts'\nCc:\nSubject:\nRE: Revised Rules of Use Reflecting Herge Modifications\nChaikin, Karen\nRead.\nI tried to reach you by phone today but you were not in. I would like to provide the foilowing feedback regarding changes\nthatCurtismade:\nThe revised rules of use contain the following statement that does not make sense to me (fixtures do not carry inserts or\noutserts):\n\"Retailers may use the service marks on, in, above, or beside fixtures whose intent and actual use is to house the\ncigarette inventory within a store, even if the\nfixtures also carry outserts or inserts, provided the following guidelines\nare met...\nIn responding to Steve's concern, the recommendation was and still is:\n\"This rule does not appiy to the placement on fixtures of product that may carry outserts or inserts.\"\nI certainly would like your help in bringing this issue to closure. Please call me if you have any questions. I am in all day\nexcept for a meeting from 10-12. As aiways, thanks for your ongoing assistance.\nLinda Hadel Hopkins\nYouth Smoking Prevention"
+}

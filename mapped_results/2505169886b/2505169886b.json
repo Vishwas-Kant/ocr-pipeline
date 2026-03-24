@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2505169886b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Koller, Debbie",
+    "sender_email": "",
+    "recipient_name": [
+      "Roemer",
+      "Ewald"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Nixon",
+      "Gerry M.; Patskan",
+      "George J.; Koller",
+      "Debbie"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Mouse Skin Painting and Carbon",
+    "date_sent": "",
+    "summary": "Debbie Koller asks for references regarding findings on mouse skin painting studies involving carbon in cigarettes. The message is scientific and exploratory.",
+    "body_preview": "Hi. I hope all is going well with you. At your presentation in\nRichmond several weeks ago, I believe you mentioned that in Mouse Skin\nPainting more activity is seen in CSC from cigarettes containing carbon\n(charcoal) than in their control. Can you please provide me with a\nreference for this finding.",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Debbie Koller",
+        "Ewald Roemer"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Mouse skin painting study"
+      ]
+    },
+    "action_items": [
+      "please provide me with a"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "11/20/00"
+    ]
+  },
+  "raw_text": "---Original Message---\nFrom:Koller, Debbie\nTo: Roemer, Ewald\nCc: Nixon, Gerry M.; Patskan, George J.; Koller, Debbie\nSent: 11/20/00 10:24 PM\n11\nSubject: Mouse Skin Painting and Carbon\nHi. I hope all is going well with you. At your presentation in\nRichmond several weeks ago, I believe you mentioned that in Mouse Skin\nPainting more activity is seen in CSC from cigarettes containing carbon\n(charcoal) than in their control. Can you please provide me with a\nreference for this finding. Thanks\nDebbie Koller << File: Koller.doc >>\n\u2026./read.asp?command=open&obj=00000000AFEABD78B115D311BACA0008C7C9A 28-Nov-2000"
+}

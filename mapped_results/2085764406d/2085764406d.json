@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085764406d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "jbecker@beerinstitute.org",
+    "recipient_name": [
+      "Walls",
+      "Tina; Reed",
+      "Tom"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Kansas Testirnony",
+    "date_sent": "",
+    "summary": "Jeff Becker follows up on Kansas testimony and notes a prior communication issue. The message is brief.",
+    "body_preview": "Tina and Tom, I was told this was e-mailed on Friday, I don't know what happened. Jeff\nTracking:\nReciplont\nGlles, Betsy\n6",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jeff Becker",
+        "Tina Walls",
+        "Tom Reed"
+      ],
+      "ORG": [
+        "Beer Institute"
+      ],
+      "GPE": [
+        "Kansas"
+      ],
+      "PRODUCT": [
+        "Testimony"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 11, 2000"
+    ]
+  },
+  "raw_text": "--OriginalMessage---\nFrom: Jefr Becker [mailto:jbecker@beerinstitute.org]\nSent: Wednesday, October 11, 2000 9:51 AM\nTo: Walls, Tina; Reed, Tom\nSubject:Kansas Testirnony\nTina and Tom, I was told this was e-mailed on Friday, I don't know what happened. Jeff\nTracking:\nReciplont\nGlles, Betsy\n6"
+}

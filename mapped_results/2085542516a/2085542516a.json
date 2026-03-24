@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085542516a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Alonso, Hector",
+    "sender_email": "",
+    "recipient_name": [
+      "Driver",
+      "Rob E."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Nvffeler",
+      "Urs"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "IMP Organization Transfer",
+    "date_sent": "",
+    "summary": "Hector Alonso shares updates about organizational changes involving PMI personnel and mentions upcoming job offers. The message discusses HR coordination.",
+    "body_preview": "IMP Organization Transfer\nI spoke with Dick Cox Friday afternoon Nov. 30. No new news other than he's expecting to make official offers in the next\nweek or so. He did mention that the two PMl guys (Closter and Tiermey) will go on his payroll, although as a group they wili\nbe tied to Gustavo. I guess",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Hector Alonso",
+        "Rob Driver",
+        "Urs Neffeler",
+        "Dick Cox",
+        "Gustavo"
+      ],
+      "ORG": [
+        "PMI"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Organization transfer"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 02, 2001"
+    ]
+  },
+  "raw_text": "Milby, Colleen B.\nFrom:\nAlonso, Hector\nSent:\nSunday, December 02, 2001 1:31 PM\nTo:\nDriver, Rob E.\nCc:\nNvffeler, Urs\nSubject:\nIMP Organization Transfer\nI spoke with Dick Cox Friday afternoon Nov. 30. No new news other than he's expecting to make official offers in the next\nweek or so. He did mention that the two PMl guys (Closter and Tiermey) will go on his payroll, although as a group they wili\nbe tied to Gustavo. I guess you need to work with your PMI HR counterparts on how this is going to work - i.e. assign\nthem to PMi R&D and then expat them to the U.S.??\nGood luck,\nHector"
+}

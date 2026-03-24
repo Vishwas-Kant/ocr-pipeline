@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085765049d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ryan, Thomas M",
+    "sender_email": "",
+    "recipient_name": [
+      "Guzzinati",
+      "Laure: Wilson",
+      "Gregory B. (PMUSA): Hoel",
+      "John; Abshaw",
+      "Bily H.; Bilowus",
+      "Katherine A;"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Cape Cod Times AT",
+    "date_sent": "",
+    "summary": "Thomas Ryan explains a reporter inquiry about gray market Marlboro products and outlines the company\u2019s stance against such practices while referencing pending legislation.",
+    "body_preview": "RE: Cape Cod Times AT\nReporter was given a pack of Swiss made Marlboro's and was told that PM selling them to avoid MSA\npayments. I explained in detai our position against the sale and trade in gray market product. Told himi\nthat MA legislation was pending and MA is one of only five states that has",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Thomas Ryan",
+        "Gregory Wilson",
+        "Michael Pfeil"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [
+        "Massachusetts"
+      ],
+      "PRODUCT": [
+        "Gray market Marlboro"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 09, 2000"
+    ]
+  },
+  "raw_text": "---Oripinal MessagO--.-\nFrom:\nRyan, Thomas M\nSent:\nThursday, November 09, 2000 5:53 PM\nTo:\nGuzzinati, Laure: Wilson, Gregory B. (PMUSA): Hoel, John; Abshaw, Bily H.; Bilowus, Katherine A;\nCarnovale, Mary E.; D'Angelo, Stephanie E.: Femy, Denise M.:Griege, Jessica W.; McCommick, Brendan J.;\nPfeil, Michael E.; Riggle, Robert A; Taple, Monique N.: Whatford, Mark; McCartny, Joanne; Gimbel, Tod:\nFisher, Soott\nSubject:\nRE: Cape Cod Times AT\nReporter was given a pack of Swiss made Marlboro's and was told that PM selling them to avoid MSA\npayments. I explained in detai our position against the sale and trade in gray market product. Told himi\nthat MA legislation was pending and MA is one of only five states that has not enacted gray market\nlegislation. Also told him federal legis was pending. He is now planning to write the story on Monday for\npublication on Tuesday."
+}

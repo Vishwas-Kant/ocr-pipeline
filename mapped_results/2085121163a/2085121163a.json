@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085121163a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Erlc.D.Ostom@amusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Re: Lunch with Loplano and Snyder",
+    "date_sent": "",
+    "summary": "Nancy Kruger reschedules a lunch meeting with Eric Ostern due to a scheduling conflict and proposes alternative dates. The email discusses availability and coordination.",
+    "body_preview": "Re: Lunch with Loplano and Snyder\nHi Eric: We have had an important meeting come up on August 3rd, here at the\nFoundation, which is one of the lunch dates I offered you. Donna and Marj\nmust be part of that meeting from 9am to 2pm. So, what does your Friday,\nAugust 1oth look like? Another possiblilty",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Nancy Kruger",
+        "Eric Ostern",
+        "Donna",
+        "Marj"
+      ],
+      "ORG": [
+        "Foundation"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Lunch meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 19, 2001"
+    ]
+  },
+  "raw_text": "-OriginafMessageFrom:\nWosportnk@aol.com [SMTP:Wosportnk@aol.com]\nSent:\nThursday, July 19, 2001 3:58 PM\nTo:\nErlc.D.Ostom@amusa.com\nSubject:\nRe: Lunch with Loplano and Snyder\nHi Eric: We have had an important meeting come up on August 3rd, here at the\nFoundation, which is one of the lunch dates I offered you. Donna and Marj\nmust be part of that meeting from 9am to 2pm. So, what does your Friday,\nAugust 1oth look like? Another possiblilty is Thursday, Aug. 23rd?\nThanks again, Nancy Kruger"
+}

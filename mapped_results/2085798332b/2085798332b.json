@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085798332b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Camovale",
+      "Mary E."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Reduced Hamm conference attendees - May 10-11. Arfington, VA",
+    "date_sent": "",
+    "summary": "Joy Bugg forwards updated attendee information for a conference and clarifies an additional participant. The message is brief.",
+    "body_preview": "FW: Reduced Hamm conference attendees - May 10-11. Arfington, VA\nOne more--Hang Roethig (pronounced roy tish)",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joy Bugg",
+        "Mary Carnovale",
+        "Hans Roethig"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Arlington"
+      ],
+      "PRODUCT": [
+        "Conference attendee list"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "OrginaiMessagFrom:\nBugg, Joy J.\nSent:\nWednesday, April25, 2001 11:27 AM\nTo:\nCamovale, Mary E.\nSubject:\nFW: Reduced Hamm conference attendees - May 10-11. Arfington, VA\nOne more--Hang Roethig (pronounced roy tish)"
+}

@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085776843.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Carcich",
+      "Claire"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Lexington Herald-Leader - Column",
+    "date_sent": "",
+    "summary": "Mark Berlind comments that he abandoned drafting a column for the Lexington Herald-Leader after dissatisfaction with the content. The message is informal.",
+    "body_preview": "RE: Lexington Herald-Leader - Column\nI just tried writing something. didn't like it, and have now officially chickened out. But thanks for listening...",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Claire Carcich"
+      ],
+      "ORG": [
+        "Lexington Herald-Leader"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Column draft"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 04, 2001"
+    ]
+  },
+  "raw_text": "2085776843\nPabst,Joanne\nFrom:\nBerlind, Mark\nSent:\nTuesday, September 04, 2001 1:04 PM\nTo:\nCarcich,Claire\nSubject:\nRE: Lexington Herald-Leader - Column\nI just tried writing something. didn't like it, and have now officially chickened out. But thanks for listening..."
+}

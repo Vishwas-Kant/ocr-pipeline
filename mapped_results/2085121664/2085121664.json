@@ -1,0 +1,51 @@
+{
+  "file_path": "data/email/2085121664.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostern, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "'Atkinson",
+      "Susan'"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Williams",
+      "Joshua H.(PMUSA): Carrillo",
+      "Carlos A.; Blair",
+      "Carolyn"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: T&E Guidelines",
+    "date_sent": "",
+    "summary": "Eric Ostern shares an update regarding T&E guidelines and mentions receiving additional input from Carolyn Blair. He indicates that the final version will be shared after review.",
+    "body_preview": "FW: T&E Guidelines\nHi SusanHere's the revised piece from Financial Controls for the MLS contract.\nCarolyn Blair will get me her piece by end of today---you will either have it by end of day or tomorrow a.m.-l just want to\nreview it firstThanksEric Ostern,\nManager, Youth Smokina Prevention Programs",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Susan Atkinson",
+        "Joshua Williams",
+        "Carlos Carrillo",
+        "Carolyn Blair"
+      ],
+      "ORG": [
+        "PMUSA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "T&E Guidelines",
+        "MLS contract"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 29, 2001"
+    ]
+  },
+  "raw_text": "2085121664\nOstern, Eric\nFrom:\nOstern, Eric\nSent:\nMonday, October 29, 2001 2:11 PM\nTo:\n'Atkinson, Susan'\nCc:\nWilliams, Joshua H.(PMUSA): Carrillo, Carlos A.; Blair, Carolyn\nSubject:\nFW: T&E Guidelines\nHi SusanHere's the revised piece from Financial Controls for the MLS contract.\nCarolyn Blair will get me her piece by end of today---you will either have it by end of day or tomorrow a.m.-l just want to\nreview it firstThanksEric Ostern,\nManager, Youth Smokina Prevention Programs"
+}

@@ -1,0 +1,36 @@
+{
+  "file_path": "data/email/2083634676a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Hayes",
+      "Kim;Moloy",
+      "Patrcia"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document is heavily corrupted with minimal readable text. No meaningful context or information can be extracted. It reflects data loss.",
+    "body_preview": "[T\nPlease have buluirg Servces take one bo\n[baaelw\n[\n[\n[",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [
+      "have buluirg Servces take one bo"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "lowb\nFrentTuesday,February\nTo:Hayes, Kim;Moloy,Patrcia\n[T\nPlease have buluirg Servces take one bo\n[baaelw\n[\n[\n["
+}

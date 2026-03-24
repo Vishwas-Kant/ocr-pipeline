@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085787558c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: QFTWmeeting-reschedufing",
+    "date_sent": "",
+    "summary": "Alba Rodriguez coordinates rescheduling of a QFTW meeting due to availability constraints and confirms a new time slot.",
+    "body_preview": "RE: QFTWmeeting-reschedufing\nGood morning Ladies,\nI have heard back from Nancy Conrad (Jaqui). Nancy is not available at 2:OO, so please let's book\nthis meeting on 2/15 from 11:00 to 12:00. I'll let you know the conference room later on today.\nThank you.\nAlba\n81",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Alba Rodriguez",
+        "Nancy Conrad"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting reschedule"
+      ]
+    },
+    "action_items": [
+      "let's book"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 08, 2002"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nRodriguez, Alba AL\nSont:\nBaldaino, Marlene M.; Donovan-Kenney, Kelly A.; Damas, Danielle M; Figueroa, Jacqueline\nTuosday, January 08, 2002 9:44 AM\nTo:\nSubject:\nRE: QFTWmeeting-reschedufing\nGood morning Ladies,\nI have heard back from Nancy Conrad (Jaqui). Nancy is not available at 2:OO, so please let's book\nthis meeting on 2/15 from 11:00 to 12:00. I'll let you know the conference room later on today.\nThank you.\nAlba\n81"
+}

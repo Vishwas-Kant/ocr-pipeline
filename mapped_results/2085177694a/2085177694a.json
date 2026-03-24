@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2085177694a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Rick, Hugh",
+    "sender_email": "",
+    "recipient_name": [
+      "MdLaughlin",
+      "Cedlla"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Lyndh",
+      "B"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: New Duplicaticn Project",
+    "date_sent": "",
+    "summary": "Hugh Rick coordinates logistics for a duplication project, requesting confirmation of shipping details and contacts in Florida. He mentions being on-site to follow up.",
+    "body_preview": "RE: New Duplicaticn Project\nHi Ceciia,\nThanks for your help. However, please verify for me the address that the rolls are going to and\nto who's attention in Florida. This works out well, I'm actually here in sunny, miid Florida as we\nspeak. rve alerted PRC to expect these rolls, so if you can fet me",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Hugh Rick",
+        "Cedella McLaughlin",
+        "B. Lyndh"
+      ],
+      "ORG": [
+        "PMUSA"
+      ],
+      "GPE": [
+        "Florida"
+      ],
+      "PRODUCT": [
+        "Duplication project"
+      ]
+    },
+    "action_items": [
+      "verify for me the address that the rolls are going to and"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 06, 2001"
+    ]
+  },
+  "raw_text": "Origlnal Message---.\nFrom:\nRick, Hugh\n77694A\nSenti\nTuesday, February 06, 2001 12:41 PM\nTo:\nMdLaughlin, Cedlla\nCc\nLyndh, B\nSubject:\nRE: New Duplicaticn Project\nHi Ceciia,\nThanks for your help. However, please verify for me the address that the rolls are going to and\nto who's attention in Florida. This works out well, I'm actually here in sunny, miid Florida as we\nspeak. rve alerted PRC to expect these rolls, so if you can fet me know when where and to\nwhom they are going Tli follow-up w/them while I'm here.\nThanks again.\nHuah Rick\nPMUISA-MYO\n(917).663-4132"
+}

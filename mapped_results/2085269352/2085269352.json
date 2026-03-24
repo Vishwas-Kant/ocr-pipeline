@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085269352.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Monday",
+      "November 05",
+      "2001 5:41 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Genea, Stephanle J",
+    "date_sent": "",
+    "summary": "Joyce Hoggard recommends Garry Sotnik for a Business Analyst role and requests guidance on the application process. The message discusses internal job movement.",
+    "body_preview": "Genea, Stephanle J\nFW: updated nesume\n2085269352\nGary Sotnik is an eBusiness Analyst with PMUSA He is looking to move into another position within PMUSA because\nStephanie,\nof changes in his cuent position that makes i more srented rather than finance or research. Can he be\nconsideredfor the Business",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joyce Hoggard",
+        "Stephanie Genea",
+        "Garry Sotnik"
+      ],
+      "ORG": [
+        "PMUSA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Business Analyst role"
+      ]
+    },
+    "action_items": [
+      "let me know"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 05, 2001"
+    ]
+  },
+  "raw_text": "yeoeni\nOviginal Message\nSent:\nWoggard,Joyce3.\nTo:\nMonday,November 05, 2001 5:41 PM\nSubject:\nGenea, Stephanle J\nFW: updated nesume\n2085269352\nGary Sotnik is an eBusiness Analyst with PMUSA He is looking to move into another position within PMUSA because\nStephanie,\nof changes in his cuent position that makes i more srented rather than finance or research. Can he be\nconsideredfor the Business Analyst position. Ifso,can youcontacthimand instruct him on posting for tha positon.\nIf you have questions about this, please let me know.\nJoyce\n3"
+}

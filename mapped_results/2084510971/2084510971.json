@@ -1,0 +1,56 @@
+{
+  "file_path": "data/advertisement/2084510971.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Round 1",
+    "product": "Playroom",
+    "tagline": "B00s:7:38p.m.",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$6"
+    ],
+    "contact_phone": [
+      "323-460-6830",
+      "2084510971"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Band-to-Band, Cultures",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "band",
+      "round",
+      "date",
+      "bands",
+      "dombae",
+      "nake",
+      "suhe",
+      "shthem",
+      "lucky",
+      "strike"
+    ],
+    "summary": "The Playroom Combatis Kickstarting Voting for Favorite Band",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Aagst17",
+        "Amgms18"
+      ],
+      "ORG": [
+        "Round 1",
+        "Round 2"
+      ],
+      "GPE": [
+        "Band-to-Band",
+        "Cultures"
+      ],
+      "PRODUCT": [
+        "Playroom",
+        "Combatis"
+      ]
+    }
+  },
+  "raw_text": "THE\nF\nI\nDOMBAE\nNAKE SUHE YOU WA\nBAND\nSHTHEM\n-\nBAND\nLucky Strike's Band-to-Band\nTHE PLAYROOM\nCombatis kicking off.So,come\n838 N. Highland Ave.Los Angeles 323-460-6830\nH\nRound 1\nRound 2\ndown, and dish out some democracy\nDATE\nDATE\nby voting for your favorite band to\nAagst17,1099\nAmgms18,1999\nadvance to the finals.\nB00s:7:38p.m.\nB09s:7:30p.m\n2084510971\nE6Tm8:8:000.\nEVOTm6:9:.m\nFRESHTRACKS\nBANDS\nBANDS\nDescanso\nTe BeAnnosiced\nAdmission $6\nloryreetnnepc\n00 Soul\nc\nAH\nAMEICAN\nORIGINAL\nWatsonvlle Patle\nThis is a 21 and over show\nO1S6S851G\nSURGEON GENERAL'S WARNING: Smoking\nCauses Lung Cancer.Heait Disease.\nEmphysema, And May Coinplicaie Pregnen:y\nMMN\nson.coin\nAngns121R,99\nNowTimeeIntAmgrtee\n2"
+}

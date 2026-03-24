@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085798060.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Bugg, Joy J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Townsend",
+      "Sue V."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:",
+    "date_sent": "",
+    "summary": "Joy Bugg provides a short response regarding likely location details. The message is minimal.",
+    "body_preview": "RE:\nnost lkely in A1",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joy Bugg",
+        "Sue Townsend"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 07, 2002"
+    ]
+  },
+  "raw_text": "2085798060\nBugg, Joy J.\nFrom:\nBugg, Joy J.\nSent:\nMonday, January 07, 2002 4:51 PM\nTo:\nTownsend, Sue V.\nSubject:\nRE:\nnost lkely in A1"
+}

@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2084581254.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Kinser, Robin D.",
+    "sender_email": "",
+    "recipient_name": [
+      "Oey",
+      "Jan; Walk",
+      "Roger A."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Kinser. Robin D.: Richard Carchman (E-mail)"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: COMMENTS/QUESTIONS ON BIOMARKER/ANALYTICAL DISCUSSION OF TES",
+    "date_sent": "",
+    "summary": "Robin Kinser shares comments and questions related to biomarker analysis and TES discussions. She provides context on feedback received from a colleague. The email reflects technical coordination.",
+    "body_preview": "FW: COMMENTS/QUESTIONS ON BIOMARKER/ANALYTICAL DISCUSSION OF TES\nFyI-- Carchman comments on induced sputum. I have replied to him about the status of Cd and the context of the comments in\nthe notes.\n--Robin",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Robin Kinser",
+        "Jan Oey",
+        "Roger Walk"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "TES Analysis"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 04, 2000"
+    ]
+  },
+  "raw_text": "2084581254\nKinser, Robin D.\nFrom:\nKinser, Robin D.\nSent:\nMonday, December 04, 2000 9:18 AM\nTo:\nOey, Jan; Walk, Roger A.\nCc:\nKinser. Robin D.: Richard Carchman (E-mail)\nSubject:\nFW: COMMENTS/QUESTIONS ON BIOMARKER/ANALYTICAL DISCUSSION OF TES\nFyI-- Carchman comments on induced sputum. I have replied to him about the status of Cd and the context of the comments in\nthe notes.\n--Robin"
+}

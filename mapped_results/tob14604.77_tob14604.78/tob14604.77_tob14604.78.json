@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/tob14604.77_tob14604.78.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "New York State Association of Chiefs of Police",
+    "product": "tobacco",
+    "tagline": "Asseinbly.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "New York State Association of Chiefs of Police",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "state",
+      "police",
+      "laws",
+      "member",
+      "association",
+      "public",
+      "bill",
+      "because",
+      "unenforceable",
+      "law"
+    ],
+    "summary": "The 750-member New York State Association of Chiefs of Police supports the tobacco control bill but opposes its enforcement.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "William H. Ecroyd"
+      ],
+      "ORG": [
+        "New York State Association of Chiefs of Police"
+      ],
+      "GPE": [
+        "New York State Association of Chiefs of Police"
+      ],
+      "PRODUCT": [
+        "tobacco"
+      ]
+    }
+  },
+  "raw_text": "\"The 750 member New York State Association\nof Chiefs of Police wants the public smoking bill\ndefeated because it's unenforceable.\"\nCONEDENTIAL\nWiliam H. Ecroyd, Pre\ndens ofheNewYork Su\nAssociation of Chieis of\nPolice, is against the bill\nEcruyd has voiced his\nciation's oppositiun, inw\nto the NewYork State\nAsseinbly.\nHe says, It's we, tle\nwtu wnuld te callcd up\nenforce this law anud it\nunenforceable.\"\nLaws which seek to\nadult suxial custoemas Is\ndon't work. Tley ev\nWe're runnng thes\nto show our supsw rtc\npolice chiets. Tley ai\nalune in oppusing a\nsmuking law.\nThe 45,000-memb\nYock Scate AFL-CIO\nu. The Uaied Re>ta\nHocel, Tavein Assxi\nwith 15,000 nenbers\nsameSode>the12\n111\nmember State Brwliny\nprictos A>soxau.\nThs list couk gu ue\non because rhe cunccrn\nUnenfurceable laws cau\ndisrespect for all laws\nf you agree, ask ycur\nsenratives in Albany h\nyoa. They need yuar sup\nstand They want to heu\nvote duwn the public sm\nThis inc>sage pud foe\nTubacco lnsticute."
+}

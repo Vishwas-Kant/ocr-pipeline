@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2505401002a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Sanders",
+      "Edward; Dempsey. Ruth; Zhang",
+      "Mingda"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "McAlpin",
+      "Loreen"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Consensus Presentations at the Next SRRC Meeting",
+    "date_sent": "",
+    "summary": "Valerie King requests confirmation and timing details for upcoming presentations at an SRRC meeting. The message is administrative.",
+    "body_preview": "Consensus Presentations at the Next SRRC Meeting\nDear Ted. Ruth and Mingda\nThe next SRRC meeting is scheduled to take place on December 13 in Richmond. Given the\nprogress with your respective consensus projects, would you be ready to present to the SRRC on\nthis date? If yes, please let me know the a",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Valerie King"
+      ],
+      "ORG": [
+        "SRRC"
+      ],
+      "GPE": [
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Presentation"
+      ]
+    },
+    "action_items": [
+      "be ready to present to the SRRC on",
+      "let me know the amount of time you anticipate needing for your"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "-Original MessageFrom: King. Valerie A.\nSent:\nMonday, Oc1ober 16, 2000 11:08 PM\nTo:\nSanders, Edward; Dempsey. Ruth; Zhang, Mingda\nCc:\nMcAlpin, Loreen\nSubject:\nConsensus Presentations at the Next SRRC Meeting\nDear Ted. Ruth and Mingda\nThe next SRRC meeting is scheduled to take place on December 13 in Richmond. Given the\nprogress with your respective consensus projects, would you be ready to present to the SRRC on\nthis date? If yes, please let me know the amount of time you anticipate needing for your\npresentation.\nIf you could respond to me by next Monday (10/23). I would appreciate it.\nThanks.\nValerie\nTed - I am assuming that your presentation would cover only ETS exposure and adults. Let me\nknowif that isn't the case. Thanks.\n../read.asp?command=open&obj=00000000E3E328F94537D2119DD700805F8B9540026-Oct-2000"
+}

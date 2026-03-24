@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085115800a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Borgmann, Holly L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Ostern",
+      "Eric"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Holly Borgmann thanks Eric Ostern for sending a card and comments on his children. She shares her Brooklyn address and engages in casual personal conversation.",
+    "body_preview": "Ostern, Eric\nSubjoct:\nEric,\nJust got your card. Thanks for thinking of me when sending them out. Your kids are adorable. How old is your\noldest? He looks much older than the picture you had in your office. My address in Brooklyn is:\n46676thSL,ApLC-2\nBrooklyn, NY i1209\nTalk to you soon.\nHolly\n35",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Holly Borgmann",
+        "Eric Ostern"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Brooklyn",
+        "NY"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 08, 2001"
+    ]
+  },
+  "raw_text": "OriginalMessago\nFrom:\nBorgmann, Holly L.\nSent:\nMonday. January 08, 2001 10:54 AM\nTo:\nOstern, Eric\nSubjoct:\nEric,\nJust got your card. Thanks for thinking of me when sending them out. Your kids are adorable. How old is your\noldest? He looks much older than the picture you had in your office. My address in Brooklyn is:\n46676thSL,ApLC-2\nBrooklyn, NY i1209\nTalk to you soon.\nHolly\n35"
+}

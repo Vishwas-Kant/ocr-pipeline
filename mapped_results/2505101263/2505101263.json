@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2505101263.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "King, Valerie A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Davies",
+      "Bruce D.; Patskan",
+      "George J.; Walk",
+      "Roger A.; Sanders",
+      "Edward; Haussmann",
+      "Hans J.;"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: 10/11 Planning Discussion",
+    "date_sent": "",
+    "summary": "Valerie King provides dial-in details and logistics for an upcoming conference call, including access codes and meeting room information. The message is logistical.",
+    "body_preview": "RE: 10/11 Planning Discussion\nSent:\n10/10/00 8:44 PM\nImportance:\nHigh\nDial-in numbers for tomorrow's conference call are as follows:\nUS Participants:\n888-201-2954\nInternational Participants:\n712-257-7486\nHost code (McAlpin):\n438543\nParticipant code (all others): 452906\nConference room A2 has been re",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Valerie King",
+        "Rick Solana"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Conference call"
+      ]
+    },
+    "action_items": [
+      "let me know if any questions"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "10/10/00"
+    ]
+  },
+  "raw_text": "RE: 10/11 Planning Discuss.m\n2505101263\nPage 1 of 2\n\u00d7\n2\nFrom:\nKing, Valerie A.\nTo:\nDavies, Bruce D.; Patskan, George J.; Walk, Roger A.; Sanders, Edward; Haussmann, Hans J.;\n'walnutgrove@dellnet.com';'rmgroup20oo@aol.con': Solana, Rick P.: McAlpin, Loreen\nCe:\nBugg, Joy J.; Mawyer, Denise T.: Cash, Rose B.; Putney, Rebecca M.; Gygax, Jill; Viol, Brigitte;\nReininghaus, Wolf\nSubject:\nRE: 10/11 Planning Discussion\nSent:\n10/10/00 8:44 PM\nImportance:\nHigh\nDial-in numbers for tomorrow's conference call are as follows:\nUS Participants:\n888-201-2954\nInternational Participants:\n712-257-7486\nHost code (McAlpin):\n438543\nParticipant code (all others): 452906\nConference room A2 has been reserved from 9 - 11 am.\nPlease let me know if any questions.\nThanks,\nValerie"
+}

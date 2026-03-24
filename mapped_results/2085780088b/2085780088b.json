@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085780088b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Poole",
+      "Jay; Larkins",
+      "LaTeisna"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Market Place (Radio)",
+    "date_sent": "",
+    "summary": "David Tovar informs colleagues that Mark Berlind is handling a Marketplace radio-related matter. The message is brief.",
+    "body_preview": "Mark is handling.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "David Tovar",
+        "Jay Poole",
+        "Mark Berlind"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Radio segment"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 20, 2001"
+    ]
+  },
+  "raw_text": "--Original MessageFrom:\nTovar, David\nSent:\nTuesday, November 20, 2001 2:51 PM\nTo:\nPoole, Jay; Larkins, LaTeisna\nSubject: RE: Market Place (Radio)\nMark is handling."
+}

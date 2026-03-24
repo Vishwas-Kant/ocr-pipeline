@@ -1,0 +1,56 @@
+{
+  "file_path": "data/email/2085155781b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sotnik, Garry",
+    "sender_email": "Garry.Sotnik@pmusa.com",
+    "recipient_name": [
+      "Denise"
+    ],
+    "recipient_email": [
+      "Denise_Allen@pmusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Q's for CP",
+    "date_sent": "",
+    "summary": "Garry Sotnik shares contacts and a detailed list of technical questions for ChoicePoint regarding data verification processes and classification issues. The email focuses on data accuracy and methodology concerns.",
+    "body_preview": "Sent Sat Dec 15 20:32:57 2001\nSubject Q's for CP\nHi Denise,\nPlease find below the relevant contacts and a list of questions for Choice Point. Monica & Tom may have additional\nquestions.\nI\nLeo Burnett Contacts\nMonica Higgins - 312.220.4429 - Monica_Higgins@chi.leoburnett.com\nTom Woods - 312.220.4113",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Garry Sotnik",
+        "Denise Allen",
+        "Monica Higgins",
+        "Tom Woods",
+        "Ken Meiser",
+        "Terry Markham"
+      ],
+      "ORG": [
+        "Philip Morris USA",
+        "Leo Burnett",
+        "ChoicePoint"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "Data verification process"
+      ]
+    },
+    "action_items": [
+      "find below the relevant contacts and a list of questions for Choice Point",
+      "clarify your method for identifying the deceased group",
+      "clarify why the \"Matches all but DOB\" category of 6",
+      "clarify why, when using the Credit Headers, the \"Matches all but DOB\" category of 18"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "7/12/37"
+    ]
+  },
+  "raw_text": "---Original Message----\nFrom: Sotnik, Garry<Garry.Sotnik@pmusa.com>\nTo: Allen, Denise <Denise_Allen@pmusa.com>\nSent Sat Dec 15 20:32:57 2001\nSubject Q's for CP\nHi Denise,\nPlease find below the relevant contacts and a list of questions for Choice Point. Monica & Tom may have additional\nquestions.\nI\nLeo Burnett Contacts\nMonica Higgins - 312.220.4429 - Monica_Higgins@chi.leoburnett.com\nTom Woods - 312.220.4113 - Tom_Woods@chi.leoburnett.com\nChoice Point Contacts\nKen Meiser-561.982.5190 -kenmeiser@dbt.net\nTerry Markham - 770.291.4050 - terry.markham@choicepoint.net\nQuestions for ChoicePoint:\n1.\nWould it be possible to change the sequence of data sources when verifying names and run CLUE before Credit\nHeaders?\n2.\nIs there a reason why only the year is provided in the DOB for the following two examples: Raymond Lapointe and\nRosalynn Roseth?\n3.\nWould it be safe to assume that the following two examples are father and son: Nick Piampiano (DOB: 7/12/37)\nand Nicholas Piampiano(DoB: 77/68)? Lw wuld CPpvoeo theo\n4.\nIf the answer to question # 3 is yes, then wouid it be safe to Say that the category \"Matthes All But DOB\"(which\nconsiders the two as one person) is slightly misleading?\n5.\nPlease clarify your method for identifying the deceased group.\nLeo Burmett will need to provide CP with particular examples for questions pertaining to Code I and Code Il, because this\ndistinction was never clarified to CP.\n1.\n(Code I: Slide 8) Please clarify why the \"Matches all but DOB\" category of 6.4% is so large, considering that we\nhave GllD's on file.\n2.\n(Code I: Slide 9) Please clarify why, when using the Credit Headers, the \"Matches all but DOB\" category of 18.3%\nis so large, considering that we have GllD's on file.\nI wish I could help out with getting these questions answered.\nSee you when I get back, but in the mean time, HAVE A MARRY CHRISTMAS!!\n- Garry\nGarry Sotnik Information Services Philip Morris, USA\n(917) 663-3224 100 Park Avenue, 4th FI. New York, NY 10017-5592"
+}

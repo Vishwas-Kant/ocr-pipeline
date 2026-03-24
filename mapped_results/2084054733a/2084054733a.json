@@ -1,0 +1,37 @@
+{
+  "file_path": "data/email/2084054733a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Henry Fernandez acknowledges an Arizona update in a very brief response. The email contains minimal content. It reflects communication.",
+    "body_preview": "Fernandez, Henry L.\nrom:\nFermandez, Henry L.\nSent:\nWednesday, November 22, 2000 12:28 PM\no:\nMao, Yuqian Y.\nubject:\nRE: Arizona update\nX",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Yuqian Mao"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Arizona"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 22, 2000"
+    ]
+  },
+  "raw_text": "Fernandez, Henry L.\nrom:\nFermandez, Henry L.\nSent:\nWednesday, November 22, 2000 12:28 PM\no:\nMao, Yuqian Y.\nubject:\nRE: Arizona update\nX"
+}

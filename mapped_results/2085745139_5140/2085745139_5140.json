@@ -1,0 +1,52 @@
+{
+  "file_path": "data/advertisement/2085745139_5140.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Pharmaceutical companies",
+    "product": "Pharmaceutical compounds",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2085745139"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "genomic technologies, gene expression analysis",
+    "cta": [
+      "discover"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "drug",
+      "development",
+      "toxicity",
+      "can",
+      "response",
+      "identify",
+      "markers",
+      "using",
+      "genes",
+      "curagen"
+    ],
+    "summary": "Pharmacogenomics and Toxicogenomics are techniques in genomics applied to guide pharmaceutical development by studying gene expression patterns and predicting drug response.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "CuraGen"
+      ],
+      "ORG": [
+        "Pharmaceutical companies"
+      ],
+      "GPE": [
+        "genomic technologies",
+        "gene expression analysis"
+      ],
+      "PRODUCT": [
+        "Pharmaceutical compounds"
+      ]
+    }
+  },
+  "raw_text": "Pharmacogenomics/\nToxicogenomics\nUsing GENECALLINGT\" Technology & Genomics Expertise to\nGuide Pharmaceutical Development\nPharmacogenomics and Toxicogenomics are techniques in which the science of genomics is applied to\ngaderstand the mode of action of pharmaceuticals, and their potential for side effects and toxicity.\nPharmaceutical compounds may elicit either efficacious or undesirable (toxic) responses that can be studied\nmeasuring changes in gene expression. Genes specifically related to treatment with a particular compound\nbe used as markers and as predictors of success or failure. CuraGen's coordinated and integrated efforts\nPharmacogenomics and Toxicogenomics using GENECaLLINcTM streamline the drug development process\ngenerating comprehensive gene-based molecular profiles and enabling the correlation of genes and profiles\ndrug mode of action and toxicity\nharmacogenomic Applications\nipiying Genomic Technologies and Knowledge to Gain Insight into Drug Response\nCaraGen's efforts in Pharmacogenomics are focused on the application of genomic knowledge (drug response\neaies and mode of action) to the development of pharmaceutical compounds. Using CuraGen's GeNeCAuLING\nEchnology to study drug response, a comprehensive assessment of known and novel gene expression can be\nade in any system. Both target and non-target tissues can be examined to determine anticipated and\nphiforeseen effects, and response genes can be associated with efficacy to identify useful markers and targets.\nCinical indications for a drug may be expanded or refined based upon response gene pathways or tissuesecifcexpression.\nCuraGen's Pharmacogenomic capabilities help partners to:\nIdentify relevant response genes and discover new markers and drug targets\nPipeline Triage: Select and advance only those candidates with the hiphest likelihood for success in clinical trials\nUaderstand drug mode of action\nIdentify novel indications and expand therapeutic applications\nLoxicogenomic Applications\nying Genomics to Identify Toxicity During the Pre-Clinical Stages of\nfnaaceutical Development\ncns genonic technologies and databases enable scientists to rapidly identify toxicity-associated genes\n2085745139\nas predictive markers in drug development. Using CuraGen's GeNECauLNG technology to study drug\nie, possible toxic effects can be identified early in the development process, potentially saving hundreds\naysands of dollars in downstream development costs. Using a partner's early stage candidate compounds,\nArxnG can identify specific response profiles, which can then be compared to both the partner's and\naGen's proprietary toxicity markers.\nfiraGen's Toxicogenomic capabilities help partners to:\nIdentify markers and profiles of toxicity\nAvaid potential drug candidates associated with toxicity\nDecrease later stage clinical failures due to adverse effects\nCuraGen Corporation"
+}

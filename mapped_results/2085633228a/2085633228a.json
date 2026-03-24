@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085633228a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Spector",
+      "James"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "GCAC",
+    "date_sent": "",
+    "summary": "Colleen Keenan relays a request to send a list of GCAC members to Karen Kilcullen. The message is brief and administrative.",
+    "body_preview": "GCAC\nKaren Kilcullen would like a list of the GCAC folks e-mailed to her.\nColleen Keenan\nx3-2976\n1",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Colleen Keenan",
+        "James Spector",
+        "Karen Kilcullen"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "GCAC list"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 09, 2000"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nWednesday, August 09, 2000 9:39 AM\nKeenan, Colleen\nSont:\nTo:\nSpector, James\nSubject:\nGCAC\nKaren Kilcullen would like a list of the GCAC folks e-mailed to her.\nColleen Keenan\nx3-2976\n1"
+}

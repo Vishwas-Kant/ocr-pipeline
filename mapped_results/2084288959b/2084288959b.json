@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2084288959b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Wobor",
+      "Michelle"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Dlvorslty Awareness Tralning",
+    "date_sent": "",
+    "summary": "Eileen Schneider discusses coordination for diversity awareness training and the need to assign contacts for workshop participation. The email reflects planning.",
+    "body_preview": "FW: Dlvorslty Awareness Tralning\nWe need to discuss. Maggie needs a person from each function that will coordinate directly with her this year the\npeople that will be attending Diversity workshops. Decision Support is going to be completely out of this area once\nMaggie is given a contact.\nEileen\n\u2462\nE",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eileen Schneider",
+        "Michelle Weber"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Diversity Training"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 20, 2000"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nSchnelder, Eileen S.\nSent:\nThursday, January 20, 2000 9:03 AM\nTo:\nWobor, Michelle\nSubject:\nFW: Dlvorslty Awareness Tralning\nWe need to discuss. Maggie needs a person from each function that will coordinate directly with her this year the\npeople that will be attending Diversity workshops. Decision Support is going to be completely out of this area once\nMaggie is given a contact.\nEileen\n\u2462\nExt.3-3691"
+}

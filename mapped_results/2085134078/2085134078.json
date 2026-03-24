@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085134078.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin,Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Sesterak",
+      "Chery L."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Goodman",
+      "Taryn H"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "YSP Parent brochure",
+    "date_sent": "",
+    "summary": "Karen Chaikin informs Cheryl Sesterak about a new YSP brochure titled 'Start Talking' and discusses distribution plans. She also mentions her upcoming transition to a new role.",
+    "body_preview": "YSP Parent brochure\nHi Cheryi,\nIt's been so long since we've spoken. I hope that you are having a lovely holiday season with your\nfamily.\nA few things:\nFirst, I'm leaving YSP after the new year for a new position in sales to be part of a new group that wili\naddress compliance with all legal and regu",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Cheryl Sesterak",
+        "Taryn Goodman"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Start Talking brochure"
+      ]
+    },
+    "action_items": [
+      "tell you about our new brochure, \"Start Talking\""
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085134078\nChaikin, Karen\nFrom:\nChaikin,Karen\nSent:\nFriday. November 30.2001 8:39 AM\nTo:\nSesterak, Chery L.\nCc:\nGoodman, Taryn H\nSubject:\nYSP Parent brochure\nHi Cheryi,\nIt's been so long since we've spoken. I hope that you are having a lovely holiday season with your\nfamily.\nA few things:\nFirst, I'm leaving YSP after the new year for a new position in sales to be part of a new group that wili\naddress compliance with all legal and regulatory issues including responsible retailing, MSA, and\nYSP.\nBefore I leave, ! wanted to be sure to tell you about our new brochure, \"Start Talking\". We\"l be\nmailing it to all employees in the next (and final) issue of In The Loop and my hope is to have copies\nplaced in the racks located at NYO and in all of the Richmond and Cabarus facilities. I hope you can\nhelp us.\nTaryn, who has been working with us this past year, will be in touch with you later to discuss\nspecifics, but I wanted to give you this heads up. Our hope is to do as much of the work as possible\nso that you only need to lay the groundwork and give us contact info at each of the facilities and we\"ll\nhandle the shipments. For now, Ill send you a few copies so you will be familiar with the brochure.\nAnd, as a mother of a teen, I'd be VERY interested to know what you think of it.\nLet me know if you have any questions or concems. In advance, thanks for al your help.\nKC\nYouth Smoking Prevention"
+}

@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2505950096.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Tewes, Franz",
+    "sender_email": "",
+    "recipient_name": [
+      "Meisgen",
+      "Thomas; Schramke",
+      "Heike; Veltel",
+      "Detlef; Weber",
+      "Susanne"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Potential upcoming test",
+    "date_sent": "",
+    "summary": "Franz Tewes discusses scheduling tests for cigarettes within a project timeline and expected results delivery. The message is technical.",
+    "body_preview": "RE: Potential upcoming test\nWir konnen die Zigaretten zusammen mit dem geplanten Project \"SCoR encapsulated flavor\" in den 25.-27.Kws\noder in der 28.KW.02 testen. Der Ausgang der Tabellen w\u01cere dann etwa 2 Wochen spater.\nMfG\nFranz Tewes",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Franz Tewes"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Cigarette testing project"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "April 25, 2002"
+    ]
+  },
+  "raw_text": "Meisgen, Thomas\n2505950096\nFrom:\nTewes, Franz\nSent:\nTnursday, April 25, 2002 10:42\nTo:\nMeisgen, Thomas; Schramke, Heike; Veltel, Detlef; Weber, Susanne\nRoemer, Ewald\nCc:\nSubject:\nRE: Potential upcoming test\nWir konnen die Zigaretten zusammen mit dem geplanten Project \"SCoR encapsulated flavor\" in den 25.-27.Kws\noder in der 28.KW.02 testen. Der Ausgang der Tabellen w\u01cere dann etwa 2 Wochen spater.\nMfG\nFranz Tewes"
+}

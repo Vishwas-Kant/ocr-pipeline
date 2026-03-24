@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085790514a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Riegel, Dan",
+    "sender_email": "",
+    "recipient_name": [
+      "Lewis",
+      "Jane Y."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Symphony Release",
+    "date_sent": "",
+    "summary": "Dan Riegel outlines potential timelines for a Symphony release, indicating it may occur in 2004 depending on prioritization. The message is planning-focused.",
+    "body_preview": "RE: Symphony Release\nJane-we are looking at 2 scenarios-one that has it happening in 2003, the other in 2004. If we follow through on the Game\nPlan priority ranking, it will be 2004 as we will look at Plant Maintenance before materials.\nDan",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Dan Riegel",
+        "Jane Lewis"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Symphony release"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 29, 2001"
+    ]
+  },
+  "raw_text": "-----Original Message----\nFrom:\nRiegel, Dan\nSent:\nWednesday, August 29, 2001 5:50 PM\nTo:\nLewis, Jane Y.\nSubject:\nRE: Symphony Release\nJane-we are looking at 2 scenarios-one that has it happening in 2003, the other in 2004. If we follow through on the Game\nPlan priority ranking, it will be 2004 as we will look at Plant Maintenance before materials.\nDan"
+}

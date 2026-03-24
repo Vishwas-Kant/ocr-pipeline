@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085798759b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Solana, Rick P.",
+    "sender_email": "",
+    "recipient_name": [
+      "Osborme",
+      "Kevin (PMMC Legal); Driver",
+      "Rob E."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "draft note",
+    "date_sent": "",
+    "summary": "Rick Solana drafts a message acknowledging a colleague\u2019s contributions and discusses planning for knowledge transfer ahead of retirement. The message is reflective and managerial.",
+    "body_preview": "I want to send this note to Dr. Teredesai at INBIFO. Please review and comment ASAP.\nthanks\nAshok.\nSince receiving your email and your letter, I have given much thought to your comments, as well as had conversations with\nDr. Reininghaus.\nEven though I have only been with the company a short time, I",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana",
+        "Wolf Reininghaus"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Draft note"
+      ]
+    },
+    "action_items": [
+      "review and comment ASAP",
+      "feel free to contact me if you have further comments or questions"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 12, 2001"
+    ]
+  },
+  "raw_text": "-OriginalMessage\nFrom:\nSolana, Rick P.\nSent:\nTuesday, June 12, 2001 5:26 PM\nTo:\nOsborme, Kevin (PMMC Legal); Driver, Rob E.\nSubject: draft note\nI want to send this note to Dr. Teredesai at INBIFO. Please review and comment ASAP.\nthanks\nAshok.\nSince receiving your email and your letter, I have given much thought to your comments, as well as had conversations with\nDr. Reininghaus.\nEven though I have only been with the company a short time, I can see that as a pathologist you have made valuable\ncontributions to the organization over the years. We would be remiss in not recognizing those contributions. In addition, one\nthing that caught my attention when reflecting on your letter was your imuninent retirement date. Considering your well\ndeveloped technical expertise and how soon we would be losing it, I am struck with how important it is thal we give serious\nconsideration to how to make the best use of the limited time you have left. This should be done inn such a way that we\nbenefit from your expertise and also insure an orderiy transition to a time in the near future when we will have to function\nwithout you.\nI therefore would expect that we should resolve this situation in a way that respects your expertise and contributions. and well\nas quickly prepares those who will continue without you for their future roles.\nI believe Dr. Reininghaus and I share these thoughts on the matter.\nPlease feel free to contact me if you have further comments or questions.\nRick"
+}

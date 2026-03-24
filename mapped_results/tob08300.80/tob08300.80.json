@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob08300.80.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "IE",
+    "product": "Tobaccoproductions",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "16-w, TO PERSONS UNDER 18",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "persons",
+      "under",
+      "tobacco",
+      "products",
+      "sell",
+      "donot",
+      "not",
+      "tobaccoproducts",
+      "wedonotsell",
+      "law"
+    ],
+    "summary": "The document advises against selling tobacco products to minors under 18.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "\u91d1",
+        "TOBACCO PRODUCTS"
+      ],
+      "ORG": [
+        "IE"
+      ],
+      "GPE": [
+        "16-w",
+        "TO PERSONS UNDER 18"
+      ],
+      "PRODUCT": [
+        "Tobaccoproductions"
+      ]
+    }
+  },
+  "raw_text": "-\n\u827a\nTO PERSONS UNDER 18\n\u91d1\nTOBACCO PRODUCTS\nWE DONOT SELL\nPRODUCTS TO PERSONS UNDER 18\nDO NOT SELL TOBACCO\nIE\n16-w\nTO PERSONS UNDER 18\nTOBACCOPRODUCTS\nWEDONOTSELL\nLAW\nIT'STHE"
+}

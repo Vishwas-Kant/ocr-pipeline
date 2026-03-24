@@ -1,0 +1,52 @@
+{
+  "file_path": "data/advertisement/2084511960.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Real Philadelphia",
+    "product": "Cheesesteak",
+    "tagline": "All events are 21 or older.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "305-892-8522",
+      "305-534-060",
+      "305-892-8522",
+      "2084511960"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Philadelphia",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "surgeon",
+      "general",
+      "warning",
+      "ouiting",
+      "now",
+      "health",
+      "smoking",
+      "invite",
+      "all",
+      "macarena"
+    ],
+    "summary": "Real Philadelphia Cheesesteaks invitation for real Philadelphians.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Lou's Real Philadelphia"
+      ],
+      "ORG": [
+        "Real Philadelphia"
+      ],
+      "GPE": [
+        "Philadelphia"
+      ],
+      "PRODUCT": [
+        "Cheesesteak"
+      ]
+    }
+  },
+  "raw_text": "CAMRLTCHTS\nAMEL RESENTS\nLOU'SREALPHILLY\nCHEESESTEAKS\nRE\n&LUNA STAR CAFE\ninvite you to\nREALPHILLY CHLESESTEAKS\nFROM REAL PHILADELPHIANS\nCome lounge at a\ngreat place to tallk & be\nFULAOO\nAR\nentertained over a good\ncup of coffee&more than\nC\nC\nWHAT\n30 varieties of beer.\nKINA\nSpoken words\nNT\nHEREONTHESIBCALKS\nCOLNROAD\npoetry reading\n&live music.\nCall formore info: 305-892-8522\n05\n0\nIRD.305-534-060\nAll events are 21 or older.\nA\n210R0L0EF\nLUNASTARCAFE\n775NE.125thSt.305-892-8522\nSURGEON GENERAL'S WARNING: Ouiting Smeking\nNow Greatiy ReducesSeriousRisksto Your.Health\nSURGEON GENERAL'S WARNING, Ouiting Smoking\nNowGreallyReducesSericusRiskstoYour Health\nMACARENA\nrdially invite you to\nNOCHIEDECOPA\nNOCHELOCA\ncatiing tbe Latin\nBARAND\nbeatafDlLenn\nFIDE VAUOR\nHURSDAYFROM\n4\nTHEHOU\nWe award all tbe ladie\nirivxiv Aivnadi\nidsingridmndeoit\nmuported\nspamisb wine.\nlleveits are 2l or olde\n2084511960\nMACARENA\n1334\nSURGEON GENERAL'S WARNING: Ouiting SmOking\nSURGEON GENERAL'S WARNING: OuitSing Smoking\nNow Greatly ReducesSeriges_Risks_toYourHeaith.\nNow GreathyReducesSeriousRiskstoYour Health.\nTes\n2714\n71S"
+}

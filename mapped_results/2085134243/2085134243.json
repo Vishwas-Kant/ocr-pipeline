@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085134243.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Aneja, Ankur",
+    "sender_email": "",
+    "recipient_name": [
+      "Goodman",
+      "Taryn H"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Names from Triad",
+    "date_sent": "",
+    "summary": "Ankur Aneja provides instructions on how Triad should send data to Acxiom, including contact details and legal considerations. He emphasizes verifying compliance before submission.",
+    "body_preview": "FW: Names from Triad\nTaryn,\nBelow is the old communication I had with Karen on how Triad should send the names to Acxiom. If they\nhave any further questions, they can call Diane Hasty at 630-747-4207 (cell) or then at 630-944-3425\n(work). The person receiving the data Is Larry Bardwell and he is at",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Ankur Aneja",
+        "Taryn Goodman",
+        "Diane Hasty",
+        "Larry Bardwell"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention",
+        "Triad",
+        "Acxiom"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Data transfer process"
+      ]
+    },
+    "action_items": [
+      "check with me"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 11, 2002"
+    ]
+  },
+  "raw_text": "2085134243\nAneja, Ankur\nFrom:\nAneja, Ankur\nSent:\nFriday. January 11, 2002 10:21 AM\nTo:\nGoodman, Taryn H\nSubject:\nFW: Names from Triad\nTaryn,\nBelow is the old communication I had with Karen on how Triad should send the names to Acxiom. If they\nhave any further questions, they can call Diane Hasty at 630-747-4207 (cell) or then at 630-944-3425\n(work). The person receiving the data Is Larry Bardwell and he is at 630-944-1508. Please check with me\nbefore Triad sends the info. We hope Triad will be able to have all this ready to send on Tuesday but I just\nwant to make sure all legal requirements are in place by then. Thanks\nAnkur Aneja\nYouth Smoking Prevention\n917-663-2661"
+}

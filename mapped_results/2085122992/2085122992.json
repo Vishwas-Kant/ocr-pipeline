@@ -1,0 +1,53 @@
+{
+  "file_path": "data/email/2085122992.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hopkins Hadel, Linda L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Cohen",
+      "Denise A.; Aneja",
+      "Ankur"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Chaikin",
+      "Karen; Levy",
+      "Carolyn J."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Direct Mail Piece",
+    "date_sent": "",
+    "summary": "Linda Hopkins discusses finalizing a direct mail campaign plan and offers to fund production and possibly postage costs. She coordinates a meeting to finalize details and highlights collaboration opportunities.",
+    "body_preview": "RE: Direct Mail Piece\nSorry for the confusion. Just tried to reach you and you are not in. Can you meet Friday @ 1l:30 to discuss/finalize plan?\nIn the meantime, don't worry, I wil pay for the production of the 1.000,000 booklets. I might even be able to afford part of\nthe postage, depending on the",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins Hadel",
+        "Denise Cohen",
+        "Ankur Aneja",
+        "Karen Chaikin",
+        "Carolyn Levy"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Direct Mail campaign",
+        "Booklets"
+      ]
+    },
+    "action_items": [
+      "meet Friday @ 1l:30 to discuss/finalize plan"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 05, 2001"
+    ]
+  },
+  "raw_text": "2085122992\nHopkins Hadel. Linda L.\nFrom:\nHopkins Hadel, Linda L.\nSent:\nWednesday. September 05, 2001 5:53 PM\nTo:\nCohen, Denise A.; Aneja, Ankur\nCc:\nChaikin, Karen; Levy, Carolyn J.\nSubject:\nRE: Direct Mail Piece\nSorry for the confusion. Just tried to reach you and you are not in. Can you meet Friday @ 1l:30 to discuss/finalize plan?\nIn the meantime, don't worry, I wil pay for the production of the 1.000,000 booklets. I might even be able to afford part of\nthe postage, depending on the costs. FYI-Karen Chaikin sent the brochure weight to you as well as Jen Roberti last week\nto help you determine costs. Hope this helps.\nLooking fonward to our meeting to get everything finalized. This is a great opportunity for us to integrate our efforts.\nLInda Hadel Hopkins\nYouth Smoking Prevention"
+}

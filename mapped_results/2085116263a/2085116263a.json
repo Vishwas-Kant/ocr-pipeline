@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085116263a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Daragan, Karen M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Chalikin",
+      "Karen; Femandez",
+      "Henry L; Ostom",
+      "Eric"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "ImportantStuff",
+    "date_sent": "",
+    "summary": "Karen Daragan requests updates on budget accruals, commitments, and year-end spending, and asks the team to submit program plans within the week. She also proposes a group meeting to finalize plans and budget discussions.",
+    "body_preview": "ImportantStuff\nHow are you guys doing on accruals/commitments and year-end spending reports against 2ooo budget?\n(Eric/Henry: did you guys hook up on minority grant accruals?) Pls let me know when you can walk me\nthrough it all.\nCan I get the Model Community roll-up plan by Wed of this week?\nI need",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Daragan",
+        "Karen Chaikin",
+        "Henry Fernandez",
+        "Eric Ostern"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Model Community plan",
+        "Life Skills plan"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 27, 2000"
+    ]
+  },
+  "raw_text": "--Original Message--\nFrom:\nDaragan, Karen M.\nSent:\nMonday. November 27, 2000 3:43 PM\nTo:Chalikin, Karen; Femandez, Henry L; Ostom, Eric\nSubject:\nImportantStuff\nHow are you guys doing on accruals/commitments and year-end spending reports against 2ooo budget?\n(Eric/Henry: did you guys hook up on minority grant accruals?) Pls let me know when you can walk me\nthrough it all.\nCan I get the Model Community roll-up plan by Wed of this week?\nI need to have your individual program plans by end of this week. KC: that means I need both of yours by\nend of tomorrow. HF: you can have unti Thu/Fri for Life skills plan since we are not discussing Draft #2\nuntil Wed afternoon. EO:whenever you have yours, send them along.\nI wouid like to meet on Mon. Dec. 4 as a group to discuss the program plans and finalize our budget. Can\nwe meet from 11-2pm over lunch? Are the four of us all in on that day?!\n184"
+}

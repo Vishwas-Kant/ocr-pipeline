@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085160720.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Hilary Cooke notifies the team about the delivery schedule for batch 3 coupons and provides shipping timing details. The message is logistical and informational.",
+    "body_preview": "2085160720\nWilliams, Carrie T.\nOriginal Message\nHilary Cooke [Hilary_Cooke@chi.leoburnett.com]\nFriday, July 05, 2002 2:28 AM\nFriday, January 26, 2001 5:32 PM\nAdams, Candace R.\nIhill@fieldmarketinginc.com; Loren.L.Kelley@pmusa.com\nMawyer, Denise T.\nJulie_Ptasinski@chi.leoburnett.com\nDL PMI Japan A11",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Hilary Cooke",
+        "Candace Adams",
+        "Denise Mawyer",
+        "Julie Ptasinski"
+      ],
+      "ORG": [
+        "Leo Burnett",
+        "PMI Japan"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Batch 3 coupons"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 26, 2001",
+      "July 05, 2002"
+    ]
+  },
+  "raw_text": "2085160720\nWilliams, Carrie T.\nOriginal Message\nHilary Cooke [Hilary_Cooke@chi.leoburnett.com]\nFriday, July 05, 2002 2:28 AM\nFriday, January 26, 2001 5:32 PM\nAdams, Candace R.\nIhill@fieldmarketinginc.com; Loren.L.Kelley@pmusa.com\nMawyer, Denise T.\nJulie_Ptasinski@chi.leoburnett.com\nDL PMI Japan A11 Employees\nBatch 3 Coupons\nHi everyone,\nI wanted to let you know that the batch 3 coupone will be axriving February 2oth.\n1eth fell on a Friday so to be consistent wili be doing a ship Monday, arrive Tuesday\n-Original Message\nscenario. Call with questions. Thanks, Hilary"
+}

@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085125483a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Thursday, Seplember 06, 2001 12:26 PM",
+    "sender_email": "",
+    "recipient_name": [
+      "Fleischer",
+      "Gabe"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Patricia Garza asks Gabe Fleischer to identify grantees who could benefit from attending a Parent Connection program conference. She suggests using internal systems to compile contact information.",
+    "body_preview": "Subjoct:\nFW: The Parent Connection program\nHELP!!\nCan you please take a look at this and put together a list of our grantees who might benefit from attending this\nplanned conference. I am sure that you can pull a list from GlFTs that include address, phone, contact\nnames, etc.\nThanks!\nPLG",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Patricia Garza",
+        "Gabe Fleischer"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Parent Connection program"
+      ]
+    },
+    "action_items": [
+      "please take a look at this and put together a list of our grantees who might benefit from attending this"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "Seplember 06, 2001"
+    ]
+  },
+  "raw_text": "OriginalMessage-.\nFrom:\nThursday, Seplember 06, 2001 12:26 PM\nGarza, Patricia L.\nSent:\nTo: Fleischer, Gabe\nSubjoct:\nFW: The Parent Connection program\nHELP!!\nCan you please take a look at this and put together a list of our grantees who might benefit from attending this\nplanned conference. I am sure that you can pull a list from GlFTs that include address, phone, contact\nnames, etc.\nThanks!\nPLG"
+}

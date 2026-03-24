@@ -1,0 +1,42 @@
+{
+  "file_path": "data/advertisement/tob08600.01.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "",
+    "product": "",
+    "tagline": "Teenager Talking-to You.",
+    "offer": "coupon today",
+    "discount": [
+      "coupon today",
+      "coupon and"
+    ],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "state",
+      "national",
+      "teenager",
+      "talking",
+      "free",
+      "youth",
+      "tobacco",
+      "institute",
+      "association",
+      "boards"
+    ],
+    "summary": "",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "How toGet your\nTeenager Talking-to You.\nIf you believe your young teenager is worth\ndecisions too many teens are silently making a\ntalking to, this free book is worth reading and using.\n... whether or not to take a job. dri\nSLENOW\nDeveloped by professional educators, \"HELPING\nmoney, guit sch\nYOUTH DECIDE\" can help you help with the important\nSingle\nUIHDECIDE\"\nfree to par\nteens,withf\nTobacco Institute.\nANISHTOO\nGety\nee\nOur teenager talking\nto you. Fill\nchd send the coupon today.\nPlease send my free copy of\n\"HELPING YOUTH DECIDE.\"\nNAME\nYouth\nADDRESS\nCITY\nSTATE\nZIP\nMail to: The National Association of State Boards\nof Education\nP.O. Box 1176, Alexandria, VA 22313\nA PUBLIC SERVICE OF THE NATIONAL ASSOCIATION OF STATE BOARDS OF EDUCATION\nAND THE TOBACCO INSTITUTE.\nThis message from the National Association of State Boards of Education and the Tobacco Institute\nis appearing in six national magazines and Parade. If you have an adolescent and haven't gotten\nyour copy yet, fill out the coupon and mail it today. Both you and your youngster will be glad you did!"
+}

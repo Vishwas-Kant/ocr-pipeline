@@ -1,0 +1,51 @@
+{
+  "file_path": "data/email/2706601096.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Tuesday",
+      "December 18",
+      "2001 8:19 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Shi",
+      "Hongzhi"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: AOC Screening Experiments",
+    "date_sent": "",
+    "summary": "Walter Hempfling discusses a proposal for screening experiments to improve antioxidant capacity in tobacco plants and suggests further evaluation. The message is technical.",
+    "body_preview": "AOC Screening Experiments\nDr Hempfling,\nDuring the Strategic Planning Meeting on Low-TSNA Burley Program which was held in October, 2001. we generated\ntactics on how we will develop methods to produce high total anti-oxidant capacity in tobacco plants. The emphasis of\nthese tactics was to ensure tha",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Walter Hempfling",
+        "Newton Kalengamaliro"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Brazil",
+        "USA"
+      ],
+      "PRODUCT": [
+        "Screening experiment proposal"
+      ]
+    },
+    "action_items": [
+      "they are both effective and can be readily commercialized"
+    ],
+    "attachments": [
+      "the proposal that was presented at"
+    ],
+    "mentioned_dates": [
+      "December 18, 2001"
+    ]
+  },
+  "raw_text": "From:\nSent:\nHempfling. Walter\nTo:\nTuesday, December 18, 2001 8:19 AM\nFenner, Robert\nSubject:\nFW: AOC Screening Experiments\nBob: I'd like to discuss Newton's proposal with you to see if we can make it happen before the 2002 growing season in\nthe USA.\nThanks,\nWalter\n--Original Message--\nFrom:\nKalengamaliro, Newton E.\nSent:\nMonday, December 17. 2001 4:57 PM\nTo:\nHempfling. Walter\nCc:\nShi, Hongzhi\nSubject:\nAOC Screening Experiments\nDr Hempfling,\nDuring the Strategic Planning Meeting on Low-TSNA Burley Program which was held in October, 2001. we generated\ntactics on how we will develop methods to produce high total anti-oxidant capacity in tobacco plants. The emphasis of\nthese tactics was to ensure that they are both effective and can be readily commercialized. The tactics on generating\nhigh anti-oxidant capacity in plants were divided into two major categories; namely (1) chemical treatments and (2)\ncultural practices. In follow up meetings we presented a project proposal that will iook at several chemical treatments\naimed at stimulating systemic acquired resistance which we believe will in the process increase the antioxidant capacity\nof the plants. The list of prospective cancidates is rather long and we suggested in our proposal that we will need to do\nscreening work prior to developing replicated experiments next summer.\"To do this, we need field grown burley and we\nthink we have a good opportunity to exploit with the experimental tobacco that we have in Brazil during this time of the\nyear. If we do the screening work now, we will have an opportunity to make an assessment and choose the most\npromising candidates for the summer experimental crop in the US. I have attached the proposal that was presented at\nthe Strategic Planning Meeting. This proposal is still being modified but we think it will show the general direction we are\nintending to go with the work. Should you find merit in our proposed work, Hongzhi and I will travel to Brazil prior to\nharvesting to participate in doing this work.\nThanks,\nNewton.\nActivaticn of\nSAR.doc\nI"
+}

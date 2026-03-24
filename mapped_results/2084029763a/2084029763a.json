@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2084029763a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Moore, Michael A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Miler",
+      "Doug"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Production ERMS - Prlmary Categories and Filing Templates",
+    "date_sent": "",
+    "summary": "Michael Moore requests feedback on ERMS production setup and suggests proceeding with implementation while approvals catch up. The email reflects operational planning.",
+    "body_preview": "FW: Production ERMS - Prlmary Categories and Filing Templates\ndoug, could you weigh in with your thoughts on this. i think we should let gail proceed with making the erms\nproduction area right and catch up with approvals when we can.\nmike",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Michael Moore",
+        "Doug Miller"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "ERMS Production"
+      ]
+    },
+    "action_items": [
+      "weigh in with your thoughts on this"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 25, 2000"
+    ]
+  },
+  "raw_text": "-Original Message--.\nFrom:\nMoore, Michael A.\nSent:\nMonday, September 25, 2000 9:31 AM\nTo: Miler, Doug\nSubject:\nFW: Production ERMS - Prlmary Categories and Filing Templates\ndoug, could you weigh in with your thoughts on this. i think we should let gail proceed with making the erms\nproduction area right and catch up with approvals when we can.\nmike"
+}

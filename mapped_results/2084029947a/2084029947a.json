@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2084029947a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cummings, Lewis M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Miller",
+      "Doug; Moore",
+      "Michael A.; Van Maissen",
+      "Mark A."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Davis",
+      "Gail; Lewis",
+      "Brenda A."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: record system gaps",
+    "date_sent": "",
+    "summary": "Lewis Cummings proposes improvements to ERMS filing structure and recommends restricting file creation permissions to maintain data integrity. He also suggests formal revision processes. The email reflects system governance.",
+    "body_preview": "RE: record system gaps\nFor what Mike is discussing below, it seems like an easy fix to me. Projects should not be at the filing topic level (3\"\ncolumn on Primary Records Lists). Projects should be one level below that. Also, Records Coordinators should not be\nable to add files at the filing topic le",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Lewis Cummings",
+        "Doug Miller",
+        "Bill Brandt"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "ERMS System"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 05, 2000"
+    ]
+  },
+  "raw_text": "Cummings, Lewis M.\nFrom:\nCummings, Lewis M.\nSent:\nSunday, November 05, 2000 6:45 AM\nTo:\nMiller, Doug; Moore, Michael A.; Van Maissen, Mark A.\nCC:\nDavis, Gail; Lewis, Brenda A.\nSubject:\nRE: record system gaps\nFor what Mike is discussing below, it seems like an easy fix to me. Projects should not be at the filing topic level (3\"\ncolumn on Primary Records Lists). Projects should be one level below that. Also, Records Coordinators should not be\nable to add files at the filing topic level (3\" column on Primery Records Lists). This should be controlled by Records\nManagement staff since it wouid require a revision of their Primary Records Lists. I urge that we lock them out of having\nthis capability now. There should be a formal process to revise Primary Records Lists and to change (add, modify, delete)\nany of the 3 columns on Primary Records Lists In ERMS. Thanks, Lewis\nPS- I'm creating a Form that will enable Site/Function Managers/Records Coordinators to request a revision to their\nPrimary Records Lists and to update ERMS. Bil Brandt also belleves there should also be a site/function procedure to\naccompany this form."
+}

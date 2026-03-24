@@ -1,0 +1,53 @@
+{
+  "file_path": "data/advertisement/2084481802_1803.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "HP",
+    "product": "Color Layering",
+    "tagline": "HP Color Layering. Better color, no matter what you're printing.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "(516) 265-0404\n20844818"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Winston NAS 215",
+    "cta": [
+      "exclusive"
+    ],
+    "valid_until": [
+      "2/12/99"
+    ],
+    "keywords": [
+      "color",
+      "layering",
+      "winston",
+      "nat",
+      "sports",
+      "illustrated",
+      "advertising",
+      "services",
+      "defense",
+      "better"
+    ],
+    "summary": "Winston NAS 215 Sports Illustrated advertisement featuring HP Color Layering technology.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "HP Color Layering"
+      ],
+      "ORG": [
+        "HP"
+      ],
+      "GPE": [
+        "Winston NAS 215"
+      ],
+      "PRODUCT": [
+        "Color Layering"
+      ]
+    }
+  },
+  "raw_text": "WINSTON NAT. L #215\nSPORTS ILLUSTRATED\n2/12/99\n1.TS ADVERTISING SERVICES (516) 265-0404\n2084481802\nDEFENSE\n1\nHP Color Layering. Better color, no matter what you're printing.\nAll types of professionals have come to rely on the brilliant color provided\nby our exclusive PhotoREt Color Layering technology. Unlike conventional color\nHPDesklir B9sC, sisg"
+}

@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085760251d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Turner, Henry",
+    "sender_email": "",
+    "recipient_name": [
+      "Mihas",
+      "Tracy"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Donner",
+      "Sally; Lattanzio",
+      "Ted"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: rW/GA Iobbyist focus group invitees/recommendations",
+    "date_sent": "",
+    "summary": "Henry Turner instructs team members to coordinate and finalize dates for a lobbyist focus group meeting, emphasizing urgency. The message is directive.",
+    "body_preview": "RE: rW/GA Iobbyist focus group invitees/recommendations\nImportance:\nHigh\nTHANKS, Tracy.\nDDs, please see Tracy's notes below. Please communicate with your rds and reach agreement on one of\nthe two dates that Tracy has given as an option to have the lobbyist focus group initial meeting.\nShe must have",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Henry Turner",
+        "Tracy Mihas",
+        "Sally Donner",
+        "Ted Lattanzio"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Lobbyist focus group"
+      ]
+    },
+    "action_items": [
+      "see Tracy's notes below",
+      "communicate with your rds and reach agreement on one of"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Original Message-..\nFrom:\nTurner, Henry\nSent:\nFrlday, March 09, 200110:40 AM\nTo:\nMihas, Tracy\nCc:\nDonner, Sally; Lattanzio, Ted\nSubject:\nRE: rW/GA Iobbyist focus group invitees/recommendations\nImportance:\nHigh\nTHANKS, Tracy.\nDDs, please see Tracy's notes below. Please communicate with your rds and reach agreement on one of\nthe two dates that Tracy has given as an option to have the lobbyist focus group initial meeting.\nShe must have this info by cob on the 14th.\nthanks and piease cc me with your response."
+}

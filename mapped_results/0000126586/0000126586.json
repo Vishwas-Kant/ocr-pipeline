@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/0000126586.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Shealth Talker",
+    "product": "\u8d28\u91cf\u6539\u8fdb\u7684\u7279\u6b8a\u8f7b\u8584\u4ea7\u54c1",
+    "tagline": "Group Prod. MAgr.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "670117948"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "M-1057, M4",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "ufw",
+      "puerg",
+      "ueuedag",
+      "group",
+      "prod",
+      "magr",
+      "brand",
+      "mgmt",
+      "shelf",
+      "talker"
+    ],
+    "summary": "\u54c1\u724cMgmt\u53d1\u5e03\u65b0\u54c1\uff0c\u5305\u62ecM-1057\u3001M4\u548c\u8d28\u91cf\u6539\u8fdb\u7684\u7279\u6b8a\u8f7b\u8584\u4ea7\u54c1\u3002",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "RALEICHI"
+      ],
+      "ORG": [
+        "Shealth Talker"
+      ],
+      "GPE": [
+        "M-1057",
+        "M4"
+      ],
+      "PRODUCT": [
+        "\u8d28\u91cf\u6539\u8fdb\u7684\u7279\u6b8a\u8f7b\u8584\u4ea7\u54c1"
+      ]
+    }
+  },
+  "raw_text": "ufw puerg a\n670117948\nueuedag m\nGroup Prod. MAgr.\nM-1057\nM4\nBrand Mgmt\nSHELF TALKER\nAocount Supv.\nDATE\nSIGNATURE\nAPPROVALS\nSIR WATER RAUEKSHTI-9-8.3\nC\n\u53cc\n\u4e2d\nto suitevery taste\nRALEICHI\nQuality Blends\nSIRWALTER\nGherry\nMictiure\nuromatic\nSecial\nLight\nmouuo\n$"
+}

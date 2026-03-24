@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/PUBLICATIONS022001-2.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Lockmin",
+    "product": "quality",
+    "tagline": "It is tops in aumber of advertisers.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "New York",
+    "cta": [
+      "exclusive"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "tobacco",
+      "industry",
+      "more",
+      "tops",
+      "quality",
+      "only",
+      "weekly",
+      "quantity",
+      "editorial",
+      "its"
+    ],
+    "summary": "Tobacco Magazine - Quality International Weekly",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Lockmin"
+      ],
+      "ORG": [
+        "Lockmin"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "quality"
+      ]
+    }
+  },
+  "raw_text": "When you advertise in\nTOBACCO\nthe only international weekly serving the world tobacco industry yon get\nQUALITY and QUANTITY\nQUALITY-In the worid tobacco industry TOBACCO is the\nQuality magazine. It is tops in circulation to the\nbasie elements in the industry; It is tops in editorial content-with more specisd and exclusive\nmaterial;more features;more pictures;\nIt is tops in volume of advertiging to the industry:\nIt is tops in aumber of advertisers.\nIt is Uhe offcial organ of the Tobacco Seience\nCouncil for publication of Research and Development papers of its menbers.\nQUANTITY-As the only riaagazine in the industry with a\n-0\u2014\nguaranteed cirenlation-Aodited and Verified\nby BPA-TOBACCO proves distribution to\nmore manufacturens of tobacco products;to\nmore processors, packers and hsndlers of leaf\ntobacco; to more countries thnn any other pub1ieatdion.\nACCEPTANCE- Because of its wide editorial coverage and atrict\ncontrol of eireulation,TOBAOCO enjoys the\nconfidence of the tobacoo and allied industries\nto the extent that it carriea a greater volane ot\nadvertising of mschinery, cquipmaent, suppliee,\nservices and leaf tobscco than any mngazine in\nthe industry\u2014anywhere..\nAdvevtieing in TOBACCO helpa to egtablish your producte and supp\nyour other selling efforta to the oorld-uide tobacco induetry.\nTOBACC\nThe Interaatiounl Weekly\n49 Wost 45th St. New York 36, N. Y.\nddro: LOCKMIN NowYork\nLOCKMIN London WC2\nPUBLICATIONS\n022001"
+}

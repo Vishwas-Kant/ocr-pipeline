@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2505107283.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Viol, Brigitte",
+    "sender_email": "",
+    "recipient_name": [
+      "'Christian Cansse'"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: 20000324 CRC Research Lab - FID airhandlinginstallation for the clean area",
+    "date_sent": "",
+    "summary": "Brigitte Viol reports an issue with opening a program file and requests assistance resolving the error. The message is technical.",
+    "body_preview": "RE: 20000324 CRC Research Lab - FID airhandlinginstallation for the clean area\nSent:\n3/27/00 3:35 PM\nImportance:\nNormal\nI'm sorry, but we are unable to open the program whip4.exe. When trying to open the program, the following\nmessage is shown:\nThis file is not the correct size or is corrupt, and is",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Brigitte Viol"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Software program"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "3/27/00"
+    ]
+  },
+  "raw_text": "RE: 20000324 CRC Research Lab - F1D airhandlinginstallation for the clean area\nPage 1 of1\n2505107283\n\u00d7?\nCOPV\nFrom:\nViol, Brigitte\nTo:\n'Christian Cansse'\nCe:\nSubject:\nRE: 20000324 CRC Research Lab - FID airhandlinginstallation for the clean area\nSent:\n3/27/00 3:35 PM\nImportance:\nNormal\nI'm sorry, but we are unable to open the program whip4.exe. When trying to open the program, the following\nmessage is shown:\nThis file is not the correct size or is corrupt, and is unusable.\nPlease help.\nBrigitte Viol\nfor Dr. H. Schaffemicht"
+}

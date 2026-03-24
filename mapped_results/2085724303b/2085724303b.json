@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085724303b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Corporate Library"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Subscription Information Request",
+    "date_sent": "",
+    "summary": "Loraine Suydam submits a subscription request for Cosmopolitan magazine through the corporate library system, including authorization and account details.",
+    "body_preview": "Name:\nLoraine Suydam\nPhone:\n917-663-2252\nLocation:\n100/4\nDept:\nYSP\nOpCo:\nUSA\nReoipientName:\nAnkur Aneja\nRecipientDept:\nYSP\nRecipientLocation:\n100/4\nAuthorizor:\nDenise Cohen\nAcctCode:\n060-G555\nRemote User:\nTitles:\nCosmopolitan magazine << File: Aneja, Ankur -- 1 Title (usa).xls >>\n220",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Loraine Suydam",
+        "Ankur Aneja",
+        "Denise Cohen"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Cosmopolitan magazine subscription"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 23, 2001"
+    ]
+  },
+  "raw_text": "-Original MessageFrom: 10.235.4.55 [mailto:10.235.4.55]\nSent: Monday, July 23, 2001 11:04 AM\nTo:Corporate Library\nSubject: Subscription Information Request\nName:\nLoraine Suydam\nPhone:\n917-663-2252\nLocation:\n100/4\nDept:\nYSP\nOpCo:\nUSA\nReoipientName:\nAnkur Aneja\nRecipientDept:\nYSP\nRecipientLocation:\n100/4\nAuthorizor:\nDenise Cohen\nAcctCode:\n060-G555\nRemote User:\nTitles:\nCosmopolitan magazine << File: Aneja, Ankur -- 1 Title (usa).xls >>\n220"
+}

@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2505225609_5610.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Patskan, George J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Davies",
+      "Bruce D.;Koller",
+      "Debbie; Tricker",
+      "Anthony; Dempsey",
+      "Ruth; Walk",
+      "Roger A. Takada",
+      "Kohji;"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Harm reduction meeting - Sep 19-20",
+    "date_sent": "",
+    "summary": "George Patskan outlines plans and agenda for a harm reduction meeting, focusing on scientific understanding and future research directions. The message is strategic.",
+    "body_preview": "Harm reduction meeting - Sep 19-20\nSent:\n8/30/00 10:20 PM\nImportance:\nNormal\nThe meeting on Harm Reduction has been scheduled for Sep 19 and 20 and will take place in the\nRichmond area.\nThe purpose of the meeting is to bring together the ideas that we've been talking about that relate to harm\nreduct",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "George Patskan"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Harm reduction meeting"
+      ]
+    },
+    "action_items": [
+      "let me know if you have comments or suggestions"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "8/30/00"
+    ]
+  },
+  "raw_text": "Harin reduction meeting - Sep 19-20\nPage of2\nik:\nMiatiHh\n\u00d7\nl:to tilral\nFrom:\nPatskan, George J.\n2505225609\nRichard Carchman (E-mail); Solana, Rick P.; Haussmann, Hans J.; Reininghaus, Wolf, Sanders, Edward;\nTo:\nDavies, Bruce D.;Koller, Debbie; Tricker, Anthony; Dempsey,Ruth; Walk, Roger A. Takada, Kohji;\nTerpstra,Piter; Cox,Richard H. Roemer,Ewald;Eives, Robert G.; Compton, David A; Edward\nCarmincs; Gerry Nixon; Michacl Werley\nCe:\nBugg, Joy J.; Viol, Brigitte; Cash, Rose B.\nSubject:\nHarm reduction meeting - Sep 19-20\nSent:\n8/30/00 10:20 PM\nImportance:\nNormal\nThe meeting on Harm Reduction has been scheduled for Sep 19 and 20 and will take place in the\nRichmond area.\nThe purpose of the meeting is to bring together the ideas that we've been talking about that relate to harm\nreduction so that we can make sure we have a reasonably coordinated effort and can begin planning\nprojects and activities. One way of looking at this is what'do we really know because we have solid data.\nfrom this what guidance can we give to product development folks today (or in the near future), and then\nwhat do we need to know (including how to measure certain things) to do a better job of harm reduction in\nthe future.\nThe following proposed agenda has been drafted using the original agenda and comments received.\nPlease let me know if you have comments or suggestions.\nI view the people listed by each topic not as presenters so much as discussion leaders. Presentations\ncan be as detailed as people would like. My suggestion is to provide a summary of the appropriate\nbackground information as a basis for further discussion. The objective for each section would be what\ndo we know, and where do we need to go in that area. I'm not sure whether it is best to talk about\nguidance as we go or at the end. Right'now I'm planning for it at the end.\nI think that we should put on our 1oX vision glasses for this meeting. We've come a long way over the\ncourse of this year with harm reduction ideas I think mainly because we were willing to go beyond our\ntypical way of viewing things: we need to continue that approach, We also need to make sure that what\nwe do in the area of harm reduction is grounded firmly in solid science.\nDraftAgenda:\n\u2022What are the goals for harm reduction? (Patskan) [1hr)\nWhat is the definition for harm reduction?\nHow do we determine what diseases to focus on?\nWhat are the criteria for success?\nAre we Iooking at individuals or populations?\nIs this the same everywhere in the world?\nETS?\n\u2022 Fundamental understanding of diseases associated with smoking:\nWhat disease endpoints should we focus on? [1.5 hr]\n((KHs)\nFrom IOM: Lung cancer, Cardiovascular disease, COPD\nRepro/Developmental(Dempsy,Carmines)\nMechanisms of those diseases? What do we know? What do we need to know? W fe\nTesting/endpoints:\nSmoke chemistry(Patskan, Haussman)[1hr]\nin vitron vivo biological testing(NBiF)[1\nhuman exposure assessment(Walk)[1hr]\nhuman biomarkers of effect (Tricker)(1hr]\nepidemiology(Sanders)(1hr]\n../read.asp?command=open&obj=00000000AFEABD78B115D311BACA0008C7C9A 31-Aug-2000"
+}

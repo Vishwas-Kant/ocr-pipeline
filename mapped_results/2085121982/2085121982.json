@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085121982.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Bird",
+      "Tim (BURSON)"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Fernandez",
+      "Nelson (BURSON)"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Cross Functional ChartTimPer our discussion...Here's the chart-please take a look and let me know what you thinkAlso, can you get it on 2 pages max-I'm having trouble formatting itPlease e-mail it back to meThanksD",
+    "date_sent": "",
+    "summary": "Eric Ostern shares a cross-functional chart with Tim Bird and requests feedback and formatting adjustments. He asks for the document to be condensed into two pages.",
+    "body_preview": "Cross Functional ChartTimPer our discussion...Here's the chart-please take a look and let me know what you thinkAlso, can you get it on 2 pages max-I'm having trouble formatting itPlease e-mail it back to meThanksD\n\u25b3\u25b3\u25b3\nEric Ostem,\nManager, Youth Smoking Prevention Programs\n111",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Tim Bird",
+        "Nelson Fernandez"
+      ],
+      "ORG": [
+        "Burson"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Cross Functional Chart"
+      ]
+    },
+    "action_items": [
+      "take a look and let me know what you thinkAlso, can you get it on 2 pages max-I'm having trouble formatting itPlease e-m"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 22, 2001"
+    ]
+  },
+  "raw_text": "2085121982\nOstern, Eric\nFrom:\nOstem, Eric\nSent:\nMonday.October 22, 2001 3:29 PM\nTo:\nBird, Tim (BURSON)\nCc:\nFernandez, Nelson (BURSON)\nSubject:\nCross Functional ChartTimPer our discussion...Here's the chart-please take a look and let me know what you thinkAlso, can you get it on 2 pages max-I'm having trouble formatting itPlease e-mail it back to meThanksD\n\u25b3\u25b3\u25b3\nEric Ostem,\nManager, Youth Smoking Prevention Programs\n111"
+}

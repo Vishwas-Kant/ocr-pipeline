@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2505485158.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Bugg, Joy J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Walk",
+      "Roger A: Sanders",
+      "Edward; walnutgrove @delinet.com'"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Putney. Rebecca M.: Gygax",
+      "Jill; Mawyer",
+      "Denise T."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: May 22 Conference Call re ETS",
+    "date_sent": "",
+    "summary": "Joy Bugg shares dial-in details for a conference call related to ETS discussions. The message is logistical.",
+    "body_preview": "FW: May 22 Conference Call re ETS\nDial-in #s asfollows:\nJ.S.\n888-379-9246/144201\nnt't.\n201-368-8714/144201",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joy Bugg"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Conference call"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2505485158\nGygax, Jill\nFrom:\nBugg, Joy J.\nSent:\n19 mai 2000 16:19\nTo:\nWalk, Roger A: Sanders, Edward; walnutgrove @delinet.com'\nCc:\nPutney. Rebecca M.: Gygax, Jill; Mawyer, Denise T.\nSubject:\nFW: May 22 Conference Call re ETS\nDial-in #s asfollows:\nJ.S.\n888-379-9246/144201\nnt't.\n201-368-8714/144201"
+}

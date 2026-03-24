@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085753821a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "ktucker@bsfllp.com",
+    "recipient_name": [],
+    "recipient_email": [
+      "John.Hoel@us.pm.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: NAAG meetings",
+    "date_sent": "",
+    "summary": "A sender coordinates scheduling adjustments for a meeting with John Hoel, discussing availability and time changes. The message is logistical.",
+    "body_preview": "Actually, my 3:30 got changed to 2 now. Argh! (This is the 4th time change\non itl!) I can try to call between I1-1 2 or I can call you after that\nmeeting. Do you have a preference? And is 3:30 or after a good time for\nyou?K",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "K. Tucker"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting schedule"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 05, 2001"
+    ]
+  },
+  "raw_text": "----Original Message-----\nFrom:ktucker@bsfllp.com [mailto:ktucker@bsfllp.com]\nSent: Monday, November 05, 2001 7:16 PM\nTo: John.Hoel@us.pm.com\nSubject: RE: NAAG meetings\nActually, my 3:30 got changed to 2 now. Argh! (This is the 4th time change\non itl!) I can try to call between I1-1 2 or I can call you after that\nmeeting. Do you have a preference? And is 3:30 or after a good time for\nyou?K"
+}

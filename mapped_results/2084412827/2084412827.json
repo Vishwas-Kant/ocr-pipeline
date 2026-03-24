@@ -1,0 +1,30 @@
+{
+  "file_path": "data/advertisement/2084412827.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "",
+    "body_preview": "\u221a.\nSaetkn 1\nC\n.0\nLOOKING FOR\nQUALITY & VALUE?\nThen ask for GPC! Find out why GPC has become a\nbest-selling brand in even more stores across America!\nGPC is available at many fine stores like these:\n\u00b7 Casev's General Stores\u00b7Minuteman\n\u00b7 Pic-A-But\n\u2022 Cigarette Depot.\nConvenience Centers . Super Test\nGP",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "\u221a.\nSaetkn 1\nC\n.0\nLOOKING FOR\nQUALITY & VALUE?\nThen ask for GPC! Find out why GPC has become a\nbest-selling brand in even more stores across America!\nGPC is available at many fine stores like these:\n\u00b7 Casev's General Stores\u00b7Minuteman\n\u00b7 Pic-A-But\n\u2022 Cigarette Depot.\nConvenience Centers . Super Test\nGP\n\u00b7 Clark-Home bf More\n\u00b7 Participating\n\u00b7 Tool Land\nMiles Per Dollar\nMobil Dealers\n\u00b7 Tool Masters\n\u00b7Famous Liqtors\n\u00b7 Payless Tobacco\n\u00b7 Tool Shed\n\u00b7 Kwik Trip\n. True Discount, Inc.\nIf you can't find GPC. call us at\n1-800-341-5211 for the store nearest you.\n2084412827\nElavor\nSURGEON GENERAL'S WARNING: Ouitring Smoking\nNow Greathy Reduces Serious Risks to Your Health"
+}

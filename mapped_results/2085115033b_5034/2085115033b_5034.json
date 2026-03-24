@@ -1,0 +1,53 @@
+{
+  "file_path": "data/email/2085115033b_5034.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "Jamie_Drogin@nyc.bm.com",
+    "recipient_name": [],
+    "recipient_email": [
+      "Michelle.P.Manning@pmusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [
+      "Eric.D.Ostem@pmusa.com",
+      "Karen.Chaikin@pmusa.com"
+    ],
+    "reply_to": "",
+    "subject": "Materials for Philadelphia",
+    "date_sent": "",
+    "summary": "Jamie Drogin requests Michelle Manning to prepare and set aside specific materials for an upcoming FSF meeting in Philadelphia. The materials are intended to be shipped before the meeting, and timely preparation is emphasized.",
+    "body_preview": "7\nMichelle -\nV\n>\nIn preparation for Eric's FSF meeting that I am organizing on May\n>14th,1\n> need you to please put aside (in the B-M cube) the following\nmatenials.\nV\n>45YSPBooklets\nV\n20 We Card Sell-In Pieces - this is the We Card brochure that has\n>three\nV\nholes punched in it (let me know if you d",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jamie Drogin",
+        "Michelle Manning",
+        "Karen Chaikin",
+        "Eric Ostern"
+      ],
+      "ORG": [
+        "Burson-Marsteller"
+      ],
+      "GPE": [
+        "Philadelphia",
+        "Philly",
+        "NYC"
+      ],
+      "PRODUCT": [
+        "We Card Brochures",
+        "YSP Booklets"
+      ]
+    },
+    "action_items": [
+      "put aside (in the B-M cube) the following"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 04, 2001"
+    ]
+  },
+  "raw_text": ">\n----Original Message\nV\nFrom:\nJamie_Drogin@nyc.bm.com [SMTP:Jamie_Drogin@nyc.bm.com]\n>\nSent: Friday, May 04, 2001 5:41 PM\n>\nTo:Michelle.P.Manning@pmusa.com\n7\nCc:Karen.Chaikin@pmusa.com; Eric.D.Ostem@pmusa.com\nV\nSubject: Materials for Philadelphia\n7\nMichelle -\nV\n>\nIn preparation for Eric's FSF meeting that I am organizing on May\n>14th,1\n> need you to please put aside (in the B-M cube) the following\nmatenials.\nV\n>45YSPBooklets\nV\n20 We Card Sell-In Pieces - this is the We Card brochure that has\n>three\nV\nholes punched in it (let me know if you don't know what I mean)\nV\n20 We Card Brochures (the one with the order form in it)\nV\nLet me know if there is a problem getting any of this together. I\n> would\nV\nlike to ship it to Philly prior to the meeting so if you can get it\nV\ntogether by Tuesday tihat would be great.\nV\nV\n_Let me know if you have any questions. Thanks so much for your help.\n>Hope\nV\nyou had a good time in Phillyll\nV\nV\nK\nV\nJamie Robin Drogin\n>\nBurson-Marsteller, Public Affairs\nK\nPhone: (212)614-4561\nFax:(212)598-5562\n>\nJamio_Drogin@nyc.bm.com\nK\n74"
+}

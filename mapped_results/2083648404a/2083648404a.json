@@ -1,0 +1,36 @@
+{
+  "file_path": "data/email/2083648404a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Monique Tapie provides an update on delivery timing for MSA brochures, indicating they should arrive the following week. The email is brief and informational. It reflects coordination.",
+    "body_preview": ">\u2026OriginalMessage--\n> From:Tapie, Monique N.\n>Sent: Thursday, December 21, 2000 10:50 AM\n>To:\nBalgley, Annemarie\n>Cc:\nHerndon. Colleen B.: McCormick, Brendan J.\n> Subject:RE: MSA brochures\nV\n> Mary should be receiving them at some point next week.\nV\n>Thanks\n> Monique N. Tapie x2723\nV",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Monique Tapie"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "MSA Brochures"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 21, 2000"
+    ]
+  },
+  "raw_text": ">\u2026OriginalMessage--\n> From:Tapie, Monique N.\n>Sent: Thursday, December 21, 2000 10:50 AM\n>To:\nBalgley, Annemarie\n>Cc:\nHerndon. Colleen B.: McCormick, Brendan J.\n> Subject:RE: MSA brochures\nV\n> Mary should be receiving them at some point next week.\nV\n>Thanks\n> Monique N. Tapie x2723\nV"
+}

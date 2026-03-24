@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2083635730b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Darden, Bennle C.",
+    "sender_email": "",
+    "recipient_name": [
+      "Femandoz",
+      "HonryL"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: YSP team meeting in San Antonio",
+    "date_sent": "",
+    "summary": "Bennie Darden declines attendance at a YSP meeting in San Antonio due to a scheduling conflict. The email is brief and confirms unavailability. It reflects coordination.",
+    "body_preview": "RE: YSP team meeting in San Antonio\nThanks but I have a meeting in LA.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Bennie Darden"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Los Angeles"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 07, 2001"
+    ]
+  },
+  "raw_text": "Original Message\nFrom:\nDarden, Bennle C.\nSent:\nWednesday, March 07, 2001 4:16 PM\nTo:\nFemandoz, HonryL\nSubject:\nRE: YSP team meeting in San Antonio\nThanks but I have a meeting in LA."
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2084375864.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Jennifer Riat/PhilipMorris/Bravo@Bravo"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject: BCBS/Bible/Ellis"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "BCBS/Bible/Ellis",
+    "date_sent": "",
+    "summary": "John Mulderig asks for updates to be included in a critical witness calendar for upcoming depositions. The email is brief and directive. It reflects coordination.",
+    "body_preview": "Jen, wil you make sure the dates for Parrish, Mike S. and any other BCBS preps and depos are included\nin the critical witness calendar when they are set. Thanks. John",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "John Mulderig",
+        "Jennifer Riat"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Witness Calendar"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "05/21/2000"
+    ]
+  },
+  "raw_text": "2084375864\nPrinted By: Jennifer Riat\nMAY CONTAIN CONFIDENTIAL WORK PRODUCT, JOINT DEFENSE, OR PRIVILEGED\nATTORNEY-CLIENT COMMUNICATIONS IN CONNECTION WITH ONGOING AND THREATENED LITIGATION\nJohn Mulderig\n05/21/2000 06:34 AM\nTo:\nJennifer Riat/PhilipMorris/Bravo@Bravo\nCC:\nSubject: BCBS/Bible/Ellis\nJen, wil you make sure the dates for Parrish, Mike S. and any other BCBS preps and depos are included\nin the critical witness calendar when they are set. Thanks. John"
+}

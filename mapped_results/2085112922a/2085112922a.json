@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085112922a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Grisby",
+      "Carol D.; Heps",
+      "Kenneth R;Ostem",
+      "Erdic; Patterson",
+      "Vanessa P.: Riggle",
+      "Robert A: Schultz",
+      "Amy;Stansel",
+      "Robin;"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Hanson",
+      "Temy D.; Clem",
+      "Trey"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Meeting Agonda for June 21st",
+    "date_sent": "",
+    "summary": "Melodee Nelson shares dinner reservation details for a team meeting, including location and timing. The email provides logistical support. It reflects coordination.",
+    "body_preview": "RE: Meeting Agonda for June 21st\nYour dinner reservation has been made at Paul's Porterhouse (214-357-0297) for 7:30pm, under Cheryl Comes/PM\nUsA. Ive made it for 10 people. You'lf need to take a taxi to the restaurant as it is about ten miles away from the\nHyatt.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Melodee Nelson",
+        "Cheryl Comes"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Dinner Reservation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 19, 2001"
+    ]
+  },
+  "raw_text": "Orginal MessageNelson, Melodee L\nFrom:\nSent:\nComes, Cheryf M; Adans, Mark W.;Archer, Shelie J.; Bischoff, Jim W.; Capuro, Steve J.; Crapol, Heid A; Frederick, Chrlis L:\nTuesday, June 19, 2001 12:25 PM\nTo:\nGrisby, Carol D.; Heps, Kenneth R;Ostem, Erdic; Patterson, Vanessa P.: Riggle, Robert A: Schultz, Amy;Stansel, Robin;\nChevten, Curtis M.; 'nuntleydesign@mindspring.com'; Richardson, Renee T.\nCc:\nHanson, Temy D.; Clem, Trey\nSubject:\nRE: Meeting Agonda for June 21st\nYour dinner reservation has been made at Paul's Porterhouse (214-357-0297) for 7:30pm, under Cheryl Comes/PM\nUsA. Ive made it for 10 people. You'lf need to take a taxi to the restaurant as it is about ten miles away from the\nHyatt."
+}

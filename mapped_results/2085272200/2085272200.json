@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085272200.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Tuesday",
+      "November 06",
+      "2001 5:23 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Arbetter. Louis",
+    "date_sent": "",
+    "summary": "Steve Sampson forwards a memo regarding Leiweke and notes an additional point that needs attention. The message is short and referential.",
+    "body_preview": "Arbetter. Louis\nFW: Memo to SL re Leiweke\nOne addifion that is underfined",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Steve Sampson",
+        "Louis Arbetter"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Memo"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 06, 2001"
+    ]
+  },
+  "raw_text": "2085272200\nSampson, Steve F.\nFrom:\nSent:\nSampson, Steve F.\nTo:\nTuesday, November 06, 2001 5:23 PM\nSubject:\nArbetter. Louis\nFW: Memo to SL re Leiweke\nOne addifion that is underfined"
+}

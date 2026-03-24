@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2505398516a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Tricxer, Anthory",
+    "sender_email": "",
+    "recipient_name": [
+      "Bugg",
+      "Joy J."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Message for Solana",
+    "date_sent": "",
+    "summary": "Anthony Tricker shares information about RJR\u2019s Eclipse product launch and associated health claims and research plans. The message is analytical.",
+    "body_preview": "Message for Solana\nImportance:\nHigh\nRick,\nDave Doolitle called me about 5 minutes ago with the following information:\nRJR have just announced (this morning) the marketing of Eclipse in Dallas and Fort Worth.\nRJR are going to make the following health claims:\n1.\nMay be less risk of cancer\n2.\nAnnounce",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Anthony Tricker"
+      ],
+      "ORG": [
+        "RJR",
+        "IOM"
+      ],
+      "GPE": [
+        "Dallas",
+        "Fort Worth"
+      ],
+      "PRODUCT": [
+        "Eclipse product"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Apri 19, 2000"
+    ]
+  },
+  "raw_text": "-Original Message--.-\nFrom:Tricxer, Anthory\nSent: Wednesday. Apri 19, 2000 11:15 AM\nTo:\nBugg, Joy J.\nCe:\nTricker, Anthony\nSubject:\nMessage for Solana\nImportance:\nHigh\nRick,\nDave Doolitle called me about 5 minutes ago with the following information:\nRJR have just announced (this morning) the marketing of Eclipse in Dallas and Fort Worth.\nRJR are going to make the following health claims:\n1.\nMay be less risk of cancer\n2.\nAnnouncements will be made on the RJR testing strategy:\nMay be less risk of disease associated with pulmonary inflammation.\n1\nSmoke chemistry\n234\nIn vitro Toxicology\nHuman studies\nAvailability of data for external review.\nAt the IOM meeting next week RJR consultant from the University of Nebraska willpresent data on Eclipse and\nclinical studies on pulmonary effects (infiammation etc.)\nRJR have not received a request from IOM for additional information.\nBest regards,\nTony\n(\n\u2026/read.asp?command=Open&obj-00000058D413F3EEF6D211BAC10008C7C9AA8C0700C8C0B8F6F0E3D211B 20-Apr-2000"
+}

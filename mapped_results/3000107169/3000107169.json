@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/3000107169.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Philip Morris USA",
+    "product": "quit smoking",
+    "tagline": "GUY 4: You do it for yourself.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "coaches, friends, teachers",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "guy",
+      "not",
+      "because",
+      "just",
+      "yourself",
+      "girl",
+      "may",
+      "coach",
+      "what",
+      "don"
+    ],
+    "summary": "Philip Morris USA promotes quitting smoking through a song.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "GIRL I",
+        "GIRL 2"
+      ],
+      "ORG": [
+        "Philip Morris USA"
+      ],
+      "GPE": [
+        "coaches",
+        "friends",
+        "teachers"
+      ],
+      "PRODUCT": [
+        "quit smoking"
+      ]
+    }
+  },
+  "raw_text": "\"\"DO IT FOR YOURSELF\"\nPHILIP MORRIS USA\nYOUTH SMOKING PREVENTION\nMay, 2001\n(MUSIC UNDER)\nGIRL I: It's not just because of\nCOACH: Come on guys,\nGUY I: lt's not because of what\nyour coach.\nlet's go!\nyour friends may think\nGUY 2: It's not just because\nit's hard to quit.\nGUY 3: And it's not just because\nyour mother told you\nSURENSSdCos\nLng Coan,Heat Dsaa, AadEnetysone\nof what your teachers say.\nGUY 4: When you decide not to GIRL I: You don't just do it for\nsmoke...\nother people.\nSene\nGUY 4: You do it for yourself.\nGIRL 2: You do it for yourself.\nGUY 2: I don't smoke because\nof me."
+}

@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085261961.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "mmalik@triadcommunication.com",
+      "plombardo@triad-com.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW:Online order form",
+    "date_sent": "",
+    "summary": "Eric Ostern shares feedback on an online order form and requests revisions before resubmission. The message is short and directive.",
+    "body_preview": "Here are my comments-please revise and resendThanksEric Ostem,\nManager, Youth Smoking Prevention Programs",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Phil Lombardo",
+        "Mike Malik"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention",
+        "Triad"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Online order form"
+      ]
+    },
+    "action_items": [
+      "revise and resendThanksEric Ostem,"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 08, 2002"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:Eric.D.Ostern@pmusa.com[mailto:Eric.D.Ostem@pmusa.com]\nSent Tuesday, January 08, 2002 4:08 PM\n2085261961\nTo:plombardo@triad-com.com;mmalik@triadcommunication.com\nSubject:FW:Online order form\nHere are my comments-please revise and resendThanksEric Ostem,\nManager, Youth Smoking Prevention Programs"
+}

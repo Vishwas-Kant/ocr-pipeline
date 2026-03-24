@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/ti16601220.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "R Reynolds Tooecco",
+    "product": "Smoking",
+    "tagline": "A FREE SOCIETY.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "1-800-366 8441",
+      "1660-1220"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "R Reynolds Tooecco",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "who",
+      "company",
+      "tobacco",
+      "tne",
+      "smoking",
+      "free",
+      "some",
+      "now",
+      "ssues",
+      "tnat"
+    ],
+    "summary": "R Reynolds Tooecco announces a free society event, encouraging smokers to join.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Trey"
+      ],
+      "ORG": [
+        "R Reynolds Tooecco"
+      ],
+      "GPE": [
+        "R Reynolds Tooecco"
+      ],
+      "PRODUCT": [
+        "Smoking"
+      ]
+    }
+  },
+  "raw_text": "SMOKING IN\nA FREE SOCIETY.\nA POINT OF VIEW.\nAll of us who work at the R Reynolds Tooecco\nDannng smokung corpietery Trey ae pursu'g a rn\nCompany are ccncemed about recent news reports\nera of proniouron and in ne prccess sre norn\ncriticzing our company and our products and\ntneandvduat ngrts of notist tna 5mi.on\nesoecially some gf the accusatrons trat Tv progrars\nAmencans who choose to imoke. out sll Ameicans\nind some Government ofsicials rave leveied at\nas well.Who kncws wna:wll ne next Aicaror\ntobacco companues. In the interests of open discuss-on\nCaffene' High-cholesteroi fooas! Book; rd ~i. es\nwe wouid hike you to know ust now we really feet\nA cigarerte ban s just tne beginni'g\nabcut the -ssues surrounding smoiang and tobacco\nWe beleve tnat tne soiu:ron to Tos srir\nssues can be founa an acsommgsatn.r inding\ni]In our opneon smekiat s a nisk factor for certan\nwayswnere smoxens ang non-smgkerscancu.et\ndiseases and we believe smoking shouid only be the\npeacefully. And we encourage d sloge rd\nchoice of sduls.\n2\nWe de not. under sny circumttances.wane kids co\ndscussion tnat will nelp solve ine issues w-tnou\ncmoke and we sctively sponsor programs to eoforee\nresorting to Covernment intervertion\nage reuncoons\nc 10a10nx cq s+o\nD\nIn a free saeiety. lle evrs. we should al respect the\nn nfgrmed deoate by the R Revrr2ios Tuuaccu\nrghca of beth smokers and non-smokers alice.\nCompany.For further informatior2eaie.\n4) Acue cnorces shovld oe reserved for cn mdivdual:\n1-800-366 8441\nc forGcvenmet er veison.\nYOOKrHEN, WK CAN WONK IT OUY\nRignt now tne ant-tobacco ctny ceems intent o\nTI1660-1220"
+}

@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2505398327.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Mc.AIpin, Loreen",
+    "sender_email": "",
+    "recipient_name": [
+      "Patskan",
+      "George J.; Solana",
+      "Rick P.; Sanders",
+      "Edward; Walk",
+      "Roger A.; Davies",
+      "Bruce D.: Reininghaus"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Loreen McAlpin coordinates communications training logistics and requests participant details and input on discussion topics. The message is collaborative.",
+    "body_preview": "Patskan, George J.; Solana, Rick P.; Sanders, Edward; Walk, Roger A.; Davies, Bruce D.: Reininghaus,\nWolf\nCe:\nKing, Valerie A.\nSubjeet:\nCommunications Training\nSent:\n5/3/00 4:27 PM\nImportance:\nNonnal\nAs a follow up to our conference call with Don Cunningham, he will be working on a revised agenda\nba",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Loreen McAlpin"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Training program"
+      ]
+    },
+    "action_items": [
+      "provide them",
+      "fll in the blanks as you see",
+      "fill in their names and other information",
+      "feel free to contact me"
+    ],
+    "attachments": [
+      "spreadsheet"
+    ],
+    "mentioned_dates": [
+      "5/3/00"
+    ]
+  },
+  "raw_text": "Communications Iraining\n2505398327\nCopy\nPage I ot 1\n\u00d7\nFrom:\nMc.AIpin, Loreen\nTo:\nPatskan, George J.; Solana, Rick P.; Sanders, Edward; Walk, Roger A.; Davies, Bruce D.: Reininghaus,\nWolf\nCe:\nKing, Valerie A.\nSubjeet:\nCommunications Training\nSent:\n5/3/00 4:27 PM\nImportance:\nNonnal\nAs a follow up to our conference call with Don Cunningham, he will be working on a revised agenda\nbased on our discussion.\nHowever, there are a couple of items needed from you. First, with regard to the \"Meetings\" exercise. it\nwas agreed upon that Rick's staff would provide some ideas regarding topics i.e. meeting with\ngovernment regulators and possible issues to discuss. If you have anything further, please provide them\nfo me no later than Tuesday. May 16.\nAlso, in speaking with Don, he would like to know the participant's names, specialty and area of\nexpertise. I have captured what I could in the enclosed spreadsheet. Please fll in the blanks as you see\nfit and add/delete any participants as well.\nWolf, if you would like anyone from INBlFO to attend, please fill in their names and other information.\nRick, are you going to participate in any of the US sessions?\nIf you have any guestions, please feel free to contact me.\nThank you for your help\n-L\nCommunicationTrainingAttendees.xIs\n2805E8B954004-May-2000"
+}

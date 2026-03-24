@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085184619.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Monday",
+      "April 23",
+      "2001 9:41 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Proposed Training Schedule",
+    "date_sent": "",
+    "summary": "Tod Gimbel and Bill Lynch discuss scheduling details for a proposed training session and confirm preferred dates. The email focuses on coordination.",
+    "body_preview": "Gimbel, Tod\nSulbject:\nProposed Training Schedule\nTod:\nSince you wanted to train your fle coordinators as soon es possible, we were abie to reserve meeting space at the\n120 bullding for Monday, May7th and Tuesday, May 8. Sessions will stert at 8:30 am on Monday and Tuosday and\nend at 5:00 pm on Monda",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Tod Gimbel",
+        "Bill Lynch"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Training schedule"
+      ]
+    },
+    "action_items": [
+      "advise as to whether this is acceptable for your group and"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "April 23, 2001",
+      "April 18, 2001"
+    ]
+  },
+  "raw_text": "Lynch, Bill\n2085184619\nFrom:\nSent:\nGimbel.Tod\nTo:\nMonday, April 23, 2001 9:41 AM\nLynch, Blil\nSubject:\nRE: Proposed Training Schedule\nI thought we were looking at the 10 and 11th?\nOrignalMessage\nFrom:\nLynch, B\nSent:\nWednesday, April 18, 2001 11:34 AM\nTo:\nGimbel, Tod\nSulbject:\nProposed Training Schedule\nTod:\nSince you wanted to train your fle coordinators as soon es possible, we were abie to reserve meeting space at the\n120 bullding for Monday, May7th and Tuesday, May 8. Sessions will stert at 8:30 am on Monday and Tuosday and\nend at 5:00 pm on Monday and 3:00 pm Tuesday. Please advise as to whether this is acceptable for your group and\nwe wil finalize the agenda. Thanks.\nBi"
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085123050.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hopkins Hadel, Linda L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Hyde, John K.",
+    "date_sent": "",
+    "summary": "Linda Hopkins asks John Hyde whether the allocated 5 million budget for August has been spent. The email is brief and focuses on budget tracking.",
+    "body_preview": "Hyde, John K.\nDid we spend our 5MM for August?\nLinda Hadel Hopkins\nYouth Smoking Prevention\n106",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins Hadel",
+        "John Hyde"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Budget"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 06, 2001"
+    ]
+  },
+  "raw_text": "2085123050\nHopkins Hadel, Linda L.\nFrom:\nHopkins Hadel, Linda L.\nSent:\nThursday, September 06, 2001 4:03 PM\nTo:\nSubject:\nHyde, John K.\nDid we spend our 5MM for August?\nLinda Hadel Hopkins\nYouth Smoking Prevention\n106"
+}

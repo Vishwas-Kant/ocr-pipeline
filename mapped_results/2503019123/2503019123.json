@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/2503019123.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "R.J. Reynolds Tobacco",
+    "product": "Smoking",
+    "tagline": "A FREE SOCIETY.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2503019123",
+      "1-800-366-8441"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "R.J. Reynolds Tobacco",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "smoking",
+      "tobacco",
+      "smokers",
+      "all",
+      "company",
+      "not",
+      "government",
+      "can",
+      "free",
+      "who"
+    ],
+    "summary": "A free society event promoting smoking cessation.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "R.J. Reynolds Tobacco"
+      ],
+      "ORG": [
+        "R.J. Reynolds Tobacco"
+      ],
+      "GPE": [
+        "R.J. Reynolds Tobacco"
+      ],
+      "PRODUCT": [
+        "Smoking"
+      ]
+    }
+  },
+  "raw_text": "SMOKING IN\nA FREE SOCIETY.\nAPOINTOFVIEW.\nAll of us who work at the R.j.Reynoids Tobacco\nbannung smoking completely They are pursuung a new\nCompany are concerned about recent news reports\nera of prohibition and in the process are ignoring\ncrticzing our company and our products ang\nthe individuai rignts of not iust the 45 million\nesoecialiy some of the accusations that TV programs\nAmericans who choose to smoke. but all Americans\nand some Government officiais have leveled at\nas well.VVho knows what will be next.Alcohgi?\ntobacco compan=es, in the nterests of open discussion\nCaffeine?High-cholesterolfoods?Booksandmoves\nwe would lke you to know iust how we reaily feel\nA cigarette ban is just the beginning\naDout tne issues syrroyngng smgkang and tooacco\nWe beiieve that the solution to most smoking\n1) In our opinion smoking is a risk factor for certain\nrssues can be found in accommgdation, in fnding\nways where smokers and non-smokers can co-exist\ndiseases and we believe smoking should only be the\nchorce of adults.\npeacefully. And we encourage dialogue anc\n2) We do not. under any circumstances. want kids to\ndiscussion that wll help solve the issues wthout\n2503019123\nresorting to Government interventron.\nsmoke and we actively sponsor programs to enforce\nOur openion s brought to you un the anterests of\nage restricuons.\nan informed debate by the R.j.Reynolds Tobacco\n3) In a free socrety. like ours. we shouid all respect the\nCompany.For furtherinformation.please cal\nrights of both smokers and non-smokers alike.\n1-800-366-8441\n4] Adult choices should be reserved for each individual:\nnot for Government intervention.\nRight now the anti-tobacco Iobby seemsintent on\nTOOETHER. WE CAN WORK IT OUT"
+}

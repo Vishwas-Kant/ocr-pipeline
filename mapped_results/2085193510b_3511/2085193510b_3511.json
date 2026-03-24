@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085193510b_3511.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Loren L: Gills",
+      "Lisa (Leo Bumetl): Claggelt",
+      "Tom (Leo Buett) Kikgeman",
+      "Rachel (Leo Burnett); Frankin",
+      "E.T.(Leo"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Database",
+    "date_sent": "",
+    "summary": "Sonya Rush announces the formation of a task force to leverage the PM consumer database for improved marketing strategies. The email outlines goals such as segmentation, allocation, and name generation.",
+    "body_preview": "Hello,\nSome of you are aware that we at PM have formed a Direct/Database task force to identify\nopportunities to utilize the names and information on the PM Consumer Database to better\nconnect with consumers. Coming out of the recent Brand Reviews with Nancy Lund is a need\nfor this task force to dev",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Sonya Rush",
+        "Nancy Lund"
+      ],
+      "ORG": [
+        "Philip Morris",
+        "Leo Burnett"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Consumer database strategy"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 07, 2001"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nRush, Sonya C.\nSent:\nConrad, Nancy W; Noris, Susan M:Garguiio. Thomas M.; Rittweger, Karen L.: Lautinger,Thomas F; Codella, Margie E: Kelly.\nFriday,September 07, 2001 8:36 PM\nTo:\nLoren L: Gills, Lisa (Leo Bumetl): Claggelt, Tom (Leo Buett) Kikgeman, Rachel (Leo Burnett); Frankin, E.T.(Leo\nBumett): Grosklaus, Steve (Leo Bumett; Teitelbaurm, Shani Z.; Slagle, Jeffrey C.; Eiis, Natalfe L.\nSubject:Database\nHello,\nSome of you are aware that we at PM have formed a Direct/Database task force to identify\nopportunities to utilize the names and information on the PM Consumer Database to better\nconnect with consumers. Coming out of the recent Brand Reviews with Nancy Lund is a need\nfor this task force to develop specific action plans for the topics of allocation (one name - one\nbrand). new segmentation, and name generation efforts. We will need to be in a position to\nstart implementing plans as of January. Given this, we want to bring a cross functional group\ntogether to develop strategy and action plan for these topics.\n1"
+}

@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085315766.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Lipowicz, Peter J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Seeman",
+      "JeffreyI"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW:496-01",
+    "date_sent": "",
+    "summary": "Peter Lipowicz shares an analytical idea involving plotting chemical ratios and invites further discussion. The message reflects technical collaboration.",
+    "body_preview": "FW:496-01\nI have done some analysis and developod an idea. Plot AA/Tar vs sugars/Tar. I know it sounds odd, but try it. Come up\nand I explain my rationale.\n- Pete",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Peter Lipowicz",
+        "Jeffrey Seeman"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Chemical analysis idea"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Novembor 15, 2001"
+    ]
+  },
+  "raw_text": "2085315766\nLipowicz, Peter J.\nFrom:\nLipowicz, Peter J.\nSent:\nThursday, Novembor 15, 2001 10:15 AM\nTo:\nSeeman, JeffreyI\nSubject:\nFW:496-01\nI have done some analysis and developod an idea. Plot AA/Tar vs sugars/Tar. I know it sounds odd, but try it. Come up\nand I explain my rationale.\n- Pete"
+}

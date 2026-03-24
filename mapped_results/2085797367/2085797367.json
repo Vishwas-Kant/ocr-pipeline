@@ -1,0 +1,54 @@
+{
+  "file_path": "data/email/2085797367.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Bugg, Joy J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Monday. February 18",
+      "2002 2:19 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Dempsey",
+      "Ruth; Reininghaus",
+      "Wolf: Davies",
+      "Bruce D."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Does anyone need a book?",
+    "date_sent": "",
+    "summary": "Joy Bugg offers colleagues copies of several scientific books related to nicotine and toxicology, noting limited availability. The message is informational.",
+    "body_preview": "Does anyone need a book?\nI'm thinking I distributed before but have a limited number left:\nNicotine and Related Compounds and Their Metabolites (Gorrod)\nVirtually Safe Cigarettes (Gori)\nThe Dose Makes the Poison (Ottoboni) - these have already been catalogued by Library; for Richmond only\nPls advise",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joy Bugg"
+      ],
+      "ORG": [
+        "Library"
+      ],
+      "GPE": [
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Nicotine and Related Compounds",
+        "Virtually Safe Cigarettes",
+        "The Dose Makes the Poison"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "2/19/2002",
+      "2/22/2002",
+      "2/26/2002",
+      "February 18, 2002",
+      "2/18/2002"
+    ]
+  },
+  "raw_text": "2085797367\nBugg, Joy J.\nFrom:\nBugg, Joy J.\nSent:\nTo:\nMonday. February 18, 2002 2:19 PM\nPatskan, George J.; Podraza, Ken F.; Walk, Roger A.; Roethig, Hans; Kobal, Gerd;\nCarchman, Loreen; Tricker, Anthony; Sanders, Edward; McKinney, Willie J; Holt, Klaus von;\nCc:\nDempsey, Ruth; Reininghaus, Wolf: Davies, Bruce D.\nBaird, Annette M.; Cash, Rose B.; Baur, Elaine; Gygax, Jill; Mawyer, Denise T.; Viol, Brigitte\nSubject:\nDoes anyone need a book?\nI'm thinking I distributed before but have a limited number left:\nNicotine and Related Compounds and Their Metabolites (Gorrod)\nVirtually Safe Cigarettes (Gori)\nThe Dose Makes the Poison (Ottoboni) - these have already been catalogued by Library; for Richmond only\nPls advise if you'd like a copy; otherwise, they're being shipped to the Library.\nTracking:\nReclplent\nRead\nPatskan, Georgo J.\nPodraza, Ken F.\nBead:2/19/20027:54AM\nWalk,RogorA.\nRaad: 2/18/2002 4:08 PM\nRoethig. Hans\nRead:2/18/20022:30PM\nKobal,Gerd\nRead: 2/18/2002 4:06 PM\nCerchman, Loreen\nRead: 2/18/20023:33 PM\nTrickor, Anthony\nRead: 2/18/2002 4:35 PM\nSanders, Edward\nRead: 2/18/2002 5:16 PM\nMcKinney, Willie J\nRead: 2/22/2002 9:07 AM\nHolt, Klaus von\nRead: 2/26/2002 4:53 AM\nDermpsey, Ruth\nRead: 2/18/2002 4:28 PM\nReininghaus, Wolf\nDavies, Bruce D.\nRead: 2/18/2002 3:04 PM\nBaird, Annette M.\nRead: 2/19/20023:41 PM\nCash, Rose B.\nRead: 2/18/2002 2:21 PM\nBaur, Elaine\nRead: 2/19/20028:49AM\nGygax, Jl\nRead:2/20/20029:26AM\nMawyer, Denise T.\nRe0d:2/18/20022:33PM\nViol, Brigitte\nRoad: 2/19/2002 2:28 AM"
+}

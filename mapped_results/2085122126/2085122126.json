@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085122126.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostern, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Mallikarjun",
+      "Raeka"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Eric Ostern thanks Raeka Mallikarjun for making requested changes and asks her to send the updated version along with a hard copy and original edits. The message appreciates her effort.",
+    "body_preview": "Mallikarjun, Raeka\na()\namm a\nN(TTD\u25b3\u25b3\u25b3\nThanks for making the changes-please e-mail this back to me, bring in a hard copy and bring in my\noriginal editsThanks for staying to do thisEric Ostem,\nManager, Youth Smoking Prevention Programs",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Raeka Mallikarjun"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [
+      "e-mail this back to me, bring in a hard copy and bring in my"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 30, 2001"
+    ]
+  },
+  "raw_text": "2085122126\nOstern, Eric\nFrom:\nOstern, Eric\nSent:\nTuesday, October 30, 2001 6:29 PM\nTo:\nMallikarjun, Raeka\na()\namm a\nN(TTD\u25b3\u25b3\u25b3\nThanks for making the changes-please e-mail this back to me, bring in a hard copy and bring in my\noriginal editsThanks for staying to do thisEric Ostem,\nManager, Youth Smoking Prevention Programs"
+}

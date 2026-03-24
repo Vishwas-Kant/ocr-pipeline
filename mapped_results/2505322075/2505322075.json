@@ -1,0 +1,37 @@
+{
+  "file_path": "data/email/2505322075.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Elves, Robert G.",
+    "sender_email": "",
+    "recipient_name": [
+      "Haussnann",
+      "Hans J."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: CCTS and LARC",
+    "date_sent": "",
+    "summary": "The document contains minimal content without meaningful context.",
+    "body_preview": "RE: CCTS and LARC\nSent:\n6/6/00 2:55 PM\nImportance:\nNormal\nnceded.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Robert Elves"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "6/6/00"
+    ]
+  },
+  "raw_text": "RE: CCTS and LARC\n\u00d7|?\nPage 1 of1\n2505322075\nFrom:\nElves, Robert G.\nTo:\nHaussnann, Hans J.\nCe:\nSubject:\nRE: CCTS and LARC\nSent:\n6/6/00 2:55 PM\nImportance:\nNormal\nnceded."
+}

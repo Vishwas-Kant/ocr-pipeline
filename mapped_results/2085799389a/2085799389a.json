@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085799389a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ragnar Rylander",
+    "sender_email": "",
+    "recipient_name": [
+      "mingda zhang; piter terpstra; george patskan;wolf reininghaus: ted Sanders; ruth"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "latest news from geneva",
+    "date_sent": "",
+    "summary": "Ragnar Rylander shares updates from Geneva related to environmental medicine and ongoing research activities. The message is informational.",
+    "body_preview": "Ragnar Rylander\nEnvironmentaI Medicine\nBox 414, 405 30 Gothenburg, Sweden\nte1 + 46 31773 3601, \u00a3ax +46 31 825004\n<<xnfo-proc-3.doc>>\nmi",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Ragnar Rylander"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Geneva",
+        "Sweden"
+      ],
+      "PRODUCT": [
+        "Research update"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "9/5/01"
+    ]
+  },
+  "raw_text": "--OriqinalMeasage--\nFrom: Ragnar Rylander\nTo: mingda zhang; piter terpstra; george patskan;wolf reininghaus: ted Sanders; ruth\ndempsey;roger walk: bruce davies; loreen carchman; rick solana\nSent:9/5/01 3:29 AM\nSubject: latest news from geneva\nRagnar Rylander\nEnvironmentaI Medicine\nBox 414, 405 30 Gothenburg, Sweden\nte1 + 46 31773 3601, \u00a3ax +46 31 825004\n<<xnfo-proc-3.doc>>\nmi"
+}

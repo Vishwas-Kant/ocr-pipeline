@@ -1,0 +1,54 @@
+{
+  "file_path": "data/email/2085780440a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Onlemeyer",
+      "William; Scruggs",
+      "John; Nicol",
+      "David; Parrish",
+      "Steve; Poole",
+      "Jay; Roberts",
+      "Peggy; Sorrells",
+      "John; York",
+      "Mike; Berlind"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Mark; Ryan, Thomas M; Camovale, Mary E.; Murphy, Virginia; McCormick, Brendan J.; Pfell, Michael E.",
+    "date_sent": "",
+    "summary": "David Tovar distributes a transcript from an American Bar Association teleconference on tobacco regulation and invites recipients to share it.",
+    "body_preview": "Mark; Ryan, Thomas M; Camovale, Mary E.; Murphy, Virginia; McCormick, Brendan J.; Pfell, Michael E.\nABA Teleconference Transcript\nHere is the transcript from the American Bar Association's teleconference titied The Impact of Lorilard on\nState and Local Regulation of Tobacco Sales and Advertising\nThe",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "David Tovar",
+        "Greg Connolly",
+        "Matt Myers",
+        "Robert Percival"
+      ],
+      "ORG": [
+        "American Bar Association"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Teleconference transcript"
+      ]
+    },
+    "action_items": [
+      "forward this to anyone who may be interested"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "11/6/2001",
+      "October 30, 2001"
+    ]
+  },
+  "raw_text": "---Original MessageFrom:\nTovar, David\nSent:\nTuesday, October 30, 2001 9:32 AM\nTo:Onlemeyer, William; Scruggs, John; Nicol, David; Parrish, Steve; Poole, Jay; Roberts, Peggy; Sorrells, John; York, Mike; Berlind,\nSubject:\nMark; Ryan, Thomas M; Camovale, Mary E.; Murphy, Virginia; McCormick, Brendan J.; Pfell, Michael E.\nABA Teleconference Transcript\nHere is the transcript from the American Bar Association's teleconference titied The Impact of Lorilard on\nState and Local Regulation of Tobacco Sales and Advertising\nThe panelists were Greg Connolly, Matt Myers and Robert Percival (University of Maryland School of Law)\nPlease forward this to anyone who may be interested.\nThanks.\n<< File: ABA teleconference.doc >>\nTracking:\nRecipient\nRead\nRyan, Thomas M\nRead: 11/6/2001 9:14 AM\n681"
+}

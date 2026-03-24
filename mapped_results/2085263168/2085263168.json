@@ -1,0 +1,53 @@
+{
+  "file_path": "data/email/2085263168.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Thomas, Juliet",
+    "sender_email": "",
+    "recipient_name": [
+      "Anziska",
+      "Evan; Brosius",
+      "Karen; FOLEY",
+      "SHANNON; Frank Gomez (E-mai); Guzzinati",
+      "Laurie;"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Abshaw",
+      "Billy H.; Ageo",
+      "Charfie; Carnovale",
+      "Mary E.; Crabil",
+      "Jean B.; D'Angelo",
+      "Stephanie E:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Juliet Thomas relays a media request from Fox News for an on-camera interview with a Philip Morris spokesperson regarding a press release. The request is urgent.",
+    "body_preview": "Abshaw, Billy H.; Ageo, Charfie; Carnovale, Mary E.; Crabil, Jean B.; D'Angelo, Stephanie E:\nDarden, Bennle C.:; Dumpert, Jessica; Farlow, KGimberlie J.; Ferry, Denise M.: Hanson, Terry\nD.; Harward, Floyco; Malthews, Aison G (PM USA): McCornick, Brendan J.; Nelson,\nMelodee L.; Pfell, Michael E.; Rig",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Juliet Thomas",
+        "Mamie Zambri"
+      ],
+      "ORG": [
+        "Fox News",
+        "Philip Morris"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Press release interview"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 26, 2001"
+    ]
+  },
+  "raw_text": "Foley, Shannon\n2085263168\nFrom:\nThomas, Juliet\nSent:\nThursday, July 26, 2001 12:27 PM\nTo:\nAnziska, Evan; Brosius, Karen; FOLEY, SHANNON; Frank Gomez (E-mai); Guzzinati, Laurie;\nLarkins, LaTeisha; Lipari, Jennifer; Poole, Jay: Purcell, Clare; Roberts, Peggy, Sorrells, Johr,\nTovar, David:York, Mike\nCc:\nAbshaw, Billy H.; Ageo, Charfie; Carnovale, Mary E.; Crabil, Jean B.; D'Angelo, Stephanie E:\nDarden, Bennle C.:; Dumpert, Jessica; Farlow, KGimberlie J.; Ferry, Denise M.: Hanson, Terry\nD.; Harward, Floyco; Malthews, Aison G (PM USA): McCornick, Brendan J.; Nelson,\nMelodee L.; Pfell, Michael E.; Riggle, Robert A.; Ryan, Tnomas M; Sesterak, Chery L;\nStansel, Robin; Tapie, Monique N.; Waters, Kathy: Whatford, Mark; Wilkes, Liz H.:; Fruetol,\nGordon; Kellogg, Timolthy,Kenny, Michael; Neese, Michael; Rolli, Nicholas\nSubjoct:\nFox News Network\nMamie Zambri\n310-571-2020\nFox Nows\nWould Iike an on camera interview with a PM Spokesperson regarding the Press Release on the Czech Study.\nDeadline:ASAP\nIuliet Thomas\nCorp. Communication\next 3-2360"
+}

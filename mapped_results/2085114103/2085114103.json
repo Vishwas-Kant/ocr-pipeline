@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085114103.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Tuesday",
+      "May 29",
+      "2001 10:47 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Prince, James",
+    "date_sent": "",
+    "summary": "Eric Ostern outlines multiple versions of MES mailing communications tailored to different employee groups and explains the rationale for modifications. The email reflects planning and internal communication strategy.",
+    "body_preview": "Prince, James\nFW: MES memos\nHi JamieAs you can see there are 4 versions of the MES Mailing outlined as foilows:\n1) The Intranet deskdrop to all PM USA Employees who have access to computers.\n2) The Intranet deskdrop to the Fied Sales Force--we specifically call attention to the fact that they wil be",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "James Prince"
+      ],
+      "ORG": [
+        "PM USA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "MES Mailing"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "a copy of the new YSP"
+    ],
+    "mentioned_dates": [
+      "May 29, 2001"
+    ]
+  },
+  "raw_text": "2085114103\nOstern, Eric\nFrom:\nSent:\nOstem,Eric\nTo:\nTuesday, May 29, 2001 10:47 AM\nSubject:\nPrince, James\nFW: MES memos\nHi JamieAs you can see there are 4 versions of the MES Mailing outlined as foilows:\n1) The Intranet deskdrop to all PM USA Employees who have access to computers.\n2) The Intranet deskdrop to the Fied Sales Force--we specifically call attention to the fact that they wil be getting the\nbrochure in the mail as they don't have an office to pickup brochures.\n3) FSF Mailing: This is the same letter as in point #i2 above, however, we need to mail them the brochure to FSF\nemployees who get the electronic deskdrop and so we have altered the lang. to say, \"Enclosed is a copy of the new YSP\nbooklet...\"\n4) The intranet deskdrop which must be posted on the bulletin boards in the plant communities for employees wfo\ncomputers.\nAs we moved forward w/ the deskdrop details, we realized that a single letter (what you originally approved) would have\nalienated a large number of employees and as such, the minor modifications have been made w/o impacting content.\nLet me know if you have any questions.\nEric Ostern,\nManager, Youth Smoking Prevention Programs"
+}

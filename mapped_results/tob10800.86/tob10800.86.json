@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/tob10800.86.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tobaooo Institute",
+    "product": "Answers to the most asked questions about cigarettes",
+    "tagline": "Ask the people who have to enforce them.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Suite 1875 Eye Street, Northwest, Washington, D.C",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "law",
+      "public",
+      "most",
+      "asked",
+      "about",
+      "cigarettes",
+      "smoking",
+      "answers",
+      "ask",
+      "have"
+    ],
+    "summary": "The Tobaooo Institute offers answers to the most asked questions about cigarettes.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Tobaooo Institute"
+      ],
+      "ORG": [
+        "Tobaooo Institute"
+      ],
+      "GPE": [
+        "Suite 1875 Eye Street, Northwest, Washington, D.C"
+      ],
+      "PRODUCT": [
+        "Answers to the most asked questions about cigarettes"
+      ]
+    }
+  },
+  "raw_text": "Answers to the\n: most asked questions about cigarettes.\nQUESTION\nARE\nAsk the people who have to enforce them.\nA police officers' association in Arlington, Virqinia, told the\nPUBLIC\ntown fathers of that community what they thought They called a\npropoeed public smoking law \"virtually unenforoeable... well\nintended, but frivolous,\" and a measure that \"will only cause\nSMOKING\ngreater animoeity.\nIn New York, James Hargrove, chairman of the National Black\nPolice Association, told the state's Senate that a public smnoking\nLAWS\nproposal would be \"a waste of law enforcement time.\" Mr. Har\ngrove said \"the limited amount of personnel we do have oould\nbetter spend their time in making our neighborhoods safe.\nNECESSARY?\nAsk yourself. What good is a law that is unenforoeable, creates\nexpenses, inconveniences, and causes confrontations? That kind\nof law hurts all law.\nSmoking is an adult custom and the decision to smoke should\nbe based on mature and informed individual freedom of choice.\nIf you'd lilke more information, write for our\nbooklet,\"Answers to the most asked guestions about\ncigarettes.\" Address: The Tobaooo Institute, Suite\n1875 Eye Street, Northwest, Washington, D.C\n20006.\nthe most asked\nAaswers to\nWe offer lt in the belief that full and free disquestions\ngussion of these important publio issues is in the\ncigarettes.\nabout\npublic interest\nWEIGH BOTH SIDES\nBEFORE YOU TAKE SIDES.\nTIMN 257258"
+}

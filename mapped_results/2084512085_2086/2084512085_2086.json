@@ -1,0 +1,52 @@
+{
+  "file_path": "data/advertisement/2084512085_2086.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "AllNew Production",
+    "product": "PITCHWEEKLY",
+    "tagline": "KANSASCITY,MO.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "913-262-4745\n816-931-3330",
+      "2084512085"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "CAMELLB/W2859",
+    "cta": [],
+    "valid_until": [
+      "11/24/99"
+    ],
+    "keywords": [
+      "performances",
+      "dec",
+      "tues",
+      "wed",
+      "thurs",
+      "frr",
+      "sat",
+      "seun",
+      "group",
+      "tickets"
+    ],
+    "summary": "The performance schedule for the week from December 2 to 24 includes performances on Tuesdays at 21:30, Wednesdays at 22:30, Thursdays at 2:00 PM, Fridays at 3:00 PM, Saturdays at 4:00 PM, Sundays at 5:00 PM, and all day on weekends.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Group Tickets"
+      ],
+      "ORG": [
+        "AllNew Production"
+      ],
+      "GPE": [
+        "CAMELLB/W2859"
+      ],
+      "PRODUCT": [
+        "PITCHWEEKLY"
+      ]
+    }
+  },
+  "raw_text": "Se\nC\nPerformances Dec 2\u201324\nTues: 21 7:30 pm\nWed: 22 7:30 pm\nThurs: 2,9, 23 7:30 pm\nFrr: 3,107:30pm\n24 1:00 pm\nSat:\n4,11 2:00&7:30pm\nSeun: 51:00 pm\n12,191:00& 5:00pm\nFor Group Tickets\ncal 913-262-4745\n816-931-3330\n2084512085\nMidd\nALLNEW PRODUCTION\nCAMELLB/W2859\nPITCHWEEKLY\nKANSASCITY,MO.\n11/24/99\nSA"
+}

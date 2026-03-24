@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085112907.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostern, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "'Phillip Hammond"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Resume",
+    "date_sent": "",
+    "summary": "Eric Ostern invites a candidate for a phone discussion after reviewing their resume and proposes a meeting time. The email reflects recruitment coordination.",
+    "body_preview": "RE: Resume\nHi PhilipThanks for fonwarding your resume. I have had the opportunity to review it and would like to see if we can schedule some\ntime to talk via phone. Are you free this Friday at 9:30am for about 15 minutes via phone? If so, please let me know where\nI can call you; if not, then I am fr",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Philip Hammond"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Job Interview"
+      ]
+    },
+    "action_items": [
+      "let me know where"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 19, 2001"
+    ]
+  },
+  "raw_text": "2085112907\nOstern, Eric\nFrom:\nOstern, Eric\nSent\nTuesday, June 19, 2001 4:25 PM\nTo:\n'Phillip Hammond\"\nSubject:\nRE: Resume\nHi PhilipThanks for fonwarding your resume. I have had the opportunity to review it and would like to see if we can schedule some\ntime to talk via phone. Are you free this Friday at 9:30am for about 15 minutes via phone? If so, please let me know where\nI can call you; if not, then I am free Monday morning -let me know what works foryou.\nLooking forward to hearing backEric Ostem,\nManager, Youth Smoking Prevention Programs"
+}

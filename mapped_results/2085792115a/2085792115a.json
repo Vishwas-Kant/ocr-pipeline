@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085792115a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Woodward",
+      "Ellis; Nicoli",
+      "David; Hoel",
+      "John; S!avitt",
+      "Josh; Laufer",
+      "David; Lenzi",
+      "Jack; Daragan"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Borelli. Thomas"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "NAS Staff Seminar on Settlement",
+    "date_sent": "",
+    "summary": "David Cooper summarizes a National Academy of Sciences seminar discussing possible legislative scenarios affecting the tobacco industry and public opinion strategies.",
+    "body_preview": "NAS Staff Seminar on Settlement\nImportance:\nHllgh\nThe National Academy of Science held its National Research Councll staff seminar on November 19. (This event\nwas originally reported in an Oct. 7\nE-mail.)\nThe session was largely conducted by Mike Pertschuck of the Advocacy Instutute. He was introduc",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "David Cooper",
+        "Mike Pertschuck",
+        "Mike McGinnis"
+      ],
+      "ORG": [
+        "National Academy of Sciences"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Seminar summary"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2073864458\nSf\n-\nCooper,David\nFileundesKAS\nTo:\nWoodward, Ellis; Nicoli, David; Hoel, John; S!avitt, Josh; Laufer, David; Lenzi, Jack; Daragan,\nKaren\nCc:\nBorelli. Thomas\nSubject:\nNAS Staff Seminar on Settlement\nImportance:\nHllgh\nThe National Academy of Science held its National Research Councll staff seminar on November 19. (This event\nwas originally reported in an Oct. 7\nE-mail.)\nThe session was largely conducted by Mike Pertschuck of the Advocacy Instutute. He was introduced by Mike\nMcGinnis, senior consultant at the Robert Woods Johnson Foundation and a resident scholar at NRC.\nAccording to Pertschuck, there are four possible scenarios regarding the settlement:\n1. Worst Case: Congress starts with the weakest bill and the tobacco\nindustry errodes it.\n2. Limited Possibility: Initial hearings begin to address the issue. Any of the\nseveral grand juries could come back with an indictment of fraud or corruption\nagainst the tobacco industry. This could make public opinion and media coverage even more biased against the\nindustry, forcing Congress to take more severe action.\n3. More Likely: Congress splits the difference in the existing bills, creating a compromise bill\n4. Possible: Nothing happens due to conflicts between Republicans and Democrats.\nAccording to Pertschuck, if the activist groups want success, they should emulate the tactics of the 1960s and\n1970s auto safety issue; gain the media advantage and move public opinion, which in turn, moves Congress.\nPertschuck also discussed fear of a black market as a result of raising cigarette prices.\nHe also said that damage to the tobacco industry will occur if the papers being turned over uncover fraud and\ncorruption. This will result in a public outcry thaf would encourage a severe deal.\nHe stressed that a broad public outcry is the most important strategy against the tobacco industry. If this doesn't\noccur, he believes Congress won't push the deal against the tobacco industry.\nRage1"
+}

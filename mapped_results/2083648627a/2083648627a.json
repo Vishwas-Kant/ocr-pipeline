@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2083648627a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Kirschbaum, Marti N",
+    "sender_email": "",
+    "recipient_name": [
+      "Balaley",
+      "Annemarie"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Cohen",
+      "Denise A."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: YSP POS",
+    "date_sent": "",
+    "summary": "Marti Kirschbaum confirms that she has responded to all inquiries regarding YSP POS and advises using previously shared Publix email information for future queries. The email is brief and directive. It reflects coordination.",
+    "body_preview": "RE: YSP POS\nI got back to everyone. If you get any more calls, you can just give them the info in the Publix e-mail I forwarded to\nyou. Thanks, MK",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Marti Kirschbaum",
+        "Annemarie Balgley",
+        "Denise Cohen"
+      ],
+      "ORG": [
+        "Publix"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP POS"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Original Message-.\nFrom:\nKirschbaum, Marti N\nSent:\nFriday, December 01, 20001:58 PM\nTo:\nBalaley, Annemarie\nCc:\nCohen, Denise A.\nSubject:\nRE: YSP POS\nI got back to everyone. If you get any more calls, you can just give them the info in the Publix e-mail I forwarded to\nyou. Thanks, MK"
+}

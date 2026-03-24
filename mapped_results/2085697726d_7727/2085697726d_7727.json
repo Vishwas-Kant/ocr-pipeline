@@ -1,0 +1,35 @@
+{
+  "file_path": "data/email/2085697726d_7727.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "This email contains partial metadata involving several individuals including Carolyn Levy and Jeanne Bonhomme. The content is incomplete but indicates internal communication.",
+    "body_preview": "Sent:\n8",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn J. Levy",
+        "Jeanne V. Bonhomme",
+        "Denise A. Cohen",
+        "Karen M. Daragan"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085697726D\nWednesday, January 31,20015:50PM\nLevy. Carolyn J.: Bonhomme, Jeanne V.\nB\nCohen, Denise A.; Cusato, Denlse\nDaragan, KarenM\nFrom:\nSent:\n8"
+}

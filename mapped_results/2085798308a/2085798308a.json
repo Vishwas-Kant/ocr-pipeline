@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085798308a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Solana. Rlok P",
+    "sender_email": "",
+    "recipient_name": [
+      "Cox",
+      "Richard H.; Hurwitz",
+      "Even; Firestone",
+      "Marc; Davios",
+      "Bruco D.: Greenberg",
+      "David; Nelson",
+      "John R. (Jack)"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "WSA review of IOM report",
+    "date_sent": "",
+    "summary": "Rick Solana shares a technical review of an IOM report and asks whether such updates are useful for recipients. The message is evaluative.",
+    "body_preview": "Here is the WSA review ofthe IOMreport.\nPlease keep in mind that this is oniy the technical review from WSA, and does not account for legal or corporate affairs\nconsiderations for the regulatory issues.\nReviow-IoMrpt.d0c",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana",
+        "Marc Firestone"
+      ],
+      "ORG": [
+        "WSA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "IOM report review"
+      ]
+    },
+    "action_items": [
+      "keep in mind that this is oniy the technical review from WSA, and does not account for legal or corporate affairs"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "----Original Message\nFrom:\nSolana. Rlok P\nSent:\nFrcay. April 27. 2001 4:43 PM\nTo:\nCox, Richard H.; Hurwitz, Even; Firestone, Marc; Davios, Bruco D.: Greenberg, David; Nelson, John R. (Jack)\nSubject:\nWSA review of IOM report\nYet again, in trying to understand what is useful to keep you informed on, and what is not, let me know if you think\nsomething like this is worth me sending you. This originally went out at the end of March.\nTO:Osbome, Kevin; Merlo, Ellen; Pfei, Michael E.; Keane, Denise; Nyffeier, Urs; Beran, Dave R.; Scruggs, John; Anise,\nRoy K.; Parrish, Steve; Desel. Paula; Nicoli, David; Poole, Jay; Whidden, Roger; Berlind, Mark\nSUBJECT:draftWSAreview ofIOMreport\nHere is the WSA review ofthe IOMreport.\nPlease keep in mind that this is oniy the technical review from WSA, and does not account for legal or corporate affairs\nconsiderations for the regulatory issues.\nReviow-IoMrpt.d0c"
+}

@@ -1,0 +1,44 @@
+{
+  "file_path": "data/advertisement/00005259.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Beers",
+    "product": "beer",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "beer",
+      "scotch",
+      "decisions",
+      "kids",
+      "may",
+      "make",
+      "without",
+      "aea",
+      "helpine",
+      "dfcide"
+    ],
+    "summary": "The article discusses how parents can help their children make informed decisions about beer consumption.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [
+        "parents"
+      ],
+      "PRODUCT": [
+        "BEER",
+        "Scotch"
+      ]
+    }
+  },
+  "raw_text": "12\nScotch\nU\nBEER\nBEER\nr\n11-1ar\n7\nA fe:v of the decisions\nyour kids may make without you.\nwe\nc\nA\naea\ncc\nTIMN0053896\nHELPINE\nDFCIDE\nENUASERS"
+}

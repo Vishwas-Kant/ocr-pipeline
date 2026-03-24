@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2084289645a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Daragan, Karen M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Cusato",
+      "Denlse; Eisen",
+      "Karen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Karen Daragan confirms availability for proposed dates and asks another participant to confirm as well. The email is short and logistical. It reflects coordination.",
+    "body_preview": "Cusato, Denlse; Eisen, Karen\nSubjoct:\nRE: Availabllity\nGreat. Thanks. Those dates are all good for me too. KE, what' about you?\nKD\nYouth Smoking Prevention",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Daragan",
+        "Denise Cusato"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 15, 1999"
+    ]
+  },
+  "raw_text": ".Original Message\nFrom:\nDaragan, Karen M.\nSont:\nWednesday, December 15, 1999 4:4g PM\nTo:\nCusato, Denlse; Eisen, Karen\nSubjoct:\nRE: Availabllity\nGreat. Thanks. Those dates are all good for me too. KE, what' about you?\nKD\nYouth Smoking Prevention"
+}

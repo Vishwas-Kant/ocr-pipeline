@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/okl00129.00_okl00129.26.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "National Association of State Boards of Education",
+    "product": "",
+    "tagline": "Compoelton Syatems inc.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Tobacco Institute",
+    "cta": [],
+    "valid_until": [
+      "6-25-84"
+    ],
+    "keywords": [
+      "tobacco",
+      "helping",
+      "youth",
+      "decide",
+      "new",
+      "program",
+      "parents",
+      "developed",
+      "boards",
+      "education"
+    ],
+    "summary": "A new program for parents developed by the Natikonal Association of State Boards of Education and The Tobacco Institute.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Natikonal Association of State Boards of Education"
+      ],
+      "ORG": [
+        "National Association of State Boards of Education"
+      ],
+      "GPE": [
+        "Tobacco Institute"
+      ],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "xm)\nCSI\nCompoelton Syatems inc.\n\u52a0\n6320 Caatte Place\nFals Church, Virpinia22044 \u00b7 237-1700\nis\nPeladn\n768405-DiskXXX\nGaey 1H-17576S&B\u2013HELPING YOUTH DECIDE BROCHURE ........CJ\nP.O. 4842: CJ 5720\n6-25-84\n(P9\u2014SBA 155.2)\nTC\nMGT\nMINNESOTA TOBACCO LITIGATION\nCONFIDENTIAL:\nTAG: HELPING YOUTH DECIDE\nA new program for parents developed by the Natikonal Assxxciation of\n\u4e3d\nSoate Boards of Education and The Tobacco Institute\nA new program for parents developed by the National Association\nof State Boards of Education and The Tobacco Institute\nTIMN286910"
+}

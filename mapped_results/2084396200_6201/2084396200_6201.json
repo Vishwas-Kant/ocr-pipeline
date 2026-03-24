@@ -1,0 +1,56 @@
+{
+  "file_path": "data/advertisement/2084396200_6201.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "San Frondisco Furniture Co.",
+    "product": "furniture services",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "415-474-6968\n383",
+      "415-399-9555",
+      "415-441-5678\n408-297-7272",
+      "415-826-2279",
+      "415-398-5665\n699",
+      "707-765-5722\n415-543-0191",
+      "415-771-3300\n525",
+      "415-339-8686\n2084396200"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "San Francisco",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "san",
+      "sen",
+      "sun",
+      "frendfsco",
+      "coliforain",
+      "frondsco",
+      "boy",
+      "sutter",
+      "sas",
+      "frendsco"
+    ],
+    "summary": "A local business offering furniture services in San Francisco.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Frendcis"
+      ],
+      "ORG": [
+        "San Frondisco Furniture Co."
+      ],
+      "GPE": [
+        "San Francisco"
+      ],
+      "PRODUCT": [
+        "furniture services"
+      ]
+    }
+  },
+  "raw_text": "1979UiS.\nSun Frendfsco\n1624 Coliforain S1.\n41S-922-5510\nSan Frondsco\n415-474-6968\n383 Boy Sr.\n685 Sutter St.\nSas Frendsco\n1001 S, Firs1 S1.\nSen Froreisce\n415-399-9555\nSen Jase\n415-441-5678\n408-297-7272\n3838 24r St.\n401 Brocdwoy\nSor Fruntxisce\n200 Calfornia Ave.\nSan Fromdisce\n415-826-2279\nPaloAo\n41S-788-CR0W\n650-324-EDGE\n232 O'Farrell S1.\nSan Fandco\n256 Petefarss Blvd. Nortf\n415-398-5665\n699 Market SI.\nPetolussa\nSen Frendisce\n707-765-5722\n415-543-0191\n2064PS1.\nSmn Fraecisco\n415-771-3300\n525 Herisen St.\nSan Frondisco\n415-339-8686\n2084396200"
+}

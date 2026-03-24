@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085113305a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy",
+      "Carclyn J."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Hadel",
+      "Unda L."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "New Forms",
+    "date_sent": "",
+    "summary": "Eric Ostern shares revised employee suggestion forms and promotional materials, requesting feedback on design updates. The email highlights distribution plans for employees without intranet access. It reflects coordination.",
+    "body_preview": "Hi CarolynJust wanted to share the revised, laid-out employee suggestion form w/ you, along w/ the promotional flyer that will\nbe distributed at the plant communities (for those who don't have access to the intranet) encouraging employees\nto submit their ideas. You have seen the language as part of",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Carolyn Levy",
+        "Linda Hopkins"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Suggestion Form",
+        "Promotional Flyer"
+      ]
+    },
+    "action_items": [
+      "let me know if you have any questions or suggestions"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 04, 2001"
+    ]
+  },
+  "raw_text": "-Original Messag\nFrom:\nOstem, Eric\nSent:\nMonday, June 04, 2001 4:02 PM\nTo:\nLevy, Carclyn J.\nCc:\nHadel, Unda L.\nSubject: New Forms\nHi CarolynJust wanted to share the revised, laid-out employee suggestion form w/ you, along w/ the promotional flyer that will\nbe distributed at the plant communities (for those who don't have access to the intranet) encouraging employees\nto submit their ideas. You have seen the language as part of the review process so the content is not new. just\nthe design (which we placed on approved YSP letterhead).\nPlease let me know if you have any questions or suggestions\nThanksEric Ostern,\nManager, Youth Smoking Prevention Programs\n<<File:Letter.pdf >><<File:form.pdf>>\n267"
+}

@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085765230.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Carney",
+      "Alfonso; Berlind",
+      "Mark; Brickell",
+      "Julia"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: MA - Gray Market",
+    "date_sent": "",
+    "summary": "John Hoel states that he has not yet reviewed comments related to gray market issues in Massachusetts. The message is brief.",
+    "body_preview": "RE: MA - Gray Market\nI have no had the benefit of seeing those comments.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Alfonso Carney",
+        "Mark Berlind"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Massachusetts"
+      ],
+      "PRODUCT": [
+        "Gray market comments"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 07, 2000"
+    ]
+  },
+  "raw_text": "2085765230\nHoel, John\nFrom:\nHoel, John\nSent:\nThursday, December 07, 2000 5:13 PM\nTo:\nCarney, Alfonso; Berlind, Mark; Brickell, Julia\nSubject:\nRE: MA - Gray Market\nI have no had the benefit of seeing those comments."
+}

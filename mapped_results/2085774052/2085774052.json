@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085774052.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Tuesday",
+      "July 10",
+      "2001 9:19 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Nicoli,David: David Laufer(Consultant)(E-mail); Scruggs, John",
+    "date_sent": "",
+    "summary": "Mark Berlind shares arguments supporting reasonable public smoking restrictions, emphasizing ventilation, minimal exposure, and adult choice. The message is detailed and policy-oriented.",
+    "body_preview": "Nicoli,David: David Laufer(Consultant)(E-mail); Scruggs, John\nRE: Legislative lssues Meeting - 7/9, 3 pm\nFollowing up on our discussion yesterday below is the argumentation in favor of reasonable public smoking restrictions\nthat appears today on the PM USA and PMi web sites. It may be helpful to con",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "David Nicoli",
+        "John Scruggs"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Smoking policy framework"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 10, 2001"
+    ]
+  },
+  "raw_text": "2085774052\nBerlind, Mark\nFrom:\nSent:\nBerlind, Mark\nTo:\nTuesday, July 10, 2001 9:19 AM\nSubject:\nNicoli,David: David Laufer(Consultant)(E-mail); Scruggs, John\nRE: Legislative lssues Meeting - 7/9, 3 pm\nFollowing up on our discussion yesterday below is the argumentation in favor of reasonable public smoking restrictions\nthat appears today on the PM USA and PMi web sites. It may be helpful to consider, as we continue to think about this,\nthat the policy advocacy below is not dependent on either governments or the public adopting a fair or balanced view of\nETS science. Instead, the advocacy - based solely on infornation, control and adult choice - applies equally whether\none accepts the public health conclusions or has legitimate questions about them.\nReasonable Public Smoking Restrictions\nWe think that, in a tolerant society, three principles should guide the issues of smoking restrictions and bans:\nReason. Smoking should not be allowed in crowded, closed spaces such as elevators; in places where there is a\nspecific fire hazard; or in rooms primarily occupied by children, such as classrooms and daycare facilities. In\npublic places where smoking is allowed, good ventilation is an important way to keep the area comfortable for\neveryone. And, except in very particular circumstances, reason dictates that smoking not be restricted outdoors.\nMinimal Unwanted ETS. People should be able to avoid being around unwanted amounts of ETS, particularly in\nplaces where they must go, such as public buildings, many areas in the workplace and public transportation.\nThese areas should accommodate people who are bothered by or have heaith concerns about ETS, but where\npossible should take into account the preferences of adults who choose to smoke as well. So long as unwanted\nexposure is minimized, we think that reasonable people should be able to agree that concerns regarding ETS can\nbe addressed without banning smoking.\nAdult Choice. Owners of restaurants, bars, casinos and other hospitality venues should be permitted to choose\nwhat kind of smoking policies to adopt for their establishments - to provide separate smoking and nonsmoking\nsections; to designate separate rooms for smoking; not to permit smoking at all or to provide suficient\nventilation so that smokers and nonsmokers can comfortably share the same space. Likewise, consumers should\nbe able, based on what they are comfortable with and the degree to which they have health concerns regarding\nETS, to decide their preferences regarding public smoking and to choose accordingly"
+}

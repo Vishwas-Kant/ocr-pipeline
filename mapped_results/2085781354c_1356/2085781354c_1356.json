@@ -1,0 +1,54 @@
+{
+  "file_path": "data/email/2085781354c_1356.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Furey, Sabrina On Behalf Of Spector, James",
+    "sender_email": "",
+    "recipient_name": [
+      "Arroyo",
+      "Raymond; Berlind",
+      "Mark; Borelli",
+      "Thomas; Cappello",
+      "Christine; Dwyer",
+      "Robert; Engel",
+      "Amy; Fischetti"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Kurz",
+      "Catherine; Rosen",
+      "Janine; Zani",
+      "Karen; Spector",
+      "James; Barrington",
+      "Marty; Brown",
+      "Bruce; Bujac"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Corporate Identity Implementation Team",
+    "date_sent": "",
+    "summary": "James Spector distributes information about the Corporate Identity Implementation Team to a wide group of recipients. The message is informational.",
+    "body_preview": "395",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "James Spector"
+      ],
+      "ORG": [
+        "PMMC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Corporate identity initiative"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 28, 2001"
+    ]
+  },
+  "raw_text": "-----Original Message--\"-\nFrom: Furey, Sabrina On Behalf Of Spector, James\nSent: Wednesday, November 28, 2001 11:49 AM\nTo: Arroyo, Raymond; Berlind, Mark; Borelli, Thomas; Cappello, Christine; Dwyer, Robert; Engel, Amy; Fischetti,\nJohn; Fisher, Scott; Flannery, Debbie; Goddard, Colin; Green, Rita ( PMMC ); Guzzinati, Laurie; Hammel, John;\nHolt, Gertrude; Huber, Steven; Hunter, Leigh; Lampe, Kathy; McKittrick, Beverly; Morey, Eari; O'Connell, Anne;\nRoberts, Andrew; Santimauro, John; Smith, Walter; Stenico, Sandra\nCc: Kurz, Catherine; Rosen, Janine; Zani, Karen; Spector, James; Barrington, Marty; Brown, Bruce; Bujac,\nGregorie; Collamore, Tom; Collins, Ann; De Lisi, Nancy; Donner, Jonathan; Foreman, Hedy; Greene, Howard;\nHarrison, Shirley; Hoisenbeck, Penn; Krigbaum, Stephen; Lowy, David; Mulligan, John; Nicoli, David; Pfister,\nPeter; Poole, Jay; Rogers, Ralph; Rolli, Nicholas; Saling, George; Scruggs, John; Skillin, Anne; Spector, James;\nSpera, John; Stanley, Darwin R; Tiesl, Joe; Turner, Henry; Washington, Shuanise; Yanacheck, Kay A\nSubject: Corporate Identity Implementation Team\n395"
+}

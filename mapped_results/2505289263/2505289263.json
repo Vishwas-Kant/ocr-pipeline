@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2505289263.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "D'Andres, Sandrine",
+    "sender_email": "",
+    "recipient_name": [
+      "Rustemeier",
+      "Klaus"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Sandrine D'Andres requests specifications for TEA pumps due to issues with local equipment suppliers. The message is technical.",
+    "body_preview": "Rustemeier, Klaus\nCe:\n4SA\nSubjeet:\nTEA pumps\nSent:\nb plt xee\n07-Feb-20002:20PM\nImportance.\nNomal\nDear Dr. Rustemeier,\nAs discussed when I came in January, please, could you send me the specifications of\nthe pumps used for your TEA (Edwards)r We had here very bad experience with the\nlocal provider an",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Sandrine D'Andres",
+        "Klaus Rustemeier"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "TEA pumps"
+      ]
+    },
+    "action_items": [
+      "send me the specifications of"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "TEA pumps\nPage 1 of 1\n\u00d7?\n2505289263\nFrom:\nD'Andres, Sandrine\nTo:\nRustemeier, Klaus\nCe:\n4SA\nSubjeet:\nTEA pumps\nSent:\nb plt xee\n07-Feb-20002:20PM\nImportance.\nNomal\nDear Dr. Rustemeier,\nAs discussed when I came in January, please, could you send me the specifications of\nthe pumps used for your TEA (Edwards)r We had here very bad experience with the\nlocal provider and we would like to find similar product elsewere.\nThank you again for your cooperation.\nSandrine D'Andr\u00e8s\njian Mlart Rinoun\n/read.asp?command=onen.\nFep9540 07-Feb-2000"
+}

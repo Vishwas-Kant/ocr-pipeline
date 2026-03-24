@@ -1,0 +1,54 @@
+{
+  "file_path": "data/email/2085794240a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Nyffeler",
+      "Urs; Solana",
+      "Rick P.; Lilly",
+      "A. ClifF; Burnley",
+      "Harold G."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Beran",
+      "Dave R.; Brickel",
+      "Julia; Eulo",
+      "Maria; Hollerarn",
+      "Jack"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Witness Identification",
+    "date_sent": "",
+    "summary": "Kevin Osborne requests scheduling a meeting to discuss identification of witnesses for upcoming litigation, noting confidentiality. The message is legal and procedural.",
+    "body_preview": "PRIVILEGED AND CONFIDENTIAL\nJulie Brickell would like to arrange a meeting with you all, Brian Otero of Hunton & Williams, and me in the next\nweek or so to discuss the identification of potential witnesses for upcoming litigation.\nThe meeting wil be in Richmond, likely in our Legal conference room.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kevin Osborne",
+        "Urs Nyffeler",
+        "Rick Solana"
+      ],
+      "ORG": [
+        "Hunton & Williams"
+      ],
+      "GPE": [
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Litigation planning"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 19, 2001"
+    ]
+  },
+  "raw_text": "--Original MessageFrom:\nOsbome, Kevin (PMMC Legal)\nSent:\nMonday, February 19, 2001 12:11 PM\nTo:\nNyffeler, Urs; Solana, Rick P.; Lilly, A. ClifF; Burnley, Harold G.\nCC:\nBeran, Dave R.; Brickel, Julia; Eulo, Maria; Hollerarn, Jack\nSubject: Witness Identification\nPRIVILEGED AND CONFIDENTIAL\nJulie Brickell would like to arrange a meeting with you all, Brian Otero of Hunton & Williams, and me in the next\nweek or so to discuss the identification of potential witnesses for upcoming litigation.\nThe meeting wil be in Richmond, likely in our Legal conference room.\nMaria Eulo from Julie's office will be contacting you re your availabillity.\nPls. let me know if you have any questions in the interim. Thanks in advance."
+}

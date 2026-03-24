@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085247082.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Spector, James",
+    "sender_email": "",
+    "recipient_name": [
+      "Collamore",
+      "Tom; Parrish",
+      "Steve; Rosen",
+      "Janine; Poole",
+      "Jay"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Lawsuit",
+    "date_sent": "",
+    "summary": "James Spector informs colleagues about a reported lawsuit filed by Altria Group related to naming issues. The message is brief and news-oriented.",
+    "body_preview": "Lawsuit\nMark just called to tell me that he heard from a Bloomberg reporter that the Altira Group has filed a suit over the name.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "James Spector",
+        "Tom Collamore",
+        "Steve Parrish",
+        "Janine Rosen",
+        "Jay Poole"
+      ],
+      "ORG": [
+        "Altria Group",
+        "Bloomberg"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Lawsuit"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085247082\nParrish,Steve\nFrom:\nSpector, James\nSent:\nFriday, December 07. 2001 2:43 PM\nTo:\nCollamore, Tom; Parrish, Steve; Rosen, Janine; Poole, Jay\nSubject:\nLawsuit\nMark just called to tell me that he heard from a Bloomberg reporter that the Altira Group has filed a suit over the name."
+}

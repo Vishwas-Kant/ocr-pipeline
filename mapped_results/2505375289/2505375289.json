@@ -1,0 +1,55 @@
+{
+  "file_path": "data/email/2505375289.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "King, Valerie A.",
+    "sender_email": "",
+    "recipient_name": [
+      "D.: Koller",
+      "Debbie; Lau",
+      "Raymond W.; McKinney",
+      "Willie J; Patskan",
+      "George J.; Reif",
+      "Helmut; Sanders"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "McAlpin",
+      "Loreen; Walk",
+      "Roger A.; Reininghaus",
+      "Wolf; Cash",
+      "Rose B.; Mawyer",
+      "Denise T.; Putney."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Milestone Status Report 07/1 5/00 - 09/1 5/00",
+    "date_sent": "",
+    "summary": "Valerie King shares a milestone status report and requests updates for any delayed project milestones. The message is administrative.",
+    "body_preview": "Milestone Status Report 07/1 5/00 - 09/1 5/00\nSent:\n8/29/003:41PM\nImportance:\nNormal\nDearall:\nIn preparation for the September project review by Rick's staff, I enclose a spreadsheet which identifies\nproject milestones due to be completed between O7/15/00 and 09/15/00. (Note: There was no project\nre",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Valerie King"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Milestone report"
+      ]
+    },
+    "action_items": [
+      "please coordinate circulation of this report to those scientists at INBlFO who are not"
+    ],
+    "attachments": [
+      "for which I do not receive any updated information will be marked"
+    ],
+    "mentioned_dates": [
+      "09/15/00",
+      "8/29/003"
+    ]
+  },
+  "raw_text": "2505375289\nCopy\n\u00d7?\nFrom:\nKing, Valerie A.\nCarmines, Edward L.; Davies, Bruce D.; Dempsey, Ruth; Elves, Robert G.; Fox, Kathlecn H.: Gaworski,\nCharies L.; Gullotta, Frank P.; Haussmann, Hans J.; Hirnikel, Daniel J.; Jerome, Ann M.; Kinser, Robin\nTo:\nD.: Koller, Debbie; Lau, Raymond W.; McKinney, Willie J; Patskan, George J.; Reif, Helmut; Sanders,\nEdward; Schorp, Matthias; Smith, Donna C.; Takada, Kohji; Tricker, Anthony; Werley, Michael S.;\nZhang. Mingda; Viol, Brigitte\nCc:\nMcAlpin, Loreen; Walk, Roger A.; Reininghaus, Wolf; Cash, Rose B.; Mawyer, Denise T.; Putney.\nRebecca M.\nSubject:\nMilestone Status Report 07/1 5/00 - 09/1 5/00\nSent:\n8/29/003:41PM\nImportance:\nNormal\nDearall:\nIn preparation for the September project review by Rick's staff, I enclose a spreadsheet which identifies\nproject milestones due to be completed between O7/15/00 and 09/15/00. (Note: There was no project\nreview in August.)\nAs previously indicated, we will use \"reporting by exception.\" If your milestones were met, there is no\nneed to respond to me. If, however, you have a missed or delayed milestone,I need from you by close of\nbusiness on September 13:\n\u2022 a new target date for the missed milestone, AND\n\u2022 a brief but specific justification of why the milestone was not met.\nThose milestones in the attachment for which I do not receive any updated information will be marked\n\"complete\"in the database after September 13.\nRemember: If a missed/delayed milestone is causing other target dates in your project plans to slip, it\nwould be helpful if you could provide me with an updated project sheet so that I can appropriately update\nthat information in the project tracking database.\nLet me know if any questions.\nThanks,\nValerie\nFrau Viol: Could you please coordinate circulation of this report to those scientists at INBlFO who are not\naccessible via e-mail? Thank you.\n09-15-00ProjectUpdate.xls\nSGE\nnui\nDKV\nJoE\nT\u03bcU\nKnU\nGSE\nRST\nWsI\nTTE\n00000F3E328F94537D2119DD700805F8B954030-Aug-2000"
+}

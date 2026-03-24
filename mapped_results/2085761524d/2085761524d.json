@@ -1,0 +1,59 @@
+{
+  "file_path": "data/email/2085761524d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Folle, Mike",
+    "sender_email": "",
+    "recipient_name": [
+      "Grant",
+      "Ellen"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Desel",
+      "Paula; Eiger",
+      "Randall; Fisther",
+      "Scott; Wlson",
+      "Gregory B. (PMUSA);Scruggs",
+      "John; Turmer",
+      "Henry"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: FDA Op-Ed and LTE for Industry Org Group newsletter",
+    "date_sent": "",
+    "summary": "Mike Folle shares draft LTE and Op-Ed documents related to FDA regulation, requesting legal review and outlining their alignment with a PM white paper. The message is detailed and strategic.",
+    "body_preview": "FW: FDA Op-Ed and LTE for Industry Org Group newsletter\nImportance:\nHigh\n<< File: FDA Biz Org LTE Fisher efi rev.doc >> <<File: FDA Biz Org Op-Ed3 S Fisher efi rev.doc >> Elen,\nenclosed are drafts of a proposed PM LTE and a possible third-party Op-Ed we have been asked to prepare\nfor publication in",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mike Folle",
+        "Ellen Grant",
+        "Scott Fisher",
+        "Steve Parrish",
+        "John Scruggs"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "FDA Op-Ed",
+        "LTE draft"
+      ]
+    },
+    "action_items": [
+      "revlew or forward to the appropriate attorney for review",
+      "let me know to whomever you may send it for further review; Scott"
+    ],
+    "attachments": [
+      "drafts of a proposed PM LTE and a possible third-party Op-Ed we have been asked"
+    ],
+    "mentioned_dates": [
+      "May 31, 2001"
+    ]
+  },
+  "raw_text": "--Original Message-**\nFrom:\nFolle, Mike\nSent:\nThursday, May 31, 2001 10:43 AM\nTo: Grant, Ellen\nCc:Desel, Paula; Eiger, Randall; Fisther, Scott; Wlson, Gregory B. (PMUSA);Scruggs, John; Turmer, Henry\nSubject:\nFW: FDA Op-Ed and LTE for Industry Org Group newsletter\nImportance:\nHigh\n<< File: FDA Biz Org LTE Fisher efi rev.doc >> <<File: FDA Biz Org Op-Ed3 S Fisher efi rev.doc >> Elen,\nenclosed are drafts of a proposed PM LTE and a possible third-party Op-Ed we have been asked to prepare\nfor publication in industry trade publications.\nThe LTE explains our position on FDA regulation from a PM point of view and will carry the by-line and photo\nof a PM person such as Steve Parrish or John Scruggs or Elien Merio (see Scott Fisher's note, below). The\nOp-Ed is a sample to be used as a guide in the event leadership in an industry group would prefer to publish\nan op-ed under their own by-line.\nThe language in both of these documents was taken from the PM White Paper on FDA regulation. The LTE is\nvirtually all from the White Paper.\nPlease revlew or forward to the appropriate attorney for review. I wil send up hard copies with a copy of the\nWhite Paper as back-up. Also, please let me know to whomever you may send it for further review; Scott\nwould like to keep tabs on where it is in the process. Thanks. M"
+}

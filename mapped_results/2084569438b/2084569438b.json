@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/2084569438b.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Cigar Company",
+    "product": "Cigarettes",
+    "tagline": "Smoke Contains Carbon Monoxide.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2084569438"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Cigar Company",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "get",
+      "surgeon",
+      "general",
+      "warning",
+      "cigarette",
+      "smoke",
+      "contains",
+      "carbon",
+      "monoxide",
+      "has"
+    ],
+    "summary": "The Surgeon General warns that cigarette smoke contains carbon monoxide, stating there is no way for Canadians to know where it comes from.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "Canada"
+      ],
+      "ORG": [
+        "Cigar Company"
+      ],
+      "GPE": [
+        "Cigar Company"
+      ],
+      "PRODUCT": [
+        "Cigarettes"
+      ]
+    }
+  },
+  "raw_text": "SURGEON GENERAL'S WARNING: Cigarette\nSmoke Contains Carbon Monoxide.\nHas no idea\nwhere Canadais\n2084569438B\nIM\nGet\nL&M 25. Five more chances to get to know someone\nFriendly"
+}

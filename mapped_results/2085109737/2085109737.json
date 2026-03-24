@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085109737.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hadel, Linda L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy. Carolyn J."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Linda Hopkins reviews an item related to NCSL HPTS and suggests cost-sharing since it covers multiple areas beyond YSP. The email is brief and evaluative. It reflects coordination.",
+    "body_preview": "Levy. Carolyn J.\nSubjoct:\nFW: NCSL HPTS\nCarolyn,\nI am not certain what this is actually for but would be in favor of splitting since it looks like it covered more than YSP.\nLinda Hadel Hopkins\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins",
+        "Carolyn Levy"
+      ],
+      "ORG": [
+        "NCSL"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "HPTS Program"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 29, 2001"
+    ]
+  },
+  "raw_text": "2085109737\nHopkins Hadel, Linda L.\nFrom:\nHadel, Linda L.\nSent:\nFriday, June 29, 2001 4:24 PM\nTo:\nLevy. Carolyn J.\nSubjoct:\nFW: NCSL HPTS\nCarolyn,\nI am not certain what this is actually for but would be in favor of splitting since it looks like it covered more than YSP.\nLinda Hadel Hopkins\nYouth Smoking Prevention"
+}

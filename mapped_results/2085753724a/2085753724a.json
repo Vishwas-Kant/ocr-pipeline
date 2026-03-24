@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085753724a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Gimbel, Tod",
+    "sender_email": "",
+    "recipient_name": [
+      "Hoel",
+      "John; Turmer",
+      "Henry"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Model T \"Plus\"",
+    "date_sent": "",
+    "summary": "Tod Gimbel comments on a project outcome, expressing disappointment that their team was not better prepared compared to RJR. The message is evaluative.",
+    "body_preview": "RE: Model T \"Plus\"\nI agree with John - happy that RJR was abie to lead and make something happy - just disappointed that we did not\nhave our act together.",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Tod Gimbel",
+        "John Hoel"
+      ],
+      "ORG": [
+        "RJR"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Model T Plus project"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 29, 2001"
+    ]
+  },
+  "raw_text": "-Original Message--\nFrom:\nGimbel, Tod\nSent:\nMonday, October 29, 2001 11:14 AM\nTo:\nHoel, John; Turmer, Henry\nSubject:\nRE: Model T \"Plus\"\nI agree with John - happy that RJR was abie to lead and make something happy - just disappointed that we did not\nhave our act together."
+}

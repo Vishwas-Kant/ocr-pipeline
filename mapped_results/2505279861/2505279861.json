@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2505279861.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Viol, Brigitte",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Cwhitehead@crcpress.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Files for chapter",
+    "date_sent": "",
+    "summary": "Brigitte Viol sends manuscript files via email due to issues with a diskette and offers alternative formats if needed. The message is technical.",
+    "body_preview": "Files for chapter\nSent:\n5/30/00 4:13 PM\nImportance:\nNormal\nDear Ms. Whitehead:\nWe regret that you're having problems with the diskette containing our manuscript files.\nAs requested, I am mailing you the files as an attachment. They have been prepared with Ms Word 97, and I hope the problem was due t",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Brigitte Viol",
+        "Walter Schlage"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Manuscript files"
+      ]
+    },
+    "action_items": [
+      "contact me if the files are still not readable, and I can try to save them in another fomat"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "5/30/00"
+    ]
+  },
+  "raw_text": "Files Foxr chapter\nPage I ot l\nQ\u00d7?\n2505279861\nFrom:\nViol, Brigitte\nTo:\nCwhitehead@crcpress.com\nCe:\nSubject:\nFiles for chapter\nSent:\n5/30/00 4:13 PM\nImportance:\nNormal\nDear Ms. Whitehead:\nWe regret that you're having problems with the diskette containing our manuscript files.\nAs requested, I am mailing you the files as an attachment. They have been prepared with Ms Word 97, and I hope the problem was due to the\nisketie and not to the files themselves.\nPlease contact me if the files are still not readable, and I can try to save them in another fomat.\nBest regards,\nWalter Schlage\nEts_f1_2.doc Ets_fig3.docEts_fig4.doc Ets_fig5.doc Ets_rev.doc"
+}

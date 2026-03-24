@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085235142a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent.",
+    "sender_email": "",
+    "recipient_name": [
+      "Thursday",
+      "Janwary 25",
+      "3001 9:32 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Teltz withSenator Kernedy",
+    "date_sent": "",
+    "summary": "John Scruggs summarizes a meeting with Senator Kennedy\u2019s committee discussing FDA regulation and tobacco legislation. The email outlines key concerns and negotiation strategies.",
+    "body_preview": "Teltz withSenator Kernedy\nYesterdey Mark Berlind and I met with Senator Kennedy's HELP Committee Counsel Jeffroy Teitz. The purpose of\ntho meeting was twofold, first to explore whether Kennedy would be wiling to move legislatlon BEFORE a finm\nagreement was secured and second to seek further clanific",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Scruggs",
+        "Mark Berlind",
+        "Jeffrey Teitz",
+        "Senator Kennedy"
+      ],
+      "ORG": [
+        "HELP Committee",
+        "FDA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Tobacco legislation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Janwary 25, 3001"
+    ]
+  },
+  "raw_text": "2085235142A\n-Original Message\nFrom:\nSent.\nSoruggs, John\nTo:\nThursday, Janwary 25, 3001 9:32 AM\nPamish, Steve; Srymancxyk, Mke E; Berind, Marik; Lanuifer, David; Nicok, David; Plell, Michael E.; Keane, Denise\nSubject:\nTeltz withSenator Kernedy\nYesterdey Mark Berlind and I met with Senator Kennedy's HELP Committee Counsel Jeffroy Teitz. The purpose of\ntho meeting was twofold, first to explore whether Kennedy would be wiling to move legislatlon BEFORE a finm\nagreement was secured and second to seek further clanification on Kennedy objections to the Frist bill.\nClearly Kennedy wil NOT support action on FDA unti \"certain minimum requirements are met\" in any FDA legilslation\nthat may be prooessed by the HELP Commitlee. Thls is an obvious and smart legislativo strategy on his part, given\nour supposed abiity to bring everything back to the center in a conference committee. Thus, Kennedy wil be\nproblematio unless we can reach some compromise on the outstending issuos. I wll let Mark Berlind provlde a fullet\nexplanation, but Kennedy's objectlons to the Frlst bil are as foflows:\nAdvertieiing was the first issue raised by Teitz and is clearty the most ivportant to him (see beiow). Konnedy weahts\nfull FDA aulthorily over the advertising of tobacco products. However, he is wiling to consider sone tinnitation on that\naulhority if language can be drafted that would narrowiy llmit advertising to adults who smoke.\nKennedy is aiso concerned about the unacceptable for adult consumption\" limitation on the perforrnanco standard.\nHe believes that rather than solving a problem, this wil merely result in years of litigation. However, he asserts that he\ndoes not want FDA to have the authorlty to make cigareltes unpalatable. He is more concemed wilth the abillty to\nforce us to take ingredients out, rether than put them In.\nKennedy wants to have the FDA rule leglstatively implemented, allowing us to then bring ary First Amendiment\nchallenges we may have. In his vlew, the Frist bils legislative declaration of adequacy of the record is Insufficient. He\nasserts that the Frist staff never put the notion of legislative lmplementalion of the marketing and access restrlclions of\nthe nule on the table during the negotiations. He appeared interested in lhat concept.\nTeitz's positon has not changed on reduced risk products. He belleves cessation and Iinitiation need to be considered\nbeyond mere marketing, but seems very receptive to fuller discusslons in this area. He understands our goals and\ndesires in this area and believes our business motivations to be very positive. He wil insist that FDA make a\ndetermination of \"significant\" herm reduction. Clearty, he is not opposed to having reduced harm products brought to\nmarket under appropriately regulated circurnstances.\nAt the conclusion of our discussion Teltz made a fairly dramalic offer. He indicated that if we could make slgnlfcant\nmovement on advertising, we could \"work out\" the other issues. He also stated the advantages of making a deal with\nKennedy. These Include the Senate floor not \"spinning out of control\" and his assurance that the bil would not be\nattacked from the left or by the public health community. Kennedy would oppose all amendments and would expect us\nto do the same throughout the process. He assumes we could do much the same from the olther side of the aisle and\npolitical spectrum.\n2"
+}

@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2505168008a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sanders. Edward",
+    "sender_email": "",
+    "recipient_name": [
+      "Seeman",
+      "JemreyI"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Edward Sanders coordinates travel arrangements and meeting timing for a colleague. The message is logistical.",
+    "body_preview": "Seeman, JemreyI\nSubjoct:\nRE: Qtrty Updates\nJeff,\nDr. Niessner is not arriving until 1:00 p.m. That gives you enough time for a shower, if your fight is on\nschedule. I will take care of the reservation for you on'LX.\nSee you soon.\nTed\nI",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Edward Sanders"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Travel arrangement"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 10, 2000"
+    ]
+  },
+  "raw_text": "-Original Message\nFrom: Sanders. Edward\nSent: Thursday. February 10, 2000 1:15 PM\nTo:\nSeeman, JemreyI\nSubjoct:\nRE: Qtrty Updates\nJeff,\nDr. Niessner is not arriving until 1:00 p.m. That gives you enough time for a shower, if your fight is on\nschedule. I will take care of the reservation for you on'LX.\nSee you soon.\nTed\nI"
+}

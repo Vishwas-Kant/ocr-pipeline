@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085318947b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Washington, Pamesa",
+    "sender_email": "",
+    "recipient_name": [
+      "Johns",
+      "Shsrleen"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Osborne",
+      "Kevin (PMMC Legal)"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Pamesa Washington asks Sharleen Johns to confirm suitable dates for a discussion related to a banded paper update. The message is brief.",
+    "body_preview": "Johns, Shsrleen\nCc\nOsborne, Kevin (PMMC Legal)\nSubfeet: FW: Bandcd poper - update\n20853189478\nSharleen,\nLet me know what dates you are lcoking at.\nThanks!",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Pamesa Washington",
+        "Sharleen Johns",
+        "Kevin Osborne"
+      ],
+      "ORG": [
+        "PMMC Legal"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Banded paper update"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Orfginal Message\nFrom:\nWashington, Pamesa\nSent:\nThursday, Mardh 08, 20019:21 AM\nTo:\nJohns, Shsrleen\nCc\nOsborne, Kevin (PMMC Legal)\nSubfeet: FW: Bandcd poper - update\n20853189478\nSharleen,\nLet me know what dates you are lcoking at.\nThanks!"
+}

@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2505398848a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Driver",
+      "Rob E."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Agenda - August 2000",
+    "date_sent": "",
+    "summary": "Thomas Schoen sends an agenda for an August meeting and provides accommodation pricing details. The message is logistical.",
+    "body_preview": "Agenda - August 2000\nDear Rob.\nPlease find attached the agenda for our August-Meeting.\nYou`ve ask for room-rates at the SportSchloss Velen:\nthe rate for one accompanying person (double room): + DEM 1oo,--\na additional bed in the same room: + DEM 50,--\nor a additional single room: + 170,--\nAll rates",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Thomas Schoen"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting agenda"
+      ]
+    },
+    "action_items": [
+      "find attached the agenda for our August-Meeting",
+      "contact me"
+    ],
+    "attachments": [
+      "the agenda for our August-Meeting"
+    ],
+    "mentioned_dates": []
+  },
+  "raw_text": ".--Original Message-*\nFrorm: Schoen, Thomas\nSent: Tuesday. August01, 2000 8.56 AM\nTo: Driver, Rob E.\nSubject:\nAgenda - August 2000\nDear Rob.\nPlease find attached the agenda for our August-Meeting.\nYou`ve ask for room-rates at the SportSchloss Velen:\nthe rate for one accompanying person (double room): + DEM 1oo,--\na additional bed in the same room: + DEM 50,--\nor a additional single room: + 170,--\nAll rates are incl. breakfast.\nIf you'll need further informations please contact me.\nKind regards\nThomas << File: Agenda Pre Retreat.doc >>\n../read.asp?command=open&obj=00000000E3E328F94537D2119DD700805F8B9540 07-Aug-2000"
+}

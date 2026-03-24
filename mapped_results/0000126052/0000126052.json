@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/0000126052.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Diorama/ROSSSVET PIRK",
+    "product": "ARTPEAO4E",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "977\n670117382"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "skyeINE",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "barclay",
+      "pleasuire",
+      "back",
+      "vuring",
+      "sengeoa",
+      "geceal",
+      "hes",
+      "deternived",
+      "thatcgetesnoliegbdargeous",
+      "wusheadn"
+    ],
+    "summary": "Barclay's new product, Diorama/ROSSSVET PIRK, is available for purchase.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Vuring"
+      ],
+      "ORG": [
+        "Diorama/ROSSSVET PIRK"
+      ],
+      "GPE": [
+        "skyeINE"
+      ],
+      "PRODUCT": [
+        "ARTPEAO4E"
+      ]
+    }
+  },
+  "raw_text": "BARCLAY\nThe pleasuire\nis back.\nVuring: The Sengeoa Geceal Hes Deternived\nThatCgeteSnoliegbDargeous ta WusHeadn\nBARC\u2220A)\nDIORAMA/ROSSSVET PIRK/\nskyeINE\nARTPEAO4E\n977\n670117382\nH\ne847182"
+}

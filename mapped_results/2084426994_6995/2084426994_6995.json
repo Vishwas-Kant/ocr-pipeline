@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/2084426994_6995.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Crest",
+    "product": "Crest",
+    "tagline": "Afortunadamente Ellas Tienen Una Segunda Oportunidad.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "00\n2084426994"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "America del Sur",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "ellas",
+      "oportunidad",
+      "crest",
+      "slims",
+      "latina",
+      "lima",
+      "afortunadamente",
+      "tienen",
+      "una",
+      "segunda"
+    ],
+    "summary": "Afortunadamente, they have a second opportunity to learn about good oral hygiene.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Ellas"
+      ],
+      "ORG": [
+        "Crest"
+      ],
+      "GPE": [
+        "America del Sur"
+      ],
+      "PRODUCT": [
+        "Crest"
+      ]
+    }
+  },
+  "raw_text": "V. SLIMS L 137\nLATINA 7/00\n2084426994\nLima, Per\u00fa\nAfortunadamente Ellas Tienen Una Segunda Oportunidad.\nAm\u00e9rica del Sur\nOportunidad que sabran aprovechar, gracias al programa de educacion dental\nCresr\nde Crest. Como ellas, mas de 100,000 ninios limeios estin aprendiendo el mejor\nhabito de todos: cepillarse los dientes.\nSonrisas Sanas. Son Risas Crest."
+}

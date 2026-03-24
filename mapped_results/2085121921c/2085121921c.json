@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085121921c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Osterm",
+      "Eric"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Annika",
+    "date_sent": "",
+    "summary": "James Blanco requests the name of a Youth Smoking Prevention contact who can meet with Annika. The email is brief and focused on coordination.",
+    "body_preview": "RE: Annika\nIt's not Wednesday yet, but all I need is the name of someone in YSP who can meet with\nAnnika. She is copied on this message.\nThanks.\n50",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "James Blanco",
+        "Eric Ostern",
+        "Annika Engineer"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Original MessageFrom:\nBlanco, James P.\nSent:\nTuesday, Oclober 16, 2001 2:17 PM\nTo:Osterm, Eric\nCe: Engineer, Annika F\nSubject:\nRE: Annika\nIt's not Wednesday yet, but all I need is the name of someone in YSP who can meet with\nAnnika. She is copied on this message.\nThanks.\n50"
+}

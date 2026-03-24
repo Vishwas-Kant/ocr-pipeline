@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085724111a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Borell, Thomas",
+    "sender_email": "",
+    "recipient_name": [
+      "Cohen",
+      "Denise A."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Johnson",
+      "Rene"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Meeting of the YSP Council",
+    "date_sent": "",
+    "summary": "Thomas Borelli confirms his availability for a YSP Council meeting within a specific time window and makes a lighthearted remark. The message is brief and informal.",
+    "body_preview": "RE: Meeting of the YSP Council\nI'rm free any time in the 11 - 3 slot. I try to behave but no guarantees..",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Thomas Borelli",
+        "Denise Cohen",
+        "Rene Johnson"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Council meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 20, 2001"
+    ]
+  },
+  "raw_text": "Original Message.\nFrom:\nBorell, Thomas\nSent:\nMonday, August 20, 2001 1:20 PM\nTo:\nCohen, Denise A.\nCc:\nJohnson, Rene\nSubject:\nRE: Meeting of the YSP Council\nI'rm free any time in the 11 - 3 slot. I try to behave but no guarantees.."
+}

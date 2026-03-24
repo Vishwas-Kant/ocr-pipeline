@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085075216.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "m",
+    "sender_email": "",
+    "recipient_name": [
+      "Praoer",
+      "Grog; Harris",
+      "Don"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:Ortando Sentinel",
+    "date_sent": "",
+    "summary": "Robert Kaplan provides feedback on a message related to the Orlando Sentinel, agreeing with a suggested communication approach. The email is brief and directive. It reflects coordination.",
+    "body_preview": "RE:Ortando Sentinel\nlooks good...go with don's basic message below.then support with your points.",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Robert Kaplan",
+        "Greg Praeger",
+        "Don Harris"
+      ],
+      "ORG": [
+        "Orlando Sentinel"
+      ],
+      "GPE": [
+        "Orlando"
+      ],
+      "PRODUCT": [
+        "Media Message"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "From:\nm\nOriginal MgssagoKaplan, Robert\nSent:\nWednesday. June 20. 2001 3:52 PM\nTo:\nPraoer, Grog; Harris,Don\n2085075216\nSubject:\nRE:Ortando Sentinel\nlooks good...go with don's basic message below.then support with your points."
+}

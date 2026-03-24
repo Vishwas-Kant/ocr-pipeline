@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085796028a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "rosibel@toxicology.org",
+    "recipient_name": [
+      "Rogibel Alvarenga"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "SOT LATE BREAKING ABSTRACTS",
+    "date_sent": "",
+    "summary": "Rosibel Alvarenga announces late-breaking abstract submissions for the Society of Toxicology Annual Meeting, providing deadlines and submission details. The message is informational.",
+    "body_preview": "V\nDear SOT Members,\n2\n1\nThe year 2oo1 has been an extraordinary one in many different ways.\nThe unusua: nature of this year has prompted the Sor Council to\ninstitute, as a special measure for this year's Annual Meeting, a Late\nBreaking\nAbstxacts presertation.\nAbstxacts may be submitted through the s",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Rosibel Alvarenga",
+        "Dave Eaton",
+        "Michael McCoy"
+      ],
+      "ORG": [
+        "Society of Toxicology"
+      ],
+      "GPE": [
+        "Nashville"
+      ],
+      "PRODUCT": [
+        "Abstract submission"
+      ]
+    },
+    "action_items": [
+      "join us in Nashville in March 2o02"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 19, 2001",
+      "December 13, 2001",
+      "February 25, 2002"
+    ]
+  },
+  "raw_text": "---Original Message--\nFrom:Rosibel Alvarenga [mailto:rosibel@toxicology.org]\nSent: Thursday, December 13, 2001 12:12 PM\nTo: Rogibel Alvarenga\nSubjeCt: SOT LATE BREAKING ABSTRACTS\nV\nDear SOT Members,\n2\n1\nThe year 2oo1 has been an extraordinary one in many different ways.\nThe unusua: nature of this year has prompted the Sor Council to\ninstitute, as a special measure for this year's Annual Meeting, a Late\nBreaking\nAbstxacts presertation.\nAbstxacts may be submitted through the special Late Breaking Abstract\nsite, which you ray access through Lhe Annual Meeting portion of the\nSoT website:www.toxicology.org <http://www.toxicology.oxg\n.\nWe\nwill be accepting these abstracts rom December 19, 2001 through\nFebruary 25, 2002.\nThe abstracts will be listed in a special\nsupplement co the Program and Toxicologist. which will be made\navailable at the meeting.\nTnere is a sso submission fee. per abstract.\nfor these submissions.\nAbstracts may also be submitted in hard copy\nby contacting Michael R. McCoy, Ph.D., at SoT Headquarters. His email\naddress is:\nmichael@toxicology.org\nmailto:michaeletoxicology.org> or he can be reached by telephone at\n(703)438-3115.\nWhether you missed the original October 1 deadline because os\nextraordinary events or becaise your research was not yet corpleted, we\nwelcome your abs:ract.\nPlease join us in Nashville in March 2o02.\nsircerely.\nDave Eaton"
+}

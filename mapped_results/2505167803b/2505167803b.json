@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2505167803b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Roemer.Ewald",
+    "sender_email": "",
+    "recipient_name": [
+      "Nixcon. Germy M."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Ewald Roemer sends a requested chart in PDF format following a prior request. The message is brief.",
+    "body_preview": "Subjeet:\nYour tax dated February 24. 2000\nPlease find attached the reguested chart as a PDF file.\nKind regards,\nM. Woiwode for Dr. E. Roemer << File: Chart.pdf >>\n/read.asp?command=open&obj=00000000AFEABD78B115D311BACA0008C7C9A 28-Feb-2000",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Ewald Roemer",
+        "Gerry Nixon"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Chart"
+      ]
+    },
+    "action_items": [
+      "find attached the reguested chart as a PDF file"
+    ],
+    "attachments": [
+      "the reguested chart as a PDF file"
+    ],
+    "mentioned_dates": []
+  },
+  "raw_text": "-Original Message\u2026-\n2505167803B\nFrom: Roemer.Ewald\nSent: Friday. February 25. 2000 5:40 AM\nTo: Nixcon. Germy M.\nSubjeet:\nYour tax dated February 24. 2000\nPlease find attached the reguested chart as a PDF file.\nKind regards,\nM. Woiwode for Dr. E. Roemer << File: Chart.pdf >>\n/read.asp?command=open&obj=00000000AFEABD78B115D311BACA0008C7C9A 28-Feb-2000"
+}

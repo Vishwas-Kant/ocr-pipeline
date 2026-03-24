@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085775411b_5412.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind,",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [
+      "Reese"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW:ATF",
+    "date_sent": "",
+    "summary": "Mark Berlind forwards a request regarding a BATF meeting on gray market issues and asks for appropriate company representatives to attend.",
+    "body_preview": "FW:ATF\nJoe -- please see the\nnote below about a\nrequest for a meeting on\ngray market from BATF.\nWho would be right\nperson or people from\nPM USA to attend.\nalong with Govemment\nAffairs? (Perhaps you\nor one of your\ncolleagues, along with\nthe right person from\n25",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Joe Murillo",
+        "Robert Reese",
+        "John Hoel"
+      ],
+      "ORG": [
+        "BATF",
+        "PM USA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Gray market meeting"
+      ]
+    },
+    "action_items": [
+      "see the"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "-Original Message\n20057\nFrom:\nBerlind,\nMark\nSent:\nWednesd\nay, May\n09,2001\n9:59 AM\nTo!\nMurillo,\n\u25a1\nJoe\nCc:\nReese,\nRobert;\nHoel,\nJohn;\nSoufly,\nTimothy\nSubject:\nFW:ATF\nJoe -- please see the\nnote below about a\nrequest for a meeting on\ngray market from BATF.\nWho would be right\nperson or people from\nPM USA to attend.\nalong with Govemment\nAffairs? (Perhaps you\nor one of your\ncolleagues, along with\nthe right person from\n25"
+}

@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2083648394c_8395.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Balgley, Annemarie",
+    "sender_email": "",
+    "recipient_name": [
+      "Krug. Renee J"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Ryan",
+      "Thomas M"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:fax",
+    "date_sent": "",
+    "summary": "Annemarie Balgley confirms she will fax a corrected invoice reflecting a higher requested amount. The email is brief and transactional. It reflects coordination.",
+    "body_preview": "RE:fax\nRenee. I will fax to you a copy of the invoice WAl sent to CF requesting S10,000 instead of $5,000\n34",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Annemarie Balgley",
+        "Renee Krug"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Invoice"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 20, 2000"
+    ]
+  },
+  "raw_text": "-Original Message---\nFrom:\nBalgley, Annemarie\nSent:\nWednesday. December 20, 2000 3:39 PM\nTo:\nKrug. Renee J\nCc:\nRyan, Thomas M\nSubject:\nRE:fax\nRenee. I will fax to you a copy of the invoice WAl sent to CF requesting S10,000 instead of $5,000\n34"
+}

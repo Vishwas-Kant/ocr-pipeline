@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085775545a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ryan, Thomas M",
+    "sender_email": "",
+    "recipient_name": [
+      "Berlind",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Quote on Tobacco.crg",
+    "date_sent": "",
+    "summary": "Thomas Ryan shares that a quote from Mark Berlind\u2019s interview has been featured on Tobacco.org. The message is informational.",
+    "body_preview": "Quote on Tobacco.crg\nMark - A quote from your interview with the Post-Dispatch is the lead on Tobacco.org. a web site that covers a nurmber\nof tobacco news stories. Thought you might be interested.\nhttp://tobacco.org/\nTracking:\nRecipient\nRead\nRyan, Thomas M\nRead: 8/22/2001 9:49 AM\n113",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Thomas Ryan",
+        "Mark Berlind"
+      ],
+      "ORG": [
+        "Tobacco.org"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Interview quote"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "8/22/2001",
+      "August 22, 2001"
+    ]
+  },
+  "raw_text": "--Original Message----\nFrom:\nRyan, Thomas M\nsent:\nWednesday, August 22, 2001 9:44 AM\nTo:\nBerlind, Mark\nSubject:\nQuote on Tobacco.crg\nMark - A quote from your interview with the Post-Dispatch is the lead on Tobacco.org. a web site that covers a nurmber\nof tobacco news stories. Thought you might be interested.\nhttp://tobacco.org/\nTracking:\nRecipient\nRead\nRyan, Thomas M\nRead: 8/22/2001 9:49 AM\n113"
+}

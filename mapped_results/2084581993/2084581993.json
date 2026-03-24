@@ -1,0 +1,34 @@
+{
+  "file_path": "data/email/2084581993.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document is partially corrupted and references updates related to Covance and TES core team discussions. It lacks sufficient context for a complete interpretation. It reflects incomplete data.",
+    "body_preview": "[\nser.B\nct:FW:Covance update 2\nwould like to\nance celld\nTES core team) since I c\n(due to your absence) or the core team (ot\nance. To resolve this issue we need to disc\nCovance also asked whether it ma\nthat this would have to be discussec\n[]",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [
+        "Covance"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "TES Core Team"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "[\nser.B\nct:FW:Covance update 2\nwould like to\nance celld\nTES core team) since I c\n(due to your absence) or the core team (ot\nance. To resolve this issue we need to disc\nCovance also asked whether it ma\nthat this would have to be discussec\n[]"
+}

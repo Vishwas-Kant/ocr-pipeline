@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085761260c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "john.hoel@us.pm.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Dooley",
+    "date_sent": "",
+    "summary": "Lewis Nicholas forwards a document titled 'Dooley UPS breakfast' to John Hoel and shares read receipts for recipients. The email is brief and document-focused.",
+    "body_preview": "<< File: DooleyUPS breakfast.doc >>\nTracking:\nRecipient\nRead\nWestfall, Tuckie\nRead: 5/16/2001 8:37 AM\nNorris, Frances\nRead: 5/15/20015:51 PM",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Lewis Nicholas",
+        "John Hoel",
+        "Tuckie Westfall",
+        "Frances Norris"
+      ],
+      "ORG": [
+        "UPS"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Dooley UPS breakfast document"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "5/16/2001",
+      "May 14, 2001"
+    ]
+  },
+  "raw_text": "--Original MessageFrom:\nLewis NIcholas(NAT1NXL)[maito:nat1nd@ups.com]\nSent:\nMonday, May 14, 2001 3:35 PM\nTo:\n\"john.hoel@us.pm.com'\nSubject: Dooley\n<< File: DooleyUPS breakfast.doc >>\nTracking:\nRecipient\nRead\nWestfall, Tuckie\nRead: 5/16/2001 8:37 AM\nNorris, Frances\nRead: 5/15/20015:51 PM"
+}

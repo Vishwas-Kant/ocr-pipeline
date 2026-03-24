@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085754170a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Pfell, Michael E.",
+    "sender_email": "",
+    "recipient_name": [
+      "Culey",
+      "Uiz; Minas",
+      "Tracy; Ashford",
+      "Milt;Callahan",
+      "Steve; Wilson",
+      "Gregory B. (PMUsA); Mitola",
+      "Michele; Hcel",
+      "John"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Tumer",
+      "Henry; Lattanzio",
+      "Ted; Donner",
+      "Sally"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: FL Presentation",
+    "date_sent": "",
+    "summary": "Michael Pfeil praises a well-prepared presentation, noting that it improves decision-making. The message is brief and positive.",
+    "body_preview": "RE: FL Presentation\nAbsolutely agree with Liz. The well thought out presentation really does make the decision making process much\neasier. A very nice job.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Michael Pfeil",
+        "Liz Culley",
+        "John Hoel"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "FL presentation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 16, 2001"
+    ]
+  },
+  "raw_text": ".---OriginalMessage--\u2026-\nFrom:\nPfell, Michael E.\nSent:\nFriday, November 16, 2001 7:33 AM\nTo:\nCuley, Uiz; Minas, Tracy; Ashford, Milt;Callahan, Steve; Wilson, Gregory B. (PMUsA); Mitola, Michele; Hcel, John\nCc:\nTumer, Henry; Lattanzio, Ted; Donner, Sally\nSubject:\nRE: FL Presentation\nAbsolutely agree with Liz. The well thought out presentation really does make the decision making process much\neasier. A very nice job."
+}

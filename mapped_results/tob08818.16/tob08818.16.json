@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob08818.16.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "TQBACCOINSTITUTE",
+    "product": "Parent's Guide",
+    "tagline": "Talk to your tecns about smoking and other tough issues. Because.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "1-800-342-9099"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "City State",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "make",
+      "decisions",
+      "pressure",
+      "help",
+      "talk",
+      "their",
+      "free",
+      "them",
+      "kids",
+      "face"
+    ],
+    "summary": "Parent's Guide to Making Good Decisions",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Parent"
+      ],
+      "ORG": [
+        "TQBACCOINSTITUTE"
+      ],
+      "GPE": [
+        "City State"
+      ],
+      "PRODUCT": [
+        "Parent's Guide"
+      ]
+    }
+  },
+  "raw_text": "No-15-9.1\nFRI\n:4\nP.a3\n5hppdas comps\n912019\nMake T\n;\nEV\n-\n+\nA Parent's Guide\nTo Helping Them Make\nThe Rigbt Ones\nKids face a lol of cough decisions while growing up. Sudies show\nlhat a major factor in thc choices they imake is pcer pressure. Pressure\nfrom friends and dassmates can lead to bad decisions.\nYou can help them make good decisions through open and frank\ntalk about the tough issues they face, by showing interest in their\nactivities and by listening with respect to thelr vlews.\nTalk to your tecns about smoking and other tough issues. Because.\nthe tobacco industry doesn't want young people to smoke, it brought\ntogcther a group of educators to form Lhe Family COURsE Consonium\nfor advice on prograrms to help parents talk to their kids. 'The industry,!\nworking with the Consortium, is offering a free bookler,to help parents'\ngive their children the tools thcy nced to cope with pccr pressure. wrine\ntoday for your free copy ofTobacco: HelpingYouth Say No,or call\ntoll free, 1-800-342-9099And,look fordisplayedwherever\ncigarettes are sold.\nSmoking should not be a part of growing up.\n7\nFm\nCOURS.E.\nTQBACCOINSTITUTE\nWA1Eo$N03\nMONENNEPERYR.\nParngrs Oua\nRo.54x41130\nY\u00f3uih\nWastieqtonOC20018\nPlae Prirt\nNWE.\nMnree\nCITY\nSTATE\nCONFIDENTIAL:\nMINNESOTA TOBACCO LITIGATION"
+}

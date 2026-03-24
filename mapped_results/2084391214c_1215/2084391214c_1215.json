@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2084391214c_1215.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Henry Fernandez discusses progress and concerns regarding a Boston Year 2 proposal and LST grant application. He highlights delays and outlines next steps for follow-up. The email reflects project coordination.",
+    "body_preview": "K\n--Original Message----.\n>From: Fernandez, Henry L. [SMTP:Henry.L.Femandez@pmusa.com]\n>Sent: Friday, December 01, 2000 10:51 AM\n>To:Agee, Charlie;'sfarr@apcoassoc.com'\n>Cc:\nDaragan, Karen M.\n>Subject:\nRE: Boston Year 2 proposal and status update\nV\nv\nCharlie\n>! am pleased to hear that the LST presen",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Charlie Agee",
+        "Karen Daragan"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Boston",
+        "Virginia"
+      ],
+      "PRODUCT": [
+        "LST Grant Application"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 01, 2000"
+    ]
+  },
+  "raw_text": "K\n--Original Message----.\n>From: Fernandez, Henry L. [SMTP:Henry.L.Femandez@pmusa.com]\n>Sent: Friday, December 01, 2000 10:51 AM\n>To:Agee, Charlie;'sfarr@apcoassoc.com'\n>Cc:\nDaragan, Karen M.\n>Subject:\nRE: Boston Year 2 proposal and status update\nV\nv\nCharlie\n>! am pleased to hear that the LST presentation at the Virginia Counselor's\nv\n> Association meeting went well, although you were peppered with tough\n>questions.\nV\n<\nI left a message for Chris to call me; we\"l discuss how to\n>facilitate the\n>year 2 LST grant application. rl ask Steve to follow-up with Chris\n>after\n>I speak to him. I am concerned that we are in the 4th month of the school\nV\n>year and the district has not applied for year 2 funding. If Steve cannot\nV\n7"
+}

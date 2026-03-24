@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/2084396505_6506.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "WVE RSLE",
+    "product": "Songs",
+    "tagline": "Torcas pleys at aight...",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2084396505"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Wednesday, Friday",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "end",
+      "enjoy",
+      "wve",
+      "rnsle",
+      "overy",
+      "wednesdoy",
+      "sundoy",
+      "have",
+      "hozoy",
+      "hgur"
+    ],
+    "summary": "Enjoy the WVE RSLE overy Wednesday and Friday. We have HOGUR toesday-Friday. 4-7 PM end all day Momdy with fail evallable. Come for your favorite songs end see cute garoes.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Momdy"
+      ],
+      "ORG": [
+        "WVE RSLE"
+      ],
+      "GPE": [
+        "Wednesday",
+        "Friday"
+      ],
+      "PRODUCT": [
+        "Songs"
+      ]
+    }
+  },
+  "raw_text": "Enjoy the Wve rnsle overy Wednesdoy and Sundoy. We have\nHozoy Hgur Toesday-Fiday.4-7 p.n:end all day Momdoy\nwit o fail senu evellable.Come Virw yoer fovorite vughy\nend seecet garoes.\nXoreok comtest svery Thunsday. Defas Mley.Where\nTorcas pleys at aight...\nComo sie why we've enined oor.teputolen lae hoving\nS-10 pm. is Hoppy Hoor end Sogday is lodies\nthe most beusritul cuistoncrs In tewm. Thursdey froen\nFeod, fun and Sishbowisl Fuivoos fac cdwflsh eed Cafon cisine\nEnjoy dnily lood sgociels, Kidk hock wirh friends duingHopa\nHeer esd erjay oer ostdoor patie?\nOpe sevolhs wekS:30pum-2umDu\nef tbe best DJs. We offer greot danceond en putdoo\n2084396505"
+}

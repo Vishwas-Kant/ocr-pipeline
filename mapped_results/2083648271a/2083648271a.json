@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2083648271a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Balgley",
+      "Annemarie"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Fleming",
+      "Jeffrey K."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: January NSM",
+    "date_sent": "",
+    "summary": "Steve Capurro forwards a draft agenda for a leadership assembly meeting. The email includes an attachment reference. It reflects planning.",
+    "body_preview": "FW: January NSM\nDraft Agenda\n<< File: Leadership Assembly Agenda.doc >>",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Steve Capurro",
+        "Annemarie Balgley"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Leadership Agenda"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Novomber 14, 2000"
+    ]
+  },
+  "raw_text": "-OriginalMessagOFrom:\nCapurro, Steve J.\nSent:\nTuesday, Novomber 14, 2000 10:20 AM\nTo:\nBalgley, Annemarie\nCc:\nFleming, Jeffrey K.\nSubject:\nFW: January NSM\nDraft Agenda\n<< File: Leadership Assembly Agenda.doc >>"
+}

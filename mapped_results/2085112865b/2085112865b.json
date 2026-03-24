@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085112865b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cohen, Denise A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Ostem",
+      "Eric; Levy",
+      "Carolyn J.; Hadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Denise Cohen supports an opportunity to improve internship recruitment processes and offers her experience to assist. The email reflects planning and collaboration.",
+    "body_preview": "Ostem, Eric; Levy, Carolyn J.; Hadel, Linda L.\nCe:\nHoggard, Joyce S.\nSubjoct:\nRE:\nSince Ive been cc'd on this, I thought I'd throw in my 2 cents worth. I think this is a great opportunity. It\nwould require some planning and preparation of recruiting materials, but it would help us turn our\nInternshi",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise Cohen",
+        "Eric Ostern",
+        "Carolyn Levy"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Internship Program"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 19, 2001"
+    ]
+  },
+  "raw_text": "Orlginal Message\nFrom:\nCohen, Denise A.\nSent:\nTuesday, June 19, 2001 5:58 PM\nTo:\nOstem, Eric; Levy, Carolyn J.; Hadel, Linda L.\nCe:\nHoggard, Joyce S.\nSubjoct:\nRE:\nSince Ive been cc'd on this, I thought I'd throw in my 2 cents worth. I think this is a great opportunity. It\nwould require some planning and preparation of recruiting materials, but it would help us turn our\nInternships into more of a predictable process. I'm happy to help if we move forward on this. I used to run\nthe recruiting effort for Marketing before I came to YSP, and while that focused on MBA recruiting, I\nlearned a lot that might be helpful. Call if you need me.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2083648125a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Ryan",
+      "Thomas M"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Cedar Forest Advortising",
+    "date_sent": "",
+    "summary": "Annemarie Balgley acknowledges clarification regarding Cedar Forest advertising and thanks the sender. The email is brief and confirms understanding. It reflects coordination.",
+    "body_preview": "RE: Cedar Forest Advortising\nTom, Sounds clear. Thanks for your help!\nAnnemarie Balgley\nYouth Smoking Prevention",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Annemarie Balgley",
+        "Thomas Ryan"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Advertising Clarification"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 28, 2000"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nBalgley, Annemarie\nSent:\nThursday, September 28, 2000 2:02 PM\nTo:\nRyan, Thomas M\nSubject:\nRE: Cedar Forest Advortising\nTom, Sounds clear. Thanks for your help!\nAnnemarie Balgley\nYouth Smoking Prevention"
+}

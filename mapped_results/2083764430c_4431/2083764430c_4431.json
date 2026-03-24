@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2083764430c_4431.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Original Message",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject: FW: Hispanic Groups"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Hispanic Groups",
+    "date_sent": "",
+    "summary": "Christina Hollis apologizes for sending a previous email to the wrong address and resends it regarding Hispanic groups. The email is brief and corrective. It reflects communication.",
+    "body_preview": "Fernandez, Henry L.\nI accidentaly sent it to the wrong address originally.\nChristina\nYouth Smoking Prevention\n30",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Christina Hollis",
+        "Henry Fernandez"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Hispanic Groups"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 05, 1999"
+    ]
+  },
+  "raw_text": "From:\nOriginal Message\nHollis, Chnistina M.\nSont:\nTuesday, January 05, 1999 10:53 AM\nTo:\nSubject: FW: Hispanic Groups\nFernandez, Henry L.\nI accidentaly sent it to the wrong address originally.\nChristina\nYouth Smoking Prevention\n30"
+}

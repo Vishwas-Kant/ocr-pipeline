@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2084372027a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Muiderig, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Barrington",
+      "Marty"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Mahon.Jean",
+    "date_sent": "",
+    "summary": "John Mulderig confirms that a message regarding a document collection has been read by recipients. The email is system-generated. It reflects communication.",
+    "body_preview": "Wall, Chuck; Muiderig. John; Rissman, Steve\nSent\nNorthwest Laborers Document Collection\n07/01/1999 11:13:53PM\nwas read on 07/02/1999 7:54:59 AM",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Mulderig",
+        "Jean Mahon"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Document Collection"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 02, 1999",
+      "07/02/1999",
+      "07/01/1999"
+    ]
+  },
+  "raw_text": "Mahon, Jean\nFrom:\nMuiderig, John\nSent:\nFriday, July 02, 1999 8:01 AM\nTo:\nSubject:\nMahon.Jean\nRead: Northwest Laborers Document Collection\nYour message\nTo:\nCc:\nBarrington, Marty\nSubject:\nWall, Chuck; Muiderig. John; Rissman, Steve\nSent\nNorthwest Laborers Document Collection\n07/01/1999 11:13:53PM\nwas read on 07/02/1999 7:54:59 AM"
+}

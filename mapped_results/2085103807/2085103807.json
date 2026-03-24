@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085103807.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hasan, Sulaiman; Smith, Timothy ; Botsan-Kharchenko, Vadim ; Zhanal Rustemova al",
+    "sender_email": "",
+    "recipient_name": [
+      "Touny",
+      "Karine ; Farmer",
+      "Kate; Arnauts",
+      "Mark ; Danilova",
+      "Oksana ; llchenko",
+      "Oksana;"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "at SWIGVA03; Martinez, Gustavo ; Moore, Hamish ; Hesse, Hans-Gerd : Le Bcll,",
+    "date_sent": "",
+    "summary": "The email contains fragmented communication among multiple participants with limited context. It appears to involve coordination and follow-up actions. The content is partially corrupted.",
+    "body_preview": "at SWIGVA03; Martinez, Gustavo ; Moore, Hamish ; Hesse, Hans-Gerd : Le Bcll,\nImportance:\nHigh\nHi Ginny, I just spoke to Charles and he expects your call. Jeanne",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jeanne Bonhomme"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "SWiGVAO3; Leclerc, Jacgues ; Ringer, Nick ; Jensen, Povl van Deurs ; Admirant den,\nRene V.: McCoy, Thomas A.; Lo, Alan ; Andrew Lister at SWIGVA03; Armando,\nFrom:\nHasan, Sulaiman; Smith, Timothy ; Botsan-Kharchenko, Vadim ; Zhanal Rustemova al\nSent:\nFritsch, Hclmuth : Galicva, Irina; Wcdrowski, Jacck; Hatficld, Janct; Cachincro, Jorgc;\nTo:\nTouny, Karine ; Farmer, Kate; Arnauts, Mark ; Danilova, Oksana ; llchenko, Oksana;\nSubject:\nat SWIGVA03; Martinez, Gustavo ; Moore, Hamish ; Hesse, Hans-Gerd : Le Bcll,\nImportance:\nHigh\nHi Ginny, I just spoke to Charles and he expects your call. Jeanne"
+}

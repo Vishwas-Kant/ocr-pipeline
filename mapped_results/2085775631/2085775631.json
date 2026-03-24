@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085775631.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Hurwitz",
+      "Even"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW:Yach",
+    "date_sent": "",
+    "summary": "Mark Berlind follows up with Even Hurwitz regarding materials sent to Yach and asks about their status. The message is brief.",
+    "body_preview": "FW:Yach\nHad you sent him some materials? Q8A?\nHow was your weekend?)",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Even Hurwitz"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Materials follow-up"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 20, 2001"
+    ]
+  },
+  "raw_text": "2085775631\nBerlind, Mark\nFrom:\nBerlind, Mark\nSent:\nMonday, August 20, 2001 9:05 AM\nTo:\nHurwitz, Even\nSubject:\nFW:Yach\nHad you sent him some materials? Q8A?\nHow was your weekend?)"
+}

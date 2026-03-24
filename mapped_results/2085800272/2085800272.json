@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085800272.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Merlo, Ellen",
+    "sender_email": "",
+    "recipient_name": [
+      "Ryan",
+      "Thomas M; McCormick",
+      "Brendan J.; Pfeil",
+      "Michael E."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Vilification Responses - draft",
+    "date_sent": "",
+    "summary": "Ellen Merlo forwards a rewritten draft related to vilification responses for review. The message is brief.",
+    "body_preview": "FW: Vilification Responses - draft\nve done some rewriting:",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Ellen Merlo",
+        "Thomas Ryan"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Draft response"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 02, 2001"
+    ]
+  },
+  "raw_text": "2085800272\nMerlo, Ellen\nFrom:\nMerlo, Ellen\nSent:\nFriday.November 02, 2001 11:43 AM\nTo:\nRyan, Thomas M; McCormick, Brendan J.; Pfeil, Michael E.\nSubject:\nFW: Vilification Responses - draft\nve done some rewriting:"
+}

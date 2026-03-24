@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085697330.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Daragan, Karen M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Cc:"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Balgley",
+      "Annemarie"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Chaikin, Karen",
+    "date_sent": "",
+    "summary": "Karen M. Daragan discusses a weekly literature review and suggests using Yuqian temporarily. The email references communication with Annemarie Balgley and Karen Chaikin regarding the review.",
+    "body_preview": "Chaikin, Karen\nRE: YSP Weekly Literture Review\nHow about Yuqian for now.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen M. Daragan",
+        "Annemarie Balgley",
+        "Karen Chaikin",
+        "Yuqian"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 21, 2001"
+    ]
+  },
+  "raw_text": "2085697330\nDaragan, Karen M.\nFrom:\nDaragan, Karen M.\nSent:\nWednesday, February 21, 2001 3:21 PM\nTo:\nCc:\nBalgley, Annemarie\nSubject:\nChaikin, Karen\nRE: YSP Weekly Literture Review\nHow about Yuqian for now."
+}

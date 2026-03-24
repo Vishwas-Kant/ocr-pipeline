@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2084392321.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Mao, Yuqian Y.",
+    "sender_email": "",
+    "recipient_name": [
+      "Carpenter",
+      "Michael; Fernandez",
+      "Henry L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: San Francisco YWCA",
+    "date_sent": "",
+    "summary": "Yuqian Mao thanks a colleague for assistance related to a San Francisco YWCA initiative and acknowledges positive feedback from multiple sites. She also mentions upcoming check deliveries. The email reflects coordination.",
+    "body_preview": "RE: San Francisco YWCA\nMichael,\nThank you so much for your tremendous help! It's so nice to hear that YSP grant will be able to help the organization to\nfund its positive youth development programs. We really appreciate you help YsP develop and maintain good relationship\nwith the organization!\nCarol",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Yuqian Mao",
+        "Michael Carpenter",
+        "Henry Fernandez"
+      ],
+      "ORG": [
+        "YWCA"
+      ],
+      "GPE": [
+        "San Francisco",
+        "Arizona"
+      ],
+      "PRODUCT": [
+        "YSP Grant"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2084392321\nMao, Yuqian Y.\nFrom:\nMao, Yuqian Y.\nSent:\nMonday, April 09,20015:35 PM\nTo:\nCarpenter, Michael; Fernandez, Henry L.\nSubject:\nRE: San Francisco YWCA\nMichael,\nThank you so much for your tremendous help! It's so nice to hear that YSP grant will be able to help the organization to\nfund its positive youth development programs. We really appreciate you help YsP develop and maintain good relationship\nwith the organization!\nCarol called me today and informed me that she was going to deliver the Arizona checks soon.\nThe feedback from other sites are extremely positive as well. Again, we're very grateful for all your kind help!\nYuqian"
+}

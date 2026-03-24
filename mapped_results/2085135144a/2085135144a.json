@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085135144a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Hopkins Hadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: emergency funding for YSOs",
+    "date_sent": "",
+    "summary": "Karen Chaikin refers Linda Hopkins to a previous email regarding emergency funding for youth-serving organizations, noting a possible communication gap.",
+    "body_preview": "RE: emergency funding for YSOs\nsee the email I just sent you. Seems there's a disconnect somewhere.\nKC\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Linda Hopkins Hadel"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Emergency funding for YSOs"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 02, 2001"
+    ]
+  },
+  "raw_text": "Chaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nTuesday. October 02, 2001 3:56 PM\nTo:\nHopkins Hadel, Linda L.\nSubject:\nRE: emergency funding for YSOs\nsee the email I just sent you. Seems there's a disconnect somewhere.\nKC\nYouth Smoking Prevention"
+}

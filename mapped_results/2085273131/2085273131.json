@@ -1,0 +1,51 @@
+{
+  "file_path": "data/email/2085273131.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "ADshaw, Bily H.",
+    "sender_email": "",
+    "recipient_name": [
+      "Dumpert",
+      "Jessica; McCornkck",
+      "Brendan J.; Malito",
+      "Christina E.; Ryan",
+      "homas M; Carmovale",
+      "Mary E.; PfeR",
+      "Michael E.; Drogin"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Jamle R.",
+    "date_sent": "",
+    "summary": "Billy Abshaw shares an update about agency coordination for a promotional magazine, noting that further details will be provided later. The message is brief.",
+    "body_preview": "Jamle R.\nRE: Promo Magazine\nSpoke with Kartyn; she is in corporate affairs for Leo Bumett; she wil wait for us to give them more detalls on their role\nand wi leave that to our discretion. BA\n-",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Billy Abshaw",
+        "Jessica Dumpert",
+        "Brendan McCormick",
+        "Christina Malito",
+        "Thomas Ryan",
+        "Mary Carnovale"
+      ],
+      "ORG": [
+        "Leo Burnett"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Promo magazine"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 31, 2002"
+    ]
+  },
+  "raw_text": "Original Message--*\nFrom:\nADshaw, Bily H.\n2085273131\nSenta\nThursday, January 31, 2002 5:28 PM\nTo:\nDumpert, Jessica; McCornkck, Brendan J.; Malito, Christina E.; Ryan, homas M; Carmovale, Mary E.; PfeR, Michael E.; Drogin,\nSubject:\nJamle R.\nRE: Promo Magazine\nSpoke with Kartyn; she is in corporate affairs for Leo Bumett; she wil wait for us to give them more detalls on their role\nand wi leave that to our discretion. BA\n-"
+}

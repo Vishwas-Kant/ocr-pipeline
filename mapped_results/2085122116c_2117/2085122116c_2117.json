@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085122116c_2117.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Eric D. Ostom (E-mail)"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Atkinson",
+      "Susan"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Major League Soccer",
+    "date_sent": "",
+    "summary": "Laura Rafalowicz shares a document related to Major League Soccer with Eric Ostern and copies Susan Atkinson. The email mainly serves as a document transfer.",
+    "body_preview": "<<pmusa ysp2001 letter major league soccer, llc., eric ostern(v7).DOC>>\n94",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Laura Rafalowicz",
+        "Eric Ostern",
+        "Susan Atkinson"
+      ],
+      "ORG": [
+        "Hunton",
+        "Major League Soccer"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "MLS document"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 30, 2001"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nRafalowicz, Laura [SMTP:LRafalowicz@@hunton.com]\nSent:\nTuesday, October 30, 2001 3:13 PM\nTo:\nEric D. Ostom (E-mail)\nCc:\nAtkinson, Susan\nSubject: Major League Soccer\n<<pmusa ysp2001 letter major league soccer, llc., eric ostern(v7).DOC>>\n94"
+}

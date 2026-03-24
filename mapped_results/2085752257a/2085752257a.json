@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085752257a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Giles, Betsy",
+    "sender_email": "",
+    "recipient_name": [
+      "Hoel",
+      "John"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Conference Calls",
+    "date_sent": "",
+    "summary": "Betsy Giles asks John Hoel whether Monday conference calls have been discontinued. The message is brief and clarificatory.",
+    "body_preview": "Conference Calls\nAre our Monday calls disbanded until further notice?\nTracking:\nReclpient\nRead\nGlles, Betsy\nRead: 7/3/2001 11:17 AM\n99",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Betsy Giles",
+        "John Hoel"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Conference calls"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 02, 2001",
+      "7/3/2001"
+    ]
+  },
+  "raw_text": ".---Orlginal Message--.\nFrom:\nGiles, Betsy\nSent:\nMonday, July 02, 2001 10:38 AM\nTo:\nHoel, John\nSubject:\nConference Calls\nAre our Monday calls disbanded until further notice?\nTracking:\nReclpient\nRead\nGlles, Betsy\nRead: 7/3/2001 11:17 AM\n99"
+}

@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085108770.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hopkins Hadel, Linda L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Manning",
+      "Michelle P."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Ostern",
+      "Eric"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Lunch with Lopiano and Snyder",
+    "date_sent": "",
+    "summary": "Linda Hopkins asks Michelle Manning to hold dates for a lunch meeting involving Lopiano and Snyder. The email is short and scheduling-focused. It reflects coordination.",
+    "body_preview": "FW: Lunch with Lopiano and Snyder\nPlease hold the dates. THanks.\nLinda Hadel Hopkins\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins",
+        "Michelle Manning",
+        "Eric Ostern"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Lunch Meeting"
+      ]
+    },
+    "action_items": [
+      "hold the dates"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 16, 2001"
+    ]
+  },
+  "raw_text": "Hopkins Hadel, Linda L.\n2085108770\nFrom:\nHopkins Hadel, Linda L.\nSent:\nMonday, July 16, 2001 6:18 PM\nTo:\nManning, Michelle P.\nCc:\nOstern, Eric\nSubject:\nFW: Lunch with Lopiano and Snyder\nPlease hold the dates. THanks.\nLinda Hadel Hopkins\nYouth Smoking Prevention"
+}

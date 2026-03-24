@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085114445.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostern, Eric",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "twasemiller@mlsnet.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Tuesday's Meeting",
+    "date_sent": "",
+    "summary": "Eric Ostern provides details of attendees and logistics for an upcoming meeting in Washington, DC. The email includes participant names and contact information. It reflects coordination.",
+    "body_preview": "Tuesday's Meeting\nTimHere is who wil be attending from the Foundation:\nHerb Giobbi, Executive Director\nSue Bell, Associate Director of Development and Outreach\nKaren Irish, Manager, Proactive Initiatives\nJust to be sefe, they are located at:\n1050 17th Street NW\nSuite 210\nWashington, DC 20036\nTelepho",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Herb Giobbi",
+        "Sue Bell",
+        "Karen Irish"
+      ],
+      "ORG": [
+        "Foundation"
+      ],
+      "GPE": [
+        "Washington, DC"
+      ],
+      "PRODUCT": [
+        "Meeting Coordination"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085114445\nOstern, Eric\nFrom:\nOstern, Eric\nSent:\nTuesday, May08, 2001 6:13 PM\nTo:\n\"twasemiller@mlsnet.com'\nSubject:\nTuesday's Meeting\nTimHere is who wil be attending from the Foundation:\nHerb Giobbi, Executive Director\nSue Bell, Associate Director of Development and Outreach\nKaren Irish, Manager, Proactive Initiatives\nJust to be sefe, they are located at:\n1050 17th Street NW\nSuite 210\nWashington, DC 20036\nTelephone:202-872-6654\nLook fonward to speaking w/ you this ThursdayEric Ostern,\nManager, Youth Smoking Prevention Programs"
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085696642.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Daragan, Karen M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Smith, Dan; Hough, Melissa; Inmann, Pam",
+    "date_sent": "",
+    "summary": "Karen Daragan shares a brief update regarding an article with team members. The message is minimal and informational.",
+    "body_preview": "Smith, Dan; Hough, Melissa; Inmann, Pam\nRE: Article\nup",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Daragan",
+        "Dan Smith",
+        "Melissa Hough",
+        "Pam Inmann"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Article"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 02, 2001"
+    ]
+  },
+  "raw_text": "2085696642\nDaragan, Karen M.\nFrom:\nDaragan, Karen M.\nSent:\nTuesday, January 02, 2001 11:29 AM\nTo:\nSubject:\nSmith, Dan; Hough, Melissa; Inmann, Pam\nRE: Article\nup"
+}

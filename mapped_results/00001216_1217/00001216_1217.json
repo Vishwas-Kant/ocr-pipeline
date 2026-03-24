@@ -1,0 +1,42 @@
+{
+  "file_path": "data/advertisement/00001216_1217.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "",
+    "product": "",
+    "tagline": "",
+    "offer": "Save 25",
+    "discount": [
+      "Save 25"
+    ],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "true",
+      "save",
+      "xiracne",
+      "any",
+      "pack",
+      "slashes",
+      "tar",
+      "almost",
+      "nothing"
+    ],
+    "summary": "Save 25 seconds by using XIRACNE on any package.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "XIRACNE"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "Save 25s\nTRUE\nXIRACNE\non any pack of True.\nNO\n16893\nTrue\nslashes tar\nto almost\nnothing\n)\n00001216"
+}

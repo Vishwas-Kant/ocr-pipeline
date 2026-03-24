@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2084029948a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cummings, Lewis M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Van Malssen",
+      "Mark A.; Baughan",
+      "Wayne"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Freed",
+      "Kim; Davis",
+      "Gail"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: One Hour Records Coordinators Q&A Sessions",
+    "date_sent": "",
+    "summary": "Lewis Cummings coordinates logistics for a records coordinators meeting, including attendee lists and messaging updates. The email reflects planning.",
+    "body_preview": "RE: One Hour Records Coordinators Q&A Sessions\nWayne: Please send Kim the most current list of Records Coordinators for the Departments that Mark has listed below.\nMark: Should we exclude folks located at Cabarrus? Please let Wayne know.\nKim: At the bottom of Marks email message below where he discu",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Lewis Cummings",
+        "Wayne Baughan",
+        "Kim Freed"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Cabarrus"
+      ],
+      "PRODUCT": [
+        "Coordinator Meeting"
+      ]
+    },
+    "action_items": [
+      "send Kim the most current list of Records Coordinators for the Departments that Mark has listed below",
+      "let Wayne know",
+      "change the"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Cummings, Lewis M.\nFrom:\nCummings, Lewis M.\nSent:\nSunday, November 05. 2000 6:23 AM\nTo:\nVan Malssen, Mark A.; Baughan, Wayne\nCc:\nFreed, Kim; Davis, Gail\nSubject:\nRE: One Hour Records Coordinators Q&A Sessions\nWayne: Please send Kim the most current list of Records Coordinators for the Departments that Mark has listed below.\nMark: Should we exclude folks located at Cabarrus? Please let Wayne know.\nKim: At the bottom of Marks email message below where he discusses the purpose of the meeting - please change the\nword frustrations to challenges or opportunities. Thanks, Lewis"
+}

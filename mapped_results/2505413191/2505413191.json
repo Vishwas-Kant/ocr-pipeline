@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2505413191.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Newman, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Geffe",
+      "Johannes; Geffe",
+      "Johannes"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Oracle and DEC contracts",
+    "date_sent": "",
+    "summary": "John Newman forwards information related to Oracle and DEC contracts to recipients. The message is brief.",
+    "body_preview": "FW: Oracle and DEC contracts\nImportance:\nHigh",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Newman",
+        "Johannes Geffe"
+      ],
+      "ORG": [
+        "Oracle",
+        "DEC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Contracts"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2505413191\nViol, Brigitte\nFrom:\nNewman, John\nSent:\nTuesday. October 13. 1998 10:35 AM\nTo:\nGeffe, Johannes; Geffe, Johannes\nSubject:\nFW: Oracle and DEC contracts\nImportance:\nHigh"
+}

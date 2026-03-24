@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/tob00607.07.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "INDUSTRY WIDE",
+    "product": "Cigarettes",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$1.46"
+    ],
+    "contact_phone": [
+      "1967\n1970\n1975\n1980\n1985"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Taxes",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "low",
+      "tar",
+      "cigarettes",
+      "industry",
+      "wide",
+      "advertising",
+      "promotion",
+      "expendtures",
+      "tmes"
+    ],
+    "summary": "Low tar cigarettes advertising and promotion expenditures amount to $1.46 billion in 10E9.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "I"
+      ],
+      "ORG": [
+        "INDUSTRY WIDE"
+      ],
+      "GPE": [
+        "Taxes"
+      ],
+      "PRODUCT": [
+        "Cigarettes"
+      ]
+    }
+  },
+  "raw_text": "LOW TAR CIGARETTES - INDUSTRY WIDE\nADVERTISING & PROMOTION EXPENDTURES\n1.5\n$1.46 BILLION\u4e2d\n1.4\n1.3\n1.2\n1.1\n1\n(Tmes 10E9)\n0.9\n0.8\n0.7\n0.6\n-\n0.5\n0.4\n-\n0.30.2\nI\n0.1\nI\n1967\n1970\n1975\n1980\n1985"
+}

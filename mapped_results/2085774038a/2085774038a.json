@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085774038a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "White, Andrew (PMI)",
+    "sender_email": "",
+    "recipient_name": [
+      "Berlind",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Ant counterfeiting",
+    "date_sent": "",
+    "summary": "Andrew White provides information on Philip Morris representation within the IACC and suggests contacts who can facilitate introductions.",
+    "body_preview": "RE: Ant counterfeiting\nThanks Mark.\nPM is represented on the board of the IACC by Wendy Burrell. Michael Fawlk knows Tim Trainer as\nwell. Either one could provide an intro for Bob.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Andrew White",
+        "Mark Berlind",
+        "Wendy Burrell",
+        "Tim Trainer"
+      ],
+      "ORG": [
+        "Philip Morris",
+        "IACC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Anti-counterfeiting initiative"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 09, 2001"
+    ]
+  },
+  "raw_text": "Original Messager-.\nFrom:\nWhite, Andrew (PMI)\nSent:\nMcnday, July 09, 2001 2:49 PM\nTo:\nBerlind, Mark\nSubject:\nRE: Ant counterfeiting\nThanks Mark.\nPM is represented on the board of the IACC by Wendy Burrell. Michael Fawlk knows Tim Trainer as\nwell. Either one could provide an intro for Bob."
+}

@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085726361c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cohen, Denise A.",
+    "sender_email": "",
+    "recipient_name": [
+      "'Lauren L. Fisher'"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Kirschbaum",
+      "Marti N"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Denise A. Cohen requests review of a teen print issue and seeks clarification on discrepancies with an agreement. She coordinates with colleagues for feedback.",
+    "body_preview": "Kirschbaum, Marti N\nSubjoct:\nRE: Teen Print\nMarti - please look into this and let me know what you think.\nLauren, what is it that didn't match with the initial agreement?\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise A. Cohen",
+        "Lauren L. Fisher",
+        "Marti N. Kirschbaum"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Teen Print"
+      ]
+    },
+    "action_items": [
+      "look into this and let me know what you think"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 12, 2001"
+    ]
+  },
+  "raw_text": "-Orginal Message\nFrom:\nCohen, Denise A.\nSent:\nFriday, October 12, 2001 4:31 PM\nTo:\n'Lauren L. Fisher'\nCc:\nKirschbaum, Marti N\nSubjoct:\nRE: Teen Print\nMarti - please look into this and let me know what you think.\nLauren, what is it that didn't match with the initial agreement?\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

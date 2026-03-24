@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2084568276.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Nelson, Chris",
+    "sender_email": "",
+    "recipient_name": [
+      "Rogers",
+      "Ralph"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "McNamara",
+      "Kathleen"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: APCO & Lindheim Contracts",
+    "date_sent": "",
+    "summary": "Chris Nelson confirms he will process contract-related requests later in the week due to being away from the office. The email is brief and acknowledges urgency. It reflects coordination.",
+    "body_preview": "RE: APCO & Lindheim Contracts\nImportance:\nHigh\nThanks. I am at home now, but I will process the requests on Wednesday.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Chris Nelson",
+        "Ralph Rogers",
+        "Kathleen McNamara"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Contracts"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 23, 1998"
+    ]
+  },
+  "raw_text": "2084568276\nMcNamara, Kathleen\nFrom:\nNelson, Chris\nSent:\nMonday,February 23, 1998 9:46 PM\nTo:\nRogers, Ralph\nCc:\nMcNamara, Kathleen\nSubject:\nRE: APCO & Lindheim Contracts\nImportance:\nHigh\nThanks. I am at home now, but I will process the requests on Wednesday."
+}

@@ -1,0 +1,36 @@
+{
+  "file_path": "data/email/2084029828.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cummings, Lewis M.",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Accepted: Records Process Training",
+    "date_sent": "",
+    "summary": "Lewis Cummings confirms acceptance of a records process training invitation. The email is minimal and transactional. It reflects communication.",
+    "body_preview": "Accepted: Records Process Training",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Lewis Cummings"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Records Training"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 12, 2000"
+    ]
+  },
+  "raw_text": "2084029828\nCummings, Lewis M.\nFrom:\nCummings, Lewis M.\nSent:\nTuesday. December 12, 2000 8:23 AM\nro:\nFreed, Kim\nSubject:\nAccepted: Records Process Training"
+}

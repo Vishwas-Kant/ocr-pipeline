@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085115371.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Osterm, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Bird",
+      "Tim (BURSON)"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Nike Background",
+    "date_sent": "",
+    "summary": "Eric Ostern forwards information related to Nike background and asks Tim Bird to keep him copied on all communications regarding KD's request. He highlights benefits related to sports and corporate responsibility.",
+    "body_preview": "FW: Nike Background\nTImAssume youve got this coveredCan you please be sure to cc me on allthings related to KD's request re: NiKE. Obviously there is a two-fold benefit,\nSports and Corp. Resp.\nThanksEric Osterm,\nManager, Youth Smoking Prevention Programs",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Tim Bird"
+      ],
+      "ORG": [
+        "Nike",
+        "Burson"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [
+      "please be sure to cc me on allthings related to KD's request re: NiKE"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 12, 2001"
+    ]
+  },
+  "raw_text": "2085115371\nOstern, Eric\nFrom:\nOsterm, Eric\nSent:\nMonday, February 12, 2001 9:45 AM\nTo:\nBird, Tim (BURSON)\nSubject:\nFW: Nike Background\nTImAssume youve got this coveredCan you please be sure to cc me on allthings related to KD's request re: NiKE. Obviously there is a two-fold benefit,\nSports and Corp. Resp.\nThanksEric Osterm,\nManager, Youth Smoking Prevention Programs"
+}

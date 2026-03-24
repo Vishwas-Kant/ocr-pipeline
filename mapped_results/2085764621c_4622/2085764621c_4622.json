@@ -1,0 +1,55 @@
+{
+  "file_path": "data/email/2085764621c_4622.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "McCommick",
+      "Brendan J.; Syvia",
+      "David;Culley",
+      "Liz; Wilson",
+      "Gregory B.; Poole",
+      "Jay",
+      "Hoel",
+      "John;"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Wadkins",
+      "Jessica D.; D'Angelo",
+      "Stephanie E.; Lindheim",
+      "James"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Tobacoo Action Team Meeting",
+    "date_sent": "",
+    "summary": "A sender proposes extending a Tobacco Action Team meeting to include presentations from team members to align strategic plans for the upcoming year.",
+    "body_preview": "Tobacoo Action Team Meeting\nAs I mentioned last week, I would like for us to extend one of our Tobacco Action Team meetings\nfor us to each individually present a very top-line view of our plans for the upcoming year. By\ndoing this, we will be able to integrate our plans. I think this rmeeting will a",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Brendan McCormick",
+        "Liz Culley",
+        "Gregory Wilson",
+        "Jay Poole"
+      ],
+      "ORG": [
+        "Tobacco Action Team"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Strategic planning meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 30, 2000"
+    ]
+  },
+  "raw_text": "2085764621C\n---Original Message--\nSent:\nWednesday. August 30, 2000 12:05 PM\nTo:\nMcCommick, Brendan J.; Syvia, David;Culley, Liz; Wilson, Gregory B.; Poole, Jay, Hoel, John;\nSorrells, John; Pfeil, Michael E.:Desei, Paula; Roberts, Peggy: Marden, Roy; Fisher, Scott: Williarrr\nSoott (BSMG): Washington, Shuanise; Krigbaum, Stephen; Duchesne, Steve R. (BSMG):Kihenny\nValerie;'JANE_BRITE@nyc.yr.com; Ryan, Thomas M\nCc:\nWadkins, Jessica D.; D'Angelo, Stephanie E.; Lindheim, James\nSubject:\nTobacoo Action Team Meeting\nAs I mentioned last week, I would like for us to extend one of our Tobacco Action Team meetings\nfor us to each individually present a very top-line view of our plans for the upcoming year. By\ndoing this, we will be able to integrate our plans. I think this rmeeting will assist in clearly\ndeternining our objectives and the direction in which we are heading in 2001.\n47"
+}

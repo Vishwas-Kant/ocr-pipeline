@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085135435b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hatchett, Roberta",
+    "sender_email": "",
+    "recipient_name": [
+      "Chailkin",
+      "Karen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Open Enrollment",
+    "date_sent": "",
+    "summary": "Roberta Hatchett provides an update on an open enrollment session and shares participant rosters. She also mentions forwarding additional information to an employee.",
+    "body_preview": "RE: Open Enrollment\nThe third session started on October 3rd and is going well. Here is the latest roster for the sessions:\n<< Flle: Third offering 5-9.xls >>\n<< File: Third offering 10-15.xls >>\nI will pass along that information to the employee (re: the retail situation).\nThanks.\nRoberta",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Roberta Hatchett",
+        "Karen Chaikin"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Enrollment roster"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 15, 2001"
+    ]
+  },
+  "raw_text": "Oniginal Message\nFrom:\nHatchett, Roberta\n_\nSent:\nMonday. October 15, 2001 3:47 PM\nTo:\nChailkin, Karen\nSubject:\nRE: Open Enrollment\nThe third session started on October 3rd and is going well. Here is the latest roster for the sessions:\n<< Flle: Third offering 5-9.xls >>\n<< File: Third offering 10-15.xls >>\nI will pass along that information to the employee (re: the retail situation).\nThanks.\nRoberta"
+}

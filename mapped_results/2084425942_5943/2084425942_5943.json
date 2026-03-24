@@ -1,0 +1,55 @@
+{
+  "file_path": "data/advertisement/2084425942_5943.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Toyota",
+    "product": "Camry",
+    "tagline": "TOYOTA no regrets. every doy.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "00\n2084425942"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Marriage",
+    "cta": [
+      "claim"
+    ],
+    "valid_until": [
+      "3/27/00"
+    ],
+    "keywords": [
+      "property",
+      "solara",
+      "agreement",
+      "parties",
+      "separate",
+      "shall",
+      "into",
+      "other",
+      "acquired",
+      "during"
+    ],
+    "summary": "A prenuptial agreement for two people who plan to marry.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Solara",
+        "Selaro"
+      ],
+      "ORG": [
+        "Toyota",
+        "Soleo"
+      ],
+      "GPE": [
+        "Marriage"
+      ],
+      "PRODUCT": [
+        "Camry"
+      ]
+    }
+  },
+  "raw_text": "SIMONBOGE\nMARLBOROL#838\nAltorneys ab Bau\nTIME 3/27/00\n2084425942\nPRENUPTIAL AGREEMENT\nThis Agreement is entered into with reference to the following facts and recitals. The parties\nacknowledge their decision to marry each other and to enter into this Agreement.\nSOLARAis to be m\nseparate property by the\nacquired during the tim\nof the rights of the part\nexecution.interpretatic\nfree from any claim of\nvalidity of this Agreeme\nSOLARA includes a\nJBL premium sound sy\nproviding a pleasurable\naluminum alloy wheels\nwith respect to the afor\nin which either or both\nthe ownership of such\nmay affect the validity\nThe parties acknov\nbotb earned and unear\nincluding SOLARA shall constitute and renain the separate property of Lhe respective parties,\nand shall not be deemed marital, community, or quasi-community property, under the laws and\nstatutes of this State or any other jurisdiction. It is agreed and understood that the SOLARA,\nwhether acquired during or after the marriage, shall be deemed the sole and separate property,\n(continued next page)\nLet the romance begin with a Camry Solara*If the leather-trimmed seats don't sweep you off your feet\nthe2oo horsepower definitely will. Oh, yeah, and it doesn't make that litle whistling sound when it sleeps\nTOYOTA no regrets. every doy.\nerotg.com\nSelaro SlE vi ahawn. Sore featarrs mvg be optioral er nat ovallobie es ether Splarn models.\ne\n1- 8 0 0.go to yo t 0 2ce Togota Rstor Selnn, U.S.A, Mnc"
+}

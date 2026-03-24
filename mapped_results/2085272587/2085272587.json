@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085272587.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Arbetter, Louis A",
+    "date_sent": "",
+    "summary": "Steve Sampson advises Louis Arbetter not to change travel plans and assures scheduling flexibility for a market walk. The message is brief and directive.",
+    "body_preview": "Arbetter, Louis A\nRE: November RL Market Walk\nLet them know that. Don't change your travel plans. They can fit you in",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Steve Sampson",
+        "Louis Arbetter"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Market walk"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 22, 2001"
+    ]
+  },
+  "raw_text": "Sampson, Steve F.\n2085272587\nFrom:\nSent:\nSampson, Steve F.\nMonday.October 22, 2001 10:06 AM\nTo:\nSubject:\nArbetter, Louis A\nRE: November RL Market Walk\nLet them know that. Don't change your travel plans. They can fit you in"
+}

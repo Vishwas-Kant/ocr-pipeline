@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085792956b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Brckell, Julia",
+    "sender_email": "",
+    "recipient_name": [
+      "Lewis",
+      "Jane Y.; Newman",
+      "Ken A."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Litle",
+      "Grog"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:Training",
+    "date_sent": "",
+    "summary": "Julia Brickell proposes scheduling a meeting in Richmond to discuss training updates and gather feedback. The message is collaborative.",
+    "body_preview": "I'd like very much to get together, to get your views as well as to give you an update. I should probably come\ndown to Richmond (unless you are in New York regularly anyway). ri\u00ed have my assistant start putting something\ntogether.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Julia Brickell",
+        "Jane Lewis",
+        "Ken Newman"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Training discussion"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "-Original Message--\u2026-\nFrom:\nBrckell, Julia\nSent:\nTuesday, Merch 13. 2001 7:31 PM\nTo:\nLewis, Jane Y.; Newman, Ken A.\nCc:\nLitle, Grog\nSubject:RE:Training\nI'd like very much to get together, to get your views as well as to give you an update. I should probably come\ndown to Richmond (unless you are in New York regularly anyway). ri\u00ed have my assistant start putting something\ntogether."
+}

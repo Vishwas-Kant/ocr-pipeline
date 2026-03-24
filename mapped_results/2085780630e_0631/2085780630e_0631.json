@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085780630e_0631.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Lipari, Jennifer",
+    "sender_email": "",
+    "recipient_name": [
+      "Tovar",
+      "David"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "CNNfn - general news",
+    "date_sent": "",
+    "summary": "Jennifer Lipari forwards general news content from CNNfn to David Tovar, referencing Chris Huntington. The message is brief.",
+    "body_preview": "CNNfn - general news\nChris Huntington\n1",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jennifer Lipari",
+        "David Tovar",
+        "Chris Huntington"
+      ],
+      "ORG": [
+        "CNNfn"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "News update"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "----Original Message--\nFrom:\nLipari, Jennifer\nSent:\nMonday, November19, 2001 9:56 AM\nTo:\nTovar, David\nSubject:\nCNNfn - general news\nChris Huntington\n1"
+}

@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085794656.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Solana, Rick P.",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: RD&EFonum-Octobor 18",
+    "date_sent": "",
+    "summary": "Rick Solana forwards information about an RD&E forum scheduled for October 18. The message is brief.",
+    "body_preview": "FW: RD&EFonum-Octobor 18",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana",
+        "Wolf Reininghaus"
+      ],
+      "ORG": [
+        "RD&E"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Forum event"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 03, 2001"
+    ]
+  },
+  "raw_text": "2085794656\nBugg, Joy J.\nFrom:\nSolana, Rick P.\nSent:\nWednesday, October 03, 2001 1:31 PM\no:\nReininghaus, Wolf\nSubject:\nFW: RD&EFonum-Octobor 18"
+}

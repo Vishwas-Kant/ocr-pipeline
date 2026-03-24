@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085107834d_7835.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Thursday",
+      "August 02",
+      "2001 6:20 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Levy. Carolyn J.; Cohen, Denise A",
+    "date_sent": "",
+    "summary": "The document contains partial metadata referencing third-party POS discussions. It lacks sufficient detail for full interpretation. It reflects incomplete data.",
+    "body_preview": "Thursday, August 02, 2001 6:20 PM\nSent:\nHopkins Hadel, Linda L.\nFrorm:\nOriginal Message-",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Levy",
+        "Denise Cohen",
+        "Karen Chaikin"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "3rd Party POS"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 02, 2001"
+    ]
+  },
+  "raw_text": "235\nBrd party POS\nSubject:\nLevy. Carolyn J.; Cohen, Denise A\n:00\nChaikin, Karen\nTo:\nThursday, August 02, 2001 6:20 PM\nSent:\nHopkins Hadel, Linda L.\nFrorm:\nOriginal Message-"
+}

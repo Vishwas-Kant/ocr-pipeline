@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085113283.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostern, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "PMUSA Youth Smoking Prevention"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "TEST",
+    "date_sent": "",
+    "summary": "Eric Ostern sends a test message to the Youth Smoking Prevention distribution list. The email contains no substantive content. It reflects system testing.",
+    "body_preview": "TEST\nEric Ostern,\nManager, Youth Smoking Prevention Programs\n245",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Test Message"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085113283\nOstern, Eric\nFrom:\nOstern, Eric\nSent:\nTuesday. June 05, 200111:55 AM\nTo:\nPMUSA Youth Smoking Prevention\nSubject:\nTEST\nEric Ostern,\nManager, Youth Smoking Prevention Programs\n245"
+}

@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob15013.09.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Family C.O.U.R.S.E. Consortium",
+    "product": "Self-confidence",
+    "tagline": "C.O.U.R.S.E.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "1-800-342-9099"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Teenagers",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "their",
+      "counselor",
+      "them",
+      "can",
+      "help",
+      "teenagers",
+      "they",
+      "respect",
+      "whether",
+      "smoke"
+    ],
+    "summary": "Counselor helps teens deal with peer pressure by teaching self-confidence.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Counselor"
+      ],
+      "ORG": [
+        "Family C.O.U.R.S.E. Consortium"
+      ],
+      "GPE": [
+        "Teenagers"
+      ],
+      "PRODUCT": [
+        "Self-confidence"
+      ]
+    }
+  },
+  "raw_text": "C.O.U.R.S.E.\nC O N S O R T I U M\nProgram: Tobacco: Helping Youth Say No\nTitle: \"Counselor\"\nCOUNSELOR (V.O.):\nI'm a Counselor and Ive worked with\nteenagers for 12 years.\nAlong with their friends, they're making\ntough choices every day -- like whether to\ndrink or smoke or expeniment with sex.\nrve learned that for them, the key to dealing\nwith peer pressure is self-confidence.\nCOUNSELOR (V.O.):\nParents can do more than anyone else\nto build that confidence -- and make sure\nthey don't smoke.\nHere are some of the ways you can help.\nShow some interest in their activities.\nCompliment their achievements -- whether\nthey're on the first team or the third string.\nCOUNSELOR (V.O.):\nRespect their individuality -- their need for\nindependence. Help them set realistic goals\nTION\nAnd, when things go wrong. avoid personal\ncriticism -focus on the problem instead.\nShow your teenagers you love and respect\nthem. It's one important way you can\nstrengthen them to help make the right\nCONFIDENTIAI\ndecisions.\nCC\nANNOUNCER (V.O.):\nMINNESOTA TOBA\nEverybody needs help talking to their\nkids sometimes.\nCall foryour free booklet [1-800-342-9099\non how parents can talk to their teenagers\nabout smoking and other touqh issues.\nThe Family C.O.U.R.S.E. Consortium\nbelieves smoking shouldn't be a part of\ngrowing up.\nFamiy C.O.U.R.S.E. Consortium\nCOMMUNICATION THROUGH UNDERSTANDING, RESPECT AND SELF ESTEEM\n1325 Pennsyvania Asvenue N.W_ Suilte 500. Washington, D.C. 20004\nTIMN398899"
+}

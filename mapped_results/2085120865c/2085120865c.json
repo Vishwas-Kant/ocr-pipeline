@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085120865c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Ce:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "New Hire",
+    "date_sent": "",
+    "summary": "Kim Hayes informs Christopher Chouinard about two new hires joining the Youth Smoking Prevention team and requests phone line setup for them. The email includes start dates and office locations.",
+    "body_preview": "New Hire\nChris,\nThere wil be two new people starting In YSP this month. Mr. Eric Osterm will be starting on Wednesday, September\n13th. Ms.Yuqian Mao will be starting Friday, September 8th. They both need phone lines Eric office location # is\n0407.Yugian location # is 0465B.\nThank you for your assist",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kim Hayes",
+        "Christopher Chouinard",
+        "Eric Ostern",
+        "Yuqian Mao",
+        "Henry Fernandez",
+        "Karen Daragan"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 05, 2000"
+    ]
+  },
+  "raw_text": "--Original MessageFrorn:\nHayes, Kim\nSont:\nTuosday, September 05, 2000 3:15 PM\nTo:\nCe:\nChouinard, Christopher\nFernandoz, Henry L; Daragan, Karen M.\nSubject:\nNew Hire\nChris,\nThere wil be two new people starting In YSP this month. Mr. Eric Osterm will be starting on Wednesday, September\n13th. Ms.Yuqian Mao will be starting Friday, September 8th. They both need phone lines Eric office location # is\n0407.Yugian location # is 0465B.\nThank you for your assistance.\nKim Slayes\nYoutf Smoking Prewention\n917-663-2884\n22"
+}

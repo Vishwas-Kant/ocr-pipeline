@@ -1,0 +1,52 @@
+{
+  "file_path": "data/advertisement/ton01426.85.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Philip Morris",
+    "product": "cigars",
+    "tagline": "",
+    "offer": "code and",
+    "discount": [
+      "code and"
+    ],
+    "price": [],
+    "contact_phone": [
+      "0526958",
+      "0171637"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Philip Morris",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "young",
+      "one",
+      "parents",
+      "children",
+      "make",
+      "choices",
+      "not",
+      "smoking",
+      "its",
+      "people"
+    ],
+    "summary": "Philip Morris SMOKER Does NOT want kids to smoke.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "Philip Morris"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [
+        "Philip Morris"
+      ],
+      "PRODUCT": [
+        "cigars"
+      ]
+    }
+  },
+  "raw_text": "Philip Morris\nSMOKER\nDoesnt Want Kids\nTo Smoke\n5\nOne of the most trying aspects of being a .s\ndesigned to keep parents and children\nparent is encouraging your child to make the\ncommunicating about important issues like\n6YEARSOLD\nright choices\u2014not just to follow along. In\nsmoking.\ntoday's complex society, growing up involves\nTo continue its longstanding commitment\nmore pressures and choices than ever before.\nthat smoking is not for young people, the\nSrudies show that young people do things\ntobacco industry also has strengthened its\nbecause rheir fiends doSmoking is one\nmarketing code and is supporting state\nlegistatien to make it toegher for young\nFhili\n\u56db\nNU\nhr\npcople to buy cigarectes.We are also\nGyon\ndon'twant\nworking with retailers To strict compliance\nchdrenand\nascrsto\nwith state laws prohibitingsales of cigarettes\nT\niusty\nisoffering\nto minors.\na booklet aimeat helping parents mcet thei\nFor your free copy\nchallenge ofroviding their children with the\nofTobacco:Helping\ntools to restpeer influence.The booklet.\nYouth Say\n2\nPFILIPMORRIS\nTobacco:\nRelping Youth Say No,\"is\nU.S.A\nP.O.Ba\nMY SON\n001\n2\nBAD FOL\nEVERYBSDt\nTIFL0526958\nTIMN0171637"
+}

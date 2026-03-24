@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/okl00132.53_okl00132.55.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Time",
+    "product": "cigarettes",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0003353"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "cigarette sales",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "message",
+      "tobacco",
+      "institute",
+      "appearing",
+      "late",
+      "july",
+      "thru",
+      "september",
+      "ail",
+      "sunday"
+    ],
+    "summary": "A tobacco industry advertisement for cigarette sales.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "The Tobacco Institute"
+      ],
+      "ORG": [
+        "Time",
+        "Newsweek",
+        "U.S. News & World Report"
+      ],
+      "GPE": [
+        "cigarette sales"
+      ],
+      "PRODUCT": [
+        "cigarettes"
+      ]
+    }
+  },
+  "raw_text": ",\nThis is a message from The Tobacco Institute,\nappearing from late July thru September 1979, in\nail Sunday newspaper magazine sections, Time,\nNewsweek, U.S. News & World Report, and in a\nnumber of farm and trade publications.\nTIMN 398450\nTIOK 0003353"
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085773542.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Beran, Dave R.",
+    "sender_email": "",
+    "recipient_name": [
+      "Bugg",
+      "Katihy"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:Marlboro Update - Weekending 2/10/02",
+    "date_sent": "",
+    "summary": "Dave Beran asks about aligning aged Marlboro product inventory with promotional units or specific variants like menthol. The message is operational.",
+    "body_preview": "RE:Marlboro Update - Weekending 2/10/02\nKathy, can we tie the aged product to either a promotional unit or Marl special blend, or menthol?",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Dave Beran",
+        "Kathy Bugg"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Marlboro product"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "2/10/02",
+      "February 13, 2002"
+    ]
+  },
+  "raw_text": "2085773542\nLobosco,Enza\nFrom:\nBeran, Dave R.\nSent:\nWednesday, February 13, 2002 5:12 PM\nTo:\nBugg, Katihy\nSubject:\nRE:Marlboro Update - Weekending 2/10/02\nKathy, can we tie the aged product to either a promotional unit or Marl special blend, or menthol?"
+}

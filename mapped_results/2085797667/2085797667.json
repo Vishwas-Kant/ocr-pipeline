@@ -1,0 +1,37 @@
+{
+  "file_path": "data/email/2085797667.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Rick Solana asks Hans-Juergen Haussmann for feedback on a meeting and inquires about any questions regarding agenda items. The message is brief.",
+    "body_preview": "2085797667\nBugg, Joy J.\nrom:\nSolana,Rick P.\nSent:\nMonday, January 14, 2002 1:22 PM\n0:\nubject:\nHaussmann, Hans-Juergen\ncall me and tell me how ELF was. Also, do you have any questions about your staff meeting\nagenda item?\n1",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana",
+        "Hans-Juergen Haussmann"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Staff meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 14, 2002"
+    ]
+  },
+  "raw_text": "2085797667\nBugg, Joy J.\nrom:\nSolana,Rick P.\nSent:\nMonday, January 14, 2002 1:22 PM\n0:\nubject:\nHaussmann, Hans-Juergen\ncall me and tell me how ELF was. Also, do you have any questions about your staff meeting\nagenda item?\n1"
+}

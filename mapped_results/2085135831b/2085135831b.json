@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085135831b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Karen Chaikin"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Phil Lambardo"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "agonda/status",
+    "date_sent": "",
+    "summary": "Kristin Lipps informs Karen Chaikin that her meeting has been delayed and she will send the agenda and status update afterward. The message is brief and informational.",
+    "body_preview": "agonda/status\nKaren,\nI just wanted to let you know that my meeting with Porscha has been pushed\nback until 2:30. I will get the agenda and status mail out after my call.\nThanks\nKristin\n28",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kristin Lipps",
+        "Karen Chaikin",
+        "Porscha Williams",
+        "Phil Lombardo"
+      ],
+      "ORG": [
+        "Triad"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Agenda",
+        "Status report"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Frorm:\n-Original Message--\nKristin Lipps [SMTP:klippe(@triad-com.oom]\nSent:\nMonday, June 04. 2001 2:23 PM\nTo:\nKaren Chaikin\nCc:\nPhil Lambardo\nSubject:\nagonda/status\nKaren,\nI just wanted to let you know that my meeting with Porscha has been pushed\nback until 2:30. I will get the agenda and status mail out after my call.\nThanks\nKristin\n28"
+}

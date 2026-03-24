@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2083635801.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Fernandez, Henry L.",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "avargas@naleo.org"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "new meeting date",
+    "date_sent": "",
+    "summary": "Henry Fernandez schedules a board meeting for May 11 and shares his return to work after paternity leave. The email includes contact details. It reflects coordination.",
+    "body_preview": "new meeting date\nI hope you are well. Today is my first day at work after paternity ieave.\nI placed May 11 on my calendar for the Board Meeting.\nRegards\nHenry\nHenry L. Fernandez. Ed.D.\nYouth Srnoking Prevention\nPhilip Morris USA\n120 Park Avenue; Suite 100-4\nNew York, NY 10017\nPh. (917)663-3695\nFax (",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez"
+      ],
+      "ORG": [
+        "Philip Morris USA"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "Board Meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "April 02, 2001"
+    ]
+  },
+  "raw_text": "2083635801\nFernandez, Henry L.\nFrom:\nFernandez, Henry L.\nSent:\nMonday, April 02, 2001 12:03 PM\nTo:\n'avargas@naleo.org'\nSubject:\nnew meeting date\nI hope you are well. Today is my first day at work after paternity ieave.\nI placed May 11 on my calendar for the Board Meeting.\nRegards\nHenry\nHenry L. Fernandez. Ed.D.\nYouth Srnoking Prevention\nPhilip Morris USA\n120 Park Avenue; Suite 100-4\nNew York, NY 10017\nPh. (917)663-3695\nFax (917) 663-0449"
+}

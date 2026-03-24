@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2505935014.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Tuesday. August 29",
+      "2000 3:44 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "'Carrninos, Edward L'; 'Gaworski, Charlies L.\"",
+    "date_sent": "",
+    "summary": "Rajendran Narayanan shares a toxicity study protocol involving nicotine and CO for review. The message is scientific.",
+    "body_preview": "'Carrninos, Edward L'; 'Gaworski, Charlies L.\"\n2505935014\nEd: Attached file contains the developmental/reproductive toxicity study\nprotocol including the nicotine and CO groups. Please review.\n<<Faqi Protocol 8-29-00.doc>>\nNarayanan Rajendran Ph.D.\nManager, Inhalation Toxicology\nIIT Research Institu",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rajendran Narayanan"
+      ],
+      "ORG": [
+        "IIT Research Institute"
+      ],
+      "GPE": [
+        "Chicago"
+      ],
+      "PRODUCT": [
+        "Toxicity study protocol"
+      ]
+    },
+    "action_items": [
+      "review"
+    ],
+    "attachments": [
+      "file contains the developmental/reproductive toxicity study"
+    ],
+    "mentioned_dates": [
+      "August 29, 2000",
+      "8-29-00"
+    ]
+  },
+  "raw_text": "Original Message-.\nFrom:\nSent:\nRajendran Narayanan [SMTP:NRajendran @ITRI.ORG]\nTo:\nTuesday. August 29, 2000 3:44 PM\nSubject:\n'Carrninos, Edward L'; 'Gaworski, Charlies L.\"\n2505935014\nEd: Attached file contains the developmental/reproductive toxicity study\nprotocol including the nicotine and CO groups. Please review.\n<<Faqi Protocol 8-29-00.doc>>\nNarayanan Rajendran Ph.D.\nManager, Inhalation Toxicology\nIIT Research Institute\n10 W 35th Street\nChicago, IL 60616\n\u56fd\nFaqi Protocol 8-29-00.doc\n1"
+}

@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085726827b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cohen, Denise A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Mondaynecemh"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Levy. Carolyn J."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "eL, R , Ge, S Mbne, J",
+    "date_sent": "",
+    "summary": "The document contains fragmented and unclear text with insufficient context for interpretation.",
+    "body_preview": "eL, R , Ge, S Mbne, J\nsee w CeRey e R we a t all e e\ndates.\npede\nDenise Cohen\nYouth Smoking Preyention\n917-663-3415",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise Cohen",
+        "Carolyn Levy"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "0827B\nCohen, Denise A.\nFrom:\nCohen, Denise A.\nSent:\naa\nTo:\nMondaynecemh\nCc:\nLevy. Carolyn J.\nSubject:\neL, R , Ge, S Mbne, J\nsee w CeRey e R we a t all e e\ndates.\npede\nDenise Cohen\nYouth Smoking Preyention\n917-663-3415"
+}

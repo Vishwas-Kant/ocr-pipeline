@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085761613a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "McCarthy, Joanne",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Hoel, John",
+    "date_sent": "",
+    "summary": "Joanne McCarthy responds humorously to John Hoel regarding the National Governors' Association, noting that stronger tactics yield better responses.",
+    "body_preview": "Hoel, John\nRE:National Govemors'Associations\nSee you get a better response when you THREATEN.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joanne McCarthy",
+        "John Hoel"
+      ],
+      "ORG": [
+        "National Governors' Association"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 01, 2001"
+    ]
+  },
+  "raw_text": "----Original Message--.\nFrom:\nMcCarthy, Joanne\nSent:\nFriday, June 01, 2001 4:04 PM\nTo:\nSubject:\nHoel, John\nRE:National Govemors'Associations\nSee you get a better response when you THREATEN."
+}

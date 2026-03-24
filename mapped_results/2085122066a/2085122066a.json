@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085122066a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Blair, Carolyn",
+    "sender_email": "",
+    "recipient_name": [
+      "Osterm",
+      "Eric"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: MLS Attachments",
+    "date_sent": "",
+    "summary": "Carolyn Blair informs Eric Ostern that she is working on an invoice template and will send it later in the day. The email is a brief status update.",
+    "body_preview": "RE: MLS Attachments\nEric,\nI am working on the invoice template right now. ril have it done iater this afternoon. I\"ll send it to you then.\nThanks,\nCarolyn",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Blair",
+        "Eric Ostern"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Invoice template"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Original Messago\nFrom:\nBlair, Carolyn\nSent:\nMonday, October 29,2001 12:32 PM\nTo:\nOsterm, Eric\nSubject:\nRE: MLS Attachments\nEric,\nI am working on the invoice template right now. ril have it done iater this afternoon. I\"ll send it to you then.\nThanks,\nCarolyn"
+}

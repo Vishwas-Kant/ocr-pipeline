@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/3000169869.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin.Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Chaump",
+      "Joe; Corwin",
+      "Ginny; Zerangue",
+      "Kent J.; Inmann",
+      "Pam; Johnson",
+      "Craig A. (PMUSA):"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "UCSPP - WA Liquor Control",
+    "date_sent": "",
+    "summary": "Karen Chaikin distributes a compliance-related letter regarding tobacco enforcement to a group of recipients. The message is administrative.",
+    "body_preview": "UCSPP - WA Liquor Control\nEnciosed is the letter which was sent to Rick Philips, Tobacco Enforcement Chief at WA Liquor\nControl.\nIf you no longer wish to remain on this dlstribution, please let me know.\nWa-Phiips-Mar 03,doc\nKaren Chaikin\nTrade and Business Compliance",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin"
+      ],
+      "ORG": [
+        "WA Liquor Control"
+      ],
+      "GPE": [
+        "Washington"
+      ],
+      "PRODUCT": [
+        "Compliance letter"
+      ]
+    },
+    "action_items": [
+      "let me know"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 06, 2003"
+    ]
+  },
+  "raw_text": "Chaikin, Karen\nFrom:\nChaikin.Karen\nSent:\nThursday, March 06, 2003 3:12 PM\nTo:\nChaump, Joe; Corwin, Ginny; Zerangue, Kent J.; Inmann, Pam; Johnson, Craig A. (PMUSA):\nKeane, Denise; Murphy, Virginia; Montgomery, Gaye; Prince, James; Turner, Henry; Walls,\nTina; Willard, Howard A.; Freeman, Sheila G.; Suhm, Melanie M.; Affronti, Danlel M.\nSubject:\nUCSPP - WA Liquor Control\nEnciosed is the letter which was sent to Rick Philips, Tobacco Enforcement Chief at WA Liquor\nControl.\nIf you no longer wish to remain on this dlstribution, please let me know.\nWa-Phiips-Mar 03,doc\nKaren Chaikin\nTrade and Business Compliance"
+}

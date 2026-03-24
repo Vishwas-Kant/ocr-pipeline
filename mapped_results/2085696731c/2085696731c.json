@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085696731c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Vargas",
+      "Cesar; Daragan",
+      "Karen M; Chaikin",
+      "Karen; Hough",
+      "Mellssa"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Showcase Anti-Smoking Project Fails (WA)"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "I thought this was an interesting story and a possible opportunity for YSP and Life skills training.",
+    "date_sent": "",
+    "summary": "John Maheras shares an article about an anti-smoking project failure and suggests it could present an opportunity for YSP and life skills training initiatives.",
+    "body_preview": "I thought this was an interesting story and a possible opportunity for YSP and Life skills training.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Maheras",
+        "Cesar Vargas",
+        "Karen Daragan",
+        "Karen Chaikin",
+        "Melissa Hough"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [
+        "Washington"
+      ],
+      "PRODUCT": [
+        "Anti-smoking project article"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 21, 2000"
+    ]
+  },
+  "raw_text": "Original MassageFrom:\nMaheras, John\nSent:\nThursday, December 21, 2000 7:02 AM\nTo:\nVargas, Cesar; Daragan, Karen M; Chaikin, Karen; Hough, Mellssa\nCc:\nShowcase Anti-Smoking Project Fails (WA)\nBorelli, Thomas; Levy, Carolyn J.\nSubject:\nI thought this was an interesting story and a possible opportunity for YSP and Life skills training."
+}

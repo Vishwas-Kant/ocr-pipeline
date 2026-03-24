@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085798911a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "CC"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Saine",
+      "Mark G."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RD Spending-5YP 01-2RFRevised.xds",
+    "date_sent": "",
+    "summary": "Earl Johnson shares an updated five-year RD spending plan and requests feedback from colleagues on funding assumptions and priorities. The message is strategic.",
+    "body_preview": "RD Spending-5YP 01-2RFRevised.xds\nAttached is an update of the Five Year Plan based on our discussions this moming. To assist in your\nreview, I have highliqhted 1.) the initiatives for which we had no funding in the previous pian and 2.)\nthe items which may require significant modification.\nPlease r",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Earl Johnson",
+        "Urs Nyffeler"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Five-year plan"
+      ]
+    },
+    "action_items": [
+      "revlew and provide me your input by Monday July 2",
+      "include in your feedback the funding required as well the assumptions supporting the"
+    ],
+    "attachments": [
+      "an update of the Five Year Plan based on our discussions this moming"
+    ],
+    "mentioned_dates": [
+      "June 28, 2001"
+    ]
+  },
+  "raw_text": "--Original MessageFrom:\nJohnson, Eari J.\nSent:\nNyffeler, Urs; Lly, A. Cliff; Alonso, Hector; Cummings, Greg A.; Lewis, Jane Y.; Solana, Rick P.\nThursday, June 28, 2001 5:04 PM\nTo:\nCC\nSaine, Mark G.\nSubject:\nRD Spending-5YP 01-2RFRevised.xds\nAttached is an update of the Five Year Plan based on our discussions this moming. To assist in your\nreview, I have highliqhted 1.) the initiatives for which we had no funding in the previous pian and 2.)\nthe items which may require significant modification.\nPlease revlew and provide me your input by Monday July 2. Particular attention should be given to\n2002. I will roll up the changes and provide you an updated document on Tuesday July 3. As we\ndiscussed, please include in your feedback the funding required as well the assumptions supporting the\nfunding level.\nI am available to meet with you (individually or as group) to assist in completing this. Thank you.\nAD spending-SYP\n01-zRurnevised. . . .\nEarl Johnson\nPhone 274-3173\nPager 1-888-645-4377\nI"
+}

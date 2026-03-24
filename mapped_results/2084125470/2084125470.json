@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2084125470.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Carolyn Levy responds to communication regarding a Philadelphia event scheduled for October 11. The email is partially corrupted but reflects coordination. It contains minimal readable context.",
+    "body_preview": "2084125470\narri\nrar.!\nLevy, Carolyn J.\nThursday, September 14, 2000 4:37 PM\n'ccavicchio@changingounworld.com'; Levy, Carolyn J.\nOstem, Eric; Comes, Cheryf M.; Cusato, Denise; Daragan, Karen M.\nRE: Philadelphia on October 11\nbs\nion",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Levy",
+        "Eric Ostern",
+        "Denise Cusato",
+        "Karen Daragan"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Philadelphia"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 14, 2000"
+    ]
+  },
+  "raw_text": "2084125470\narri\nrar.!\nLevy, Carolyn J.\nThursday, September 14, 2000 4:37 PM\n'ccavicchio@changingounworld.com'; Levy, Carolyn J.\nOstem, Eric; Comes, Cheryf M.; Cusato, Denise; Daragan, Karen M.\nRE: Philadelphia on October 11\nbs\nion"
+}

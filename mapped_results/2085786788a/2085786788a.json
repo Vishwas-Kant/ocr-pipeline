@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085786788a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Krauss, Marc R.",
+    "sender_email": "",
+    "recipient_name": [
+      "Mitchell",
+      "Kathy A. (Research Conter)"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Waymack tsrc",
+    "date_sent": "",
+    "summary": "Marc Krauss sends a file or information related to Waymack TSRC to Kathy Mitchell. The message is brief.",
+    "body_preview": "Here it is.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Marc Krauss",
+        "Kathy Mitchell"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "TSRC material"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 28, 2001"
+    ]
+  },
+  "raw_text": "Oriqinal Message--\nFrom:\nKrauss, Marc R.\nSent:\nTuesday, August 28, 2001 12:47 PM\nTo: Mitchell, Kathy A. (Research Conter)\nSubject: Waymack tsrc\nHere it is."
+}

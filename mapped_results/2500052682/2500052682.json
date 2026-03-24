@@ -1,0 +1,52 @@
+{
+  "file_path": "data/advertisement/2500052682.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Bindman & Partners",
+    "product": "claims for compensation",
+    "tagline": "July 1992 at 7.30pm.You imay\u00b7be a smoker, a non-smoker or an ex-smoker.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "ASH",
+    "cta": [
+      "claim"
+    ],
+    "valid_until": [
+      "07.1-278"
+    ],
+    "keywords": [
+      "smoking",
+      "tobacco",
+      "smoker",
+      "victims",
+      "suffered",
+      "related",
+      "interested",
+      "pursuing",
+      "claim",
+      "meeting"
+    ],
+    "summary": "A legal case about smoking-related illnesses where individuals can pursue a claim against tobacco companies or their employers.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Robin Lewis"
+      ],
+      "ORG": [
+        "Bindman & Partners",
+        "Leigh, Day & Co"
+      ],
+      "GPE": [
+        "ASH"
+      ],
+      "PRODUCT": [
+        "claims for compensation"
+      ]
+    }
+  },
+  "raw_text": "SMOKING VICTIMS\n1\nLEGALTEST CASES\nIf you or a member of your family has suffered from a:smoking'related illness such as lung cancer, Buerger's disease or\nbronchitis and you are interested in pursuing a claim whether agafnst the tobacco companies or your employers come\nalong to a meeting in The Assembly Room, Hackney Town Hall, Mare Street(Reading Lane Entrance) on Wednesday 15th\nJuly 1992 at 7.30pm.You imay\u00b7be a smoker, a non-smoker or an ex-smoker.\nTobacco\nfirns\nhit by US court\nheaith ruling\nNational Newspaper Headline 25th June I992\nOn Wednesday June 24th 1992 the Supreme Court in the-United States ruled that the claims by victims of smoking would\nbe allowed to proceed through the courts, notwithstanding the objections of the tobacco industry.\nIt is our view that claims for compensation for smoking related llnesses, in this country,\nhave a reasonable chance of succeeding.\nIf you are interested in pursuing a claim but are unable to attend the meeting please contact\nRobin Lewis on 07.1-278 8131.\nBindman & Partners are the solicitors representing the anti-srhoking group ASH.\nLeigh, Day & Co specialise in representing people who have suffered environmental damage\n-\nBindman &Partners\nLeigh\nDay.&Co\n1Euston Road\n37. Grays Inn Road\nLondonNW12SA\nLondon WC1X 8PP\nRrr\naeeraeepeeeeeereeereerparereaarprrerererrararererereaarrpeerepeeeeeeeeeee"
+}

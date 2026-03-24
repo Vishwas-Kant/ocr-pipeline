@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2505945827.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "pamela.wamer@Covance.Com",
+    "recipient_name": [
+      "Schepers",
+      "Georg"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Referral Lab forms - Philip Momis study",
+    "date_sent": "",
+    "summary": "Pamela Wamer requests completion and return of referral lab forms related to assays for a Philip Morris study. The message is administrative and technical.",
+    "body_preview": "Referral Lab forms - Philip Momis study\nW\nW\nIMDiO Rel_Fom Hgb\nMgiFO Re_Fomr\n=,+\nIMBFO ReM_Fom\n+ \u00b1 .\nAdducts d\nNicotine and M\nNNAL, and Glucu\nDr. Schepers,\nPlease retum the following forms regarding the assays you will be\nperfomming for the Philip Momis studies.\nThanks,\nPam\n<<IMBIFO Ref_Form Hgb Addu",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Pamela Wamer",
+        "Georg Schepers"
+      ],
+      "ORG": [
+        "Covance",
+        "Philip Morris"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Referral lab forms"
+      ]
+    },
+    "action_items": [
+      "retum the following forms regarding the assays you will be",
+      "repiy to the sender, so that we can arrange",
+      "delete the message"
+    ],
+    "attachments": [
+      "notified tnat"
+    ],
+    "mentioned_dates": []
+  },
+  "raw_text": "Schepors, Georg\nFrom:\nWamer, Pamela C. [pamela.wamer@Covance.Com]\n2505945827\nSent:\nMonday. March 05. 2001 6:52 PM\nTo:\nSchepers, Georg\nSubject:\nReferral Lab forms - Philip Momis study\nW\nW\nIMDiO Rel_Fom Hgb\nMgiFO Re_Fomr\n=,+\nIMBFO ReM_Fom\n+ \u00b1 .\nAdducts d\nNicotine and M\nNNAL, and Glucu\nDr. Schepers,\nPlease retum the following forms regarding the assays you will be\nperfomming for the Philip Momis studies.\nThanks,\nPam\n<<IMBIFO Ref_Form Hgb Adducts .dot>> <<IMBIFO Ref_Fom Nicotine and\nMetabolites.dot>> <<IMBIFO Ref_Fom NNAL and Glucuronide.dot>>\nConfidentiality Notice: This e-mail transmission\nmay contain confidential or legally pnivileged\ninformation that is intended only for the individual\nor entity named in the e-mail address. If you are not\nthe intended recipient, you are hereby notified tnat\nany disclosure, copying. distribution, or reliance\nupon the contents of this e-mail is strictly prohibited.\nIf you have received this e-mail transmission in error,\nplease repiy to the sender, so that we can arrange\nfor proper delivery. and then please delete the message\nfrom your inbox. Thank you."
+}

@@ -1,0 +1,48 @@
+{
+  "file_path": "data/advertisement/tob08625.67.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "National Association of State Boards of Education",
+    "product": "helping youth decide",
+    "tagline": "For example, smoking.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "parent, teenager",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "smoking",
+      "state",
+      "boards",
+      "education",
+      "learn",
+      "more",
+      "just",
+      "adult",
+      "many",
+      "national"
+    ],
+    "summary": "Kids should learn about more things at school than just schoolwork.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "smoking"
+      ],
+      "ORG": [
+        "National Association of State Boards of Education"
+      ],
+      "GPE": [
+        "parent",
+        "teenager"
+      ],
+      "PRODUCT": [
+        "helping youth decide"
+      ]
+    }
+  },
+  "raw_text": "Maybe they aren't ready for\neverything theyl\ny learn at sehool\nIt's no secret that kids\nsion whether to smoke or not\nlearn about more things at school\nshould be based on mature and\nthan just schoolwork. Often,\ninformed judgement.\ntheir peers instruct them in the\nOf course, smoking is just\nways of the adult world.\none of many practices reserved\nFor example, smoking.\nfor adults by traditional or reliAgainst your wishes.\ngious or even legal restriction.\nAnd ours.\nThe list ranges from driving and\nWe believe smoking is an\nobtaining credit to military\nadult custom, and that the decienlistment, voting, drinking,\nmarriage and many more.\nAll can be discussed\nseriously between parent and\nchild. You may be assisted in\ndealing with these subjects by\nthe advice and suggestions in a\nnew program for parents and\nteenagers, developed by the\nNational Association of State\nBoards of Education and The\nTobacco Institute.\nFor your free\ncopy of \"Helping\n\u5c71\nYouth Decide,\"\nsimply return\nthe coupon.\nNatonnl Asociation of\nState Boards of Education\n701 N.Falrfax Street,Suite 34\nAkexandria, VA 22314\nTIMN 201708\nZ2\nA public service of The National Associatlon of State Boards of Education and The Tobecco Inettu"
+}

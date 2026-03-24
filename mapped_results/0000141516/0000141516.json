@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/0000141516.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Barclay",
+    "product": "Suageon General",
+    "tagline": "The pleasure is back.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "521006637"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "CiganeteSmtling",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "barclay",
+      "pleasure",
+      "back",
+      "tar",
+      "free",
+      "mgtar",
+      "warning",
+      "suageon",
+      "general",
+      "has"
+    ],
+    "summary": "Barclay offers a 99% tar-free product.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Kings"
+      ],
+      "ORG": [
+        "Barclay"
+      ],
+      "GPE": [
+        "CiganeteSmtling"
+      ],
+      "PRODUCT": [
+        "Suageon General"
+      ]
+    }
+  },
+  "raw_text": "BARCLAY\nThe pleasure is back.\nBARCLAY\n99% tar free.\n521006637\n! MGTAR\nWarning: The Suageon General Has Determined\nThat CiganeteSmtling Is Oagerous taYour Heah.\n,Kings, 100%"
+}

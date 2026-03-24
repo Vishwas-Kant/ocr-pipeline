@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2085697310d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Femandez, Henry L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Ramsay",
+      "Jim G."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "McCormick",
+      "Brendan J.; Pfeil",
+      "Michael E."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: points for LST grant to NYC Catholic schools",
+    "date_sent": "",
+    "summary": "Henry Fernandez thanks Jim Ramsay for providing points on an LST grant and suggests expanding the reported impact to include student reach. The message is collaborative.",
+    "body_preview": "RE: points for LST grant to NYC Catholic schools\nJim\nThanks for these points.\nIf you want to expand the numbers, we can say that \"approximately 1.800 students in Grades 6-8 will benefit from the\nprogram during the three years of our commitment\"\nHenry L. Fernandez\nYouth Smoking Prevention Programs\n12",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Jim Ramsay",
+        "Brendan McCormick",
+        "Michael Pfeil"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "LST grant"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 29, 1999"
+    ]
+  },
+  "raw_text": "2071611923\nRamsay, Jim G.\nFrom:\nFemandez, Henry L.\nSent:\nThursday, July 29, 1999 11:05 AM\nTo:\nRamsay, Jim G.\nCc:\nMcCormick, Brendan J.; Pfeil, Michael E.\nSubject:\nRE: points for LST grant to NYC Catholic schools\nJim\nThanks for these points.\nIf you want to expand the numbers, we can say that \"approximately 1.800 students in Grades 6-8 will benefit from the\nprogram during the three years of our commitment\"\nHenry L. Fernandez\nYouth Smoking Prevention Programs\n120 Park Avenue; 100/4\nNew York, NY\n(917)663-3695"
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2505335130b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ellis, Cathy L.. (WSA)",
+    "sender_email": "",
+    "recipient_name": [
+      "Haussmann",
+      "Hans J."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Multiple Dose Pharnacokinetics",
+    "date_sent": "",
+    "summary": "Cathy Ellis comments on variability in dosing intervals compared to prescribed drug regimens. The message is brief.",
+    "body_preview": "YEAH-BUTDOSING INTERVALVARIES QUITE A BTTHERE-UNLIKE PRESCRIBED\nDRUGS WITH PRESCRIBED DOSING INTERVALS.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Cathy Ellis"
+      ],
+      "ORG": [
+        "WSA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Pharmacokinetics discussion"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "7/21/99"
+    ]
+  },
+  "raw_text": ".-Original Message--...\nFrom: Ellis, Cathy L.. (WSA)\nTo: Haussmann, Hans J.\nSent: 7/21/99 4:43 AM\nSubject: RE: Multiple Dose Pharnacokinetics\nYEAH-BUTDOSING INTERVALVARIES QUITE A BTTHERE-UNLIKE PRESCRIBED\nDRUGS WITH PRESCRIBED DOSING INTERVALS."
+}

@@ -1,0 +1,57 @@
+{
+  "file_path": "data/email/2085122763a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Jamio_Drogin@nyc.bm.com",
+      "Eindy_nyo@nyc.bm.com",
+      "Tim_Bird@nyc.bm.com",
+      "Darcie.Rivera@PMMC.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "YSP Weeky Literature Review",
+    "date_sent": "",
+    "summary": "Thomas Golojuch shares the YSP weekly literature review with a large group of recipients and invites feedback or questions. The email includes contact details and a confidentiality notice.",
+    "body_preview": "YSP Weeky Literature Review\nHello Carolyn and Colleagues,\nThe YSP weekly literature review is attached\nPlease feel free to contact me if you have any questions, commerts, or requests.\nRegards,\nTom\nS. Thomas Golojuch\nManaging Consultant\nTHE WEINBERG GROUP INC\n1220 Nineteenth Street, NW. Suite 300\nWas",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Thomas Golojuch",
+        "Carolyn Levy",
+        "Eric Ostern",
+        "Henry Fernandez",
+        "Karen Chaikin",
+        "Kim Hayes",
+        "Linda Hopkins Hadel",
+        "Yen Chang"
+      ],
+      "ORG": [
+        "The Weinberg Group Inc",
+        "PMUSA"
+      ],
+      "GPE": [
+        "Washington, DC"
+      ],
+      "PRODUCT": [
+        "YSP weekly literature review"
+      ]
+    },
+    "action_items": [
+      "feel free to contact me if you have any questions, commerts, or requests"
+    ],
+    "attachments": [
+      "Please feel free to contact me if you have any questions, commerts, or requests"
+    ],
+    "mentioned_dates": [
+      "August 03, 2001"
+    ]
+  },
+  "raw_text": "-OrginalMessageFrom:\nTom Golojuch [SMTP:TOGO@weinberggroup.com]\nSent:\nmarina_araoz@bm.com;veronica_maginnis@bm.com;ocavicchio@changingourword.com;Federioo_Sada@nyc.bm.com;\nFniday, August 03, 2001 12:54 PM\nTo:\nJamio_Drogin@nyc.bm.com; Eindy_nyo@nyc.bm.com;Tim_Bird@nyc.bm.com; Darcie.Rivera@PMMC.com;\nDeirdre.Byme@PMMC.com; Melissa.Hough@PMMC.oom; Ankur.Aneja@PMUSA.oom; Brendan.J.McComick@PMUSA.oom:\nCarolyn.J.Levy@PMUSAoom; cheryl.m.comes@PMUSAcom; donise.a.cohen@PMUSA.com; Erlc.D.Ostem@PMUSA.com;\nhenry.L.femandez@PMUSA.com; jeanne.v.bonhomme@PMUSA.com; Karen.Chaikcin@PMUSA.com; Kim.Hayes@PMUSA.oom;\nLinda.L.Hadel@PMUSA.oom;martin.kirschbaum@PMUSA.com; Mary.Huber@PMUSA.oom;Nancy.A.Brosterman@PMUSA.com;\nRobertALRiggle@PMUSA.com;RobertM.Markee@PMUSA.com: robin.stansel@PMUSA.com;Taryn.H.Goodman@PMUSA.com;\nThomas.M.Ryan@PMUSA.com;Victor.M.Lopez@PMUSA.com; VInoonzo.P.Fasciani@PMUSA.oom;yen.chang@PMUSA.com\nanne.kush@us.pm.com;Daniel.Colegrove@us.pm.com;davd.greenberg@us.pm.cown;greg.prager@us.pm.com;\njack.macauley@us.pm.com;virginia.figueroa@us.pm.com;Virginia.Murphy@us.pm.com;Darfene_Bilia@yr.com;\njane_brite@yr.oom; jennlfer_robertil@yr.com; patrick_marrinan@2yr.com\nSubject:\nYSP Weeky Literature Review\nHello Carolyn and Colleagues,\nThe YSP weekly literature review is attached\nPlease feel free to contact me if you have any questions, commerts, or requests.\nRegards,\nTom\nS. Thomas Golojuch\nManaging Consultant\nTHE WEINBERG GROUP INC\n1220 Nineteenth Street, NW. Suite 300\nWashington, DC 20036\nPhone: 202.833.8077\nFax:202.833.7057\n\"Privileged or confidential information may be contained in this message. If you are not the addressee indicated in this\nmessage, you may not copy or deliver this message to anyone. In such case, you should destroy this message.**\n+00x\n44"
+}

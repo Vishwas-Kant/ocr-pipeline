@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085035467.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [
+      "Manning",
+      "Michele P.; Murray",
+      "Muriel A;Watker",
+      "Maureen;Graves",
+      "Mary Beth; Garnett",
+      "Phyllis"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:YSP Meeting",
+    "date_sent": "",
+    "summary": "Joann Intogna informs recipients that a YSP meeting scheduled for July 19 has been canceled due to scheduling conflicts. The email is brief and informational. It reflects coordination.",
+    "body_preview": "RE:YSP Meeting\nHello everyone,\nDue to conflicting schedules, this meeting for Thursday. July 19 has been cancelled.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joann Intogna"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 17, 2001"
+    ]
+  },
+  "raw_text": "-Crigirval MessageFrom!\nIntogna, Joann\nSent:\nMacRae, Andy; Hopkins Hadel, uinda L; ler, BilA.; Murphy, Virginia;Chaump, Joe; Montgomery, Gaye\nTuesday, July 17, 2001 4:44 PM\n2085035467\nTot\nCc\nManning, Michele P.; Murray, Muriel A;Watker, Maureen;Graves, Mary Beth; Garnett, Phyllis\nSubject:\nRE:YSP Meeting\nHello everyone,\nDue to conflicting schedules, this meeting for Thursday. July 19 has been cancelled."
+}

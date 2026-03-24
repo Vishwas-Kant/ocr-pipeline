@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2084289447a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Dowdoll, Malalka",
+    "sender_email": "",
+    "recipient_name": [
+      "Cusato",
+      "Denise"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:",
+    "date_sent": "",
+    "summary": "Malaika Dowdell informs Denise Cusato that a job position will not be posted that week but reassures her about future opportunities. The message is friendly and encouraging. It reflects communication.",
+    "body_preview": "RE:\nHi!!\nThis position is not going up this week. I always have you in mind. You will be getting a call from\nme when the time comes--believe thatl!\nHave a great weekend\nMALAIKA DOWDELL\nExternal Affairs\n3-3379120/17",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Malaika Dowdell",
+        "Denise Cusato"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 28, 2000"
+    ]
+  },
+  "raw_text": "Original Mossago--\nFrom:\nDowdoll, Malalka\nSent:\nFriday, January 28, 2000 3:02 PM\nTo:\nCusato, Denise\nSubject:\nRE:\nHi!!\nThis position is not going up this week. I always have you in mind. You will be getting a call from\nme when the time comes--believe thatl!\nHave a great weekend\nMALAIKA DOWDELL\nExternal Affairs\n3-3379120/17"
+}

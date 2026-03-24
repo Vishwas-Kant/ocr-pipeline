@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085753154a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Rogers",
+      "Ralph; Hoel",
+      "John; Washington",
+      "Suanise; Goodale",
+      "Jennifer"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: 2002 Societal Alignment Fund Application",
+    "date_sent": "",
+    "summary": "Clare Purcell discusses funding strategies for societal alignment initiatives and emphasizes the importance of internal alignment. The message is strategic.",
+    "body_preview": "RE: 2002 Societal Alignment Fund Application\nyou'll recall that some time ago we noted that funding was being given to societal alignment and not specifically to\ninternal alignment, but in fact, employees are members of society too, and you can't get societal alignment w/o internal\nalignment...\nSo,",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Clare Purcell",
+        "Ralph Rogers",
+        "John Hoel",
+        "Suanise Washington"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Societal Alignment Fund"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 25, 2001"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nPuroell, Clare\nSent:\nTuesday, September 25, 2001 9:59 PM\nTo:\nRogers, Ralph; Hoel, John; Washington, Suanise; Goodale, Jennifer\nSubject:\nRE: 2002 Societal Alignment Fund Application\nyou'll recall that some time ago we noted that funding was being given to societal alignment and not specifically to\ninternal alignment, but in fact, employees are members of society too, and you can't get societal alignment w/o internal\nalignment...\nSo, I think we should consider the development, launch and implementation of a change/transition model for\nfunding..that is of course, if we're going fonward with that.\nI don't remember where we left off..if Lorenca has a mandate or not.\ncp"
+}

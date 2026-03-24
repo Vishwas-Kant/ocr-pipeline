@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2085799895b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ryan, Thomas M",
+    "sender_email": "",
+    "recipient_name": [
+      "Merlo",
+      "Ellen; Levy",
+      "Carolyn J."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Pfeil",
+      "Michael E.; McCormick",
+      "Brendan J.; Drogin",
+      "Jamie R."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Parental Influence Study - Statement",
+    "date_sent": "",
+    "summary": "Thomas Ryan shares a draft statement supporting findings from a parental influence study for review. The message is informational.",
+    "body_preview": "Parental Influence Study - Statement\nFor your review. Attached is a draft of a statement in support of the findings of the study in Pediatrics.\n\u56fd\n\u25b3\nRev 120501\narenting Release.d..",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Thomas Ryan",
+        "Ellen Merlo"
+      ],
+      "ORG": [
+        "Pediatrics"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Study statement"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "a draft of a statement in support of the findings of the study in Pediatrics"
+    ],
+    "mentioned_dates": [
+      "December 05, 2001"
+    ]
+  },
+  "raw_text": "-Original Message----\nFrom:\nRyan, Thomas M\nSent:\nWednesday, December 05, 2001 12:19 PM\nTo:\nMerlo, Ellen; Levy, Carolyn J.\nCc:\nPfeil, Michael E.; McCormick, Brendan J.; Drogin, Jamie R.\nSubject:\nParental Influence Study - Statement\nFor your review. Attached is a draft of a statement in support of the findings of the study in Pediatrics.\n\u56fd\n\u25b3\nRev 120501\narenting Release.d.."
+}

@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085671603d_1604.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy. Carolyn J."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "SGMA Follow-up",
+    "date_sent": "",
+    "summary": "Eric Ostern provides an update on coordination with SGMA leadership regarding a potential meeting and scheduling logistics. He outlines next steps and possible meeting arrangements.",
+    "body_preview": "SGMA Follow-up\nHi CarolynI spoke w/ Greg Hartley as a follow-up, and he's going to follow-up w/ John Riddle (President & CEO\nSGMA) to confirm our getting together on March 19th, as well as whether or not we need to go down there\nor if they'll come up here.\nI explained that MES's schedule is very tig",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Carolyn Levy",
+        "Karen Daragan",
+        "Greg Hartley",
+        "John Riddle"
+      ],
+      "ORG": [
+        "SGMA"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "SGMA meeting coordination"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 14, 2001"
+    ]
+  },
+  "raw_text": "Original Messag\nFrom:\nOstem, Eric\nSent:\nWednesday, February 14, 2001 1:54 PM\nTo:\nLevy. Carolyn J.\nCe:\nDaragan, Karen M.\nSubject:\nSGMA Follow-up\nHi CarolynI spoke w/ Greg Hartley as a follow-up, and he's going to follow-up w/ John Riddle (President & CEO\nSGMA) to confirm our getting together on March 19th, as well as whether or not we need to go down there\nor if they'll come up here.\nI explained that MES's schedule is very tight and Greg understood. He requested that in addition to our\nmeeting w/ Riddle, he'd appreciate it if we could give him some dates in April that MES would be free in\nNYC to meet w/ Riddle (Riddle will come here). if Riddle felt the meeting was not necessary following his\nmeeting wf us, then he'd let us know.\n1"
+}

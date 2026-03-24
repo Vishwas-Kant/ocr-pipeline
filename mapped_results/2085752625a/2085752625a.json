@@ -1,0 +1,55 @@
+{
+  "file_path": "data/email/2085752625a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Krausse",
+      "Charlle; Munillo",
+      "Joe; Reese",
+      "Robert; Berlind",
+      "Mark; Hoel",
+      "John"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Souggs",
+      "John; Turmer",
+      "Henry; Nelson",
+      "Donald (WashDC)"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "ATF Meeting Confirmation",
+    "date_sent": "",
+    "summary": "Timothy Saully confirms a meeting with ATF officials and provides details about time and location. The email is formal and logistical.",
+    "body_preview": "ATF Meeting Confirmation\nThis is to confirm our meeting with Jerry Bowerman of ATF's Diversion Division tomorrow, August 2nd, al 1O:30 am.\nThe meeting wil be held at ATF Headquarters, 650 Massachusetts Avenue, NW.\nTracking:\nReclplent\nRead\nScully, Timothy\nRead: Q/1/2001 12:06 PM\n9",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Timothy Saully",
+        "Jerry Bowerman",
+        "Mark Berlind",
+        "John Hoel"
+      ],
+      "ORG": [
+        "ATF"
+      ],
+      "GPE": [
+        "Washington DC"
+      ],
+      "PRODUCT": [
+        "ATF meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 01, 2001"
+    ]
+  },
+  "raw_text": "---Original MessageFrom:\nSaully, Timothy\nSent:\nWednesday, August 01, 2001 11:52 AM\nTO:\nKrausse, Charlle; Munillo, Joe; Reese, Robert; Berlind, Mark; Hoel, John\nCc:\nSouggs, John; Turmer, Henry; Nelson, Donald (WashDC)\nSubject:\nATF Meeting Confirmation\nThis is to confirm our meeting with Jerry Bowerman of ATF's Diversion Division tomorrow, August 2nd, al 1O:30 am.\nThe meeting wil be held at ATF Headquarters, 650 Massachusetts Avenue, NW.\nTracking:\nReclplent\nRead\nScully, Timothy\nRead: Q/1/2001 12:06 PM\n9"
+}

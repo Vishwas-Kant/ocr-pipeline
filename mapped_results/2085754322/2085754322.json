@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085754322.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Walker, Maureen",
+    "date_sent": "",
+    "summary": "John Hoel requests urgent communication with Maureen Walker regarding an important matter. The message is brief and urgent.",
+    "body_preview": "Walker, Maureen\nNeed to speak with Ginny\nSometime today. It's important. Thanks.\nTracking:\nReciplent\nRead\nWalker, Maureen\nRead: 11/26/2001 1:16 PM",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Maureen Walker"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "11/26/2001",
+      "November 26, 2001"
+    ]
+  },
+  "raw_text": "2085754322\nHoel, John\nFrom:\nSent:\nHoel, John\nMonday. November 26, 2001 1:03 PM\nTo:\nSubject:\nWalker, Maureen\nNeed to speak with Ginny\nSometime today. It's important. Thanks.\nTracking:\nReciplent\nRead\nWalker, Maureen\nRead: 11/26/2001 1:16 PM"
+}

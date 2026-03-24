@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085116467.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Thursday",
+      "October 26",
+      "2000 7:42 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Veronica Maginnis@nyc.bm.oom'",
+    "date_sent": "",
+    "summary": "Eric Ostern provides feedback on a one-pager document, suggesting edits related to program naming and phrasing. He recommends removing outdated program names and adjusting wording based on recent discussions.",
+    "body_preview": "Veronica Maginnis@nyc.bm.oom'\nRE: One Pager\nKCThis looks really good-3 quick comments on it1) after Implement Matching Grant Program I'd put \"when available\" in parentheses after it.\n2)Based on a discussion Ihad w/ KD yesterday. Id remove the words\"free for life\" as they just changed the name of the",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Karen Chaikin",
+        "Jamie Drogin",
+        "Henry Fernandez",
+        "Veronica Maginnis"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Matching Grant Program",
+        "Smart Moves"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 26, 2000"
+    ]
+  },
+  "raw_text": "Ostern, Eric\n2085116467\nFrom:\nOstem, Eric\nSont:\nTo:\nThursday, October 26, 2000 7:42 AM\nChaikin, Karen; 'Jamie_Drogin@nyc.bm.com'; Femandez, Henry L.\nCc:\nSubject:\nVeronica Maginnis@nyc.bm.oom'\nRE: One Pager\nKCThis looks really good-3 quick comments on it1) after Implement Matching Grant Program I'd put \"when available\" in parentheses after it.\n2)Based on a discussion Ihad w/ KD yesterday. Id remove the words\"free for life\" as they just changed the name of the\nprogram and I'd even remove the words \"Smart Moves\" b/c according to Karen if the B&G club has another need (other\nthan SmartMoves) we should work w/ them.\nOverall nice job Jamie\nEric Ostern\nManager, Youth Smoking Prevention Programs\nPhone: (917) 663-2043\nFax:(917)663-0449"
+}

@@ -1,0 +1,39 @@
+{
+  "file_path": "data/advertisement/2504019819.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Philip Morris",
+    "product": "2504019819",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2504019819"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "philip",
+      "morris",
+      "uper",
+      "light"
+    ],
+    "summary": "A new product from Philip Morris, featuring a 250, 401, 981, 991, 991 barcode.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Philip Morris"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "2504019819"
+      ]
+    }
+  },
+  "raw_text": "UPER\nLIGHT\nI\nPHILIP MORRIS\n.\nPHILIP MORRIS\n2504019819"
+}

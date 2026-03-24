@@ -1,0 +1,53 @@
+{
+  "file_path": "data/advertisement/tob01716.62.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Minnesota Tobacco Litigation",
+    "product": "booklet",
+    "tagline": "",
+    "offer": "coupon today",
+    "discount": [
+      "coupon today"
+    ],
+    "price": [],
+    "contact_phone": [
+      "1-800-342-9099",
+      "0041902"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "parents, educators",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "tobacco",
+      "smoking",
+      "youth",
+      "say",
+      "provide",
+      "children",
+      "peer",
+      "pressure",
+      "helping",
+      "should"
+    ],
+    "summary": "The Minnesota Tobacco Litigation seeks to address the issue of smoking as a part of growing up.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "The Tobecco Institute"
+      ],
+      "ORG": [
+        "Minnesota Tobacco Litigation"
+      ],
+      "GPE": [
+        "parents",
+        "educators"
+      ],
+      "PRODUCT": [
+        "booklet"
+      ]
+    }
+  },
+  "raw_text": "CONIDENTIAL:\nMINNESOTA TOBACCO LITIGATION\nSMOKING SHOULD NOT BE\nA PART OF GROWING UP\nEducators strive: to provide children with\nstimulate communication about important issues\nthe tools to make theright choices. In today's\nlike smoking\ncomplex society, grywing up involves facing\nAn overwhelming majority of parents and\nmore pressures and choices than ever before.\neducators who have ordered the booklet agree\nStudies show that ycung people do some things\nthat information about peer pressure is necessary\nbecause their friend do. Smoking is one of\nto help discourage youth smoking. And nearly all\nthose things.\nof them say that this booklet is comprehensive and\nwe don't want oung people to smoke.\nuseful in preparing children to cope with peer\nThat's why The Tobecco Institute brought\npressure and the other problems they face.\ntogether a group ofducators to form the\nAs an educator, you have the opportunity to\nFamily COURSE Consortium. Together, the\nprovide your students with information to assist\nindustry and the Consortium are offering\nthem in making wise decisions. Join us in our\nmaterials aimed at h lping adults provide\ncommitment that smoking should not\nchildren with the tools\nbe a part of growing up. Return the\nto resist peer\ncoupon today for your free copy of\npressure. The\nTobacco:\nYouth\n\"Tobacco:HelpingYouth Say No,\"\nbookiet,\"Tobacco:\nHelping\nor call tollfree, 1-800-342-9099.\nHelping Youth Say\nSayNo\nNo,\" is designed to\nCOURSE\nC O N S O R T I U M\nMade possible by a grant from The Tobacoo Institute\nPLEASE SEND ME MY FREE COPY OF\nParent's Guide\n\"TOBACCO: HELPING YOUTH SAY NO.\"\nP.O. B0x41130\nO Engllish\nO Spanish\nWashington, DC 20018\nNAME\nADDRESS\nCITY.\nSTATE\nTIMN0041902\n10\n7P"
+}

@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085802316a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Marden, Roy",
+    "sender_email": "",
+    "recipient_name": [
+      "Merlo",
+      "Elien"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Roy Marden asks Ellen Merlo how to proceed with transmitting a check related to the Museum of Tolerance. The message is brief.",
+    "body_preview": "Merlo, Elien\nSubjoct:\nMuseum of Tclerance\nEllen, Ive just gotten the check...do you want to transmit or should 1?\n1",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Roy Marden",
+        "Ellen Merlo"
+      ],
+      "ORG": [
+        "Museum of Tolerance"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Check"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Original Message--.\nFrom:\nMarden, Roy\nSent:\nMonday. November 12. 2001 2:10 PM\nTo:\nMerlo, Elien\nSubjoct:\nMuseum of Tclerance\nEllen, Ive just gotten the check...do you want to transmit or should 1?\n1"
+}

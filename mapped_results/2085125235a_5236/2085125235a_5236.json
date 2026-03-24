@@ -1,0 +1,57 @@
+{
+  "file_path": "data/email/2085125235a_5236.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Goodman, Taryn H",
+    "sender_email": "",
+    "recipient_name": [
+      "Chaikin",
+      "Karen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Taryn Goodman provides details about Wisconsin We Card training sessions and offers to supply flyers for distribution. The email outlines logistics and locations for upcoming training events.",
+    "body_preview": "Chaikin, Karen\nSubjoct:\nWisconsin We Card\nKeithThe Coalition for Responsible Tobacco Retailing, together with the Wisconsin Merchants\nFederation, Wisconsin Association of Convenience Stores, Tavern League of Wisconsin,\nWisconsin Grocers Association, Wisconsin Restaurant Association, Wisconsin Associ",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Taryn Goodman",
+        "Karen Chaikin"
+      ],
+      "ORG": [
+        "Coalition for Responsible Tobacco Retailing",
+        "Wisconsin Merchants Federation",
+        "Wisconsin Grocers Association"
+      ],
+      "GPE": [
+        "Wisconsin",
+        "Green Bay",
+        "Eau Claire",
+        "Kenosha"
+      ],
+      "PRODUCT": [
+        "We Card training",
+        "Flyers"
+      ]
+    },
+    "action_items": [
+      "let me know via e-mail, quantity of flyers you need and addresses",
+      "let me know via e-mail, quantity of flyers you need"
+    ],
+    "attachments": [
+      "a PDF of the flyer so that you can print out your own copies to distribute",
+      "a PDF of the videoconferencing flyer so"
+    ],
+    "mentioned_dates": [
+      "October 16, 2001",
+      "Seplember 21, 2001"
+    ]
+  },
+  "raw_text": "-Original Message\nFrom:\nGoodman, Taryn H\nSent:\nFriday. Seplember 21, 2001 10:05 AM\nTo:\nChaikin, Karen\nSubjoct:\nWisconsin We Card\nKeithThe Coalition for Responsible Tobacco Retailing, together with the Wisconsin Merchants\nFederation, Wisconsin Association of Convenience Stores, Tavern League of Wisconsin,\nWisconsin Grocers Association, Wisconsin Restaurant Association, Wisconsin Association of\nDistributors, Wisconsin- National Federation of Independent Business and the Wisconsin\nSheriffs and Deputy Sheriffs Association wil be sponsoring training sessions in Wisconsin.\nRetailers welcome and appreciate this opportunity as it helps them and their employees know and\nunderstand the minimum-age sales law, learn how to handle a minor or an abusive customer,\nhow to check for ID and much more.\nWe appreciate the FSF's past support to promote We Card. Although we usually provide the field\nwith six weeks advance notice, the Coalition needed extra timo to nail down the details of these\ntraining sessions. Therefore, to give you as much time as possible to distribute fiyers in stores, I\nhave enclosed a PDF of the flyer so that you can print out your own copies to distribute. If\nhowever you prefer, we can send flyers for TSMs and SAMs to hand out to their independent and\nchain accounts. If yes, please let me know via e-mail, quantity of flyers you need and addresses\nof where they should be sent (include phone number). Multiple destinations are fine.\nThe Coalition and their Wisconsin partners will also be sponsoring training sessions via satellite\non October 16 in cities statewide. I have also attached a PDF of the videoconferencing flyer so\nthat you are able to print out copies to distribute these as well. We can also send flyers for\nTSMs and SAMs to hand out. If yes, please let me know via e-mail, quantity of flyers you need\nand addresses of where they should be sent (include phone number). As above, multiple\ndestinations are fine.\nIn advance, Thankslll\nHere are the locations and date of the Interactive Videoconferencing:\nInteractiveVideoconferencing\nTuesday, October 16, 2001\nSession: 3:00 p.m.-5:00 p.m.\nLocations: Green Bay, Eau Claire, Fond du Lac, Kenosha, Mantiowoc, Marinette, Oshkosh,\nPlatteville, Rice Lake, Richland, Rhinelander, Sheboygan, Superior, Wausau, Janesville\n4"
+}

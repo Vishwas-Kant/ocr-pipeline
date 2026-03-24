@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085132083_2084.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "\"Stanton A.Giantz\"(>\"Stanlon A.Glantz)Today,May15, 200!",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "A discussion thread debates proposed changes to ASHRAE standards regarding secondhand smoke classification. Participants express concerns about public health implications and scientific evidence.",
+    "body_preview": "1:58PN\nSobject: Re: [GLOBALink North Americaj More aaughtiness atASHRAE regarding secondhand smoke\n[AuthorProfileiOueuedforDeliveny\nK\nWhere did the proposal te move secondhand smoke lo this Iower category conc irorm? It certainby flics in the face ofestablished medicaf and\npublic hcalth consensus.\nA",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Stanton Glantz",
+        "Andrew Persily",
+        "Rick Feir"
+      ],
+      "ORG": [
+        "ASHRAE"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "ASHRAE Standard 62"
+      ]
+    },
+    "action_items": [
+      "confirm if it is and if i is not Ihen would",
+      "let me know whose proposal it so ihiat I may respond to the proper aehority"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "5/15/01"
+    ]
+  },
+  "raw_text": "NAV.13.2001\nThread: Re: [GLOBALink North America}More naughtiness at ASHRAEregarding\nsecondhand smoke\nFrom:\"Stanton A.Giantz\"(>\"Stanlon A.Glantz)Today,May15, 200!\n1:58PN\nSobject: Re: [GLOBALink North Americaj More aaughtiness atASHRAE regarding secondhand smoke\n[AuthorProfileiOueuedforDeliveny\nK\nWhere did the proposal te move secondhand smoke lo this Iower category conc irorm? It certainby flics in the face ofestablished medicaf and\npublic hcalth consensus.\nAt 10:08 AM 5/15/01 -0400, Andrew Persily wTote:\nDidn' atiribute harmless to you; just wanted io make it clear that the 6Z committee didn't say tt eiiher. Again, people should reud the draf,\nform their opinions, send in comrnents and get imvoived. Thal's whal the process is all about.\nAt 6:58 AM -0700 S/1 5/01, Sianlon A. Glantz wrole: I didn'r say \"harmless.\"I said a lower hazard class.\nI am, frankly, amazed that ASHRAE is even considering this, given the huge hody of scienrific eviderce that secondhand smohe is highty\nloxic.\nAr 07:07 AM 5/J5/01 -0400, Andrew Persily wrote: The draf of addendum 62y is indeed a proposal io revise ASHRAE Stondard 62. I would\nnoi deseribe it in the lerms helow (ihe draf certainly doesn't use the word \"harmless'). but yuu can decide for yourself when it is out for\npublic reviev. That review won't commence ntil laler Ihis summer. You are welcome to comment on ihe public review of course. You can\nwatch the ASHRAE website (www.ashrae,org) for an announcement of the pubiic review, or ask a commitee memioer lo lef you know when\nihappens.\nL.et nie know if you have any ofher yueslions.\nAndy Persily, Chair SSPC 62.I\nAt 5:52 PM -0500 5/14f01, Rick Feir wrote: This sounds like an ASHRAE proposal. Could you confirm if it is and if i is not Ihen would\nplease let me know whose proposal it so ihiat I may respond to the proper aehority? For what ir ls vorth the proposel soundis reyosterous.\nHV\n\"SianlrnA.Glantz\"wrote:\n!HGLOBALink Norrh-American Discussions 1ob-infoDglobalinkory !#\nC1\n!H Fillerlnfo GTOOiX\n#\nThere is some malerial coming oud FOR PUBLIC REVIEW in an addendum called\n62y Clusses of Air, where secondhand smoke has been reclassified tu class\n2, a iower hazard class shan it was Iast rime. Farthermore, the addendum\nsays you can make it class I (harmiess) by dituting in accordance with the\n2085132083\n./vicwdet.cim7listid=2&sSubjct=Re%3A%20%SBGLOBALink%20North%20America%5D%20More%20naughiness%20at%20.AS1RAE5/1S/01"
+}

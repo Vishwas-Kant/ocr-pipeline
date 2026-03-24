@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085756090.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Maheras, John P.(Kraft): Crawford, Derek L.(Kraft)",
+    "date_sent": "",
+    "summary": "John Hoel shares a draft document for a January meeting with colleagues. The message is brief and includes an attachment.",
+    "body_preview": "Maheras, John P.(Kraft): Crawford, Derek L.(Kraft)\nDRAFT#1\nSGA Jan mtg.doc",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "John Maheras",
+        "Derek Crawford"
+      ],
+      "ORG": [
+        "Kraft"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "SGA meeting draft"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 09, 2002"
+    ]
+  },
+  "raw_text": "2085756090\nHoel, John\nFrom:\nHoel, John\nSent:\nWednesday, January 09, 2002 5:27 PM\nTo:\nSubject:\nMaheras, John P.(Kraft): Crawford, Derek L.(Kraft)\nDRAFT#1\nSGA Jan mtg.doc"
+}

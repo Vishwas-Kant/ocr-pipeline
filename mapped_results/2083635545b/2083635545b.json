@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2083635545b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Stansel",
+      "Robin"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Femandez",
+      "Henry L.; Chaikin",
+      "Karen; Comes",
+      "Cheryf M.; Daragan",
+      "Karen M.; Mao",
+      "Yuqian Y."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: GIFTS - Additional PYD Program Area Codes",
+    "date_sent": "",
+    "summary": "Eric Ostern agrees with a proposal related to additional PYD program area codes. The email is brief and confirms alignment. It reflects coordination.",
+    "body_preview": "RE: GIFTS - Additional PYD Program Area Codes\nditto\nEric Ostern,\nManager, Youth Smoking Prevention Programs",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "PYD Program Codes"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 21, 2001"
+    ]
+  },
+  "raw_text": "-\n-Original MessageFrom:\nOstern, Eric\nSent:\nWednesday. February 21, 2001 11:15 AM\nTo:\nStansel, Robin\nCc:\nFemandez, Henry L.; Chaikin, Karen; Comes, Cheryf M.; Daragan, Karen M.; Mao, Yuqian Y.\nSubject:\nRE: GIFTS - Additional PYD Program Area Codes\nditto\nEric Ostern,\nManager, Youth Smoking Prevention Programs"
+}

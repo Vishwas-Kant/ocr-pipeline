@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/tim01313.90.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "The Daily Oklahoma Times",
+    "product": "",
+    "tagline": "SOURCE: ABC Audit Report for I2 menths.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "00034576"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [
+      "September 30, 1965"
+    ],
+    "keywords": [
+      "oklahoman",
+      "sunday",
+      "over",
+      "household",
+      "coverage",
+      "source",
+      "abc",
+      "audit",
+      "report",
+      "september"
+    ],
+    "summary": "The Sunday Oklahoma Times covers 297,784 households over 20%, while The Daily Oklahoma Times covers 278,627 households.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "The Sunday Oklahoma Times"
+      ],
+      "ORG": [
+        "The Daily Oklahoma Times"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "NO\nOTHER\nNEWSPAPERS\nCOVER THE\nEMARKET LIKE\nTHE SUNDAY OKLAHOMAN\n20% OR OVER HOUSEHOLD\nCOVERAGE\nSOuRCE: ABC Audit Report for I2 months\needing September 30, 1965.\nTHEOKLAHOMAN\n& TIMES\n20% OR OVER HOUSEHOLD\nCOVERAGE\nSOURCE: ABC Audit Report for I2 menths.\nending September 30, 1965.\nTHE DAILYOKLAHOMAN\n297,784\nOKLAHOMACITYTIMES\nTHE SUNDAY OKLAHOMAN\n278,627\nTHE OKLAHOMAN & TIMES\nTIMS00034576"
+}

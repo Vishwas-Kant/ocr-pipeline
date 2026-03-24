@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2084391884a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Daugherty, Cheryl",
+    "sender_email": "",
+    "recipient_name": [
+      "Mao",
+      "Yuqian Y.; Fernandez",
+      "Henry L."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "RE: Michlgan Nelghborthood Partnership"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "000mD",
+    "date_sent": "",
+    "summary": "Cheryl Daugherty shares contact information and references communication regarding a Michigan Neighborhood Partnership. The email is brief and informational. It reflects coordination.",
+    "body_preview": "000mD\n+\u25b3\nCheryl Daugherty\nPMMC External Affairs\n202-637-1534 ph\n202-637-1599fax",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Cheryl Daugherty",
+        "Yuqian Mao",
+        "Henry Fernandez"
+      ],
+      "ORG": [
+        "PMMC"
+      ],
+      "GPE": [
+        "Michigan"
+      ],
+      "PRODUCT": [
+        "Neighborhood Partnership"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 01, 2001"
+    ]
+  },
+  "raw_text": "-Original Message\nFrom:\nDaugherty, Cheryl\nSent:\nThursday. March 01, 2001 12:41 PM\nTo:\nMao, Yuqian Y.; Fernandez, Henry L.\nCc:\nRE: Michlgan Nelghborthood Partnership\nStansel, Robin\nSubject:\n000mD\n+\u25b3\nCheryl Daugherty\nPMMC External Affairs\n202-637-1534 ph\n202-637-1599fax"
+}

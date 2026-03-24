@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085779922b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Scruggs, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Reese",
+      "Robert; Berlind",
+      "Mark; Davis",
+      "Brandie"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: conversation with Howard Wilard",
+    "date_sent": "",
+    "summary": "John Scruggs asks Brandie Davis to schedule a meeting regarding a prior conversation with Howard Willard. The message is brief.",
+    "body_preview": "Brandie:\nPlease arrange a time for me to meet with these guys tomorrow.\nThanks.\nJOHN",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Scruggs",
+        "Brandie Davis",
+        "Howard Willard"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting arrangement"
+      ]
+    },
+    "action_items": [
+      "arrange a time for me to meet with these guys tomorrow"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 27, 2001"
+    ]
+  },
+  "raw_text": "-Original Message.\nFrom:\nScruggs, John\nSent:\nTuesday, November 27, 2001 3:55 PM\nTo:\nReese, Robert; Berlind, Mark; Davis, Brandie\nSubject: RE: conversation with Howard Wilard\nBrandie:\nPlease arrange a time for me to meet with these guys tomorrow.\nThanks.\nJOHN"
+}

@@ -1,0 +1,30 @@
+{
+  "file_path": "data/email/2085108274.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains fragmented and unreadable text with no clear context. It appears corrupted. No meaningful information can be extracted.",
+    "body_preview": "[\nnsHade, Lmda\nWean\ntFw: Does Eric need t\ndel Hopkins\ncYananmnalowb\n[\n[",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "[\nnsHade, Lmda\nWean\ntFw: Does Eric need t\ndel Hopkins\ncYananmnalowb\n[\n["
+}

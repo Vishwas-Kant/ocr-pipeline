@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085134205a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Hopkins Hadoi",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: CorrectWe Card\"Version",
+    "date_sent": "",
+    "summary": "Jessica Caruthers confirms that correct YSP and We Card graphics are available and will be prepared for display fixtures. She offers to assist with any questions.",
+    "body_preview": "RE: CorrectWe Card\"Version\nLinda,\nWe have the YSP art & can easily do a fixture graphic set to the dimensions of the LCD fixture. I can\nhave both the We Card & YSP fixture graphic brought in on keylines for Monday. Please contact me if\nyou have any questions or concerns.\nThanks!\nJessica Caruthers\nTP",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jessica Caruthers",
+        "Linda Hopkins Hadel",
+        "Karen Chaikin"
+      ],
+      "ORG": [
+        "TPN"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "We Card graphic",
+        "YSP fixture graphic"
+      ]
+    },
+    "action_items": [
+      "contact me if"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Original MessageFrom:\nCanuthers, Jessica B.\nSent:\nFriday. Deoember 14, 2001 11:36 AM\nTo:\nHopkins Hadoi, Linda L.\nCe:\nChaikin, Karen\nSubject:\nRE: CorrectWe Card\"Version\nLinda,\nWe have the YSP art & can easily do a fixture graphic set to the dimensions of the LCD fixture. I can\nhave both the We Card & YSP fixture graphic brought in on keylines for Monday. Please contact me if\nyou have any questions or concerns.\nThanks!\nJessica Caruthers\nTPN\n917-663-3238"
+}

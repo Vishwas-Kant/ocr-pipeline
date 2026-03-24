@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085269158.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Philip Morris USA"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "To:",
+    "date_sent": "",
+    "summary": "Shari Teitelbaum requests input and examples to improve Sheila\u2019s PPP document and seeks guidance on evaluation ratings. The message reflects difficulty in drafting performance feedback.",
+    "body_preview": "Philip Morris USA\nImportance:\nHlighi\n<< File: SOBPPP2001_.doc >> HELPl! T'm looking for input on Sheila's PPP, which is enclosed. 'm\nstruggling with it so if you have any example I could use, or better language, please let me know. Also, 1\nhave questions on her rating.\nTHANKS.\nShari\n42",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Shari Teitelbaum",
+        "Cheryl Favale",
+        "Tom Saloun",
+        "Jeff Falvo",
+        "Sheila"
+      ],
+      "ORG": [
+        "Philip Morris USA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "PPP document"
+      ]
+    },
+    "action_items": [
+      "let me know"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 12, 2001"
+    ]
+  },
+  "raw_text": "OninalMessebaumShaniZ\nFrom:\nSent:\nWednesday.December 12, 2001 5:10 PM\nFavale, Choryl J; Saloun, Tom; Falvo, Jelf J.\n2085269158\nSubject:\nTo:\nPhilip Morris USA\nImportance:\nHlighi\n<< File: SOBPPP2001_.doc >> HELPl! T'm looking for input on Sheila's PPP, which is enclosed. 'm\nstruggling with it so if you have any example I could use, or better language, please let me know. Also, 1\nhave questions on her rating.\nTHANKS.\nShari\n42"
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2702700034.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Conrad. Nancy W.",
+    "sender_email": "",
+    "recipient_name": [
+      "Wednesday. July 25",
+      "2001 6:14 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: SCoR Executive Program Board Meeting",
+    "date_sent": "",
+    "summary": "Nancy Conrad forwards information about an executive board meeting related to the SCoR program. The message is brief.",
+    "body_preview": "FW: SCoR Executive Program Board Meeting\nImportance:\nHigh\nMO\nRE: SCoR Executive\nProgram Boa...",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Nancy Conrad"
+      ],
+      "ORG": [
+        "SCoR"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting information"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 25, 2001"
+    ]
+  },
+  "raw_text": "From:\nConrad. Nancy W.\nSent:\nTo:\nWednesday. July 25, 2001 6:14 PM\nMurillo, Joe\nSubject:\nFW: SCoR Executive Program Board Meeting\nImportance:\nHigh\nMO\nRE: SCoR Executive\nProgram Boa..."
+}

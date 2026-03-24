@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085697371.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Daragan, Karen M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Moore",
+      "Edna; Bartlett",
+      "Dede"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Washington",
+      "Shuanise; Walls",
+      "Tina; Goodale",
+      "Jennifer"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Association of Junior League International Inc.",
+    "date_sent": "",
+    "summary": "Karen M. Daragan asks colleagues for clarification on the term 'social responsibility programs'. The discussion relates to defining terminology for collaboration with operating companies and PMC.",
+    "body_preview": "Can you share definition of \"social responsibility programs\" as used below? I just want to make sure I understand\nterminology you guys are using. As you know, we wil be working with the op cos to define this for PMC.",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen M. Daragan",
+        "Edna Moore",
+        "Dede Bartlett",
+        "Shuanise Washington",
+        "Tina Walls",
+        "Jennifer Goodale"
+      ],
+      "ORG": [
+        "PMC"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [
+      "share definition of \"social responsibility programs\" as used below"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 20, 2001"
+    ]
+  },
+  "raw_text": "2085697371\n---Original Message---\nFrom:\nDaragan, Karen M.\nSont:\nTuesday, February 20, 2001 3:50 PM\nTo: Moore, Edna; Bartlett, Dede\nCc: Washington, Shuanise; Walls, Tina; Goodale, Jennifer\nSubject:RE: Association of Junior League International Inc.\nCan you share definition of \"social responsibility programs\" as used below? I just want to make sure I understand\nterminology you guys are using. As you know, we wil be working with the op cos to define this for PMC."
+}

@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085108414b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hopkins Hadel, Linda L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Hyde",
+      "John K."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Wednesday Staff Meeting",
+    "date_sent": "",
+    "summary": "Linda Hopkins requests rescheduling a staff meeting due to travel and vacation conflicts. She apologizes for the inconvenience. The email reflects coordination.",
+    "body_preview": "RE: Wednesday Staff Meeting\nDid Michelle follow up with you to ask if we could do it next week instead? My schedule has been awful due to travel\nand some vacation starting tomorrow? Sorry for the inconvenience.\nLinda Hadel Hopkins\nYouth Smoking Prevention",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins",
+        "John Hyde"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Staff Meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 25, 2001"
+    ]
+  },
+  "raw_text": "Original Message\nFrom:\nHopkins Hadel, Linda L.\nSent:\nWednesday, July 25, 2001 8:17 AM\nTo:\nHyde, John K.\nSubject:\nRE: Wednesday Staff Meeting\nDid Michelle follow up with you to ask if we could do it next week instead? My schedule has been awful due to travel\nand some vacation starting tomorrow? Sorry for the inconvenience.\nLinda Hadel Hopkins\nYouth Smoking Prevention"
+}

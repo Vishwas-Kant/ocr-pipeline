@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2505168430.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Beane, Tim P.",
+    "sender_email": "",
+    "recipient_name": [
+      "McAlpin",
+      "Loreen; Alonso",
+      "Hector; Cox",
+      "Richard H; Kassman",
+      "Allen; Lily",
+      "A. Cliff; Nyffeler",
+      "Urs;"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Draf SRRC Agenda",
+    "date_sent": "",
+    "summary": "Tim Beane suggests consolidating presentation topics and confirms time allocation for an SRRC agenda. The message is brief.",
+    "body_preview": "RE: Draf SRRC Agenda\nSent:\n07-Jan-2000 10:40 PM\nPlease combine Clif and I together for the 1999 accomplishments and 2000 plans. 90 minutes will be\nImportance:\nNormal\nsufficient. Thanks",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Tim Beane"
+      ],
+      "ORG": [
+        "SRRC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Agenda planning"
+      ]
+    },
+    "action_items": [
+      "combine Clif and I together for the 1999 accomplishments and 2000 plans"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "RE: Draft SRRC Agenda\n2505168430\nPage 1 of 1\n\u00d7?\nCopy\nFrom:\nBeane, Tim P.\nTo:\nMcAlpin, Loreen; Alonso, Hector; Cox, Richard H; Kassman, Allen; Lily, A. Cliff; Nyffeler, Urs;\nReininghaus, Wolf; Solana, Rick P.\nCe:\nBugg, Joy J.; Allison, Jo; Whetzal, Mary Alice; Townsend, Sue V.: Gilbert, Margaret; Guibert, Corinne\nu\nSubject:\nRE: Draf SRRC Agenda\nSent:\n07-Jan-2000 10:40 PM\nPlease combine Clif and I together for the 1999 accomplishments and 2000 plans. 90 minutes will be\nImportance:\nNormal\nsufficient. Thanks"
+}

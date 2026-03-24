@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2083647800b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Fisher, Scoltt",
+    "sender_email": "",
+    "recipient_name": [
+      "Crawford",
+      "Derek; Kiely",
+      "Marianne; Lucas",
+      "Paul; McCarthy",
+      "Joanne; McDaniel",
+      "Janice; Paluszek",
+      "Mat"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Daragan",
+      "Karen M.; Inmann",
+      "Pam"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: AG-ABC Contacts",
+    "date_sent": "",
+    "summary": "Scott Fisher forwards an urgent request related to AG-ABC contacts, asking recipients to take immediate action. The email is brief and directive. It reflects coordination.",
+    "body_preview": "Janice, Derek, Paul: This requires your immediate attention. Thanks.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Scott Fisher",
+        "Janice McDaniel"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Contact List"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 31, 2000"
+    ]
+  },
+  "raw_text": "-Original Message\nFrom:\nFisher, Scoltt\nSent:\nMonday. July 31, 2000 1:31 PM\nTo:\nCrawford, Derek; Kiely, Marianne; Lucas, Paul; McCarthy, Joanne; McDaniel, Janice; Paluszek, Mat\nCc:\nDaragan, Karen M.; Inmann, Pam\nSubject: FW: AG-ABC Contacts\nJanice, Derek, Paul: This requires your immediate attention. Thanks."
+}

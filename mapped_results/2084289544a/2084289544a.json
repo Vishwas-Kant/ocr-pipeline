@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2084289544a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Cusato",
+      "Denise"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Today's Analysts Comments",
+    "date_sent": "",
+    "summary": "Sharon James apologizes for inconvenience and confirms she will fax analyst comments. The email is brief and transactional. It reflects communication.",
+    "body_preview": "RE: Today's Analysts Comments\nIWI Fax it to you. Sorry for any inconvenience this may have caused you.\nSharon",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Sharon James",
+        "Denise Cusato"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Analyst Comments"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 18, 2000"
+    ]
+  },
+  "raw_text": "OriginalMessageFrom:\nJames, Sharon M,\nSent:\nTuesday, January 18, 2000 11:26 AM\nTo:\nCusato, Denise\nSubject:\nRE: Today's Analysts Comments\nIWI Fax it to you. Sorry for any inconvenience this may have caused you.\nSharon"
+}

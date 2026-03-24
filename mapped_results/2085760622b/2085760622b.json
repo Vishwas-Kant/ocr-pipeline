@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085760622b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Nicoli",
+      "David;Borelli",
+      "Thomas"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Heads Up -- Aprll 3, 2001",
+    "date_sent": "",
+    "summary": "John Hoel questions why certain updates were not shared with his team and requests improved communication. The message is critical.",
+    "body_preview": "Importance: High\nGentlemen,\nWhy am I, SGA, GA, etc. not receiving Heads up? The only way I found out about this\nwas when Henry came bounding in my office. Please help.\nJohn",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "David Nicoli",
+        "Thomas Borelli"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Heads Up update"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Aprll 3, 2001",
+      "April 03, 2001"
+    ]
+  },
+  "raw_text": "-Original Message---\nFrom: Hoel, John\nSent: Tuesday, April 03, 2001 9:29 AM\nTo:Nicoli, David;Borelli, Thomas\nSubject: FW: Heads Up -- Aprll 3, 2001\nImportance: High\nGentlemen,\nWhy am I, SGA, GA, etc. not receiving Heads up? The only way I found out about this\nwas when Henry came bounding in my office. Please help.\nJohn"
+}

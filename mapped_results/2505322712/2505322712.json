@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2505322712.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "EESCALER--V0s0212A Andreas Gembler"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "DDANGOOR--vUs0212A David Dangoor"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "JAPAN WEEKLY HIGHLIGHTS - W/E JULY 30, 1997",
+    "date_sent": "",
+    "summary": "A forwarded message shares Japan weekly highlights and distribution details among multiple recipients. The message is informational.",
+    "body_preview": "PO:\nA. Gembler\nrom:\nJ. A. scully\nRe:\nJapan Weekly Highlights - W/E July 30, 1997\nmarket sales (units in millions):",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Thomas Kobayashi"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Japan"
+      ],
+      "PRODUCT": [
+        "Weekly highlights"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "08/01/97",
+      "JULY 30, 1997",
+      "July 30, 1997"
+    ]
+  },
+  "raw_text": "Forwarding note from TKoBAyAs--vAu0002a 08/01/97 15:18 ***\nTO:\nEESCALER--V0s0212A Andreas Gembler\nCC:\nDDANGOOR--vUs0212A David Dangoor\nDDAVIES --vCH002lA Davies, David\nEISCOMM --VUS0212A\nEIS\nGBIBLE\n--vus0212A Bible,Geoffrey\nEGOLDBER--VAU0002A\nHENRY GOLDBERG\nJKUNZ\n--VCH0021A\nKunz, Jean-Claude\nLCAMILLE--VUS0212A\nCamilleri,Louis\nPEUCKERL--PMCUSNY\nPeuckert, Lauxo\nPHENDRYS--VCH0021A\nHendrys, Paul\nMCVICKER--PMCUSNY\nMcvicker, Robert\nDCRAFT\n--V0S0212A\nRAY SNOW\nTKEARNS --VUS0212A\nThomas Kearns\nTLINDON --VUS0212A\nLindon,Tim\nDSTARK\n--VUS0212A\nWilliam H. Webb\nDCUMMING--VUS0212A\nDon Cummings\nDDEVITRE--VUS0212A\nDevitre,Dinyar\nJMUNRO2--VUS0212A\nJuan Munro\nMGOLDBER--VUS0212A Goldberg,Marc\nPBARNEs --vAuOo02A Peter Barnes\nPSCHREER--VuS0212A Peter Schreer\nSPARRIsE--vus0212A Parrish, Steven\nFrOIN: TKOBAYAS\nSubjeCt: JAPAN WEEKLY HIGHLIGHTS - W/E JULY 30, 1997\nPO:\nA. Gembler\nrom:\nJ. A. scully\nRe:\nJapan Weekly Highlights - W/E July 30, 1997\nmarket sales (units in millions):"
+}

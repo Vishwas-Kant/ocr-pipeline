@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085724809a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Abshaw",
+      "Bily:Camovale",
+      "Mary; D'Angelo",
+      "Stephanie; Dumpert",
+      "Jessica; McCormick",
+      "Brendan; Merio",
+      "Ellen; Mitola",
+      "Michele:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Valerie Vomisano",
+    "date_sent": "",
+    "summary": "Karen Kilcullen relays a call from Valerie Vomisano regarding a story about women and provides contact information for follow-up. The message is brief.",
+    "body_preview": "Valerie Vomisano\ncalled re: story she's doing on women\nReceptionist took this call so I have no other details:\n561/279-7827\n103",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Kilcullen",
+        "Valerie Vomisano",
+        "Brendan McCormick",
+        "Michael Pfeil"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Media story"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "-Original MessageFrom:\nKilcullen, Karen A. (PMU)\nSent:\nThursday. October 04. 2001 12:29 PM\nTo:Abshaw, Bily:Camovale, Mary; D'Angelo, Stephanie; Dumpert, Jessica; McCormick, Brendan; Merio, Ellen; Mitola, Michele:\nMurphy, Philip; Palmer, Rochelle; Pfeil, Michael; Riggie, Robert; Ryan, Thomas; Tapie, Monique\nSubject:\nValerie Vomisano\ncalled re: story she's doing on women\nReceptionist took this call so I have no other details:\n561/279-7827\n103"
+}

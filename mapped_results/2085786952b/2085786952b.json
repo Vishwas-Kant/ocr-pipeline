@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085786952b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Baldaino, Marlene M. on behalf of Lund, Nancy B.",
+    "sender_email": "",
+    "recipient_name": [
+      "Horgan",
+      "Jeff P."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Blackberry Information",
+    "date_sent": "",
+    "summary": "Marlene Baldaino provides BlackBerry ID details for Nancy Lund after clarifying a prior misunderstanding. The message is informational.",
+    "body_preview": "RE: Blackberry Information\n\"'m sorry I just realized you were asking for Nancy's blackberry ID numbers. I just sent you my ID numbers. Below are\nNancy's:\nSN:031/14/082827 CSN:4Z0CFS35M1ET\nMarlene Baldaino\nAssistant to Nancy Lund\n(917)663-3004\nMarlene.M.Baldaino@PMUSA.com",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Marlene Baldaino",
+        "Nancy Lund",
+        "Jeff Horgan"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "BlackBerry ID"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Februarny 15, 2002"
+    ]
+  },
+  "raw_text": "Baldaino, Marlene M.\nFrom:\nBaldaino, Marlene M. on behalf of Lund, Nancy B.\nSent:\nFriday, Februarny 15, 2002 11:25 AM\nTo:\nHorgan, Jeff P.\nSubject:\nRE: Blackberry Information\n\"'m sorry I just realized you were asking for Nancy's blackberry ID numbers. I just sent you my ID numbers. Below are\nNancy's:\nSN:031/14/082827 CSN:4Z0CFS35M1ET\nMarlene Baldaino\nAssistant to Nancy Lund\n(917)663-3004\nMarlene.M.Baldaino@PMUSA.com"
+}

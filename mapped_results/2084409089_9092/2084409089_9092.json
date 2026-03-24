@@ -1,0 +1,23 @@
+{
+  "file_path": "data/advertisement/2084409089_9092.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "",
+    "product": "",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [],
+    "summary": "",
+    "sentiment": "",
+    "raw_entities": {}
+  },
+  "raw_text": ""
+}

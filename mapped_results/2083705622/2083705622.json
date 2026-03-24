@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2083705622.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Coffey, Kathy",
+    "sender_email": "",
+    "recipient_name": [
+      "Friedman",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: UK ACoP",
+    "date_sent": "",
+    "summary": "Kathy Coffey acknowledges instructions from Mark Friedman regarding UK ACoP and confirms she will proceed accordingly. The email is brief and confirms action. It reflects communication.",
+    "body_preview": "RE: UK ACoP\nThanks, Mark, I will do exactly that!\nKatty Coffey, ex. 3744",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kathy Coffey",
+        "Mark Friedman"
+      ],
+      "ORG": [],
+      "GPE": [
+        "UK"
+      ],
+      "PRODUCT": [
+        "ACoP"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "70.K.\n2083705622\nCoffey, Kathy\nFrom:\nCoffey, Kathy\nSent:\nFriday, March 31. 2000 11:35 AM\nTo:\nFriedman, Mark\nSubject:\nRE: UK ACoP\nThanks, Mark, I will do exactly that!\nKatty Coffey, ex. 3744"
+}

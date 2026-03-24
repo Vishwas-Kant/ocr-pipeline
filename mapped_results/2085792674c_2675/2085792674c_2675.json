@@ -1,0 +1,36 @@
+{
+  "file_path": "data/email/2085792674c_2675.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains fragmented scheduling information without sufficient context.",
+    "body_preview": "",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Sue Townsend"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Schedule"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 12, 2001"
+    ]
+  },
+  "raw_text": "2085792674C\n2\nTuesday, June 12, 2001 8:43 AM\nTownsend, Sue V.\nSent:\nTo:"
+}

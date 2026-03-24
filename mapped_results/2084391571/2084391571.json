@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2084391571.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Thursday",
+      "March 22",
+      "2001 5:55 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Daragan, Karen M.",
+    "date_sent": "",
+    "summary": "Yuqian Mao informs Karen Daragan that a hard copy of the Falling Creek Boys & Girls Club overview has been printed for review. The email is brief and logistical. It reflects coordination.",
+    "body_preview": "Daragan, Karen M.\nFalling Creek B&GC overvlew\nJOC\u25b3OO\nKD, I printed out the hard copy for your review as well.Thanks. YM",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Yuqian Mao",
+        "Karen Daragan"
+      ],
+      "ORG": [
+        "Boys & Girls Club"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Falling Creek Overview"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 22, 2001"
+    ]
+  },
+  "raw_text": "2084391571\nMao, Yuqian Y.\nFrom:\nSent:\nMao, Yuqian Y.\nTo:\nThursday, March 22, 2001 5:55 PM\nSubject:\nDaragan, Karen M.\nFalling Creek B&GC overvlew\nJOC\u25b3OO\nKD, I printed out the hard copy for your review as well.Thanks. YM"
+}

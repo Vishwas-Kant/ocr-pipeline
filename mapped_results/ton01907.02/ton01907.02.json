@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/ton01907.02.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tobacco Institute",
+    "product": "Cigarette",
+    "tagline": "So, does cigarette smoke endanger nonsmokers?",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "000017600"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Smoke",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "smoke",
+      "cigarette",
+      "most",
+      "air",
+      "answers",
+      "asked",
+      "about",
+      "cigarettes",
+      "what",
+      "again"
+    ],
+    "summary": "Cigarette smoke is diluted by surrounding air and minimal to nonsmokers.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Smokers"
+      ],
+      "ORG": [
+        "Tobacco Institute"
+      ],
+      "GPE": [
+        "Smoke"
+      ],
+      "PRODUCT": [
+        "Cigarette"
+      ]
+    }
+  },
+  "raw_text": "Answers to the\nmost asked questions about cigarettes.\nQUESTION\nWHAT\nThe logical and obvious thing: cigarette smoke is immediately\ndiluted by surrounding air.\n6\nHAPPENS\nAnd measurements of cigarette smoke in the air, taken under\nrealistic conditions, show again and again that thene is minimal\ntobacoo smoke in the air we breathe.\nTO CIGARETTE\nIn lact, based on one study, which measured nicotine in the\naic it has been said that a nonsmoker would have to spend IOO\nstraight hours in a smoke-filled room to consume the equivalent of\nSMOKE\na single filter-tipped cigarette. Thaf's what wo mean by minimal.\nSo, does cigarette smoke endanger nonsmokers?\nIn his most recent report, the Surgeon General no fan of\nIN THE AIR?\nsmoking. said that the available evidence is not sufficient to conclude that other people's smoke causes disease in nonsmokers.\nIn our view, smoking is an adult custom and the decision to\nsmoke should be based on mature and informed individual freedom of choice.\nFor more information, write for our booklet\n\"Answers to the most asked quesfions about\ncigarettes.\" Address: The Tobacco Institute, Suite\n866, 1875 Eye Street Northwest Washington, D.C.\nAnswers to\n20OO6. We offer it in the belief that full and Ireo\nguestians\nthe most asks\ndiscussion of these important public issues is in the\nclerete\nbaut\npublic inlerest\nWEIGH BOTH SIDES\nBEFORE YOU TAKE SIDES.\nTLKU 000017600"
+}

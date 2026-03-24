@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085119277a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chang. Yen",
+    "sender_email": "",
+    "recipient_name": [
+      "Baman",
+      "Shari L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FYI",
+    "date_sent": "",
+    "summary": "Yen Chang notifies Shari Barman about a shipment containing tote bags and a YSP brochure and inquires about a pending Phillies contract. She also confirms receipt of another contract.",
+    "body_preview": "FYI\nShari . A package with 4 tote bags and a YSP brochure was sent out to you today.\nYou should receive it tomorrow. Also, I received the Valley Green Inn contract\ntoday but have not yet received the Phillies contract. Should it be here by now?\nYen Chang\nYouth SmoKing Prevention\n(917)663-3554\n13",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Yen Chang",
+        "Shari Barman"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP brochure",
+        "Phillies contract",
+        "Valley Green Inn contract"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Aprll 09, 2001"
+    ]
+  },
+  "raw_text": "Chang,Yen\nFrom:\nChang. Yen\nSent:\nMonday, Aprll 09, 2001 7:33 PM\nTo:\nBaman, Shari L.\nSubject:\nFYI\nShari . A package with 4 tote bags and a YSP brochure was sent out to you today.\nYou should receive it tomorrow. Also, I received the Valley Green Inn contract\ntoday but have not yet received the Phillies contract. Should it be here by now?\nYen Chang\nYouth SmoKing Prevention\n(917)663-3554\n13"
+}

@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2084194479.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Lee, Doris M",
+    "sender_email": "",
+    "recipient_name": [
+      "Katz",
+      "Reuben T."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Manrique",
+      "Mela"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Cc:",
+    "date_sent": "",
+    "summary": "Doris Lee discusses quantity details for a promotion and asks Mela Manrique to confirm any updates. The email reflects coordination.",
+    "body_preview": "Manrique, Mela\nRE: May B1G1F Uniflex\n20,000 unless Mela has changed it. Mela, please advise. Thanks - Doris",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Doris Lee",
+        "Reuben Katz",
+        "Mela Manrique"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "B1G1F Promotion"
+      ]
+    },
+    "action_items": [
+      "advise"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 16, 1999"
+    ]
+  },
+  "raw_text": "2084194479\nManrigue, Mela\nFrom:\nLee, Doris M\nSent:\nTuesday, February 16, 1999 8:15 AM\nTo:\nKatz, Reuben T.\nSubject:\nCc:\nManrique, Mela\nRE: May B1G1F Uniflex\n20,000 unless Mela has changed it. Mela, please advise. Thanks - Doris"
+}

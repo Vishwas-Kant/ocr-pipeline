@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085778355.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Hurwitz, Even",
+    "date_sent": "",
+    "summary": "Mark Berlind discusses a draft response to a policy on banning foreign tobacco and questions how economic benefits should be framed. The message is analytical.",
+    "body_preview": "Hurwitz, Even\nFW: Response to bill on ban of foreign tobacco and ultimate phase out of industry\nONLY FOR THE USE OF THE ADDRESSEE. IF YOU RECEIVED THIS COMMUNICATION IN ERROR, PLEASE\nNOTIFY US IMMEDIATELY BY TELEPHONE AT 917-663-3134\nHas Laurie seen C-115 yet? And, even if that policy does not speci",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Even Hurwitz",
+        "Laurie"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Policy response draft"
+      ]
+    },
+    "action_items": [
+      "NOTIFY US IMMEDIATELY BY TELEPHONE AT 917-663-3134"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 05, 2001"
+    ]
+  },
+  "raw_text": "2085778355\nPabst,Joanne\nFrom:\nBerlind, Mark\nSent:\nFriday, October 05, 2001 9:05 AM\nTo:\nSubject:\nHurwitz, Even\nFW: Response to bill on ban of foreign tobacco and ultimate phase out of industry\nONLY FOR THE USE OF THE ADDRESSEE. IF YOU RECEIVED THIS COMMUNICATION IN ERROR, PLEASE\nNOTIFY US IMMEDIATELY BY TELEPHONE AT 917-663-3134\nHas Laurie seen C-115 yet? And, even if that policy does not specifically preclude the argument made here, doesn't it at\nleast suggest that the document should make clear that, while growers and workers may beneft as individuals from their\njobs, we're not suggesting that there is an economic benefit to society from tobacco consumption?"
+}

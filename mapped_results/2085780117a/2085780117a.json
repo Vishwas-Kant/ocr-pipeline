@@ -1,0 +1,51 @@
+{
+  "file_path": "data/email/2085780117a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Scruggs",
+      "John; Roberts",
+      "Peggy;Poole",
+      "Jay;Parrish",
+      "Steve; Tovar",
+      "David;Davies",
+      "David; Macauley",
+      "Jack; Nelson",
+      "Donald (WashDC);"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "L.A. Times artidle",
+    "date_sent": "",
+    "summary": "David Tovar shares an article from the LA Times with colleagues for review. The message is brief and informational.",
+    "body_preview": "Berlind, Mark",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "David Tovar",
+        "John Scruggs",
+        "Peggy Roberts",
+        "Mark Berlind"
+      ],
+      "ORG": [
+        "LA Times"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "News article"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 19, 2001"
+    ]
+  },
+  "raw_text": "-Oriqinal MessageFrom:\nTovar, David\nSent:\nMonday, November 19, 2001 8:40 AM\nTo:\nScruggs, John; Roberts, Peggy;Poole, Jay;Parrish, Steve; Tovar, David;Davies, David; Macauley, Jack; Nelson, Donald (WashDC);\nSubject: L.A. Times artidle\nBerlind, Mark"
+}

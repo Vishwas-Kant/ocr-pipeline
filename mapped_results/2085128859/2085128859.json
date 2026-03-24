@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085128859.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "a resource planning perspective. Selected case studies are included and background",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "david.nicoli@us.pm.com"
+    ],
+    "cc_name": [
+      "GARY AUXIER/BM/Y&R Inc@YRINC",
+      "JOHN CLARKE/BM/Y&R Inc",
+      "Jordana"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "CSR Plan",
+    "date_sent": "",
+    "summary": "Lorenca shares materials and recommendations for developing a five-year CSR plan, including case studies and best practices. She offers support in collaborating on CSR strategy development.",
+    "body_preview": "David,\nOne of the areas we discussed was the need to develop a five-year CSR plan something I\nknow your team is already creating. I have asked Jordana Friedman, our CSR expert, to\nprovide some guidelines based on cross-industry best practices. Some of these steps are\nalready in process at PM, but I",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Lorenca",
+        "David Nicoli",
+        "Jordana Friedman"
+      ],
+      "ORG": [
+        "Philip Morris",
+        "Y&R Inc"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "CSR Plan"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "05/02/2001"
+    ]
+  },
+  "raw_text": ".\u300bCSR Plan\nPage 1 of 1\n0\nNew Memo\n2\nFonward\n\u2461Reply\n\u2461\nEdit\nDelete\n00 10\nCopyll:\nLORENCA\nTo:david.nicoli@us.pm.com\nROSAL\nSent by:\ncc:GARY AUXIER/BM/Y&R Inc@YRINC, JOHN CLARKE/BM/Y&R Inc, Jordana\nMonique\nFriedman/Y&RInc@YRINC\nSellers\nbcc:\n05/02/2001\n10:33 AM\nSubject:CSR Plan\nDavid,\nOne of the areas we discussed was the need to develop a five-year CSR plan something I\nknow your team is already creating. I have asked Jordana Friedman, our CSR expert, to\nprovide some guidelines based on cross-industry best practices. Some of these steps are\nalready in process at PM, but I think it's worthwhile to take a bird's eye view, particularly\nfrom a resource planning perspective. Selected case studies are included and background\ninformation on key issues and significant trends in corporate social responsibility.\nI realize this is more than you asked for but hope it will be helpful. David, we'd be happy\nto discuss these ideas with you and/or your staff and would welcome the opportunity to\nwork with your team to develop a CSR plan specifically for Philip Morris.\nBest regards,\nLorenca\n2085128859\nCSR issues and trendsdocCSR. development overview.doc\nL\u4e86\nThi is an ntereshig p\u00e8ce of worte\nthat Jordaa hos done forDawidN.\nMakes fo good Teasg\n004eb274?OpenDocumen522001"
+}

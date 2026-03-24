@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085213140.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Lusky",
+      "Matthew F."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Hopkins Hadel",
+      "Linda L."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: WE CARD STATUS - January 15, 2002",
+    "date_sent": "",
+    "summary": "Karen Chaikin forwards a report on We Card status and advises Matthew Lusky to coordinate with Linda Hopkins for continued distribution. The message is instructional.",
+    "body_preview": "FW: WE CARD STATUS - January 15, 2002\nI always circulated the enclosed reports to a number of people in diferent departments. You may\nMatt,\nwant to talk to Linda about your continuing to do so.\nI can fill you in more as to what this memo looked like when I see you later today.\nKaren Chaikin\nTrade an",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Matthew Lusky",
+        "Linda Hopkins Hadel"
+      ],
+      "ORG": [
+        "Trade and Business Compliance"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "We Card report"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "reports to a number of people in diferent departments"
+    ],
+    "mentioned_dates": [
+      "January 15, 2002",
+      "January 18, 2002"
+    ]
+  },
+  "raw_text": "2085213140\nLusky, Matthew F.\nFrom:\nChaikin, Karen\nSent:\nFriday, January 18, 2002 9:51 AM\nTo:\nLusky, Matthew F.\nCc:\nHopkins Hadel, Linda L.\nSubject:\nFW: WE CARD STATUS - January 15, 2002\nI always circulated the enclosed reports to a number of people in diferent departments. You may\nMatt,\nwant to talk to Linda about your continuing to do so.\nI can fill you in more as to what this memo looked like when I see you later today.\nKaren Chaikin\nTrade and Business Compliance"
+}

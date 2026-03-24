@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085795961a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "solana.Rick P. <Rick.P.Solanaepmusa.com>"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Bugg.oyJ."
+    ],
+    "cc_email": [
+      "Joy.J.Bugg@pmusa.com"
+    ],
+    "reply_to": "",
+    "subject": "Contracts",
+    "date_sent": "",
+    "summary": "Edward Sanders discusses contract insurance requirements and requests adjustments for international agreements. The message is detailed and policy-oriented.",
+    "body_preview": "Rick,\nLoreen has informed me chat you have the authority to waive Risk Management's\ninsurance requirements for cortraccs.\nAs you krow the scandard agreement for Us contreccs\nrequires statutory worxers' comprnsation in accordarce with state and local roquircments;\nmployer's liability with a limi: o:",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Edward Sanders",
+        "Rick Solana"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Europe"
+      ],
+      "PRODUCT": [
+        "Contracts"
+      ]
+    },
+    "action_items": [
+      "yease also ask hor if sho could delete t"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "12/11/012"
+    ]
+  },
+  "raw_text": "--Oricinal Message--\nKrom: \"Sanders,sdward <Sanders.Edward@gmintl.ch>\nScr:t: 12/11/012:56:13 PM\nTo: \"solana.Rick P. <Rick.P.Solanaepmusa.com>\nCc: \"Bugg.oyJ.\" <Joy.J.Bugg@pmusa.com>,\"Carchman. Loreen\"\n<Loreer..L.Carchman@pmusa.com>\nSubject:Contracts\nRick,\nLoreen has informed me chat you have the authority to waive Risk Management's\ninsurance requirements for cortraccs.\nAs you krow the scandard agreement for Us contreccs\nrequires statutory worxers' comprnsation in accordarce with state and local roquircments;\nmployer's liability with a limi: o: $1.Ooo,Ooo; comprehensive genera: liabili=y with\n:iabil:=y 1imits of at leas: s5,Ooo,o00: and corprehensive automobile 1iability for al1\nvehicles with limits of no _css char: $5.Ooo,Ooo. These requirements are ro: viable for\nthe c:on:racts I am worxing on for cwo reasons.\nConsultants wro actua_ly operace a\nbis:ness, such as Pete= ee, are obligated co carry insurance to be in compliance with\nW.\nHowever. insuzance req:irements outside o the Us aro diffcrent for :hose\nroqu:rud ir: ihe us. for private irdividuals - professors at criversities or doc:orr who\nwork for a hospiLal - no insurance requirement shouid bo necessary. Furopean conLracts\nthat. hsve been written fo consu_tarts and are currently in forco nave abnolu.ely o\ninsurcnce rogcirement.\nl am currentiy working on two concracts.\nThc firut is for PeLer Lee.\n.N.Lec\nStatistics and Computing Ltd. cazrios i:surance :haL a in corpliance wi=h UK law.\nIhave\nobtained a complete list of the po:icics. If you cou_d draf: a nole to Paula Desel asking\nLhul Lhese requirements be incorporeced into the contract., would greatly apprecia=e it.\nTF needed, I car fax you copies of all of the :n:ormation. I have already passed this\ninformmaLion orio ?aula.\nHowever, Risk Managomont does rot: ave Lne authorizatior o amend\nheir requiremercs.\nTae gecond contxact is for Dr. Bernard swymghedauw, who is or: Lhe staff at LHopital\nLariboisiexe in Paris.\nWould yo io xird cnough to send a note to Paua authorizing her\nto delete the insirarco clause entire'y.\nnlso as long as you are communicating with\n2ala, would you yease also ask hor if sho could delete t.he U.s. regulations regarding\nexperses.\nBuzopear golicy roquires rece'pcs for all experses, ro matter now small.\nCT\nche other hand, dxinks (within reason) arc a allowable expense as are hotel mini bars\n(also wit}in zeason).\nrt:arku in advance.\nTed"
+}

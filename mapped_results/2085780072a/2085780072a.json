@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085780072a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Carcich, Claire",
+    "sender_email": "",
+    "recipient_name": [
+      "Whidden",
+      "Roger; Keane",
+      "Denise; Murphy",
+      "Virginia; Prinoe",
+      "James; Hunwitz",
+      "Even; Berlind",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "PW: Support of Public Health Message - Proposed Policy Statement, SEC and Web Site Revisions",
+    "date_sent": "",
+    "summary": "Claire Carcich shares updates on a proposed public health policy statement and notes that changes will be reflected on the PM USA website.",
+    "body_preview": "PW: Support of Public Health Message - Proposed Policy Statement, SEC and Web Site Revisions\nImportance: High\nThis change will be reflected on the PM USA website tomorrow.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Claire Carcich",
+        "Roger Whidden",
+        "Denise Keane"
+      ],
+      "ORG": [
+        "PM USA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Policy statement"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 20, 2001"
+    ]
+  },
+  "raw_text": "Original Message\u2026\nFrom:\nCarcich, Claire\nSent:\nTuesday, November 20, 2001 5:03 PM\nTo:\nWhidden, Roger; Keane, Denise; Murphy, Virginia; Prinoe, James; Hunwitz, Even; Berlind, Mark\nSubject:\nPW: Support of Public Health Message - Proposed Policy Statement, SEC and Web Site Revisions\nImportance: High\nThis change will be reflected on the PM USA website tomorrow."
+}

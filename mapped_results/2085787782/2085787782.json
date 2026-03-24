@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085787782.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Suter, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Counts, Mary Ellen; Lewis, Jane Y.",
+    "date_sent": "",
+    "summary": "Eric Suter discusses revisions to a cover letter regarding Minnesota regulation and seeks confirmation from colleagues. The message is collaborative.",
+    "body_preview": "Counts, Mary Ellen; Lewis, Jane Y.\nRE: Minnesota Regulation\nMary Ellen,\nJane and I traded some voicemals about the cover letter earlr this week and I think we concluded that we should delete\nhe paragraph that references the 1999 industry comments on the DoH reporting form but otherwise leave it unch",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Suter",
+        "Mary Ellen Counts",
+        "Jane Lewis"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Minnesota"
+      ],
+      "PRODUCT": [
+        "Cover letter"
+      ]
+    },
+    "action_items": [
+      "let me know if you have concerns that extend beyond the"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 23, 2002"
+    ]
+  },
+  "raw_text": "Dierkes, Jo S.\n2085787782\nFrom:\nSuter, Eric\nSent:\nWednesday, January 23, 2002 5:58 PM\nTo:\nSubject:\nCounts, Mary Ellen; Lewis, Jane Y.\nRE: Minnesota Regulation\nMary Ellen,\nJane and I traded some voicemals about the cover letter earlr this week and I think we concluded that we should delete\nhe paragraph that references the 1999 industry comments on the DoH reporting form but otherwise leave it unchanged.\nJane, is this consistent with your understanding?) Please let me know if you have concerns that extend beyond the\ncomment language.\nEric"
+}

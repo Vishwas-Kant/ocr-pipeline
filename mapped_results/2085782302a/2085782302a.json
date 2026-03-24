@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085782302a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Berlind",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Birde",
+      "Della; Colby",
+      "Dolly"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "PW: Amy's Goodbye",
+    "date_sent": "",
+    "summary": "Theresa Hamilton-Walsh asks Mark Berlind about handling approvals for internal communications following Amy\u2019s departure. The message is administrative.",
+    "body_preview": "PW: Amy's Goodbye\nMark: We sent Amy alot of our internal communications articles (we currentiy send you speeches and some\ninternetintranet items) - should we now send them to you for approval or wil there be someone else taking Amy's\nplace? Don't want to inundate you witn items. Let me know \u2013 thanks",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Theresa Hamilton-Walsh",
+        "Mark Berlind",
+        "Amy"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Internal communications"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 28, 2002"
+    ]
+  },
+  "raw_text": "--OriginalMessageFrom:\nHamilton-Walsh, Theresa\nSent:\nMonday, January 28, 2002 9:53 AM\nTo:\nBerlind, Mark\nCc:\nBirde, Della; Colby, Dolly\nSubject:\nPW: Amy's Goodbye\nMark: We sent Amy alot of our internal communications articles (we currentiy send you speeches and some\ninternetintranet items) - should we now send them to you for approval or wil there be someone else taking Amy's\nplace? Don't want to inundate you witn items. Let me know \u2013 thanks.\nThieresa Jamilion-Walsh\nSuperrrisor, Communicalion Sererices\n(917) 663-3106"
+}

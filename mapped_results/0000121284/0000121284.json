@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/0000121284.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Reader's Digest",
+    "product": "Cigarettes",
+    "tagline": "YOURSMOKE!",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "660028901"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Nicotine, Filter",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "smoke",
+      "reader",
+      "digest",
+      "tells",
+      "why",
+      "cigarette",
+      "will",
+      "viceroy",
+      "ana",
+      "cigarete"
+    ],
+    "summary": "The Reader's Digest article discusses how smoking cigarettes can be harmful to health.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Jonny"
+      ],
+      "ORG": [
+        "Reader's Digest"
+      ],
+      "GPE": [
+        "Nicotine",
+        "Filter"
+      ],
+      "PRODUCT": [
+        "Cigarettes"
+      ]
+    }
+  },
+  "raw_text": "1950\nReader's Digest\nANA\n-\n.\n1\nTELLS WHY\nCIGARETE\nSMOKE\nIS BETER FOR YOUR HEALTH\n.Tells How Cigarette Filiers Take Out Nicorine\nWTHOUT FAlL, read the article in the Jonnary issue of the Reader's Digest, \"iou\nHarmfal Are Cigarettes?\" You will see why...if you smoke over eight cigareltes\na day...yoa will want to seitch TODAY to the cigarette which flters your smoke!\nTHIS\nWOXI SHOULD KNOW\nIS THE TIP\nTHE NICOTINE AND\nTHATFILTERS\nTARS TRAPPED\" BY THIS\nYOURSMOKE!\nVICEROY FLTER\nBa Vaery E ha T30e\nCAHNOT REACH\nw Yieerey viil ceen yee\nMeaieeaAAe\ney\nYOUR THROAT OR\ndyeod\nLUINGS!\nVICEROY FILTERS\n660028901\nCEROY\nYOUR SMOKE!\nC\nGARETTE\nJilter"
+}

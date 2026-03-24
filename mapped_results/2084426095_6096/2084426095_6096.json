@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/2084426095_6096.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "newdrugcompoundingservice",
+    "product": "drug compounding",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "00\n2084426095",
+      "11707-3810"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "New York",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "new",
+      "ramer",
+      "didprosljkesoros",
+      "mari",
+      "boro",
+      "menth",
+      "malds",
+      "ios",
+      "remembering",
+      "cardina"
+    ],
+    "summary": "New drug compounding service in New York.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "MARI.BORO",
+        "David D. Kirkpatrick"
+      ],
+      "ORG": [
+        "newdrugcompoundingservice"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "drug compounding"
+      ]
+    }
+  },
+  "raw_text": "RAMER:DIDPROSLJKESOROS\nMARI.BORO MENTH MALDS &IOS\nREMEMBERING CARDINA\nNEW YORK S/1S/00\n2084426095\nappiness\n4\nQ\n\u516c\nDidyourdbeiorprescribe\nthat new anridepressamt\nbeeausethedrugcompay\nbouebrhimdnnerar\n9GO19T4_SGOA90OOSL1\nWXBFELARWEA-NTSORTAAEO32\nLespinasse?AhardHbokat\nE\n1800\n44\nBE TERNV\n01S LTS\n0004\nhesellbehidrbe smile.\nMPOULIELTHS\nWD\n11707-3810\nF0S53\nBy David D. Kirkpatrick"
+}

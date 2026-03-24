@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2505512299.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Dempsey",
+      "Ruth"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Hi Ruth",
+    "date_sent": "",
+    "summary": "Virginia Murphy expresses concern about an upcoming presentation and offers support in reviewing materials. The message is advisory.",
+    "body_preview": "Hi Ruth\nThis is a worry note. I'm told the presentation to Ryan is on Friday and am just hoping that you are comfortable with\nthe contents of the presentation and whatever \"stylistic\" approach will be taken.\nTo be honest, 'm not on the task force responsible for these presentations, but I wil gladly",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Virginia Murphy",
+        "Ruth Dempsey"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Presentation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Dempsey,Ruth\n2505512299\nFrom:\nSent:\nMurphy, Virginia\n2 f\u00e9vrier 2000 19:13\nTo:\nDempsey,Ruth\nSubject:\nHi Ruth\nThis is a worry note. I'm told the presentation to Ryan is on Friday and am just hoping that you are comfortable with\nthe contents of the presentation and whatever \"stylistic\" approach will be taken.\nTo be honest, 'm not on the task force responsible for these presentations, but I wil gladly intrude myself if you are\nnot 1oo% comfortable. l'l also be glad to look at any written materials that have been prepared."
+}

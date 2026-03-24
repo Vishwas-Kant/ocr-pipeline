@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/3000107300.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Heot Diseese",
+    "product": "H\u00fat thu\u1ed1c l\u00e1",
+    "tagline": "Hay cat nghia d\u011b gi\u00fap cac em tranh h\u00fat thu\u01d2c.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Emplenemo",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "hay",
+      "quy",
+      "cac",
+      "ngay",
+      "khi",
+      "trong",
+      "cua",
+      "bac",
+      "ban",
+      "tranh"
+    ],
+    "summary": "C\u00f4ng ty S\u00eaneking Couses th\u00f4ng b\u00e1o r\u1eb1ng h\u1ecd \u0111ang c\u1ea3nh b\u00e1o v\u1ec1 vi\u1ec7c h\u00fat thu\u1ed1c l\u00e1 v\u00e0 khuy\u1ebfn c\u00e1o ng\u01b0\u1eddi d\u00f9ng kh\u00f4ng n\u00ean l\u00e0m nh\u01b0 v\u1eady.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "S\u00eaneking Couses"
+      ],
+      "ORG": [
+        "Heot Diseese"
+      ],
+      "GPE": [
+        "Emplenemo"
+      ],
+      "PRODUCT": [
+        "H\u00fat thu\u1ed1c l\u00e1"
+      ]
+    }
+  },
+  "raw_text": "Hay b\u00e1t.d\u00e0u n\u00f3i chuy\u00e8n ve viec,tr\u00e1nh h\u00fat thuoc ngay\nkhi c\u00e1c em v\u01cen c\u00f2n trong v\u00f2ng tay y\u00e8u thuong cua quy vi\nCho d\u00f9 thuiong con d\u011bn bao nhi\u00e8u. quy vi kh\u00f2ng th\u011b gi\u00f9 c\u00e1c em b\u00e8n minh 24 th\u011bng trong ngay.\nL\u00e0 bac cha me. quy vi c\u00f3 dip d\u011b ban bac v\u011b vioc tranh h\u00f9t thu\u01d2c tru\u00f3e khi cac em c\u00f3 y dinh t\u00e0p lanh hut tlru\u01d2c theo\nban b\u00e8. Hay t\u00e0n dung co h\u00f2i ng\u00e0n vang nay d\u00e9 hu\u014dng d\u01cen c\u00e0c em nh\u014d kip th\u00f2i\nv\u00e0 thu\u014dng xuy\u00e8n. gi\u00fcp cac em quy\u011bt dinh kh\u00f2ng h\u00fat thu\u00f3c.\nHay cat nghia d\u011b gi\u00fap cac em tranh h\u00fat thu\u01d2c.\nSLRGEON CENERAL'S WARNNG: Seneking Couses tang Cencer, Heot Diseese, ond Emplenemo.\nCANH CiO CUA CHNH mU HOM KY: Hin Ihodc gOy ung ShU ph, berh sim, vd kN Shong."
+}

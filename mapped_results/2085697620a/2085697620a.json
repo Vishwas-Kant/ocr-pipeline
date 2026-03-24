@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085697620a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Daragan, Karen M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Balgley",
+      "Annemarie"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: YSP at Sunoco Trade Show",
+    "date_sent": "",
+    "summary": "Karen M. Daragan acknowledges plans related to a Sunoco trade show. She asks for clarification about an individual named Steve Foster.",
+    "body_preview": "RE: YSP at Sunoco Trade Show\nSounds good. Who is Steve Foster again?",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen M. Daragan",
+        "Annemarie Balgley",
+        "Steve Foster"
+      ],
+      "ORG": [
+        "Sunoco"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 05, 2001"
+    ]
+  },
+  "raw_text": "Daragan, Karen M.\nFrom:\nDaragan, Karen M.\nSent:\nMonday, February 05, 2001 4:34 PM\nTo:\nBalgley, Annemarie\nSubject:\nRE: YSP at Sunoco Trade Show\nSounds good. Who is Steve Foster again?"
+}

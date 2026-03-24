@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085726292b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "VENNIFER_ROBERTI@nyC.yr.com"
+    ],
+    "cc_name": [
+      "Levy",
+      "Carolyn J."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Postage",
+    "date_sent": "",
+    "summary": "Denise Cohen decides to proceed with first-class postage for a project and notes potential reconsideration depending on delays. The message is operational.",
+    "body_preview": "RE: Postage\nLet's go with 1st Class for the estimate. If it turns out that this project is further delayed, we'll\nrevisit mailing it at the end of December using 3rd Class. Thanks.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise Cohen",
+        "Jennifer Roberti",
+        "Carolyn Levy"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Postage decision"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 18, 2001"
+    ]
+  },
+  "raw_text": "Orginal MessageFrom:\nCohen, Denise A.\nSent:\nThursday, October 18, 2001 3:32 PM\nTo:\n'VENNIFER_ROBERTI@nyC.yr.com'\nCc:\nLevy, Carolyn J.\nSubject:\nRE: Postage\nLet's go with 1st Class for the estimate. If it turns out that this project is further delayed, we'll\nrevisit mailing it at the end of December using 3rd Class. Thanks.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

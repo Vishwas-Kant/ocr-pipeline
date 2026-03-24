@@ -1,0 +1,37 @@
+{
+  "file_path": "data/email/2085112728a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Eric Ostern apologizes for delayed communication and indicates he will follow up regarding meeting coordination. The email is brief and courteous. It reflects communication.",
+    "body_preview": ">\n>-Original Message\n>From:Eric.D.Ostem@pmusa.com [mailto:Eric.D.Ostern@pmusa.com]\n> Sent: Monday, June 25, 2001 8:14 PM\n>To: Frank.Tanki@nick.com\n>Subject: RE: Meeting\nv\nv\n>Frank-\n> Forgive me for not getting back to you, I think everyone on my end has\n>been\n> swamped. I know that my director is ou",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Frank Tanki"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting Coordination"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 25, 2001"
+    ]
+  },
+  "raw_text": ">\n>-Original Message\n>From:Eric.D.Ostem@pmusa.com [mailto:Eric.D.Ostern@pmusa.com]\n> Sent: Monday, June 25, 2001 8:14 PM\n>To: Frank.Tanki@nick.com\n>Subject: RE: Meeting\nv\nv\n>Frank-\n> Forgive me for not getting back to you, I think everyone on my end has\n>been\n> swamped. I know that my director is out on biz, but let me check-in and\n>get\n> back to you on some other folks.\n>\n>My apologies again-\n>Eric Ostern,\n>Manager, Youth Smoking Prevention Programs\nV"
+}

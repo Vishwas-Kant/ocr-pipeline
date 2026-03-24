@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2084391127e.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Mao, Yuqian Y.",
+    "sender_email": "",
+    "recipient_name": [
+      "Tuesday",
+      "November 14",
+      "2000 2:17 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Follow-up session for \"Connect 2000\" event",
+    "date_sent": "",
+    "summary": "Yuqian Mao explains she cannot attend a follow-up session for the Connect 2000 event due to a scheduling conflict with GIFTs training. She notes this was discussed with Henry and communicated to Karen. The email reflects coordination.",
+    "body_preview": "Gipson, Laura L.\nLaura,\nGlFTs training was coming up after I informed you that I would be available for the video conference meeting on\nThursday November 16. I discussed this with Henry, and was advised to go to the GlFTs training, because I'm in\nthe core team for this. I informed Karen that I won't",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Yuqian Mao",
+        "Laura Gipson",
+        "Henry Fernandez",
+        "Karen Daragan"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Connect 2000 Event",
+        "GIFTs Training"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 14, 2000"
+    ]
+  },
+  "raw_text": "-Orlginal Message----\nFrom:\nMao, Yuqian Y.\nSent:\nTo:\nTuesday, November 14, 2000 2:17 PM\nSubject: RE: Follow-up session for \"Connect 2000\" event\nGipson, Laura L.\nLaura,\nGlFTs training was coming up after I informed you that I would be available for the video conference meeting on\nThursday November 16. I discussed this with Henry, and was advised to go to the GlFTs training, because I'm in\nthe core team for this. I informed Karen that I won't'be able to attend the conference call meeting due to schedule\nconflict. Sorry for the change with such a short notice. Thanks. Yuqian"
+}

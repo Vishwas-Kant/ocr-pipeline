@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085792148.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Allison, Jo",
+    "sender_email": "",
+    "recipient_name": [
+      "Roberts",
+      "Keith D."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Patent & Publication Awards Dinner - June 1",
+    "date_sent": "",
+    "summary": "Jo Allison acknowledges that a recipient cannot attend an awards dinner and thanks them for informing her. The message is brief.",
+    "body_preview": "RE: Patent & Publication Awards Dinner - June 1\nSorry you won't be able to make it, but thanks for letting me know.\nJo",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jo Allison",
+        "Keith Roberts"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Awards dinner"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 22, 2001"
+    ]
+  },
+  "raw_text": "2085792148\nAllison, Jo\nFrom:\nAllison, Jo\nSent:\nTuesday, May 22, 2001 4:33 PM\nTo:\nRoberts, Keith D.\nSubject:\nRE: Patent & Publication Awards Dinner - June 1\nSorry you won't be able to make it, but thanks for letting me know.\nJo"
+}

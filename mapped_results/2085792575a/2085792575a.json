@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085792575a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Rapkewitz, Barbara On Behalf Of Relninghaus, Wolf",
+    "sender_email": "",
+    "recipient_name": [
+      "Allison",
+      "Jo"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:Awards",
+    "date_sent": "",
+    "summary": "Wolf Reininghaus shares research candidate information and publications for review, excluding certain external contributors. The message is informational.",
+    "body_preview": "RE:Awards\nPlease find the information on research candidates from Cologne below. Please note that Thuerauf, Renner, Barocka, and\nKobal are extramural scientists, not to be included.\nThuerauf, N.; Kaegler, M.; Renner, B.; Barocka, A.; Kobal, G., Specific sensory detection, discrimination, and hedonic",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Wolf Reininghaus",
+        "Barbara Rapkewitz"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Cologne"
+      ],
+      "PRODUCT": [
+        "Research publications"
+      ]
+    },
+    "action_items": [
+      "find the information on research candidates from Cologne below",
+      "note that Thuerauf, Renner, Barocka, and",
+      "give me a call if you have any questions"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 27, 2001"
+    ]
+  },
+  "raw_text": "2085792575A\n-Orlglnal Mossage--.\nFrom:\nRapkewitz, Barbara On Behalf Of Relninghaus, Wolf\nSent:\nWednesday, June 27, 2001 10:55 AM\nTo:\nAllison, Jo\nSubject:\nRE:Awards\nPlease find the information on research candidates from Cologne below. Please note that Thuerauf, Renner, Barocka, and\nKobal are extramural scientists, not to be included.\nThuerauf, N.; Kaegler, M.; Renner, B.; Barocka, A.; Kobal, G., Specific sensory detection, discrimination, and hedonic\nestimation of nicotine enantiomers in smokers and nonsmokers - Limitations in replacing the sensory components of\nnicotine? J. Clin. Psychopharmacol. 20(4): 472-478 (2000)\nSchlage, W.K.; Kuhn, M., Use of semithin sections of glycol methacrylate (GMA) - embedded lungs from rats exposed to\ndiesel engine exhaust (DEE) for cytokeratin (CK) immunostaining, in: Heinrich, U., Mohr, U. (eds.): Relationships between\nacute and chronic effects of air pollution. Washington, D.C.: ILSI Press, pp. 417-423 (2000)\nTeredesai, A.; Kuhn, M.; Schlage, W.K., Cytokeratin pattems of the epithelial and non-epithelial proliterative lesions of\nthe rat respiratory tract, in: Heinrich, U., Mohr, U. (eds.): Relationships between acute and chronic effects of air pollution.\nWashington, D.C.: ILSi Press, pp. 429-434 (2000)\nPlease give me a call if you have any questions.\nBest regards,\nWolf Reininghaus"
+}

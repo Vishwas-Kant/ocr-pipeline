@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085281700.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "-Onglnal MessageBaker, Ryan H",
+    "sender_email": "",
+    "recipient_name": [
+      "Fuller",
+      "Stuart G:Anise",
+      "RoyK;Falo",
+      "Jelf J; Shah",
+      "Biren Engor",
+      "ChlisR.;Slaglo",
+      "JereyC."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Early Esfimates for wle 01/I 1/2002",
+    "date_sent": "",
+    "summary": "Ryan Baker shares early shipment estimates for a specific reporting period and distributes related data files. The message is logistical.",
+    "body_preview": "RE: Early Esfimates for wle 01/I 1/2002\nWeekly Early Shipment Estimates for w/e 01/11/2002 (011102 MSA fax.xis)\n011102 MGA faxxls\nRyan Baker\n917.663.3436\n10",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Ryan Baker",
+        "Stuart Fuller",
+        "Roy Anise",
+        "Jeff Falvo",
+        "Biren Shah"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Shipment estimates"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "01/11/2002",
+      "January 14, 2002"
+    ]
+  },
+  "raw_text": "From:\n-Onglnal MessageBaker, Ryan H\n2085281700\nSent:\nMonday, January 14, 2002 12:21 PM\nTo:\nFuller, Stuart G:Anise,RoyK;Falo,Jelf J; Shah, Biren Engor,ChlisR.;Slaglo, JereyC.\nCo:\nSeto, WingY; Lurch, DovidP:Apicella,RoseannA: Neide, BceL; Saloun, Tom Budhraja,Rahul; Wong, StephenA.\nSubject:\nRE: Early Esfimates for wle 01/I 1/2002\nWeekly Early Shipment Estimates for w/e 01/11/2002 (011102 MSA fax.xis)\n011102 MGA faxxls\nRyan Baker\n917.663.3436\n10"
+}

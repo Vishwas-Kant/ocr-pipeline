@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/2504057381.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Nicotine-FreeCigarettes",
+    "product": "Nicotine-FreeCigarettes",
+    "tagline": "Nicoine-ExtracaedMERIT.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Nicotine-FreeCigarettes",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "extracted",
+      "nicotine",
+      "nowrommeritnicotine",
+      "refreshment",
+      "few",
+      "firsx",
+      "time",
+      "hane",
+      "achaioein",
+      "mendd"
+    ],
+    "summary": "Nicotine-free cigarettes available for purchase.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Nicotine-ExtractedMerit"
+      ],
+      "ORG": [
+        "Nicotine-FreeCigarettes"
+      ],
+      "GPE": [
+        "Nicotine-FreeCigarettes"
+      ],
+      "PRODUCT": [
+        "Nicotine-FreeCigarettes"
+      ]
+    }
+  },
+  "raw_text": "NowromMeritNICOTINE\nEXTRACTED\nREFRESHMENT\nFew tx firsx time.you hane\nachaioein mendd snak.\ning:kobacuo with nicotine\noroheccpwithnianine\ncvtaaed.\nIyoe choose nicodinecxtraced.denyour ncw\nmend isXxotineExtaiedMERIT. Thee's\nnothing eke like i in the\nMlerinfani97G othe\nnicocine is extracted fon\nthe otacoo by using our paeanedK\nsamwy cafkeine isexaaxd fromcofecLeavingmid.\nrainual oboccos. mild ad rotunal.\nBut while tenicotine isgone,the bish. menhd\nNICOTINEEXIRAE\navo is righuwhere you wat i. MakingMERITadisMERIT\ncinx,nefreshing mcnchod.\nNicoine-ExtracaedMERIT.\nA cheice no other menthol can offer.\n-\nNICOTINE-EXTRACTEDMERIT.WHATYOUWANTOUTOFACIGARETTE\nwnoe in Ligs,CoLigls,Redarsnd Amh\nSURGEON GENERALSWAPMINGCiarEtte\nSmoke Contains Carban Monoride\n1802"
+}

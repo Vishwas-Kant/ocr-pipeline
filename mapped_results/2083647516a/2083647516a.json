@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2083647516a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Balgley. Annemarie",
+    "sender_email": "",
+    "recipient_name": [
+      "Pagan",
+      "David"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Wiliams",
+      "Carrie T.; DiSabato",
+      "Michelle"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Gifts Meeting",
+    "date_sent": "",
+    "summary": "Annemarie Balgley discusses scheduling availability for a Gifts meeting, noting conflicts on August 18 and availability on August 14. The email is brief and logistical. It reflects coordination.",
+    "body_preview": "RE: Gifts Meeting\nDave: Carrie and I have an all day offsite on Friday, August 18th. I am currentty available all day on the 14th.\nAnnemarie Balgley\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Annemarie Balgley",
+        "David Pagan",
+        "Carrie Williams",
+        "Michelle DiSabato"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Gifts Meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 02, 2000"
+    ]
+  },
+  "raw_text": "Original Message--\nFrom:\nBalgley. Annemarie\nSent:\nWednesday. August 02, 2000 11:54 AM\nTo: Pagan, David\nCc:Wiliams, Carrie T.; DiSabato, Michelle\nSubject:\nRE: Gifts Meeting\nDave: Carrie and I have an all day offsite on Friday, August 18th. I am currentty available all day on the 14th.\nAnnemarie Balgley\nYouth Smoking Prevention"
+}

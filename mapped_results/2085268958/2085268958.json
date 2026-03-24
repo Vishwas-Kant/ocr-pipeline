@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085268958.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Teltelbaum",
+      "Shari Z."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: January 8 Moeling",
+    "date_sent": "",
+    "summary": "Liz Culley proposes a meeting to discuss research alignment and reputation tracking efforts. She suggests scheduling time or meeting over lunch.",
+    "body_preview": "RE: January 8 Moeling\nyes, its PM Cos, but it has similarites and wanted to talk to you about this and other research they have going on and\nsee how things fit together. also need to talk about the reputation tracking... maybe we could get together for a half\nhour or so this week? or, are you free f",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Liz Culley",
+        "Shari Teitelbaum"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Research discussion"
+      ]
+    },
+    "action_items": [
+      "let me know"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 07, 2002"
+    ]
+  },
+  "raw_text": "Original Messago\nFrom:\nSent:\nCulley, Llz\nMonday, January 07, 2002 2:56 PM\n2085268958\nTo:\nTeltelbaum, Shari Z.\nSubject:\nRE: January 8 Moeling\nyes, its PM Cos, but it has similarites and wanted to talk to you about this and other research they have going on and\nsee how things fit together. also need to talk about the reputation tracking... maybe we could get together for a half\nhour or so this week? or, are you free for lunch \u2013maybe on wednesday... much more pleasant! please let me know\nwhat works for you. thanks"
+}

@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2084288776.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Levy. Carolyn J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Cusato",
+      "Denise"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Dec 8",
+    "date_sent": "",
+    "summary": "Carolyn Levy responds briefly confirming acknowledgment of a December 8 plan. The email is minimal and informal. It reflects communication.",
+    "body_preview": "RE: Dec 8\nreat\nnanks\narolyn Levy\nSP\n7-663-2253",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Levy",
+        "Denise Cusato"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 29, 1999"
+    ]
+  },
+  "raw_text": "2084288776\nevy, Carolyn J.\nFrom:\nLevy. Carolyn J.\nSent:\nMonday, November 29, 1999 4:41 PM\nTo:\nCusato, Denise\nSubject:\nRE: Dec 8\nreat\nnanks\narolyn Levy\nSP\n7-663-2253"
+}

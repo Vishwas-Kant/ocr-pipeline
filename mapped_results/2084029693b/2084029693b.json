@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2084029693b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Cummings",
+      "Lewis M.; Moore",
+      "Michael A."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: More and More Questions",
+    "date_sent": "",
+    "summary": "William Brandt discusses how document copies with original annotations may become primary approval records. He explains implications for recordkeeping and documentation hierarchy. The email reflects compliance.",
+    "body_preview": "RE: More and More Questions\nLewis - If an original approval were written on a copy of the original memo, that copy (because of the original\nmarginalla) couid become primary as the record of the approval (most likely primary to the same people who have\nthe first record, though not necessarlly).",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "William Brandt",
+        "Lewis Cummings"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Approval Records"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 16, 2000"
+    ]
+  },
+  "raw_text": "---Original MessageFrom:\nBrandt, William\nSent:\nMonday, October 16, 2000 1:00 PM\nTo:\nCummings, Lewis M.; Moore, Michael A.\nSubject:\nRE: More and More Questions\nLewis - If an original approval were written on a copy of the original memo, that copy (because of the original\nmarginalla) couid become primary as the record of the approval (most likely primary to the same people who have\nthe first record, though not necessarlly)."
+}

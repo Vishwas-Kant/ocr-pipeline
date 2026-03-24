@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085754272.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Heffron",
+      "Christian"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Turner, Henry",
+    "date_sent": "",
+    "summary": "John Hoel informs Christian Heffron that he is working on locating a mission statement and will share it soon. The message is brief.",
+    "body_preview": "Turner, Henry\nRE: Text from SGA Audit Report\nI'm trying to locate the mission statement and will forward it as soon as I can.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Christian Heffron",
+        "Henry Turner"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "SGA audit report"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 20, 2001"
+    ]
+  },
+  "raw_text": "2085754272\nHoel, John\n'From:\nHoel, John\nSent:\nTuesday, November 20, 2001 11:05 AM\nTo:\nHeffron, Christian\nCc:\nSubject:\nTurner, Henry\nRE: Text from SGA Audit Report\nI'm trying to locate the mission statement and will forward it as soon as I can."
+}

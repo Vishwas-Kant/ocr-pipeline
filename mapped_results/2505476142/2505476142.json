@@ -1,0 +1,36 @@
+{
+  "file_path": "data/email/2505476142.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sanders, Edward",
+    "sender_email": "",
+    "recipient_name": [
+      "FW: Milestone Status Report 1/1 - 3/1"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Edward Sanders requests team members to submit milestone updates directly to him by a specified deadline. The message is administrative.",
+    "body_preview": "FW: Milestone Status Report 1/1 - 3/1\nDear All\nPloase send your mllestone information to me, rather than sending it directiy to Valerie. I need the information by\nclose of business. 12 March.\nThanks a million.\nTed",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Edward Sanders"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Milestone report"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Schorp, Matthias\n2505476142\nFrom:\nSanders, Edward\nSent:\nDempsey, Ruth; Schorp, Matthias; Tricker, Anthony\n7 mars 200110:19\nSubjoct:\nTo:\nFW: Milestone Status Report 1/1 - 3/1\nDear All\nPloase send your mllestone information to me, rather than sending it directiy to Valerie. I need the information by\nclose of business. 12 March.\nThanks a million.\nTed"
+}

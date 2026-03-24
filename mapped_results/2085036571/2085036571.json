@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2085036571.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Friday",
+      "November 30. 2001 9:40 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Goodman",
+      "Taryn H; Mallikarjun",
+      "Raeka"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "McCommick, Brendan J.; Bird, Tim (BURSON)",
+    "date_sent": "",
+    "summary": "Jamie Drogin forwards a Business Week article discussing recent issues related to smoking and media coverage. She offers to provide additional information if needed. The email reflects information sharing.",
+    "body_preview": "McCommick, Brendan J.; Bird, Tim (BURSON)\nFW: Business Week Article\nThought you might find this article interesting..there have been a number of pieces in the news recently regarding this\nissue. For those of you who receive Newsedge, most of them have been included in the daily updates. If anyone wo",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jamie Drogin",
+        "Carolyn Levy",
+        "Linda Hopkins",
+        "Eric Ostern",
+        "Karen Chaikin",
+        "Henry Fernandez"
+      ],
+      "ORG": [
+        "Business Week"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Smoke Alarm Article"
+      ]
+    },
+    "action_items": [
+      "let me know"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085036571\nHopkins Hadel, Linda L.\nFrom:\nSent:\nDrogin, Jamie R.\nTo:\nFriday, November 30. 2001 9:40 AM\nLevy, Carolyn J.; Hopkins Hadel, Linda L; Ostem, Eric; Chaikin, Karen; Femandez, Henry L;\nCc:\nGoodman, Taryn H; Mallikarjun, Raeka\nSubject:\nMcCommick, Brendan J.; Bird, Tim (BURSON)\nFW: Business Week Article\nThought you might find this article interesting..there have been a number of pieces in the news recently regarding this\nissue. For those of you who receive Newsedge, most of them have been included in the daily updates. If anyone would\nfike more information, please let me know.\nUp Front: SMOKE ALARM"
+}

@@ -1,0 +1,51 @@
+{
+  "file_path": "data/email/2085123462a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy",
+      "Carolyn J; Hopkins Hadel",
+      "Uinda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Penn bullets",
+    "date_sent": "",
+    "summary": "Henry Fernandez shares updates about personnel changes at Temple University and Penn\u2019s School of Social Work, and mentions receiving a final report from the Youth Empowerment Project.",
+    "body_preview": "Penn bullets\nformer Soc. Work dean Ira Schwartz Is now Provost at Temple Univ.\n\u25cf\nRichard Gelles is now acting dean of Penn's Sch. of Social Work. Caroline Wong has no idea when the results of\nhis study will be available.\n\u2022 The final report from the Youth Empowerment Project arrived; Ill send you a c",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Carolyn Levy",
+        "Linda Hopkins Hadel",
+        "Ira Schwartz",
+        "Richard Gelles",
+        "Caroline Wong"
+      ],
+      "ORG": [
+        "Temple University",
+        "Penn School of Social Work",
+        "Philip Morris USA"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "Youth Empowerment Project report"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 25, 2001"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nFenandez, Henry L.\nSent:\nTuesday, September 25, 2001 11:21 AM\nTo:\nLevy, Carolyn J; Hopkins Hadel, Uinda L.\nSubject:\nPenn bullets\nformer Soc. Work dean Ira Schwartz Is now Provost at Temple Univ.\n\u25cf\nRichard Gelles is now acting dean of Penn's Sch. of Social Work. Caroline Wong has no idea when the results of\nhis study will be available.\n\u2022 The final report from the Youth Empowerment Project arrived; Ill send you a copy.\nHenry L. Fernandez, Ed.D.\nYouth Smoking Prevention\nPhilip Momis USA\n120 Park Avenue; Suite 100\u20134\nNewYork, NY 10017\nPh. (917) 663-3695\nFax (917)663-0449\n163"
+}

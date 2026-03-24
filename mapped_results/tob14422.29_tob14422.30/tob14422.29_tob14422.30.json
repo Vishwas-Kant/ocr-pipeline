@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob14422.29_tob14422.30.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "ToBacCo Institute",
+    "product": "Cigarettes",
+    "tagline": "Youth Smoking?",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "State Laws, Local Legislation",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "more",
+      "laws",
+      "what",
+      "tobacco",
+      "industry",
+      "doing",
+      "discourage",
+      "youth",
+      "smoking",
+      "yoren"
+    ],
+    "summary": "The tobacco industry is discouraging youth smoking by limiting product distribution and supporting community initiatives.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Taylor & Co.",
+        "Tim N"
+      ],
+      "ORG": [
+        "ToBacCo Institute"
+      ],
+      "GPE": [
+        "State Laws",
+        "Local Legislation"
+      ],
+      "PRODUCT": [
+        "Cigarettes"
+      ]
+    }
+  },
+  "raw_text": "What's The\nTobacco Industry\nDoing To Discourage\nYouth Smoking?\nyoren\nwhut 4beoef\nH\nSES\nuCEA\noutnies\ncooe\npundablr\nOWr.S\ni\n4\n242d\nUhe\n/\nCcuulr\n5\ncek\nHlw\nchildnen\ncaayALot.\n\u529b\nnok\nIfactheobacoindusyasgeose\n\u2022 sharply limit the distribution of product samples\nstepssupportingourcommiisenrthatyQuingpeople\nandpremiums..w-2oo2talory\nshouldn'tsmoke.Noyweargdedicated toaneyen\nWewillwoiessheoy\nmore asgressiveprogramato abotbaud nicl esolse\nee\nenforoement of state laws prohbiting the sale of\nesh\nbasediniuativesdesigned tomake if vep more dificulfor\nthissignwherever cigaresaroldjin.\nyougl\nAnd, for families, we are making available .Bev\nabout cigarette marketingThese inltiatives wilteea\nspecicaenenise\nbookeTobacoHelpingYoiSayNothats\nsupoit sate laws thatoild rohibitthe saleof!\ncigarettest\u00f3 those uhder theageof18tnt.a nown\nresistpeerpressure to smoke.Thie booklet swillbe\nsupport statelegislatioooreguirepervisiono\nlaByworking to restrit acoand asstingpmilie\n\"advertisedandpromofednationally.1e2\nvendingmachinesinlecationsfreguentedby mingrs\nfromanyelementary,juniororseniorhghshosr\nthatsmokingsNapatrowgP\nuponodsapmp\n200x2\nouhue\ne\nMYBMEHAEHEB.EEOCS\nTOBACCOINSTITUTE\n18751Srec,NW,Washingon, DC20006\nTAYLOR&CO\n180010THAY\nFORT DODGE\nTIMN"
+}

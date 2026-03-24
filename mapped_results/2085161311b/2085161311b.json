@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085161311b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Massey, Pierce E.",
+    "sender_email": "",
+    "recipient_name": [
+      "Fleming",
+      "Jeffrey K."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Shaughnessy",
+      "Patricia; ller",
+      "Bil A."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RJR RECERTIFICATION",
+    "date_sent": "",
+    "summary": "Pierce Massey shares feedback on RJR recertification efforts, noting aggressive retail strategies. The message is brief and evaluative.",
+    "body_preview": "RJR RECERTIFICATION\nBelow is some feed back on RJR's recertification at retail.\nVery aggressive with a 4 pack offer.\nCall with any questions.\nA nice ending to the story below.\nPierce",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Pierce Massey",
+        "Jeffrey Fleming"
+      ],
+      "ORG": [
+        "RJR"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Recertification program"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "From:\nMassey, Pierce E.\nSent:\nTuesday, November7, 2000 7:47 AM\nTo:\nFleming, Jeffrey K.\nCc:\nShaughnessy, Patricia; ller, Bil A.\nSubject:\nRJR RECERTIFICATION\nBelow is some feed back on RJR's recertification at retail.\nVery aggressive with a 4 pack offer.\nCall with any questions.\nA nice ending to the story below.\nPierce"
+}

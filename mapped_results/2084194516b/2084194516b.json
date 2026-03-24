@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2084194516b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "John Hawkins; Len Kosco; Megan McClain; Pam Gallimore"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Genine Reganto distributes an updated multipack status report and requests feedback from recipients. She also proposes scheduling a conference call. The email reflects coordination.",
+    "body_preview": "John Hawkins; Len Kosco; Megan McClain; Pam Gallimore\nSubjoct:\nMultipack Status Report\nAttached is an update to the Status Report. Many programs have either changed or canceled.\nPlease review and contact me with issues questions or concerns.\nI would like to have a conference call Tomorrow or Thursda",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Genine Reganto"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Multipack Status Report"
+      ]
+    },
+    "action_items": [
+      "review and contact me with issues questions or concerns",
+      "call or E-mail me ASAP"
+    ],
+    "attachments": [
+      "an update to the Status Report"
+    ],
+    "mentioned_dates": [
+      "1/19/99"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nReganto, Genine\nSent:\nBarbara Kovach;Cathy Kidd;Chistopher Saro: Danlel Lisbon; Dee Smith; Edward Reth;Genine Regante; Gloria Pemy; Jay Jones;\nTuesday, January 19, 199g 4:29 PM\nTo:\nJohn Hawkins; Len Kosco; Megan McClain; Pam Gallimore\nSubjoct:\nMultipack Status Report\nAttached is an update to the Status Report. Many programs have either changed or canceled.\nPlease review and contact me with issues questions or concerns.\nI would like to have a conference call Tomorrow or Thursday at 10:30. (I am out Friday)\nIf you are available please call or E-mail me ASAP!. Thank You\n<< File: 1/19/99 Multipack Status.DOC >>\nThanx\nGenlne\n917-663-2831"
+}

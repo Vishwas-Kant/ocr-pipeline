@@ -1,0 +1,54 @@
+{
+  "file_path": "data/email/2085799061a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Patskan",
+      "George J.; Reininghaus",
+      "Wolf; Podraza",
+      "Ken F.;Gaworsk",
+      "Charles L; Elves",
+      "Robert G.; McKGnney",
+      "Wite J;Koller",
+      "Debbie;"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Werley",
+      "Michael S.; Solana",
+      "Rick P.; Haussmanmn",
+      "Hans-Juergen; Andriot",
+      "Michelle D."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: IITRI Repro Results",
+    "date_sent": "",
+    "summary": "Piter Terpstra discusses concerns about harm reduction claims related to smoking during pregnancy and emphasizes a cautious public health stance. The message is analytical.",
+    "body_preview": "RE: IITRI Repro Results\nDear all:\nOther than the already mentioned technicalinterpretation issues, I somehow don't see how this wil fit in the \"harmm\nreduction_concept\". what sort of a harm reduced claim (and what implications) do we want to make ? Would this be\nsome sort of an encouragement for pre",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Piter Terpstra",
+        "George Patskan"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Harm reduction concept"
+      ]
+    },
+    "action_items": [
+      "with respect to reprotox, the new prototype cigarete is"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 09, 2001"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nTerpstra, Piter\nSent:\nWednesday, May 09, 2001 7:51 AM\nTo:\nPatskan, George J.; Reininghaus, Wolf; Podraza, Ken F.;Gaworsk, Charles L; Elves, Robert G.; McKGnney,Wite J;Koller, Debbie;\nWolwode, Michaela; Roemer, Ewald; Carmines, Edward L.\nCc:\nWerley, Michael S.; Solana, Rick P.; Haussmanmn, Hans-Juergen; Andriot, Michelle D.\nSubject:\nRE: IITRI Repro Results\nDear all:\nOther than the already mentioned technicalinterpretation issues, I somehow don't see how this wil fit in the \"harmm\nreduction_concept\". what sort of a harm reduced claim (and what implications) do we want to make ? Would this be\nsome sort of an encouragement for pregnant females that the reduced but stifl sllghtly present harm is 'acceptable'.\nthat they thereofore can continue to smoke ?\nTo me, this makes no sense and I think our position should be that responsible/informed pregnant women should not\nsmoke during pregnancy.\nHowever, I can very well Imagine that the assay, when validated and technical issues (or artefacts) have been sorted\nout, becomes part of product acceptance testing to ensure that with respect to reprotox, the new prototype cigarete is\nat least no worse than e.g., referenco cigarettes.\nBest reqards:\nPiter"
+}

@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085125193b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Karen.Chaikin@pmusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Printer",
+    "date_sent": "",
+    "summary": "A sender discusses printer arrangements and requests confirmation that JLJ is acting as an agent on behalf of Philip Morris for payment responsibilities. The message also mentions pending photo licenses.",
+    "body_preview": "Printer\nKaren:\nHope you had/are having a good holiday - not really working today just trying to follow-up on the essentials. Finally got\nthe printer. They need you to say that JLJ is acting as an agent on your behalf, and that Philip Moris is ultimately\nliable for payment.\n-\nAlso, have spoken to pho",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "AF Friedman"
+      ],
+      "ORG": [
+        "Philip Morris",
+        "JLJ"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Printer services",
+        "Photo licenses"
+      ]
+    },
+    "action_items": [
+      "leave me a message or email"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "Septomber 19, 2001"
+    ]
+  },
+  "raw_text": "-Originai MessageFrom:\nafriedman@gipublishing.com [SMrP-afrledman@jpublishing.com]\nSont:\nWednesday. Septomber 19, 2001 9:20 AM\nTo:\nKaren.Chaikin@pmusa.com\nSubject:\nPrinter\nKaren:\nHope you had/are having a good holiday - not really working today just trying to follow-up on the essentials. Finally got\nthe printer. They need you to say that JLJ is acting as an agent on your behalf, and that Philip Moris is ultimately\nliable for payment.\n-\nAlso, have spoken to photo house and am stil waiting for the photo licenses - they are shooting to get me stuff today.\nIf you need anything else please leave me a message or email.\nThanks.\nAF\n23"
+}

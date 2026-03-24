@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085137006b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Veronica Maginnis requests Karen Chaikin to review revised copy for an access prevention insert before it is sent for legal approval and printing. The message is time-sensitive.",
+    "body_preview": ">---Original Message----\n> From:Veronica Maginnis@nyc.bm.com [SMTP:Veronica_Maginnis@nyc.bm.com]\n> Sent:Monday, July 30, 2001 12:40 PM\n>To:karen.chaikin@pmusa.com\n> Cc:MilanMcAlevey@nyc.bm.com\n>Subject:Access prevention insert\nOOI\nv\n>Hi KC-\n>I am trying to wrap things up before I head out on Tuesday",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Veronica Maginnis",
+        "Karen Chaikin"
+      ],
+      "ORG": [
+        "Burson-Marsteller"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Access prevention insert"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "s, may contain"
+    ],
+    "mentioned_dates": [
+      "July 30, 2001"
+    ]
+  },
+  "raw_text": ">---Original Message----\n> From:Veronica Maginnis@nyc.bm.com [SMTP:Veronica_Maginnis@nyc.bm.com]\n> Sent:Monday, July 30, 2001 12:40 PM\n>To:karen.chaikin@pmusa.com\n> Cc:MilanMcAlevey@nyc.bm.com\n>Subject:Access prevention insert\nOOI\nv\n>Hi KC-\n>I am trying to wrap things up before I head out on Tuesday and wanted to\n> know if you had a chance to review the revised copy for the AP section: We\n> are eager to send it back to legal so that we can get it printed. If you\n> could let me know, I would appreciate it. Thanks so much.\n>Veronica\n>\n>Veronica L. Maginnis\n>Burson-Marsteller\n>212-614-4009\n>212-598-5562\nV\nv\n> \"The information in this e-mail, and in any attachments, may contain\n> confidential information and is intended solely for the attention and use\n> of the named addressee (s). It must not be disclosed to any person\n> without\n> authorization. If you are not the intended recipient, you are not\n> authorized to, and must not, disclose, copy. distribute, or retain this\n> message or any part of it.\"\n<<File:YSP_INS_10b072001.pdf>>\n13"
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085771947.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "ktucker@bsflip.com",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "John.Hoel@us.pm.com",
+    "date_sent": "",
+    "summary": "A sender informs John Hoel that Peters is ready to discuss an NPM bill and is available for a follow-up call. The message is brief and informational.",
+    "body_preview": "John.Hoel@us.pm.com\nRE: Connected 'with PM Late This Afternoon\nThe extent of my discussion was \"John wants to talk to you about this NPM\nbill that got filed. Richard says he sent it to you.\" Peters couldn't\nremeber it at first, then did and said he'd love to get with you on it - I\nsaid nothing of su",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Kim Tucker",
+        "Peters",
+        "Richard"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "NPM bill"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 17, 2002"
+    ]
+  },
+  "raw_text": "2085771947\nHoel, John\nFrom:\nktucker@bsflip.com\nSent:\nSunday, February 17, 2002 3:39 PM\nTo:\nSubject:\nJohn.Hoel@us.pm.com\nRE: Connected 'with PM Late This Afternoon\nThe extent of my discussion was \"John wants to talk to you about this NPM\nbill that got filed. Richard says he sent it to you.\" Peters couldn't\nremeber it at first, then did and said he'd love to get with you on it - I\nsaid nothing of substance (not knowing anything of substance this was easy\nfor me). Peters is ready for your call and wants to talk to you about the\nissue. He's in next week."
+}

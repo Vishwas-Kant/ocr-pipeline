@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2709300147.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Williams. Camie T.",
+    "sender_email": "",
+    "recipient_name": [
+      "Rush",
+      "Sonya C.; Arbetter",
+      "Louis"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Kelley",
+      "Loren L.; Fleming",
+      "Jeffrey K."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: fineI USE THIS ONE- USE THIS ONE- USE THIS ONE",
+    "date_sent": "",
+    "summary": "Carrie Williams shares updated presentation slides and requests discussion before finalization. The message is collaborative.",
+    "body_preview": "FW: fineI USE THIS ONE- USE THIS ONE- USE THIS ONE\nImportance:\nHigh\nLou, Sonya,\nJeff added 3 more slides per Bill lers inpul. The slides are #10, #11 and #12.\nNote: Jeff, you and I should discuss these first thing in the morning.\nThanks\nCarrie T. Williams\nPhilip Momis, USA\nDatabase Specialist\n120 Pa",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carrie Williams"
+      ],
+      "ORG": [
+        "Philip Morris USA"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "Presentation slides"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 13, 2001"
+    ]
+  },
+  "raw_text": "From:\nWilliams. Camie T.\nSent:\nTuesday, March 13, 2001 6:38 PM\nTo:\nRush, Sonya C.; Arbetter, Louis\nCc:\nKelley, Loren L.; Fleming, Jeffrey K.\nSubject:\nFW: fineI USE THIS ONE- USE THIS ONE- USE THIS ONE\nImportance:\nHigh\nLou, Sonya,\nJeff added 3 more slides per Bill lers inpul. The slides are #10, #11 and #12.\nNote: Jeff, you and I should discuss these first thing in the morning.\nThanks\nCarrie T. Williams\nPhilip Momis, USA\nDatabase Specialist\n120 Park Ave., 120/7\nNew York, NY10017\n(917)663-3142;Fax(917)663-5750\nR\ninal USE THIS ONEUSE THIS O...\nI\n2709300147"
+}

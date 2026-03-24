@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2702800555.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Waldman",
+      "Margot L.; Barenholtz",
+      "Josette O.; Garguilo",
+      "Thomas M.; Lauinger",
+      "Susan K.;"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Yerid.Dana E."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: SCoR audit Discovery Process",
+    "date_sent": "",
+    "summary": "Nancy Conrad coordinates logistics and agenda details for an SCoR audit discovery meeting. The message is administrative.",
+    "body_preview": "SCoR audit Discovery Process\nHi everyone - thanks for your responses regarding the 12/11 meeting wf our Richmond colleagues on the SCoR audit\nDiscover Process\nPlease mark your calendars for Tuesday December 11th from 10am-3pm to have a discussion and brief discovery\nprocess with us as members of the",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Nancy Conrad"
+      ],
+      "ORG": [
+        "SCoR"
+      ],
+      "GPE": [
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Audit meeting"
+      ]
+    },
+    "action_items": [
+      "mark your calendars for Tuesday December 11th from 10am-3pm to have a discussion and brief discovery",
+      "please secure a conference room on the 8th floor for this date / time period",
+      "let us know if any preparation is necessary for this meeting to make it more productive"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 27, 2001"
+    ]
+  },
+  "raw_text": "From:\nSent:\nConrad, Nancy W.\nMonday. December 10. 2001 4:37 PM\nTo:\nWaldman, Margot L.; Barenholtz, Josette O.; Garguilo, Thomas M.; Lauinger, Susan K.;\nCc:\nYerid.Dana E.\nPugh, Robbie F.; Watts, E.L.; Figueroa, Jacqueline; Donovan-Kenney, Kelly A.\nSubject:\nRE: SCoR audit Discovery Process\nImportance:\nHigh\nTomorrow we will be meeting on the above subject. ...hopefully, everyone nas it on their calendar. Here's the info:\nThe meeting will take place in 9B (holds 6 people) tomorow 12/11 (Tues.) from 10 - 3. Thus, if we need to go check\nsystems, files, etc. we will be close to our offices. Since I've never been through this, we'll be flexible. We have a\ncontinental b'fast ordered for 1OAM and assorted sandwiches, pasta & tossed salad, chips, fruit, cookies, sodas & waters\nfor 12:30PM.\nThanks, see you there tomorrow.\nNancy\n--Original MessageFrom:\nConrad, Nancy W.\nSent:\nTuesday, November 27, 2001 5:10 PM\nTo:\nWaldman, Margot L.; Barenholtz, Josette O.; Garguilo, Thomas M.; Lauinger, Susan K.; Yerid, Dana E.\nCc:\nPugh, Robbie F.; Watts, E.L.; Figueroa, Jacqueline; Conrad, Nancy W.\nSubject:\nSCoR audit Discovery Process\nHi everyone - thanks for your responses regarding the 12/11 meeting wf our Richmond colleagues on the SCoR audit\nDiscover Process\nPlease mark your calendars for Tuesday December 11th from 10am-3pm to have a discussion and brief discovery\nprocess with us as members of the SCoR team. This conversation / discussion and possibly a review of some of our\ndocuments, systems and procedures will revolve around the audit process. This is not an actual audit but will help us to\nprepare for one (that could be coming in 1st half of 2002).\nJaoqui - could you please secure a conference room on the 8th floor for this date / time period.\nRobbie - please let us know if any preparation is necessary for this meeting to make it more productive. We will have 5\nNYO attendees who are all part of the Marketing SCoR team - Margot Waidman, Tom Garguilo, Susan Lauinger, Dana\nYerid and me. (Josette Barenholtz will be on vacation but we will debrief her when she returms).\nThanks.\nNancy Conrad"
+}

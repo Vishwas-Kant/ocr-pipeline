@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2084054554a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Daragan",
+      "Karen M.; Femandez",
+      "Henry L."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Balgley",
+      "Annemarie"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Section Sales Mtgs",
+    "date_sent": "",
+    "summary": "Karen Chaikin discusses attending section sales meetings in multiple cities to present Youth Smoking Prevention (YSP) initiatives. She outlines logistics, schedules, and participation opportunities. The email reflects planning.",
+    "body_preview": "Section Sales Mtgs\n554A\nWe've been invited to attend the Section Sales Meetings in San Antonio and\nPhiladelphia (and I'm sure Trey would welcome us to his section meeting as well)\nAlthough the agenda is a repeat of the sales meeting and filled with a lot of technical\nstuff, there are 30 minutes devo",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Henry Fernandez",
+        "Annemarie Balgley"
+      ],
+      "ORG": [],
+      "GPE": [
+        "San Antonio",
+        "Philadelphia",
+        "Pittsburgh",
+        "Baltimore"
+      ],
+      "PRODUCT": [
+        "Section Sales Meetings"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 24, 2000",
+      "9/19-20",
+      "9/25-27"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nChaikin, Karen\nSent:\nThursday, August 24, 2000 6:41 PM\nTo:\nDaragan, Karen M.; Femandez, Henry L.\nCc:\nBalgley, Annemarie\nSubject:\nSection Sales Mtgs\n554A\nWe've been invited to attend the Section Sales Meetings in San Antonio and\nPhiladelphia (and I'm sure Trey would welcome us to his section meeting as well)\nAlthough the agenda is a repeat of the sales meeting and filled with a lot of technical\nstuff, there are 30 minutes devoted to YSP on the last day of the 2 1/2 day meeting\nstarting 8:30 in the morning (see enclosed). Further, it would be an opportunity for\nus to meet with the entire section, including TSMs -- the front line of much of our\nlocal efforts.\nMike Rudnicki's meeting will be held in San Antonio next week T-Th. One wouldn't\nhave to arrive until late afternoon on Wed, in time to catch the last session and have\nthe benefit of having dinner with the group.\nTrey Clem's meeting will be held 9/19-20 just outside of Pittsburgh. Unfortunately I\nwill not be able to make it as I need to be in NY the morning and evening of the 20th\nbut Annemarie can attend.\nJim Bischoffs meeting will be held in Baltimore 9/25-27. If Eric can't make it,\nAnnemarie can (and got a personal invitation from Jim) as can I.\nThoughts?\n<< File: Section Meeting Agenda.doc >>\nKC\nYouth Smoking Prevention\n3"
+}

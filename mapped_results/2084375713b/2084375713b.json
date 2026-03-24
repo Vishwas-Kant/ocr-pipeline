@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2084375713b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "James J McNasby/PhilipMorris/Bravo@Bravo"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Virginia PowellHuntonWilliams/Bravo@Bravo",
+      "Doug Davis/HuntonWilliams/Bravo@Bravo"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Re: Is Carchman being deposed today?",
+    "date_sent": "",
+    "summary": "Brian Otero confirms that a deposition is proceeding and identifies legal representation involved. The email includes confidentiality disclaimers. It reflects legal coordination.",
+    "body_preview": "Yes. Doug is defending.\nMAY CONTAIN CONFIDENTIAL WORK PRODUCT, JOINT DEFENSE, OR PRIVILEGED",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Brian Otero",
+        "Doug Davis"
+      ],
+      "ORG": [
+        "Hunton & Williams"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Deposition"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "MAY CONTAIN CONFIDENTIAL WORK PRODUCT, JOINT DEFENSE, OR PRIVILEGED\nATTORNEY-CLIENT COMMUNICATIONS IN CONNECTION WITH ONGOING AND THREATENED LITIGATION\nBrian Otero\n07/11/200009:38AM\nTo:\nJames J McNasby/PhilipMorris/Bravo@Bravo\nCC:\nVirginia PowellHuntonWilliams/Bravo@Bravo, Doug Davis/HuntonWilliams/Bravo@Bravo\nSubject:Re: Is Carchman being deposed today?\nYes. Doug is defending.\nMAY CONTAIN CONFIDENTIAL WORK PRODUCT, JOINT DEFENSE, OR PRIVILEGED"
+}

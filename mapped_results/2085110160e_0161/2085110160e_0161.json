@@ -1,0 +1,34 @@
+{
+  "file_path": "data/email/2085110160e_0161.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Gecai, Irene",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains minimal metadata with no meaningful content or context. It appears incomplete. No reliable information can be extracted.",
+    "body_preview": "Gecai, Irene\nSent:\nThursday, June 07, 2001 5:39 PM\n60",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Irene Gecai"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 07, 2001"
+    ]
+  },
+  "raw_text": "--Original Message-\u2026\nFrom:\nGecai, Irene\nSent:\nThursday, June 07, 2001 5:39 PM\n60"
+}

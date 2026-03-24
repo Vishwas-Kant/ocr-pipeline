@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2505107255.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Viol, Brigitte",
+    "sender_email": "",
+    "recipient_name": [
+      "Nixon",
+      "Gerry M."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "May visit agenda",
+    "date_sent": "",
+    "summary": "Brigitte Viol shares an agenda for an upcoming visit and asks for it to be forwarded to another colleague. The message is brief.",
+    "body_preview": "May visit agenda\nSent:\n3/30/003:27PM\nImportance:\nNormal\nDear Dr.Nixon:\nSince Dr. Cox cannot open the agenda for the May visit I'm sending you the file, asking to please give him a copy.\n\u2212Thank you.\nKind regards,\nBrigitte\nAg_may00.doc\n/",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Brigitte Viol",
+        "Gerry Nixon"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Visit agenda"
+      ]
+    },
+    "action_items": [
+      "give him a copy"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "3/30/003"
+    ]
+  },
+  "raw_text": "May visit agenda\n2505107255\nPage 1 of 1\n\u00d7?\nFrom:\nViol, Brigitte\nTo:\nNixon, Gerry M.\nCe:\nSubject:\nMay visit agenda\nSent:\n3/30/003:27PM\nImportance:\nNormal\nDear Dr.Nixon:\nSince Dr. Cox cannot open the agenda for the May visit I'm sending you the file, asking to please give him a copy.\n\u2212Thank you.\nKind regards,\nBrigitte\nAg_may00.doc\n/"
+}

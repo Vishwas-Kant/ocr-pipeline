@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2083647735c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Annemarie Balgley shares shipping instructions for a Philip Morris USA office in Bellevue, Washington. She includes contact details and requests overnight delivery. The email reflects logistics.",
+    "body_preview": ">From: \"Balgley, Annemarie\"<Annemarie.Balgley@pmusa.com>\n>Date: Mon, 11 Sep 2000 15:49:55 -0400\n> To:'Eric Lundgren'<elundgren@wka.com>\n>SubjectSection 51\n>\n>SECTION51\n>PHILIP MORRIS USA\n> 110 110th Avenue N.E.- Suite 350\n>Bellevue, WA 98004\n>Attn: Karin Hanlon - SSD\n>Phone: (425) 453-1459\n>\n>Please",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Annemarie Balgley",
+        "Karin Hanlon"
+      ],
+      "ORG": [
+        "Philip Morris USA"
+      ],
+      "GPE": [
+        "Bellevue, Washington"
+      ],
+      "PRODUCT": [
+        "Shipment"
+      ]
+    },
+    "action_items": [
+      "ovenight"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "11 Sep 2000"
+    ]
+  },
+  "raw_text": ">From: \"Balgley, Annemarie\"<Annemarie.Balgley@pmusa.com>\n>Date: Mon, 11 Sep 2000 15:49:55 -0400\n> To:'Eric Lundgren'<elundgren@wka.com>\n>SubjectSection 51\n>\n>SECTION51\n>PHILIP MORRIS USA\n> 110 110th Avenue N.E.- Suite 350\n>Bellevue, WA 98004\n>Attn: Karin Hanlon - SSD\n>Phone: (425) 453-1459\n>\n>Please ovenight\n>Annemanie Balgley\n>Youth Smoking Prevention\n>\n187"
+}

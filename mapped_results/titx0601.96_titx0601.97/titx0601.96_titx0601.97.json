@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/titx0601.96_titx0601.97.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "health department",
+    "product": "stickers",
+    "tagline": "Other nonsmokers are also, and they are beginning to speak 'out and get results.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0012578"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "healtc center",
+    "cta": [
+      "spread the word"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "smoking",
+      "not",
+      "breathe",
+      "caution",
+      "smokino",
+      "health",
+      "thank",
+      "non",
+      "smokers",
+      "speak"
+    ],
+    "summary": "Non-smokers urge others to stop smoking.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "non-smokers"
+      ],
+      "ORG": [
+        "health department"
+      ],
+      "GPE": [
+        "healtc center"
+      ],
+      "PRODUCT": [
+        "stickers"
+      ]
+    }
+  },
+  "raw_text": "NON\nSMOKERS\nSPEAK\nUP\nNOW\nFOR\nYOUR\nRIGHT\nTO\nBREATHE\nCLEAN AIR\nAre you\nsick\nand\ntired\nof\nbaing\nforced to breathe other\npeople'stobacco smoke?\nOther nonsmokers are also, and they are beginning to speak 'out and get results.\nUe these signs, buttons, and stickers to tell friends, neighbors, co-workers and\nothers that you would rather not breathe their smoke, and watch them cooperate.\nHelp\nspread the word that the silent majority will be silent no longarl\nPLEASE\nON\nSMOKING\n2:\n\u25a1\n-\ns\nYES,\nNON\nSMOKERS\nI DO\nCAUTION:\n#1:\nMINDI\nYOUR\nWANT\nSMOKINO MAY\nBE\n31:\nNO-SMOKING\nHAZARDOUS\nTO MY\nSECTIONS\nHEALTH\nCAUTION\nA Heelta (Aa) WeeNng0on, D. C. 200\nSMOKINO\netlen ee SmolineA Neelth (Aan) WeeMngt\n.0.0.\n#2:\nHARAROOUO\nHCATH\nTO\nTHANK\nYOU\nCAUTIBN:\nHEMEIN\n1\nFOR\nNOT\nTHANK\n1\nTWEL\nPEOMES\n#35:\n#3:\nYOU FOR\nNOT\nSI\nWZMM\n1\nYOER\nEATI\nSMOKING\nSMOKING\nCAetlon\nOn\nSmokins\nHealth\n20004\n(AAM\nWaeNingten,\nC\nThankYou for\nNot Smokino\n#21:\n10.200\nTITX0012578\ncte\nALSO\nAVAILABLE:\nFULL\nSIZE\nBUMPER STICKERS\n#11:\nCANCER\nCURES\nSMOKING\n#12:\nCAUTION:\nYOUR\nSMOKING IS\n#13:\nSTOP\nPULMONARY\nRAPE\nHAZARDOUS TO\nMY\nHEALTH\nDESK SIGN:\nTHANK\nYOU\nFOR\nNOT\nSMOKING\nT113470\n4x8STICKER:\nNO\nSMOKING\nVIOLATORS\nSUBJECT\nTo\nLEPAL\nACTION\nORDER\nNOW:\nPrices\nsubject to increase without notice due to infiation.\nHESE\nMATERA\nARE USED TO FIGHT\nFOR\nTHE\nRISHTS\nOE\nNONSMOKEPS"
+}

@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085802194a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Alfred Shahmoradian expresses interest in presenting a proposal internally and requests more detailed information to proceed. The message is exploratory.",
+    "body_preview": ">>>>>-----OrlalnaiMessage--\n>>>>>From:<Alfred.Shahmoradlan@pmusa.com>\n>>>>>To:<lburbach@pureline.net>\n>>>>>Sont: Thursday, November 01, 2001 10:19 AM\n>>>>>Sublect:RE:CDC-CIO2\nv\nMr.Burbach\nvvvv\n>>> >>>I am very much interested to present the icea to our management\n> and\n>>to\ngur\n> >>>>>legal departme",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Alfred Shahmoradian"
+      ],
+      "ORG": [
+        "PM USA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Proposal"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 01, 2001"
+    ]
+  },
+  "raw_text": ">>>>>-----OrlalnaiMessage--\n>>>>>From:<Alfred.Shahmoradlan@pmusa.com>\n>>>>>To:<lburbach@pureline.net>\n>>>>>Sont: Thursday, November 01, 2001 10:19 AM\n>>>>>Sublect:RE:CDC-CIO2\nv\nMr.Burbach\nvvvv\n>>> >>>I am very much interested to present the icea to our management\n> and\n>>to\ngur\n> >>>>>legal department. In order to move ahead, I need more specific\n>>> >>infommation\n> > > > > >- list areas that you thing we possibly could be invoived in.\n>\nv\n>>>>>>BestRegards,\n>>>>>>AifredShahmoradian\n>>>>Fon:804-274-4655\n>>>>>>Fax:804-274-3586\n>>>>>>E-mail:ALFRED.SHAHMORADIAN@PMUSA.COM\nv"
+}

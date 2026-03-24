@@ -1,0 +1,30 @@
+{
+  "file_path": "data/email/3100900514.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains minimal and unreadable content with no meaningful context.",
+    "body_preview": "9000SA\nH90:60:A\n:\nOvs ho2cs Iuse: est 53, ko presb: pine 22c1 plans\na to pcsa1: cplina 22c1 p\n4 0.50\nI!\n14\nVAYA2X42\nGCXOBVAXA\nYF\nTE",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "9000SA\nH90:60:A\n:\nOvs ho2cs Iuse: est 53, ko presb: pine 22c1 plans\na to pcsa1: cplina 22c1 p\n4 0.50\nI!\n14\nVAYA2X42\nGCXOBVAXA\nYF\nTE"
+}

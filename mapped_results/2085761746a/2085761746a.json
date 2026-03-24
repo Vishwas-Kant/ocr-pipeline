@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085761746a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Scruggs, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Hoel",
+      "John"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Reexam Legislation; Counterfeit Legislation",
+    "date_sent": "",
+    "summary": "John Scruggs forwards information on reexamination and counterfeit legislation to John Hoel for review. The message is brief.",
+    "body_preview": "Take a look at this.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Scruggs",
+        "John Hoel"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Legislation update"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 11, 2001"
+    ]
+  },
+  "raw_text": "---OriginalMessage-----\nFrom: Scruggs, John\nSent: Monday, June 11, 2001 1:26 PM\nTo: Hoel, John\nSubject: FW: Reexam Legislation; Counterfeit Legislation\nTake a look at this."
+}

@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085115024.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chalkin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Jarvis",
+      "Ines"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Intem",
+    "date_sent": "",
+    "summary": "Karen Chaikin responds to a query about posting an intern job description and seeks clarification on whether it should be shared on the internet or intranet. The email reflects coordination.",
+    "body_preview": "RE: Intem\nInes,\nEric may know. I'm not sure I understand your point. Is this to post the intern job\ndescription on the internet or intranet?\nKC\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Ines Jarvis",
+        "Eric Ostern"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Intern Job Description"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "-Original Message--\nFrom:\nChalkin, Karen\n2085115024\nSent:\nMonday, April30, 2001 7:44 PM\nTo:Jarvis, Ines\nSubject:\nRE: Intem\nInes,\nEric may know. I'm not sure I understand your point. Is this to post the intern job\ndescription on the internet or intranet?\nKC\nYouth Smoking Prevention"
+}

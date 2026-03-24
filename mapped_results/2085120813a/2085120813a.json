@@ -1,0 +1,53 @@
+{
+  "file_path": "data/email/2085120813a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem, Erfc",
+    "sender_email": "",
+    "recipient_name": [
+      "Hopkins",
+      "Linda B.; Manning. Michelle P."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Chaikin",
+      "Karen; Femandez",
+      "Henry L."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Tgmorrow's Meeting-Phily Update",
+    "date_sent": "",
+    "summary": "Eric Ostern shares an update for a Philadelphia-related presentation scheduled for the next day. He asks recipients to review the update and ensure it is shared with relevant stakeholders.",
+    "body_preview": "Tgmorrow's Meeting-Phily Update\nImportance:\nHigh\nmN OA \u25b3\u25b3\nPer your request, enclosed is the update for Philly for your presentation tomorrow.\nLet me know if you have questionsM: Please make sure LHH sees thisEric Ostem,\nManager, Youth Smoking Prevention Programs\n113",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Linda Hopkins",
+        "Michelle Manning",
+        "Karen Chaikin",
+        "Henry Fernandez"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Philadelphia"
+      ],
+      "PRODUCT": [
+        "Philly update presentation"
+      ]
+    },
+    "action_items": [
+      "make sure LHH sees thisEric Ostem,"
+    ],
+    "attachments": [
+      "the update for Philly for your presentation tomorrow"
+    ],
+    "mentioned_dates": [
+      "August 20, 2001"
+    ]
+  },
+  "raw_text": "-Original Mossage-.\nFrom:\nOstem, Erfc\nSent:\nMonday, August 20, 2001 10:28 AM\nTo:\nHopkins, Linda B.; Manning. Michelle P.\nCc:\nChaikin, Karen; Femandez, Henry L.\nSubject:\nTgmorrow's Meeting-Phily Update\nImportance:\nHigh\nmN OA \u25b3\u25b3\nPer your request, enclosed is the update for Philly for your presentation tomorrow.\nLet me know if you have questionsM: Please make sure LHH sees thisEric Ostem,\nManager, Youth Smoking Prevention Programs\n113"
+}

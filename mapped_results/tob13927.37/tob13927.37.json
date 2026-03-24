@@ -1,0 +1,53 @@
+{
+  "file_path": "data/advertisement/tob13927.37.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Community Organizer's Manual",
+    "product": "Manual",
+    "tagline": "RESEARCH FUND.",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$20.00",
+      "$25.00"
+    ],
+    "contact_phone": [
+      "01103\n(413)732-7828",
+      "(413)732-4219"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Conference",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "manual",
+      "community",
+      "stat",
+      "participants",
+      "will",
+      "copies",
+      "teenage",
+      "addiction",
+      "tobacco",
+      "organizer"
+    ],
+    "summary": "The STOP Teenage Addiction to Tobacco workshop is being presented during three time slots at the Conference on Community Organizing Tactics II. Participants will be able to attend one session of the manual.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "STOP"
+      ],
+      "ORG": [
+        "Community Organizer's Manual"
+      ],
+      "GPE": [
+        "Conference"
+      ],
+      "PRODUCT": [
+        "Manual"
+      ]
+    }
+  },
+  "raw_text": "Stopping\nTeenage\nAddiction\nTobacco\nto\nA Community\nOrganizer's Manual\nSTAT-92\nPARTICIPANTS\nWILL\nRECEIVE\nA\nFREE\nCOPY\nOF\nTHE\nS\nSTAT\nALL\nCOMMUNITY\nORGANIZER'S\nMANUAL,\nMADE\nPOSSIBLE\nBY\nA\nGRANT\nFROM\nTHE\nTHRASHE\nR\nRESEARCH FUND.\nTO ASSIST\nPARTICIPANTS\nIN\nGAINING\nTHE\nFULL\nVALUE\nOF\nTHE\nMANUAL,\nA\nSPECIAL\nWORKSHOP\nON\nCOMMUNITY\nORGANIZING\nTACTI\nCS\n\"\nIS\nBEING\nPRESENTED\nTHREE\nTIME\n's\nDURING\nTHE\nCONFERENCE SO\nTHAT\nALL\nPARTICIPANTS\nWILL\nBE\nABLE\nTO\nATTEND\nONE\nOF\nTHE\nSESSIONS.\nYOUR\nFREE\nCOPY\nOF\nTHE\nMANUAL\nWILL\nBE\nAVAILABLE\nAT\nTHE\nCOMMUNITY\nORGANIZING\nTACTICS\nII\nWORKSHOPS.\nADDITIONAL\nCOPIES\nOF\nTHE\nMANUAL\nMAY\nBE\nPURCHASEDAT\nTHE\nCONFERENCE\nREGISTRATION\nDESK,\nOR\nYOU\nMAY\nORDER\nCOPIES, FOR $25.00\nEACH,\nOR\n$20.00\nEACH\nFOR\nORDERS\nOF\n10\nOR\nMORE\nCOPIES.\nSTAT\nStop\nTeenage Addiction to\nTobacco\n121 Lyman Street, Suite 210, Springfield, MA 01103\n(413)732-7828;fax(413)732-4219\nTIMN364072"
+}

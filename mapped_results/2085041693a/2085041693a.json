@@ -1,0 +1,53 @@
+{
+  "file_path": "data/email/2085041693a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Fernandez, Henry L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Conwin",
+      "Ginny; Carpenter",
+      "Michael; Inmann",
+      "Pam"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Hopkins Hadel",
+      "Linda L."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Possible B&GC grant in WA",
+    "date_sent": "",
+    "summary": "Henry Fernandez discusses a potential Boys & Girls Club grant opportunity in Washington and clarifies communication restrictions. He outlines next steps for evaluating proposals. The email reflects coordination.",
+    "body_preview": "RE: Possible B&GC grant in WA\nHi Ginny\nI am not sure what you mean: \"..that info came through our consultant...\" Did a SGA consultant suggest we speak to\nthe B&GC? I don't remember (my age is showing).. if he suggested that we speak to the Clubs, please tell him we\nare exploring a connection with th",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Ginny Conwin",
+        "Michael Carpenter"
+      ],
+      "ORG": [
+        "Boys & Girls Club",
+        "Philip Morris"
+      ],
+      "GPE": [
+        "Washington"
+      ],
+      "PRODUCT": [
+        "Grant Opportunity"
+      ]
+    },
+    "action_items": [
+      "tell him we"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 19, 2001"
+    ]
+  },
+  "raw_text": "----Original Message--\nFrom:\nFernandez, Henry L.\nSent:\nFriday, October 19, 2001 8:24 AM\nTo:\nConwin, Ginny; Carpenter, Michael; Inmann, Pam\nOH\n5\nCc:\nHopkins Hadel, Linda L.\nSubject:\nRE: Possible B&GC grant in WA\nHi Ginny\nI am not sure what you mean: \"..that info came through our consultant...\" Did a SGA consultant suggest we speak to\nthe B&GC? I don't remember (my age is showing).. if he suggested that we speak to the Clubs, please tell him we\nare exploring a connection with the clubs, but that we cannot speak to anyone outside of PM about this opportunity,\nincluding legislators.\nI understand that the Whatcom County B&GC person with whom I spoke was informed of the PM grant opportunity by\nthe former Miiwaukee B&GC director, Wally Watson.\nThis is only a grant opportunity, at this point, that merits my follow-up. I already sent information to the whatcom\nCounty person. The clubs need board approval before applying for a grant-that's where there may be some internal\nchallenges that directors may have to overcome before drafing a proposal. Should we receive an acceptable grant\nproposal, 1TI let you know.\nHenry"
+}

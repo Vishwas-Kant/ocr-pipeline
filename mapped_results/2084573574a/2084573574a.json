@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2084573574a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Walis, Vivian E.",
+    "sender_email": "",
+    "recipient_name": [
+      "Knser",
+      "RobinD."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Nitrosamine Revlew",
+    "date_sent": "",
+    "summary": "Vivian Wallis discusses scheduling updates for a nitrosamine review and requests activity updates from participants. She also notes her upcoming absence and alternate contact. The email reflects coordination.",
+    "body_preview": "RE: Nitrosamine Revlew\nTotally possible. Thanks for responding\nPlease let me know if you would like to give an update of your activities and the approximate\namount of time you will need.\nIf there are others from your area that should be included please let me know.\nriI be out of the office after tod",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Vivian Wallis",
+        "Robin Kinser",
+        "Nancy Stephens"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Nitrosamine Review"
+      ]
+    },
+    "action_items": [
+      "let me know if you would like to give an update of your activities and the approximate",
+      "let me know"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "April 03, 2000"
+    ]
+  },
+  "raw_text": "--Original Message--\nFrom:\nWalis, Vivian E.\nSent:\nMonday, April 03, 2000 1:44 PM\nTo:\nKnser,RobinD.\nSubject:\nRE: Nitrosamine Revlew\nTotally possible. Thanks for responding\nPlease let me know if you would like to give an update of your activities and the approximate\namount of time you will need.\nIf there are others from your area that should be included please let me know.\nriI be out of the office after today until April 17, but Nancy Stephens will be checking\nmessages and making final arrangements."
+}

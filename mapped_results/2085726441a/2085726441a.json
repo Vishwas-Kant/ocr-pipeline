@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085726441a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cohen. Denise A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Caine",
+      "Amy"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Y&R status meeting",
+    "date_sent": "",
+    "summary": "Denise A. Cohen raises concerns about mixing issues between YSP and Parliament in a report. She requests clarification on timelines and communication responsibilities.",
+    "body_preview": "RE: Y&R status meeting\nAmy, I looked through your notes, and have some questions. I'm disappointed that you are still listing\nysP and Parliament together. While some of the issues might affect both departments, I can't respond\nbecause the details are lumped together.\nAlso, I haven't taken any action",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise A. Cohen",
+        "Amy Caine",
+        "Carolyn"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention",
+        "Y&R"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Parliament"
+      ]
+    },
+    "action_items": [
+      "tell me when I will have to inform Carolyn and Y&R"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 02, 2001"
+    ]
+  },
+  "raw_text": "Cohen, Denise A.\nFrom:\nCohen. Denise A.\nSent:\nFriday, November 02, 2001 2:07 PM\nTo:\nCaine, Amy\nSubject:\nRE: Y&R status meeting\nAmy, I looked through your notes, and have some questions. I'm disappointed that you are still listing\nysP and Parliament together. While some of the issues might affect both departments, I can't respond\nbecause the details are lumped together.\nAlso, I haven't taken any action on this yet. Can you tell me when I will have to inform Carolyn and Y&R\nabout these issues? Thanks.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

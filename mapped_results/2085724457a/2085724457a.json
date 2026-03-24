@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085724457a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Cohen",
+      "Denlse A."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "R u there",
+    "date_sent": "",
+    "summary": "Susan Norris sends a casual message to Denise Cohen about a new device and jokes about switching back. The message is informal and personal.",
+    "body_preview": "R u there\nPunkin? Got my new toy.\nJealous?\nWanna come back to the dark side?\nXoxo\nSent from my BlackBerry Wireless Handheld",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Susan Norris",
+        "Denise Cohen"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "BlackBerry device"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "-Orginal MessageNorris, Susan M.\naamm\nFrom:\nSent:\nTuesday, July 03,2001 7:35 PM\nTo:\nCohen, Denlse A.\nSubject:\nR u there\nPunkin? Got my new toy.\nJealous?\nWanna come back to the dark side?\nXoxo\nSent from my BlackBerry Wireless Handheld"
+}

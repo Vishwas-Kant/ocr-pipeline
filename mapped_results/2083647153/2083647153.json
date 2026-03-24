@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2083647153.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Balgley, Annemarie",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "HANIA_MIDURA@nyc.landor.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Update AP ads for YSP booths",
+    "date_sent": "",
+    "summary": "Annemarie Balgley requests confirmation of ad dimensions and placement for YSP booth panels. She coordinates with stakeholders on production details. The email reflects event preparation.",
+    "body_preview": "RE: Update AP ads for YSP booths\nHania: below are the dimensions for the ads that should go on the Access Prevention panel of the booth, correct? (not\nthe comm. panel). Assume the ad dimensions for the Main booth and Junior booth are the same? Y&R will be producing\ntwo sets to replace both booths. P",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Annemarie Balgley"
+      ],
+      "ORG": [
+        "Y&R"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Booth Ads"
+      ]
+    },
+    "action_items": [
+      "confirm the below dimensions are correct for both booths"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 18, 2000"
+    ]
+  },
+  "raw_text": "2083647153\nBalgley, Annemarie\nFrom:\nBalgley, Annemarie\nSent:\nTuesday, July 18, 2000 2:59 PM\nTo:\n\"HANIA_MIDURA@nyc.landor.com\"\nSubject:\nRE: Update AP ads for YSP booths\nHania: below are the dimensions for the ads that should go on the Access Prevention panel of the booth, correct? (not\nthe comm. panel). Assume the ad dimensions for the Main booth and Junior booth are the same? Y&R will be producing\ntwo sets to replace both booths. Please confirm the below dimensions are correct for both booths. Also confirm that the\nads are to be placed on the AP panels of the main and junior booths. Thanks.\nAnnemarie Balgley\nYouth Smoking Prevention"
+}

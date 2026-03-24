@@ -1,0 +1,33 @@
+{
+  "file_path": "data/email/2084390944b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The email is partially corrupted but indicates scheduling coordination involving Kevin Callahan and Yuqian Mao. It suggests availability confirmation. It reflects coordination.",
+    "body_preview": "[\naianY.\nWednesday,October 0420\nCallahan, Kevinea\nKeuin tto tn eddd\nIl be in town that day (l should know in abou\na0p.m.!Yuqian\n[\n[",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kevin Callahan",
+        "Yuqian Mao"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "[\naianY.\nWednesday,October 0420\nCallahan, Kevinea\nKeuin tto tn eddd\nIl be in town that day (l should know in abou\na0p.m.!Yuqian\n[\n["
+}

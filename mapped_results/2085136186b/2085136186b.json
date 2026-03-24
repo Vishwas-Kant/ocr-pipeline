@@ -1,0 +1,37 @@
+{
+  "file_path": "data/email/2085136186b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "af1002@pop.erols.corn",
+    "recipient_name": [],
+    "recipient_email": [
+      "Karen.Chalkin@pmusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: PT logo",
+    "date_sent": "",
+    "summary": "A sender confirms that a logo trademark has been filed and will be adjusted as requested. The message provides a quick update on design changes.",
+    "body_preview": "RE: PT logo\nThe logo trademark has been filed we are awaiting approval, and yes you did tell me you want the logo smaller - no\nproblem we wili adjust.\nAF",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "AF"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "PT logo"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Original Mossage\nFrom:\naf1002@pop.erols.oom [SMTP:af1002@pop.erols.corn]\nSent:\nTuesday, June 19. 2001 6:05 PM\nTo:\nKaren.Chalkin@pmusa.com\nSubject:\nRE: PT logo\nThe logo trademark has been filed we are awaiting approval, and yes you did tell me you want the logo smaller - no\nproblem we wili adjust.\nAF"
+}

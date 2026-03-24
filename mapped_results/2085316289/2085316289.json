@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085316289.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Bassfigid. Ran",
+    "sender_email": "",
+    "recipient_name": [
+      "2085316289"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Ammonia Method",
+    "date_sent": "",
+    "summary": "Ron Bassfield provides guidance on an ammonia method and offers to share previous work and documentation. The message includes collaboration details.",
+    "body_preview": "Ammonia Method\nJeff,\nI have long since moved on from doing ammonia. However, CB Huang, did some work on a method that\nminimized the time or he let them sit for a longer time ( can't remember. Maybe you should check with\nhim. I off tomorrow--but on Monday I could give you a copy of my old ammonia met",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Ron Bassfield",
+        "Jeffrey Seeman",
+        "CB Huang"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Ammonia method"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Octooer 11, 2001"
+    ]
+  },
+  "raw_text": "--Original Message---\nFrom:\nBassfigid. Ran\nSent:\nThursday, Octooer 11, 2001 5:04 PM\nTo:\n2085316289\nSeeman, JeffreyI\nSubject:\nAmmonia Method\nJeff,\nI have long since moved on from doing ammonia. However, CB Huang, did some work on a method that\nminimized the time or he let them sit for a longer time ( can't remember. Maybe you should check with\nhim. I off tomorrow--but on Monday I could give you a copy of my old ammonia method. Or I can let you\nsee what I have on the computer. i believe this is my draft copy. it does not have figures ofcourse.\n<<File: nh3metdoc >>\nI'm here until 6 today...after that ...Monday.\nRon Bassfield\n(804274-5898"
+}

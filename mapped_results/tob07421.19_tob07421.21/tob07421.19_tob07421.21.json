@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob07421.19_tob07421.21.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "The Tobacco Institute",
+    "product": "help",
+    "tagline": "With help, your teenager can learn to say no...",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0173738"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "teenager",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "say",
+      "peer",
+      "pressure",
+      "tobacco",
+      "page",
+      "teach",
+      "teenager",
+      "when",
+      "help",
+      "booklet"
+    ],
+    "summary": "Teach your teenager to say no -- for when you're not nearby to help",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "parent"
+      ],
+      "ORG": [
+        "The Tobacco Institute"
+      ],
+      "GPE": [
+        "teenager"
+      ],
+      "PRODUCT": [
+        "help"
+      ]
+    }
+  },
+  "raw_text": "d r a f t copy\nfull- and half-page ad\n[hed]\nTeach your teenager to say no --\nfor when you're not nearby to help\n[art]\n[see unfinished proposed drawing from booklet]\n[text]\nPeer pressure can make a child forget family\nvalues...skip school... experiment with alcohol\nand tobacco... and worse.\nWith help, your teenager can learn to say no...\nwhen that's the proper answer... and find the\nmost comfortable way to say it, before a\nproblem arises.\nA new booklet tells how to teach your teen to\nrecognize and tuxn peer pressure into a\npositive force. Written by professionals, it's\ncalled \"Helping Youth Say No: A Parent's Guide\nto Helping Teenagers Cope with Peer Pressure.\"\nSingle copies are free to parents with funding\nfrom The Tobacco Institute. So are two other\nCONFIDENTIAL:\nMINNESOTA TOBACCO LITIGATION\n:\nTIMN0173738\npage 1"
+}

@@ -1,0 +1,56 @@
+{
+  "file_path": "data/advertisement/tob07400.74.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Eve Holdings Inc",
+    "product": "Light",
+    "tagline": "It tells your future..",
+    "offer": "SAVE 75",
+    "discount": [
+      "SAVE 75",
+      "SAVE $20"
+    ],
+    "price": [
+      "$20",
+      "$24"
+    ],
+    "contact_phone": [
+      "0171696",
+      "1-40760\n2001"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Eve Astrological Guide",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "eve",
+      "guide",
+      "lights",
+      "save",
+      "nicotine",
+      "pack",
+      "purchase",
+      "astrological",
+      "coupons",
+      "now"
+    ],
+    "summary": "Discover what's inside the 1992 Eve Pack",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Poe"
+      ],
+      "ORG": [
+        "Eve Holdings Inc"
+      ],
+      "GPE": [
+        "Eve Astrological Guide"
+      ],
+      "PRODUCT": [
+        "Light"
+      ]
+    }
+  },
+  "raw_text": "DISCOVERWHAT'SINTHESTARS\nIt tells your future..\nFORYOUIN'92\nand itsFREE!\nTHE 1992\nwith 2 Eve pack\nproots of purchase\nASTROLOGICAL\nGUIDE\nove\nLights\nAn exciting 60-page\nguide, especially for\nPoe\nyou, that has everyLTRA\nthing you need to\n3HTS\nIncludes $24\nfind out whats in\nstore for you this year\nworth of Eve\nMail in today for\ncoupons.\nyour FREE Guide, and\nsave now with the\nSLIM120'g\ncoupons below!\nIts a few minutes of your own.\nTIMN 0171696\nSURGEON GENERAL'S WARNING: Quitting Smoking\nLights 120's: Regular: 12 mg.\"tar,\" 1.0 mg. nicotine;\nMenthol:11mg.\"tor,\"1.0 mg. nicotine; Ultra Lights 120's:\nNow Greatly Reduces Serious Risks to Your Health.\n5 mg.\"tar,\"0.5 mg. nicotine, av. per cigarette by FTC Method\nO1992 Eve Holdings Inc, 48\nTo order, send 2 Eve pack UPC proofs-of-purchase to:\nEve Astrological GuideOfer, P.O. Box 1670, Church Hil, MD 21690.\nSAVE 75\nSAVE $20\nName\nONAPACKORCARTON\nOFANYEVESTYLE\nON1CARTON\nAddness\nOFANYEVESTYLE\nCity.\nSab\nMO\nOY KO SVR IZITOY WA\nC\nA\nRegular brand smoked\nONREOE\nME\nUh\n2\nOM\nleofBt\nO.L\n0.\n2001-FS1-40760\n2001-CTN-40761"
+}

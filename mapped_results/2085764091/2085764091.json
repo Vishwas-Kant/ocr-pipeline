@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085764091.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Wilson",
+      "James A."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "MS Judges",
+    "date_sent": "",
+    "summary": "John Hoel requests a discussion about contributions to Mississippi judges up for re-election and asks for a follow-up call.",
+    "body_preview": "MS Judges\nWe need to discuss the issue of contributions to MS judges up for re-election. Call me when you\nhave a chance and I'll elaborate.\nTracking:\nRecipiont\nWilson, James A.\n34",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "James Wilson"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Mississippi"
+      ],
+      "PRODUCT": [
+        "Judicial contributions"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 29, 2000"
+    ]
+  },
+  "raw_text": "2085764091\nHoel, John\nFrom:\nSent:\nHoel, John\nFriday. September 29, 2000 3:33 PM\nTo:\nWilson, James A.\nSubject:\nMS Judges\nWe need to discuss the issue of contributions to MS judges up for re-election. Call me when you\nhave a chance and I'll elaborate.\nTracking:\nRecipiont\nWilson, James A.\n34"
+}

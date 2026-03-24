@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085792618b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Allison",
+      "Jo"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Rose Cash informs Jo Allison that a meeting was declined due to the organizer being on vacation. The message is brief.",
+    "body_preview": "Allison, Jo\nSubjoct:\nDeclined: Updated: Executive Conf Room\nWhen:\nFriday, June 22, 20012:00 PM-3:00 PM (GMT-05:00) Eastem Time (US & Canada)\nWhere:\nMeeting w/ Tony\nJo, I guess you already know that David's on vacation this week.\nRose",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rose Cash",
+        "David Williams",
+        "Jo Allison"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 21, 2001"
+    ]
+  },
+  "raw_text": "-Original AppointmentFrom:\nCash, Rose B. On Behalf Of Wilams, David L.\nSent:\nThursday, June 21, 2001 12:16 PM\nTo:\nAllison, Jo\nSubjoct:\nDeclined: Updated: Executive Conf Room\nWhen:\nFriday, June 22, 20012:00 PM-3:00 PM (GMT-05:00) Eastem Time (US & Canada)\nWhere:\nMeeting w/ Tony\nJo, I guess you already know that David's on vacation this week.\nRose"
+}

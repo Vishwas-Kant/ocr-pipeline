@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/tob10903.05.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "OC",
+    "product": "",
+    "tagline": "It's a crazy world.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "R.J. Reynoids Tobacco Company",
+    "cta": [
+      "hurry"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "smoking",
+      "look",
+      "more",
+      "young",
+      "people",
+      "think",
+      "really",
+      "most",
+      "than",
+      "they"
+    ],
+    "summary": "Smoking can make someone appear older than they are.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "R.J. Reynoids Tobacco Company"
+      ],
+      "ORG": [
+        "OC"
+      ],
+      "GPE": [
+        "R.J. Reynoids Tobacco Company"
+      ],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "Does smoking\nreally make you look\n\u4e00\n[\nmore grownup?\nIt's a crazy world.\nMost adults we know would love to look younger\nthan they really are. While most young people are busy\ntrying to look more adult.\nThis is one reason why many young people take up\nsmoking.\nWell, we wish they wouldn't.\nFor one thing, it doesn't work. A fifteen-year-old\nsmoking a cigarette looks like nothing more or less\nthan a fifteen-year-old smoking a cigarette.\nEven though we're a tobacco company, we don't\nthink young people should smoke. There is plenty of\ntime later on to think about whether or not smoking is\nright for you.\nBesides, when you think about it, being grown up\nis highly overrated. You have to go to work, pay taxes,\nwear normal clothes and raise kids who grow up to be\nteenagers.\nWhy be in such a hurry?\nR.J. Reynoids Tobacco Company\nOC\nTIMN260604"
+}

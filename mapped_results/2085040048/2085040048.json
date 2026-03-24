@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085040048.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document outlines emerging tobacco-related trends, including legal decisions on smoking bans, technological advertising strategies, and policy developments. It also discusses taxation changes and industry diversification strategies. The content reflects industry analysis.",
+    "body_preview": "ES00-10\nMarch10,2000\nPotential Emerging Trends: On March 6 in Canada, an\nSPECIAL THIS WEEK..\narbitrator at the Labour Relations Board released a report declaring\nTobacco Weckly 00-10\nthat a 1998 smoking ban, imposed by lead-zinc smeltery Cominco Ltd.\nWorld Alert 00-10\nat its property in Trail, Briti",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Bernie Ecclestone",
+        "Steven Parrish",
+        "David Kessler"
+      ],
+      "ORG": [
+        "Philip Morris",
+        "FDA",
+        "R.J. Reynolds",
+        "Financial Times"
+      ],
+      "GPE": [
+        "Canada",
+        "California",
+        "New York"
+      ],
+      "PRODUCT": [
+        "Tobacco Industry Report"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "ES00-10\nMarch10,2000\nPotential Emerging Trends: On March 6 in Canada, an\nSPECIAL THIS WEEK..\narbitrator at the Labour Relations Board released a report declaring\nTobacco Weckly 00-10\nthat a 1998 smoking ban, imposed by lead-zinc smeltery Cominco Ltd.\nWorld Alert 00-10\nat its property in Trail, British Columbia, discriminated against\nLegislative Bulletin 00-10\nworkers who were \"addicted\" to nicotine. The arbitrator stated that\nthe ban violated the British Columbia Human Rights Code because\n\"addiction\" is a physical disability subject to anti-discrimination\nprotection. \u25cfBernie Ecclestone, Formula One racing chief, announced that digital technology will\nenable his company to convey tobacco advertising at races only to those TV viewers in countries that\npermit it. Cars and billboards would remain blank in reality, while in the TV studio, tobacco ads\nwould be digitally \"painted\" onto them to be sent only over frequencies that reach viewers in countries\nwith no applicable tobacco ad bans. \u25cfDuring a public discussion between Philip Morris senior vice\npresident Steven Parrish and former FDA comnissioner David Kessler at a California substance abuse\nconference last week, Mr. Parrish said that \"fWle own Kraft Food, Miller Brewing and lot of other great\nbusinesses. ... [llf no adults smoke fin the futurel as a result of cracking down on youth smoking, we\nare prepared to accept that, and we will invest our assets in other businesses.\" On March 6th, the\nFinancial Times reported that Philip Morris Cos. (PM) is considering diversifying internationally into\nhotels, cable or satellite TV, magazines, or mobile phones. PM is said to be discussing the plan with\nLondon-based consultants. \u25cfR.I. Revnolds Tobacco Company's (RIR) Avoca division and Next\nPharmaceuticals, Inc. entered into an agreement to develop and produce new dietary supplement\ningredients. The Avoca division will process certain ingredients used to manufacture Next's\nproprietary products (PR Newswire 3/9). \u25cfThe current issue of the Journal of Public Health Policy\n(Winter 1999) examines The Toxic-Tobacco Law, proposed Federal legislation that would ban U.S.\ncorporations from making, marketing, and importing all \"toxic-tobacco products\"\u2013defined as\nvirtually all tobacco products. The Toxic-Tobacco Law Coalition calls the article the first description of\nthe proposal \"in a mainstream public health or medical journal\" (LEG00-10, TW00-10, WA00-10).\nPolitics and Taxation: Proposition 28, California's ballot proposal to overturn last year's Proposition\n10 which hiked cigarette and OTP taxes, suffered defeat by three guarters of voters at the polls on\nMarch 7. It was sponsored by Cigarettes Cheaper! discount store owner Ned Roscoe, without at least\nPhilip Morris support. \u25cfThe much-debated West Virginia bill to levy a 17.5% wholesale excise tax on\nsmokeless tobacco that cleared the House on March 3 made it easily through the Senate Health and\nHuman Resources Committee on March 7. A House amendment that mandated that 30% of its revenue\nbe earmarked for nursing home facilities for veterans reportedly gave the tax new momentum.\nHowever, Senate President Earl Ray Tomblin, D-Logan, predicted that it would fail in the Senate\nFinance Committee. Georgia State Rep. Robert Reichert, D-Macon, convinced the State's House to do\nan about face and reverse its rejection of his bill giving companies a State income tax break for export\nsales. Brown & Williamson Tobacco Corp. (B&W) is expected to gain $1.6 million as a result. The\nHouse passed the bill by an overwhelming margin after Reichert and others called for help to preserve\nB&eW\"'s Macon plant which employs 2,900 people. It now goes to the Senate where it has less than a\n52928 2001\nweek left to be considered in the 2000 session. \u25cfNew York City investigators say that Philip Morris\nCos. (PM) and Lorillard Tobacco Co. oversupply Virginia wholesalers and others along the Interstate\n95 corridor knowing the excess will reach the New York City black market through smuggling"
+}

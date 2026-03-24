@@ -1,0 +1,51 @@
+{
+  "file_path": "data/email/2085125446a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hopkins Hadel, Linda L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Cchen",
+      "Denise A."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Direct Mail Piece",
+    "date_sent": "",
+    "summary": "Linda Hopkins outlines production and distribution plans for a large Parent Brochure direct mail campaign. She highlights coordination with vendors and the need for logistics planning due to storage limitations.",
+    "body_preview": "FW: Direct Mail Piece\nDenise,\nIn the absence of informnation regarding the specific audience numbers for the Parent Brochure direct mail\npiece, I have requested production of i,000,Ooo brochures from JLJ Publishing. Andrew needed to know\nright now in order to purchase materials in order to meet our",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins Hadel",
+        "Denise Cohen",
+        "Karen Chaikin",
+        "Carolyn Levy"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention",
+        "JLJ Publishing",
+        "Triad"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Parent Brochure",
+        "Direct Mail campaign"
+      ]
+    },
+    "action_items": [
+      "provide",
+      "ensure you keep Karen and me in the loop with your progress and timelines for",
+      "the call shop is prepared for the additional volume"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "Septeenber 05, 2001"
+    ]
+  },
+  "raw_text": "Original Message\nFrom:\nHopkins Hadel, Linda L.\nSent:\nWecnesday, Septeenber 05, 2001 2:54 PM\nTo:\nCchen, Denise A.\nCe:\nChaikin, Karen; Levy, Carolyn J.\nSubject:\nFW: Direct Mail Piece\nDenise,\nIn the absence of informnation regarding the specific audience numbers for the Parent Brochure direct mail\npiece, I have requested production of i,000,Ooo brochures from JLJ Publishing. Andrew needed to know\nright now in order to purchase materials in order to meet our October mail deadline.\nFYl--Once the brochures are printed, (likely week of October 1st), they will need to be shipped to the\nappropriate distribution location since there is no place for them to store the brochures. Please provide\nKaren and me with the shipping information as soon as possibie.\nIn addition, Karen and I are going to work with Triad to ensure their preparedness for the additional\n1,00o,Ooo maling. Please ensure you keep Karen and me in the loop with your progress and timelines for\nthe direct mail piece since it we need to ensure that the call shop is prepared for the additional volume.\nLinda Hadel Hopkins\nYouth Smoking Prevention"
+}

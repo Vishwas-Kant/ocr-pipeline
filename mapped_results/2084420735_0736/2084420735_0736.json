@@ -1,0 +1,56 @@
+{
+  "file_path": "data/advertisement/2084420735_0736.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Kingston Mines",
+    "product": "Cooking Show",
+    "tagline": "Is Cooking Great Barbecue!",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "620.548.9660\n2084420735"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Detroit Jt., Chicago Reader",
+    "cta": [],
+    "valid_until": [
+      "5/12/00"
+    ],
+    "keywords": [
+      "live",
+      "kingston",
+      "eddy",
+      "clearwater",
+      "till",
+      "fhurs",
+      "andreaulot",
+      "neligravie",
+      "howard",
+      "scolt"
+    ],
+    "summary": "Andreault, Howard Scolt, Eddy Clearwater, and Charlie Love join Frank Peliegrino for a cooking show.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Andreault",
+        "Howard Scolt",
+        "Eddy Clearwater",
+        "Charlie Love"
+      ],
+      "ORG": [
+        "Kingston Mines",
+        "Frank Peliegrino MC"
+      ],
+      "GPE": [
+        "Detroit Jt.",
+        "Chicago Reader"
+      ],
+      "PRODUCT": [
+        "Cooking Show"
+      ]
+    }
+  },
+  "raw_text": "Fhurs. Andreaulot w/Neligravie& Howard Scolt w/Chick Rogots\nE\nLIVE@ Kingston Mines\n-8PM\nBroadcast Thurs. 11PM\u2022WJKL 94.3FM\nMAY 18\u2022Eddy Clearwater& Charlie Love\nThursday thr Saturday 8PM Detroit Jt. on Piato\nS\nTuesdays thru Saturdaye \u00b7 Frank Peliegrino MC\nNext Weekend\nES\nMAY19&20\nEddy Clearwater\nDOC'S RIB JOINT\nIs Cooking Great Barbecue!\nSUNDAY JAM \u00b7 4-8PM w/Zanre Mack Band\nLive BLUES Every Night Showtine 9:30PM\n2 Bands on 2 Stages Till 4AM & Sat. Till 5AM\nBook Your PrivateParty Nowl Call Lamra at 620.548.9660\n2084420735\nFun!\nIf You're Not At Kingston\nBBQ.\n773.1\nCAMEL L B/W #3036\nELIVERY\nCHICAGO READER\nIL\n2548\n5/12/00"
+}

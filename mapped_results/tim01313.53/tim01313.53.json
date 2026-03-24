@@ -1,0 +1,59 @@
+{
+  "file_path": "data/advertisement/tim01313.53.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "CBS",
+    "product": "Nighttime Network TV",
+    "tagline": "Gomer Pyle, U.S.M.C.",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$700,000,000.",
+      "$418,000,000"
+    ],
+    "contact_phone": [
+      "00034539"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "TVQ's Top Ten for Nighttime Network TV",
+    "cta": [],
+    "valid_until": [
+      "September 16, 1968"
+    ],
+    "keywords": [
+      "cbs",
+      "several",
+      "sponsors",
+      "night",
+      "movies",
+      "lorillard",
+      "tvq",
+      "ten",
+      "men",
+      "women"
+    ],
+    "summary": "TVQ's Top Ten for Nighttime Network TV ranking.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Men",
+        "Women",
+        "Teenagers"
+      ],
+      "ORG": [
+        "CBS",
+        "NBC",
+        "Lorillard Corp.",
+        "Kent Newport True Cigars Company"
+      ],
+      "GPE": [
+        "TVQ's Top Ten for Nighttime Network TV"
+      ],
+      "PRODUCT": [
+        "Nighttime Network TV"
+      ]
+    }
+  },
+  "raw_text": "Puge47\nAdvertising Age, September 16, 1968\nTvQ's Top Ten for Nighttime Network TV\nBy Men, Women, Teens and Children\nAugust, 1968\nTotal\nRank\nProgram\nAudience\nMon\nWgmen\nTeens\nChildree\n1Mission:Impossible (Several\nsponsors, CBS)\n43\n42\n38\n57\n41\n2 Walt Disney\n(GulfOil, Mirodlewhite,RCA)\n41\n36\n40\n35\n61\nFamily Affair (Procter & Gamblo,\nPhilip Morris, CBS)\n40\n22\n41\n44\n70\n4\nSoturday Night Movies\n(Several sponsors, NBC)\n38\n29\n40\n46\n44\n5\nGomer Pyle, U.S.M.C.\n(General Foods, CBS)\u2026.\n36\n32\n31\n34\n64\nBonanza (Chevrolet, NBC))\n35\n35\n33\n38\n39\n\u3002\nBewitched (Kodok, Chevrolet, ABC)\n35\n18\n28\n48\n75\n6\nFriday Night Movies\n(Several sponsors, CBS)\n35\n26\n35\n41\n45\nI Takes A Thief (Several\nspon\u2026\n34\n34\n22\n55\n43\n6\nSmgthers Brothers Comedy Hour\n(Severel sponsors, CBS)\n\u2026\u2026\n34\n29\n31\n48\n40\n6\nThursday Night Movies\n(Several sponsors, CBS)-\u2026.\n34\n27\n37\n41\n35\nHome Testing Institute arrives ot what it calls o TvQ score by dividing the number\nof peoplo who said they are famillar with a program into the number terming it\n\"one of my favorites.'\" A breekdown is given by men and women (18 and over)\nand by children (6 to 11 and 12 to 17) in addition to total audience. This report\nis bosod on ten days of interviewing beginning July 27.\nLoew, Lorillard Eye Merger\nDirectors of Loew's Theaters Ine.\nand the Lorillard Corp. are considering a prop0sed $418,000,000\nmerger of the two companies. If\napproved by directors and stockholders, the theater and hotel chain\nand the manufacturer of Kent,\nNewport and True cigarets will\ncombineto form a corporate\ncongomerate with sales in excess\nof $700,000,000.Lowe'sthough\nabout one-fourth as large as the\ntobacco company in annual sales\nvolumewould be the surviving\ncompany. Manuel Yellen, Lorillard's chairman, is expeeted to remain at the head of the cigaret\nconcern.\nPg s1\nTIMS00034539"
+}

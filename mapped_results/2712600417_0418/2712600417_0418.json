@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2712600417_0418.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Merlo, Ellen",
+    "sender_email": "",
+    "recipient_name": [
+      "MoCormick",
+      "Brendan J.; Keane",
+      "Denise; Murphy. Virginia; Poole",
+      "Jay: Roberts",
+      "Peggy;"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Reuter's - Immediate Deadline",
+    "date_sent": "",
+    "summary": "Team members exchange communications regarding a court order on witnesses and acknowledge assistance on technical legal issues. The message is legal.",
+    "body_preview": "Abshaw, Billy H.; Agee, Charlie; Bilowus, Katherine A; Camovale, Mary E.; Crabill, Jean B.; D'Angelo. Stephanie\nE.; Darden, Bennie C.; Desel, Paula; Farlow, Kimberlie J.; Ferry, Denise M.; Griege, Jessica W.; Hanson, Temy D.:\nHarward, Floyce; Hopkins, Thealisa R.; McComick, Brendan J.; Nelson, Melod",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Sheila O'Brien",
+        "Virginia Murphy"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Court order"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "2/13/2001",
+      "2102-13-01"
+    ]
+  },
+  "raw_text": "From:\nMerlo, Ellen\nSent:\nTuesday. February 13. 2001 12:39 PM\nTo:\nMoCormick, Brendan J.; Keane, Denise; Murphy. Virginia; Poole, Jay: Roberts, Peggy;\nParish, Steve; Pfeil. Michael E.\nSubject:\nRE: Reuter's - Immediate Deadline\nokay with me.\n----Original MessageFrom:\nMcComick. Brendan J,\nSent:\nTuesday, February 13. 2001 12:40 PM\nTo:\nKeane, Denise; Murphy, Virginia; Poole, Jay; Roberts, Peggy; Pamish, Steve; Merio, Ellen; Pfeil, Michael E\nSubject:\nFW: Reuter's - Immediate Deadline\nHere's a Reuters story that is running on the wire. Are there any legal issues related to our response or can we start to\nuse it in response to calls? In addition to Reuters, Agency France Press has called.\nVector says to cut cancer-causing agent in cigarettes\nMlAMl, Feb 13 (Reuters) - Vector Group Ltd. <VGR.N> on\nTuesday said its tobacco unit plans to sell new cigarettes this\nyear that have reduced a cancer-causing agent in the smoke to\nbelow carcinogenic levels.\nMiami-based Vector, parent company of discount-cigarette\nmaker Liggett Group, said the new cigarettes - with reduced\npolyCyclic aromatic hydrocarbon (PAH) compounds - are lighted.\nsmoked and taste the same as conventional cigarettes. PAH's are\nconsidered by many in the health community to be the most\nsevere cancer-causing agent in cigarettes, Vector said.\nLiggett last month said it had developed a cigarette with\nvirtually no nicotine, the addictive stimulant found in\nconventional tobacco.\n\"While there is no such thing as a safe cigarette, we\nbelieve we've eliminated what the health community considers to\nbe the most serious cancer causing agents with these\ndevelopments.\" Bennett LeBow, chairman and chief executive\nofficer of Vector Group. said in a statement.\n\"WVe believe that these historical developments may address\nthe two greatest concems of the heaith community about smoking\n- cancer causing agents and addiction,\" he said.\n((-- Jean Scneidnes, New York Equities Newsdesk (212)\n859-1700))\nREUTERS\nRr08:2102-13-01\n:TICKER:VGR\n:SUBJECT: BEVG DRUG USA GEN\nCopyright (c) 2001 Reuters\nReceived by NewsEDGE/LAN: 2/13/2001 8:53 AM\n.---Oriainal Message--\nFrom:\nLarkins, LaTeisha\nSent:\nTuesday, February 13. 2001 12:36 PM\nTo:\nAbshaw, Billy H.; Agee, Charlie; Bilowus, Katherine A; Camovale, Mary E.; Crabill, Jean B.; D'Angelo. Stephanie\nE.; Darden, Bennie C.; Desel, Paula; Farlow, Kimberlie J.; Ferry, Denise M.; Griege, Jessica W.; Hanson, Temy D.:\nHarward, Floyce; Hopkins, Thealisa R.; McComick, Brendan J.; Nelson, Melodee L; Pfeil, Michael E.; Riggle, Robert A.;\nRyan, Thomas M: Sesterak, Cheryl L.; Stansel, Robin; Tapie, Monique N.: Waters, Kathy; Whatford, Mark; Wilkes, Liz H.\n1"
+}

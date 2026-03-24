@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085765408.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Purcell",
+      "Clare"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Monday",
+    "date_sent": "",
+    "summary": "John Hoel confirms that a discussion will take place later in the following week. The message is brief.",
+    "body_preview": "RE: Monday\nNo problem. We\"ll talk at the end of next week.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Clare Purcell"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 05, 2001"
+    ]
+  },
+  "raw_text": "2085765408\nHoel, John\nFrom:\nHoel, John\nSent:\nFriday, January 05, 2001 4:52 PM\nTo:\nPurcell, Clare\nSubject:\nRE: Monday\nNo problem. We\"ll talk at the end of next week."
+}

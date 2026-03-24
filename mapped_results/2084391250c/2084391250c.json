@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2084391250c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Mao, Yuqian Y.",
+    "sender_email": "",
+    "recipient_name": [
+      "Guerin",
+      "Mimi"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: SGA map with Assistants.ppt",
+    "date_sent": "",
+    "summary": "Yuqian Mao thanks Mimi Guerin for sending materials and acknowledges receipt via fax. The email includes holiday greetings. It reflects communication.",
+    "body_preview": "RE: SGA map with Assistants.ppt\nThank you very much! I got the fax as well. Happy holidays! Yuqian",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Yuqian Mao",
+        "Mimi Guerin"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "SGA Map"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 27, 2000"
+    ]
+  },
+  "raw_text": "oun\nFrom:\nMao, Yuqian Y.\nSent:\nWednesday. December 27, 2000 11:45 AM\nTo:\nGuerin, Mimi\nSubject:\nRE: SGA map with Assistants.ppt\nThank you very much! I got the fax as well. Happy holidays! Yuqian"
+}

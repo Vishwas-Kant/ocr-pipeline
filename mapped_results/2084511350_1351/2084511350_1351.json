@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/2084511350_1351.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Unit 2084511350",
+    "product": "Album",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2084511350"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Music Month",
+    "cta": [
+      "discover"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "derekjeier",
+      "meet",
+      "mutah",
+      "unexpected",
+      "discover",
+      "aaow",
+      "umod",
+      "ayn",
+      "aabd",
+      "music"
+    ],
+    "summary": "Discover the 3D music month for Unit 2084511350, featuring a new album 'Umod' by M0da.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "DerekJeier"
+      ],
+      "ORG": [
+        "Unit 2084511350"
+      ],
+      "GPE": [
+        "Music Month"
+      ],
+      "PRODUCT": [
+        "Album"
+      ]
+    }
+  },
+  "raw_text": "DerekJeier\nMeet\nmutah\nM0da\nUnexpected\n10H\nDiscover the\n*\n0\n3d\naAOW\numod\nayn uo\naabd\nMusic\nMonth\nof the\nUnit\n2084511350\n66/3L0TS\n068100"
+}

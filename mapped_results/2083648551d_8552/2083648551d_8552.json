@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2083648551d_8552.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "OriginalMessage--",
+    "sender_email": "",
+    "recipient_name": [
+      "Monday",
+      "Decamber 11",
+      "2000 9:28 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Happy Hollidays!",
+    "date_sent": "",
+    "summary": "The email appears to be a holiday greeting message with minimal readable content. No detailed context is available. It reflects informal communication.",
+    "body_preview": "OriginalMessage--",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Holiday Greeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Decamber 11, 2000"
+    ]
+  },
+  "raw_text": "191\nSubject: Happy Hollidays!\nannenere.baligley@pmusa.com\nTo:\nMonday, Decamber 11, 2000 9:28 AM\nSent:\nFrom:\nOriginalMessage--"
+}

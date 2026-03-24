@@ -1,0 +1,53 @@
+{
+  "file_path": "data/advertisement/2084412903.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Circle K",
+    "product": "GPCHas",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "1-800-341-5211"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "America",
+    "cta": [
+      "call us"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "find",
+      "gpc",
+      "stores",
+      "oking",
+      "value",
+      "uality",
+      "thenaskforcpc",
+      "out",
+      "why",
+      "gpchas"
+    ],
+    "summary": "GPCHas becomes a best-selling brand across multiple stores in America.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "GPC"
+      ],
+      "ORG": [
+        "Circle K",
+        "EMart Stores",
+        "Tobacco Plus"
+      ],
+      "GPE": [
+        "America"
+      ],
+      "PRODUCT": [
+        "GPCHas"
+      ]
+    }
+  },
+  "raw_text": "AUCUS09.998\nAM\nOKING FOR\n&VALUE?\nUALITY\nThenaskforCPC Find out why GPChas becomea\nbest-selling brand ineven more storesacross America!\nGPC is availble at many fine stores like these:\nCircle K\nEMart Stores\nTobacco Plus\nIf you can't find GPC, call us at\n1-800-341-5211forthestore nearestyou.\nEiavol\nSURGEON GENERAL'S WARNING: Ouirting Smoking\nNow Greathy Reduces Sericus Risks to Your Health\n27\nI5aga.9agmiseartgarebyFCmetod\ntIrT"
+}

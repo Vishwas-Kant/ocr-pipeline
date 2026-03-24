@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/tob01307.72.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "govt",
+    "product": "serious risks",
+    "tagline": "Now Greatly Reduces Serious Risks to Your Health.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0030724"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "health",
+    "cta": [
+      "exclusive"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "now",
+      "greatly",
+      "reduces",
+      "serious",
+      "risks",
+      "health",
+      "surgeon",
+      "general",
+      "warning",
+      "quitting"
+    ],
+    "summary": "The Surgeon General's warning about quitting smoking has significantly reduced serious risks to health.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "surgeon general"
+      ],
+      "ORG": [
+        "govt"
+      ],
+      "GPE": [
+        "health"
+      ],
+      "PRODUCT": [
+        "serious risks"
+      ]
+    }
+  },
+  "raw_text": "Now Greatly Reduces Serious Risks to Your Health.\nSURGEON GENERAL'S WARNING: Quitting Smoking\nLON\nI\nEXCLUSIVE\nFO\nC-NO\nDN\nCOOL\nCABH\nTIMN0030724"
+}

@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2505167858.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Bugg, Joy J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Cox",
+      "Richard H.; Lilly",
+      "A. Clifr; Alonso",
+      "Hector; Reininghaus",
+      "Wolf"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Rescheduling SRRC",
+    "date_sent": "",
+    "summary": "Joy Bugg follows up on availability for rescheduling an SRRC meeting and requests input from participants. The message is logistical.",
+    "body_preview": "FW: Rescheduling SRRC\nSent:\n2/22/00 5:09 PM\nImportance:\nNormal\nStill need your input re availability.\nJoy",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joy Bugg"
+      ],
+      "ORG": [
+        "SRRC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting reschedule"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "2/22/00"
+    ]
+  },
+  "raw_text": "FW: Rcscheduling SRRC\nPage 1 of 1\n2505167858\nCopy\n\u00d7?\nFrom:\nBugg, Joy J.\nTo:\nCox, Richard H.; Lilly, A. Clifr; Alonso, Hector; Reininghaus, Wolf\nCe:\nAllison, Jo; Whetzal, Mary Alice; Viol, Brigitte\nSubject:\nFW: Rescheduling SRRC\nSent:\n2/22/00 5:09 PM\nImportance:\nNormal\nStill need your input re availability.\nJoy"
+}

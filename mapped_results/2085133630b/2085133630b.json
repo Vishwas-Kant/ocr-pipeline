@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085133630b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Chalkin",
+      "Karon"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Columbus update",
+    "date_sent": "",
+    "summary": "Henry Fernandez asks Karen Chaikin for suggestions on identifying a partner in Columbus for collaboration with Cause Effective. The message is brief and consultative.",
+    "body_preview": "FW: Columbus update\nAny suggestions for a Columbus partner to work with Cause Effective?",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Karen Chaikin"
+      ],
+      "ORG": [
+        "Cause Effective"
+      ],
+      "GPE": [
+        "Columbus"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 24, 2001"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nFernandez, Henry L.\nSont:\nWednesday, October 24, 2001 2:49 PM\nTo:\nChalkin, Karon\nSubject:\nFW: Columbus update\nAny suggestions for a Columbus partner to work with Cause Effective?"
+}

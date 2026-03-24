@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085795674d_5675.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Conroy-Schneider, Lynda",
+    "sender_email": "",
+    "recipient_name": [
+      "Nixon",
+      "Gerry M."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Reininghaus",
+      "Wolf; Rapkewitz",
+      "Barbara"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "revised AACR abstract",
+    "date_sent": "",
+    "summary": "Lynda Conroy-Schneider shares a revised AACR abstract and requests urgent feedback before submission. The message is time-sensitive.",
+    "body_preview": "revised AACR abstract\nHi again,\nHere's the newest version (with a new title) approved by the authors and by Dr. Reininghaus.\nCould you possibly get back to us within the next hour so that we can send it off?\nThanks,\n-ynda\n.s. you can contact Frau Rapkewitz directly if you like",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Lynda Conroy-Schneider",
+        "Gerry Nixon",
+        "Wolf Reininghaus"
+      ],
+      "ORG": [
+        "AACR"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Research abstract"
+      ]
+    },
+    "action_items": [
+      "possibly get back to us within the next hour so that we can send it off"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 09, 2001"
+    ]
+  },
+  "raw_text": "-.Original Message--.\nFrom:\nConroy-Schneider, Lynda\nSent:\nFriday. November 09, 2001 9:37 AM\nTo:\nNixon, Gerry M.\nCc:\nReininghaus, Wolf; Rapkewitz, Barbara\nSubject:\nrevised AACR abstract\nHi again,\nHere's the newest version (with a new title) approved by the authors and by Dr. Reininghaus.\nCould you possibly get back to us within the next hour so that we can send it off?\nThanks,\n-ynda\n.s. you can contact Frau Rapkewitz directly if you like"
+}

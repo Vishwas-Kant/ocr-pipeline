@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085123298.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hopkins Hadel, Linda L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy",
+      "Carolyn J."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: query",
+    "date_sent": "",
+    "summary": "Linda Hopkins responds briefly to Carolyn Levy acknowledging her query with a positive confirmation. The message is short and informal.",
+    "body_preview": "RE: query\nGreat\nLinda Hadel Hopkins\nYouth Smoking Prevention",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins Hadel",
+        "Carolyn Levy"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 20, 2001"
+    ]
+  },
+  "raw_text": "2085123298\nHopkins Hadel, Linda L.\nFrom:\nHopkins Hadel, Linda L.\nSent:\nThursday. September 20, 2001 11:34 AM\nTo:\nLevy, Carolyn J.\nSubject:\nRE: query\nGreat\nLinda Hadel Hopkins\nYouth Smoking Prevention"
+}

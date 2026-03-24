@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2084327308.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Critical Witness Committee"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject: Richardson depositions"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Richardson depositions",
+    "date_sent": "",
+    "summary": "Judy Leone informs a committee about scheduled depositions for multiple individuals. The message is formal and includes legal disclaimers. It reflects legal coordination.",
+    "body_preview": "The plaintifs have served notices for the depositions of Tim Finnegan, Kendrick Wells and Ernest\nPebbles.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Judy Leone",
+        "Tim Finnegan",
+        "Kendrick Wells",
+        "Ernest Pebbles"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Depositions"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "12/18/98"
+    ]
+  },
+  "raw_text": "2084327308\nPrinted By: Jennlfer Riat\nCONFIDENTIAL ATTORNEY-CLIENT COMMUNICATIONS CONTAINING OPINION WORK\nPRODUCT OF RETAINED OUTSIDE COUNSEL\nJudy L Leone\nC\n12/18/98 11:58 AM\nTo:\nCritical Witness Committee\nCC:\nSubject: Richardson depositions\nThe plaintifs have served notices for the depositions of Tim Finnegan, Kendrick Wells and Ernest\nPebbles."
+}

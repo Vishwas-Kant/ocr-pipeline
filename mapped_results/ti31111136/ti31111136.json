@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/ti31111136.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Federal Relations Association",
+    "product": "Federal Relations Division",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "20036-8184"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Washington",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "federal",
+      "relations",
+      "association",
+      "washington",
+      "its",
+      "candidate",
+      "will",
+      "legislative",
+      "employer",
+      "vice"
+    ],
+    "summary": "Seeking experienced professional to lead Federal Relations Division at VICE PRESIDENT Federal Relations Association.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Vice President"
+      ],
+      "ORG": [
+        "Federal Relations Association"
+      ],
+      "GPE": [
+        "Washington"
+      ],
+      "PRODUCT": [
+        "Federal Relations Division"
+      ]
+    }
+  },
+  "raw_text": "VICE PRESIDENT\nFEDERAL RELATIONS\nA major trade association located in downtown Washington seeks an\nexperienced professional to direct its Federal Relations Division.\nThe\nsuccessful candidate will be responsible for coordinating federal\nlegislative and regulatory activities of the association, its member\ncompanies, and coalition groups.\nSubstantial federal legislative\nand\nmanagement experience, and excellent communication\nskills\nare\nmandatory.\nCandidate will receive outstanding compensation\nand\ncomprehensive benefits, including generous employer 4o1 (k)\nand\npension plan contributions. Please forward your resume and salary\nhistory in confidence to P.O. Box 18184, Washington, D.C. 20036-8184.\nAn Equal Opportunity Employer"
+}

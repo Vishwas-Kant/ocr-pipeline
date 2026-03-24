@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085697236a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Tomb, Howard",
+    "sender_email": "",
+    "recipient_name": [
+      "Eiger",
+      "Randal; Folle",
+      "Mike; Daragan",
+      "Karen M; Cohen",
+      "Denise A; Ferry. Denise M."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Progrossive Marketing Article ITL",
+    "date_sent": "",
+    "summary": "Howard Tomb clarifies editorial decisions regarding a marketing article and explains that only minor edits can be made at the current stage. He also offers to assign a follow-up article if needed.",
+    "body_preview": "RE: Progrossive Marketing Article ITL\nHi, Karen.\nI'm sorry about the misunderstanding. The story has been laid out in the April issue and will\nbe going to the printers this week. The article has already been reviewed and approved by\nseven people, including you, Marti, Mounir Dahdah, Mike Pfeil, Elle",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Howard Tomb",
+        "Karen Chaikin",
+        "Randal Eiger",
+        "Mike Folle"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Marketing article"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 27, 2001"
+    ]
+  },
+  "raw_text": "2085691236A\nOriginal Message\nFrom:\nTomb, Howard\nSent:\nTuesday, February 27, 2001 8:35 AM\nTo:\nEiger, Randal; Folle, Mike; Daragan, Karen M; Cohen, Denise A; Ferry. Denise M.\nChaikin, Karen\nCe:\nSubject:\nRE: Progrossive Marketing Article ITL\nHi, Karen.\nI'm sorry about the misunderstanding. The story has been laid out in the April issue and will\nbe going to the printers this week. The article has already been reviewed and approved by\nseven people, including you, Marti, Mounir Dahdah, Mike Pfeil, Ellen Grant and Ginny\nMurphy. If we got the facts wrong, of course, we need to correct them, but otherwise the only\nchanges we are making at this late date are line edits, such as typographical corrections.\nI returned the story to you not for a new round of editorial review but because I thought you\nwanted to review it to see if there was a need for another article on the POS materials. The\nassignments for May went out yesterday, but I will be happy to assign an additional story on\nPOS if you think the readers will benefit from it.\nH"
+}

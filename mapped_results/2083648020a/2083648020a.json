@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2083648020a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Jarmie_Drogin@nyc.bm.com"
+    ],
+    "cc_name": [
+      "Subject: RE: Follow-up"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Follow-up",
+    "date_sent": "",
+    "summary": "Annemarie Balgley informs a colleague that a retail brochure will not be ready by the expected deadline and offers to check on availability. The email reflects coordination.",
+    "body_preview": "10/05/00 12:21 PM\nV\n>Jamie: As for the Retail\"take-one\" brochure, I can confirm that this\nitem\n> wil not be ready by end of October. Honestiy, I'm not sure when it wili\nvbe\n>avallabie but I can look into it\nV\n> Annemarie Balgiey\n>Youth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Annemarie Balgley",
+        "Jamie Drogin"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Retail Brochure"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "10/05/00"
+    ]
+  },
+  "raw_text": "A\n\"Balgley,\nAnnemarie\"\nTo:\n\"Jarmie_Drogin@nyc.bm.com\"\n<Jamie_Drogin@nyc.bm.com>\n<Annemarie.Balgley@\npmusa.com>\nCC:\nSubject: RE: Follow-up\n10/05/00 12:21 PM\nV\n>Jamie: As for the Retail\"take-one\" brochure, I can confirm that this\nitem\n> wil not be ready by end of October. Honestiy, I'm not sure when it wili\nvbe\n>avallabie but I can look into it\nV\n> Annemarie Balgiey\n>Youth Smoking Prevention"
+}

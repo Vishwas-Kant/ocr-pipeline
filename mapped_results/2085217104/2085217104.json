@@ -1,0 +1,43 @@
+{
+  "file_path": "data/advertisement/2085217104.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "D Ppqrtunity#19",
+    "product": "",
+    "tagline": "NOTSMOKINS,THEY'LLLISTEN.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "100\n2085217104"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "ppqrtunity",
+      "here",
+      "kid",
+      "ishere",
+      "talktoyour",
+      "kidsabout",
+      "notsmokins",
+      "they",
+      "lllisten",
+      "tooth"
+    ],
+    "summary": "A message from a parent encouraging their child to smoke less.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "Norrie"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "D PPQRTUNITY#19\nYOU\n8your\nare here\nKID\nishere\nTALKTOYOUR KIDSABOUT\nNOTSMOKINS,THEY'LLLISTEN.\nTooth Smokl=s Pravantian P.is NorrieUsA\nYSP DRAFT FOR DISCUSSION PURPOSES ONLY-YSP_Opportunity#19_TenV/Ms_Q_O100\n2085217104"
+}

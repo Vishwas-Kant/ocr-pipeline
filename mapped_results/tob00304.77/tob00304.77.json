@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob00304.77.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Minnesota Tobacco Association",
+    "product": "Helping youth say no to tobacco",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0016647\n1990"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Tobacco industry",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "tobacco",
+      "advertisement",
+      "minnesota",
+      "litigation",
+      "helping",
+      "youth",
+      "say",
+      "advertising",
+      "schedule",
+      "confidential"
+    ],
+    "summary": "Tobacco: Helping Youth Say No",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Timn0016647"
+      ],
+      "ORG": [
+        "Minnesota Tobacco Association"
+      ],
+      "GPE": [
+        "Tobacco industry"
+      ],
+      "PRODUCT": [
+        "Helping youth say no to tobacco"
+      ]
+    }
+  },
+  "raw_text": "(Advertisement\nMINNESOTA TOBACCO LITIGATION\n\"Tobacco: Helping Youth Say No\"\nTIMN0016647\n1990 Advertising Schedule\nCONFIDENTIAL:\nSeptember\nOctober\nNovember\nDecember\nWeek Commencing\nMonday\n3\n10\n17\n24\n1\n8\n15\n22\n29\n5\n12\n19\n26\n3\n10\n17\n24\n31\nFamily Circle\nBetter Homes &\nGarden\nEbony\nPeople\nTV Guide\nLadies Home Journal\nMcCalls\nParade\nUSA Weekend"
+}

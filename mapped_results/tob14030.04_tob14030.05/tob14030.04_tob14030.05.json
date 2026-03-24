@@ -1,0 +1,41 @@
+{
+  "file_path": "data/advertisement/tob14030.04_tob14030.05.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "",
+    "product": "",
+    "tagline": "Teen Smoking?",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "tobacco",
+      "what",
+      "industry",
+      "doing",
+      "about",
+      "teen",
+      "smoking",
+      "tnstitute",
+      "confidential",
+      "minnesota"
+    ],
+    "summary": "The tobacco industry is conducting research on teen smoking.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "TOBACCO TNSTITUTE"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "What's The\nTobacco Industry\nDoing\nAbout\nTeen Smoking?\nTOBACCO TNSTITUTE\n0\n2e\nCONFIDENTIAL:\nMINNESOTA TOBACCO LITIGATION"
+}

@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2085315709.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Tuesday. Novomber 20",
+      "2001 8:32 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Lipowicz",
+      "Peler J."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Proposed RDE Forum Corrections and Additions - please respond today with comments",
+    "date_sent": "",
+    "summary": "Peter Lipowicz discusses corrections for an RDE forum document and suggests contacting Max Eisenberg for clarification. He also mentions scheduling a meeting with Cornell.",
+    "body_preview": "RE: Proposed RDE Forum Corrections and Additions - please respond today with comments\nGeorge, could you contact Max Eisenberg re Ted's concem?\nTed, regarding Cornell, we haven't scheduled a meeting with Cornell yet for the next update. It has bypically been done in\nFebruary. How would that work for",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Peter Lipowicz",
+        "Edward Sanders",
+        "George Patskan",
+        "Max Eisenberg"
+      ],
+      "ORG": [
+        "Cornell"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "RDE forum document"
+      ]
+    },
+    "action_items": [
+      "respond today with comments",
+      "contact Max Eisenberg re Ted's concem"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "Novomber 20, 2001"
+    ]
+  },
+  "raw_text": "2085315709\nLipowicz, Peter J.\nFrom:\nSent:\nLipowicz, Peter J.\nTo:\nTuesday. Novomber 20, 2001 8:32 AM\nSanders, Edward; Patskan, Goorge J.\nCc:\nLipowicz, Peler J.\nSubject:\nRE: Proposed RDE Forum Corrections and Additions - please respond today with comments\nGeorge, could you contact Max Eisenberg re Ted's concem?\nTed, regarding Cornell, we haven't scheduled a meeting with Cornell yet for the next update. It has bypically been done in\nFebruary. How would that work for you?\n- Pete"
+}

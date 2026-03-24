@@ -1,0 +1,53 @@
+{
+  "file_path": "data/advertisement/ton02302.78.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "National State Office",
+    "product": "E-cigarettes",
+    "tagline": "DUP MOOUU.",
+    "offer": "coupon today",
+    "discount": [
+      "coupon today"
+    ],
+    "price": [],
+    "contact_phone": [
+      "0010373"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "State, Office",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "law",
+      "tne",
+      "not",
+      "tobacco",
+      "products",
+      "store",
+      "state",
+      "nave",
+      "never",
+      "more"
+    ],
+    "summary": "The law prohibits selling tobacco products to minors, including e-cigarettes.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "Yeney",
+        "Ryu"
+      ],
+      "ORG": [
+        "National State Office"
+      ],
+      "GPE": [
+        "State",
+        "Office"
+      ],
+      "PRODUCT": [
+        "E-cigarettes"
+      ]
+    }
+  },
+  "raw_text": "'STH\nLAW\n[\n+\nWE DO NOT SELL\nTOBACCO PRODUCTS\nTO PERSONS UNDER 18\ne opacco ngustry ts commtted to seeing tmis sign\nand tps to neip store employees verify age and deal wtn\n.e3$Olayeo\nhroughout me nationanerever\ncustomers are also avalable tor your use.\naremes are soi.\nWorking wth natonal. state ano iocai retaui grouos. me\nNryfeny simpey. ve do not want our products n the\nobacco ndustry's qoai is to nave thes signage drspiayed\n-rcso,cung peopie.\nWe never nave We never wll\nsherever cigaremes are soid To earn more about its tne\nSI\nstorefront\nDUP MOOUU.\npont-of-ourcnase\nLaw return tne coupon today.WeT seno you :he materal\n: s2-asns sgn anll help you demonstrate tnat you oosenve\nvou need to get this program in your store\nsace ars oronuptng tobacco saies to manors Lapel buttons\nTne Tooacco insttute\nP0Box41169\nWasnngon.DC20018\nPLEASE SEND ME MORE INFORMATION\nON THE \"IT'S THE LAW\" PROGRAM\nTOBACCOINSTITUTE\nPease Pnnt\nNAME\n:-=\nADDRESS\nCITY\nSTATE\n2IP\n91\nTIFL0010373"
+}

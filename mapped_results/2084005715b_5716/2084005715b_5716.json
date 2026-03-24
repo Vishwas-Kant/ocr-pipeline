@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2084005715b_5716.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "WDRT-SDC.WDRT-SDC Cc's"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject: Agenda for WDRT call on Tuesday"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Agenda for WDRT call on Tuesday",
+    "date_sent": "",
+    "summary": "Stacey Dungan shares an agenda for a WDRT call involving legal matters such as document requests and interrogatories. The email includes confidentiality notices. It reflects legal coordination.",
+    "body_preview": "Falise - Plaintiff's Fourth Document Request to Alil Defendants and Second Set of Interrogatories to All\nDefendants - due on 6/o7 - W&S",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Stacey Dungan"
+      ],
+      "ORG": [
+        "WDRT"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Legal Agenda"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "06/05/2000"
+    ]
+  },
+  "raw_text": "MAY CONTAIN CONFIDENTIAL WORK PRODUCT, JOINT DEFENSE, OR PRIVILEGED\nATTORNEY-CLIENT COMMUNICATIONS IN CONNECTION WITH ONGOING AND THREATENED LITIGATION\nStacey Dungan\n\u4e00\n06/05/2000 02:50 PM\nTo:\nWDRT-SDC.WDRT-SDC Cc's\nCC:\nSubject: Agenda for WDRT call on Tuesday\nFalise - Plaintiff's Fourth Document Request to Alil Defendants and Second Set of Interrogatories to All\nDefendants - due on 6/o7 - W&S"
+}

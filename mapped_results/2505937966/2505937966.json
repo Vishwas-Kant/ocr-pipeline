@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2505937966.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "PeterLee@pnlee.demon.co.uk",
+    "recipient_name": [
+      "Sanders",
+      "Edward"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Re: Monograph 13",
+    "date_sent": "",
+    "summary": "Peter Lee provides comments on a draft monograph and highlights minor revisions needed. The message is analytical.",
+    "body_preview": "Re: Monograph 13\nDear Ted,\nI attach a further slew of comments. I have just written a screed on Jemal and when that is typed\nI will send it to you.\nAs regards Section G. 1 had a look at your draft and only spotted 2 points:\n1) The paragraph beginning \"In order to treat ..\" on the second page of G co",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Peter Lee",
+        "Edward Sanders"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Monograph draft"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2505937966\nSandcrsEdwardo\nFrom:\nPeter Lee [PeterLee@pnlee.demon.co.uk]\nSent:\n29 ao\u00fct 2002 15:54\nTo:\nSanders, Edward\nSubject:\nRe: Monograph 13\nDear Ted,\nI attach a further slew of comments. I have just written a screed on Jemal and when that is typed\nI will send it to you.\nAs regards Section G. 1 had a look at your draft and only spotted 2 points:\n1) The paragraph beginning \"In order to treat ..\" on the second page of G could be omitted, as it\nis really a comment that is only relevant to how we ran our computing using ROELEE and is\nnot of general interest.\n2) 3 pages on, in the first line of the paragraph above Table 8. there appears to be a redundant\n\"in\" after\"carried out.\"\nI have, however, passed the section on to Jan to check carefully and to complete your missing\ndata, so you will hear more later.\nBest wishes,\nMono13cvtinet2.doc\nPeter"
+}

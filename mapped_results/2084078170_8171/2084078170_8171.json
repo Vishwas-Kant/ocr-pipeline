@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/2084078170_8171.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Accord Retailer",
+    "product": "Smokeless Tobacco",
+    "tagline": "Causes Lung Cancer. Heart Disease.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2084078170",
+      "1-800-422-2673"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Activated Lighter",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "accord",
+      "tbe",
+      "got",
+      "more",
+      "tar",
+      "nicotine",
+      "der",
+      "surgeon",
+      "general",
+      "warning"
+    ],
+    "summary": "The Surgeon General's warning about smoking cigarettes in activated lighters.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Philip Moeris"
+      ],
+      "ORG": [
+        "Accord Retailer"
+      ],
+      "GPE": [
+        "Activated Lighter"
+      ],
+      "PRODUCT": [
+        "Smokeless Tobacco"
+      ]
+    }
+  },
+  "raw_text": "3 mg \"tar,\" 0.2 mg nicotine av. Der\n1\nSURGEON GENERAL'S WARNING: Smoking\ncigarette oy FTC method whea smgked\nCauses Lung Cancer. Heart Disease.\nin the Accord Puff Activated LighrerT\nPhllip Moeris nc, 2000\nEmphysema,And May Complicate Pregnancy\nArailabilitv limited to tbe\nRicomond, vA area.\nQU\nLSNO\n-\nTbe answver for less smoke around you, virtually\nno lingering odor and no ashes is Accord. In case\n2084078170\nyou'te got more questions, we've got more ansuers.\nCall 1-800-4ACC0RD (1-800-422-2673) for all the\nfacts and for tbe Accord retailer nearest you.\nTbe time is rigbt for\nACCORD"
+}

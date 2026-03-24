@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2505141771.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Nixon, Gerry M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Roemer",
+      "Ewald"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "HYDRA CHEMISTRY RESULTS",
+    "date_sent": "",
+    "summary": "Gerry Nixon requests chemical data for a cigarette study to support a presentation, emphasizing urgency. The message is operational.",
+    "body_preview": "HYDRA CHEMISTRY RESULTS\nSent:\n8/3/00 4:12 PM\nImportance:\nHigh\nHello again, Ewald--l have yet another request for you!\nSue Wrenn'is helping in the preparation of a presentation for upper management, and needs to\ndemonstrate the effect of AMP paper on CO and formaldehyde.I am assuming that these numbe",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Gerry Nixon",
+        "Ewald Roemer"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Cigarette study data"
+      ]
+    },
+    "action_items": [
+      "please send the values for CO and the aldehydes for the cigarettes 9575-1 and 9575-2 as soon as",
+      "note that on our copy",
+      "send it directly to Sue and copy me, as1"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "8/3/00"
+    ]
+  },
+  "raw_text": "HYDRA CHEMISTRY RESULTS\nPage 1 of 1\n2505141771\n\u00d7\nFrom:\nNixon, Gerry M.\nTo:\nRoemer, Ewald\nCe:\nSubject:\nHYDRA CHEMISTRY RESULTS\nSent:\n8/3/00 4:12 PM\nImportance:\nHigh\nHello again, Ewald--l have yet another request for you!\nSue Wrenn'is helping in the preparation of a presentation for upper management, and needs to\ndemonstrate the effect of AMP paper on CO and formaldehyde.I am assuming that these numbers have\nalready been generated in Project 3362. since the report should be coming in the next month. Would you\nplease send the values for CO and the aldehydes for the cigarettes 9575-1 and 9575-2 as soon as\npossible? If the data has not been QA-checked, please note that on our copy. Sue needs this data by\nMonday. 8/7 at the latest. If you cannot send it until then, please send it directly to Sue and copy me, as1\nwill be out of the office next week. Thank you!\nGerry"
+}

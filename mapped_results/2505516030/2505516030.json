@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2505516030.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Kinser, Robin D.",
+    "sender_email": "",
+    "recipient_name": [
+      "JillSchultz"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Kinser",
+      "Robin D.; Nelson",
+      "Bettie L; Oey",
+      "Jan; Trcker",
+      "Anthony; Walk",
+      "Roger A.; Mark"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Hi Roger and mike--",
+    "date_sent": "",
+    "summary": "Robin Kinser discusses analytical method development and coordination with external collaborators for research studies. The message is technical.",
+    "body_preview": "Hi Roger and mike--\nTeam\nDear Jill--\nI have information on several aspects of analytical method development. Please share with\nappropriate Covance colleagues.\nHale, Mike\nspreadsheet you sent yesterday that this has been comrmunicated to you, but I wanted to confirm that\nfact.\n2) We are interested in",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Robin Kinser",
+        "Mike Hale",
+        "Jan Oey"
+      ],
+      "ORG": [
+        "Covance"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Analytical method"
+      ]
+    },
+    "action_items": [
+      "share with",
+      "contact me if you have further questions"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2505516030\nTricker Anthony\nFrom:\nKinser, Robin D.\nSent:\n1 d\u00e9cembre 2000 23:11\nTo:\nJillSchultz\nCc:\nKinser, Robin D.; Nelson, Bettie L; Oey, Jan; Trcker, Anthony; Walk, Roger A.; Mark\nBentley (E-mail)\nSubject:\nHi Roger and mike--\nTeam\nDear Jill--\nI have information on several aspects of analytical method development. Please share with\nappropriate Covance colleagues.\nHale, Mike\nspreadsheet you sent yesterday that this has been comrmunicated to you, but I wanted to confirm that\nfact.\n2) We are interested in Covance developing a method for malondialdehyde analysis, and find\n2076900650\nMessage for Rolland, Rodger\nDraper, H.H., and Hadley, M. Malondialdehyde determination as index of lipid peroxidation, Methods in\nEnzymology 186, 421 - 431 (1990). Shall I initiate conversation with Mark when we have reviewed this\npaper? We will still want a sub-contractor to provide MDA data for the Pilot Study.\n.Suter, Noxma\nsimpler work-up, but which requires LC/Ms/MS capabilities. He is out of the office Monday and\nTuesday of next week, so I am not sure when we can provide a method description for you.\n4) Jan Oey has requested from you in a an earlier message day a list of necessory standards\nRolland, Rodger\nrequired materials.\nPlease contact me if you have further questions.\nRobin Kinser\nRobin.D.Kinser@pmusa.com\n804-274-5905"
+}

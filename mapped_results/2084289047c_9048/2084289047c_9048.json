@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2084289047c_9048.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Cc:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [
+      "caroiym.j.levy@pmusa.oomm"
+    ],
+    "reply_to": "",
+    "subject": "Thanks",
+    "date_sent": "",
+    "summary": "Gerry Gleckel expresses appreciation for Henry Fernandez\u2019s work and acknowledges his contributions within the organization. The email reflects recognition.",
+    "body_preview": "Thanks\nI just wanted to take this ooportunity to tell you how .\n! you should be\nof Henry Fernandez who I understand falls within y:.\nanization.\nc",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Gerry Gleckel",
+        "Henry Fernandez"
+      ],
+      "ORG": [
+        "Unisys"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 27, 1999"
+    ]
+  },
+  "raw_text": "Original MessageGleckel, Gerry G [SAITP:gerry-glockel@unisys.onr\u00b7 :\nFrom:\nSent:\nMonday, September 27, 1999 4:31 PM\nTo:\nCc:\ncaroiym.j.levy@pmusa.oomm\nhenry..femandazepmusa.com; Susan Gleckel\nSubject:\nThanks\nI just wanted to take this ooportunity to tell you how .\n! you should be\nof Henry Fernandez who I understand falls within y:.\nanization.\nc"
+}

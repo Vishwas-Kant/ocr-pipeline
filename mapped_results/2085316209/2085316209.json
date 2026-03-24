@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085316209.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Lipowicz, Peter J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Seemnan",
+      "JelfreyI"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Experiments",
+    "date_sent": "",
+    "summary": "Peter Lipowicz suggests refining an experimental approach by focusing on a specific parameter and adjusting measurement levels. The message is technical and directive.",
+    "body_preview": "RE: Experiments\nJeff, I was about to send this out, but rd like to make some changes. First, Id like to focus just on 1A, at least until we\nhave some guidance from the literature. Why just 6 ug? Let's push that up a bit to get a clearer picture.\n- Pete",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Peter Lipowicz",
+        "Jeffrey Seeman"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Experiment design"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 13, 2001"
+    ]
+  },
+  "raw_text": "-Original Message--\nFrom:\nLipowicz, Peter J.\nSent:\nTuosday, November 13, 2001 8:47 AM\n2085316209\nTo:\nSeemnan, JelfreyI\nSubject:\nRE: Experiments\nJeff, I was about to send this out, but rd like to make some changes. First, Id like to focus just on 1A, at least until we\nhave some guidance from the literature. Why just 6 ug? Let's push that up a bit to get a clearer picture.\n- Pete"
+}

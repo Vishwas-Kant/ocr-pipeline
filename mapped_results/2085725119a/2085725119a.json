@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085725119a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Cohen",
+      "Denise A"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:",
+    "date_sent": "",
+    "summary": "Loraine Suydam confirms she is heading to a specified location after waiting, responding to Denise Cohen. The message is brief and logistical.",
+    "body_preview": "RE:\nYes you did i's walting in 120/C. I'm on my way down there.\n-Tanisha\nYouth Smoking Prevention\n(917)663-2252\n(917)663-0449Fax",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Loraine Suydam",
+        "Denise Cohen"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 03, 2001"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nSuydam, Loraine\nSent:\nTuesday, July 03, 2001 12:23 PM\nTo:\nCohen, Denise A\nSubject:\nRE:\nYes you did i's walting in 120/C. I'm on my way down there.\n-Tanisha\nYouth Smoking Prevention\n(917)663-2252\n(917)663-0449Fax"
+}

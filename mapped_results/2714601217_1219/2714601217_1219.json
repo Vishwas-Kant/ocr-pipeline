@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2714601217_1219.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Whitson",
+      "Jeffrey A.; Nothofer",
+      "Mike"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [
+      "David.Fernandez@us.pm.com",
+      "Tom.saloun@pmusa.com"
+    ],
+    "reply_to": "",
+    "subject": "FW: Court's Order on Witnesses",
+    "date_sent": "",
+    "summary": "This email thread discusses a court order on witnesses and includes multiple legal professionals. It highlights technical legal issues and collaboration across teams.",
+    "body_preview": "I agree. And love when Asin worries for us.\nDACTED BY BLACK BOX",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Sheila A. O'Brien",
+        "Tom Saloun",
+        "Shari Z. Teitelbaum",
+        "Jeff J. Falvo",
+        "Stuart G. Fuller",
+        "David H. Katz",
+        "Charles F. Campos",
+        "Asim Varma",
+        "Raj Bhasin"
+      ],
+      "ORG": [
+        "Arnold & Porter"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "10/05/2001",
+      "October 05, 2001"
+    ]
+  },
+  "raw_text": "From:\nSent:\nO'Brien.Sheila A.\nFriday.October 05. 2001 5:34 PM\nTo:\nWhitson, Jeffrey A.; Nothofer, Mike\nSubject:\nFW: Court's Order on Witnesses\n---Original Message--\nFrom:\nSaloun, Tom\nSent:\nFriday.October 05.2001 6:33 PM\nTo:\nTeitelbaum, Shari Z.: Falvo. Jeff J.: Fuller, Stuart G.: Katz, David H.; O'Brien, Sheila A.; Campos, Charles F.\nSubject:\nFW:Court's Order on Witnesses\ni got this tonite\n-----Original Message\nFrom: Asim_Varma@aporter.com [mailto:Asim_Varma@aporter.com]\nSent: Friday. October 05, 2001 6:25 PM\nTo:Virginia.Murphy@us.pm.com\nCc: David.Fernandez@us.pm.com;Tom.saloun@pmusa.com\nSubject: RE: Court's Order on Witnesses\nI wanted to send you a special note to commend how helpful and responsive Raj\nBhasin has been not just today but each time we have dealt with him on what are\nusually nasty technical issues relating to the SPACE data.\nVirginia.Murphy@us.pm.com on 10/05/2001 09:06:02 AM\nTo:\nDavid.Femandez@us.pm.com, Asim Vama/Atty/DC/AmoldAndPorter@APORTER\nCC:\nmbrille@bsflp.com. jschiller@bsfllp.com, sneuwirth@bsfllp.oom.\nrsilver@bsfllp.com, Jerome Chapman/Atty/DC/ArnoldAndPorter@APORTER,\nlamy_sitton@shmm.com, greg_holland@shmm.com\nSubject: RE: Court's Order on Witnesses\nI agree. And love when Asin worries for us.\nDACTED BY BLACK BOX"
+}

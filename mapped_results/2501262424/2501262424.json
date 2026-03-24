@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/2501262424.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Ministry of Health",
+    "product": "Mask",
+    "tagline": "SIE PALI !",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "1994\n2501262424"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Public places",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "jan",
+      "sobieski",
+      "papierosy",
+      "ktore",
+      "dzisiaj",
+      "kiny",
+      "sie",
+      "pali",
+      "gazeta",
+      "wyborcza"
+    ],
+    "summary": "The Ministry of Health issued a notice to all citizens about the importance of wearing masks in public places.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Sobieski"
+      ],
+      "ORG": [
+        "Ministry of Health"
+      ],
+      "GPE": [
+        "Public places"
+      ],
+      "PRODUCT": [
+        "Mask"
+      ]
+    }
+  },
+  "raw_text": "M\nJan \u2162\nSobieski\nPAPIEROSY,\nKTORE DZISIAJ\nKiny\nSIE PALI !\nGAZETA WYBORCZA\nROWNIEZ JAKO \"LIGHTS\"\nPalenie albo zdrowle: wybor nalezy do Ciebie, Minister Zdrowla I Opieki Spoleczne).\nNr 108, 11 mala 1994\n2501262424"
+}

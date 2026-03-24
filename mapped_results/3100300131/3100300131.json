@@ -1,0 +1,30 @@
+{
+  "file_path": "data/email/3100300131.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains unreadable and corrupted text with no meaningful information.",
+    "body_preview": "Ca25A\nTearo.20x114\n3ent\nPPTE\nCaAS\nC1U:k,AtRxMkVt.E\n1x.K\nTx2114\nAV MaSNMerg-EeEES\n0;\neCaU;ReHk:deE\n.\nSx:\nAYMaSiMrE4s\nraTO:\nP0e1.\nEa t\n2G.O10c01xLV\nOTetTax2.e5x=LxVas\n216.-74\na*s\naae\net\nCa/c.te1\nC.\nE EM\ne1\nRmxHo\no MnPu-EaE\n\u22123e 2\n1\n8e11\naiv SPono Eae\nase\nEahoed1VeISaeC\nLetxhF,giebt-caraVeo2lEaig1\nc-sae",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Ca25A\nTearo.20x114\n3ent\nPPTE\nCaAS\nC1U:k,AtRxMkVt.E\n1x.K\nTx2114\nAV MaSNMerg-EeEES\n0;\neCaU;ReHk:deE\n.\nSx:\nAYMaSiMrE4s\nraTO:\nP0e1.\nEa t\n2G.O10c01xLV\nOTetTax2.e5x=LxVas\n216.-74\na*s\naae\net\nCa/c.te1\nC.\nE EM\ne1\nRmxHo\no MnPu-EaE\n\u22123e 2\n1\n8e11\naiv SPono Eae\nase\nEahoed1VeISaeC\nLetxhF,giebt-caraVeo2lEaig1\nc-saebtaxeVewdxe1xessacasoreks2cTx>\nLnc-Ee>abteedeotesxWEEasfcx2cT>\n24\n\"EeCe.reLVTgr HeeRcsaxdauuyveKoBeDewtreNxtxF\nE\nE1K0L\n3.\nPaz.\neTdTeEeE.\ndViarpi\nIatlleoaxIn\n1rden:xehso=tpxio1\nEeeiweEeEeC\nIatleaxtaredm(ndrpxke:rttx\nEaapxy?I-xsdasetat-Oe:EVsE\nVEa0IxsdsWxnd=txotet?\nR11E\neuP\n23.Co.CCAo.OA\nxo\nE:xeseatted\nE:seityeteydt\nVexn;emlgttrt-og dacl xn\nVesta;algLt-t-'oor0ac1en\ne\ne\nHeoexeimiiababre\nHceco\nmaLIXK\nMnIXWIXA\naD.1a3sas56\naS0A.11Aa3\nI\n30:0\n300"
+}

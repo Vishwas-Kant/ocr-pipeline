@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2505312344b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sanders, Edward",
+    "sender_email": "",
+    "recipient_name": [
+      "Viol",
+      "Brigitte"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Hotel reservation for 3.Feb.2000",
+    "date_sent": "",
+    "summary": "Edward Sanders discusses travel and accommodation arrangements for a trip to Cologne and expresses flexibility regarding plans. The message is logistical.",
+    "body_preview": "Dear Frau Viol,\nPoor Cologne just doesn't seem to have enough hotel rooms. I have no\nproblem staying in Bonn. Also Dr. Haussmann suggested that I might want\nto have dinner. Dinner is certainly not a requirement. I will be\nlanding in Cologne at about 19:10. If that is not too late, and if it\nis not i",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Edward Sanders"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Cologne",
+        "Bonn"
+      ],
+      "PRODUCT": [
+        "Travel arrangement"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "1/28/00"
+    ]
+  },
+  "raw_text": "2505312344B\n----Original Message---\nFrom: Sanders, Edward\nTo: Viol, Brigitte\nSent: 1/28/00 2:06 PM\nSubject: RE: Hotel reservation for 3.Feb.2000\nDear Frau Viol,\nPoor Cologne just doesn't seem to have enough hotel rooms. I have no\nproblem staying in Bonn. Also Dr. Haussmann suggested that I might want\nto have dinner. Dinner is certainly not a requirement. I will be\nlanding in Cologne at about 19:10. If that is not too late, and if it\nis not inconvenient, I would welcome having dinner with someone. If it\nis a problem, I can always find something to eat.\nThanks you as always. Best regards.\nTed Sanders\n../read.asp?command=open&obj=00000000E3E328F94537D2119DD700805F8B9540031-Jan-2000"
+}

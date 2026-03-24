@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2505168339.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Roten, Laurence",
+    "sender_email": "",
+    "recipient_name": [
+      "Geffe",
+      "Johannes"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Netting 01/00 (inbifo)",
+    "date_sent": "",
+    "summary": "Laurence Roten shares financial netting details for INBIFO and provides supporting documents. The message is informational.",
+    "body_preview": "Sent:\n1/14/00 2:46 PM\nImportance:\nNormaf\nDear Johannes,\nPlease find as below the details of netting 01/00 :\nINBIFO.XLS\nBest regards and have a nice weekend.\nLaurence Roten\nFabriques de Tabac R\u00e9unies SA\nGeneral ledger\ntel.: +41 32 888 74 75\nfax:+41 32 8887731\n2000",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Laurence Roten"
+      ],
+      "ORG": [
+        "INBIFO"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Financial report"
+      ]
+    },
+    "action_items": [
+      "find as below the details of netting 01/00 :"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "1/14/00"
+    ]
+  },
+  "raw_text": "Netting 01/00 (inbifo)\n2505168339\nPage 1 of 1\n\u00d7?\nCopy\nFrom:\nRoten, Laurence\nTo:\nGeffe, Johannes\nCe:\nSubject: Netting 01/00 (inbifo)\nSent:\n1/14/00 2:46 PM\nImportance:\nNormaf\nDear Johannes,\nPlease find as below the details of netting 01/00 :\nINBIFO.XLS\nBest regards and have a nice weekend.\nLaurence Roten\nFabriques de Tabac R\u00e9unies SA\nGeneral ledger\ntel.: +41 32 888 74 75\nfax:+41 32 8887731\n2000"
+}

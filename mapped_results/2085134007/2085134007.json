@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085134007.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Hayes",
+      "Kim"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: NYU Thriving Teens update meeting",
+    "date_sent": "",
+    "summary": "Karen Chaikin asks Kim Hayes to arrange a conference room for a meeting involving Dr. Gallagher and additional guests. She mentions confirming final attendance and ordering refreshments later.",
+    "body_preview": "FW: NYU Thriving Teens update meeting\nKim,\nPlease book a conference room for this meeting. I don't yet know how many guests will accompany\nDr. Gallagher but for now, assume another 3.\nI would really like to have conf room 4A or B so please book a room now. I wil confirm numbers\nwhen I know and at th",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Kim Hayes",
+        "Dr. Gallagher"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting arrangement"
+      ]
+    },
+    "action_items": [
+      "book a conference room for this meeting",
+      "book a room now"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 28, 2001"
+    ]
+  },
+  "raw_text": "2085134007\nChaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nWednesday, November 28, 2001 9:33 AM\nTo:\nHayes, Kim\nSubject:\nFW: NYU Thriving Teens update meeting\nKim,\nPlease book a conference room for this meeting. I don't yet know how many guests will accompany\nDr. Gallagher but for now, assume another 3.\nI would really like to have conf room 4A or B so please book a room now. I wil confirm numbers\nwhen I know and at that time, will ask you to order refreshments.\nthanks.\nKC\nYouth Smoking Prevention"
+}

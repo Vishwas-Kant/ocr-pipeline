@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085124730b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Rowe",
+      "Sue"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: miller NC program",
+    "date_sent": "",
+    "summary": "Karen Chaikin follows up with Sue Rowe regarding a Miller North Carolina program and expresses interest in future updates on training. She forwards prior email exchanges for context.",
+    "body_preview": "FW: miller NC program\nSue,\nIt was so good to speak with you today. I look forward to hearing from you later this month\nas to how Miller wants to proceed with TPC training.\nMeanwhile, here's the exchange of e-mails.\nKC\nYouth Smoking Prevention\n37",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Sue Rowe"
+      ],
+      "ORG": [
+        "Miller"
+      ],
+      "GPE": [
+        "North Carolina"
+      ],
+      "PRODUCT": [
+        "TPC training"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 02, 2001"
+    ]
+  },
+  "raw_text": "Original Message-*\nFrom:\nChaikin, Karen\nSent:\nThursday, August 02, 2001 11:25 AM\nTo:Rowe, Sue\nSubject:\nFW: miller NC program\nSue,\nIt was so good to speak with you today. I look forward to hearing from you later this month\nas to how Miller wants to proceed with TPC training.\nMeanwhile, here's the exchange of e-mails.\nKC\nYouth Smoking Prevention\n37"
+}

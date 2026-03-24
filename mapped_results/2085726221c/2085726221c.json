@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085726221c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Kirschbaum",
+      "Marti N"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Denise Cohen questions why creative allocation discussions are being revisited and seeks clarification. The message is brief and critical.",
+    "body_preview": "Kirschbaum, Marti N\nSubjoct:\nRE: Creative Allocation\nSeems okay, but why are we looking at allocations for this again. I thought it was done?\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise Cohen",
+        "Marti Kirschbaum"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Creative allocation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 22, 2001"
+    ]
+  },
+  "raw_text": "OriginalMessageFrom:\nCohen, Denise A.\nSent:\nMonday, October 22, 2001 2:50 PM\nTo:\nKirschbaum, Marti N\nSubjoct:\nRE: Creative Allocation\nSeems okay, but why are we looking at allocations for this again. I thought it was done?\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/2084413258_3259.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Patti LaBelle",
+    "product": "cassette tape",
+    "tagline": "Then he found Patti LaBelle.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2084413258"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Lincoln Park studio apartment",
+    "cta": [],
+    "valid_until": [
+      "2/11/98"
+    ],
+    "keywords": [
+      "jackimiec",
+      "patti",
+      "labelle",
+      "rob",
+      "dana",
+      "like",
+      "ross",
+      "most",
+      "cassette",
+      "tape"
+    ],
+    "summary": "Rob Jackimiec needs someone to love and finds Patti LaBelle.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Rob Jackimiec"
+      ],
+      "ORG": [
+        "Patti LaBelle"
+      ],
+      "GPE": [
+        "Lincoln Park studio apartment"
+      ],
+      "PRODUCT": [
+        "cassette tape"
+      ]
+    }
+  },
+  "raw_text": "Rob Jackimiec needed\nsomeone to love.\nThen he found Patti LaBelle.\nBY CHERYL ROSS\n0\nne of Rob Jackimiec's most treasured possessions is an ordinary-looking cassette tape. 1t holds a surprise-phone\nmessage he got one day in September. \"God, I'm telling you, I come in and\nstart playing the machine. And you know, you hear this worman singing.\"\nJackimiec says. \"I thought it was my friend Dana, because Dana wlfl sing.\nSo 'm like, when 1 heard, \"Hey Rob, this is Patti LaBelle,'I'm like 'AHH.\nHHH!' I called Dana right away. We were screaming at each oth\u00e9r for like\nten minutes. I can't tell you how many times I played that damn message.\"\nJackimiec gets up to retrieve the tape. His Lincoln Park studio apartment is dominated by a lifesize Janet Jackson poster and a life-size cardboard cutout of Diana Ross. Patti LaBelle, the object\n2084413258\nof most of his devotion, is represented only by a five-by-seven snapshot hanginig on?a wall. He returns with the cassette, It's labeled in large blue letters \"PATTI LABELLE PHONE CALL\n\"I\"ll confess. I recorded it a couple of tinmes so you don't hawa +n\nkeep rewinding it,\" Jackimiec says. \"ve got it memorized.\nKOOL\naffects a falsetto and minics the soul-tcontinued on page\n4C\n8461\nBALTIMORE CITY PAPER\nBALTIMORE, MD\nPHOTOGRAPHS BYMA\n2/11/98\nL.TSADVERTISDNGSIRVICES(SI6ASS-O4O"
+}

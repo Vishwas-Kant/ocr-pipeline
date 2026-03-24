@@ -1,0 +1,89 @@
+{
+  "file_path": "data/advertisement/2084426031_6032.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Samsonite",
+    "product": "pleated front khakis",
+    "tagline": "Buy 1 piece, save 10%;buy 2 pleces, save 20%; buy3pieces, save 30%.",
+    "offer": "save 25",
+    "discount": [
+      "save 25",
+      "save 25",
+      "40% off",
+      "save 10",
+      "save 20",
+      "save 30",
+      "35% off",
+      "save 20",
+      "65% off",
+      "save 20",
+      "25%\noff",
+      "clearance",
+      "Save 25",
+      "save 50",
+      "save 60"
+    ],
+    "price": [
+      "35% off",
+      "60% off",
+      "25%\noff",
+      "50% off",
+      "25% off",
+      "40% off",
+      "65% off"
+    ],
+    "contact_phone": [
+      "250.00-350",
+      "2084426031",
+      "305-792-100",
+      "61-304-200"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Khakis, Dresses",
+    "cta": [],
+    "valid_until": [
+      "14.99-44"
+    ],
+    "keywords": [
+      "save",
+      "off",
+      "regular",
+      "prices",
+      "entire",
+      "famous",
+      "buy",
+      "more",
+      "sets",
+      "maker"
+    ],
+    "summary": "Save 25% off pleated front khakis and dresses shirts and ties.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Khakis",
+        "Dresses"
+      ],
+      "ORG": [
+        "Samsonite",
+        "Dakota Metro",
+        "hStudio",
+        "Detsey",
+        "Travelpro",
+        "Luxuiry",
+        "Nova European white goose down comforter",
+        "Furniture"
+      ],
+      "GPE": [
+        "Khakis",
+        "Dresses"
+      ],
+      "PRODUCT": [
+        "pleated front khakis",
+        "dresses shirts",
+        "ties"
+      ]
+    }
+  },
+  "raw_text": "O\nFamous maker khakis: save 25% off the regular prioos of pleat-front\nor plain-front khakis in assorted colors.\n4\nDesianer dress shirts and ties: save 25%-40% off the regular\nprices of thousands of styles from American and European designers.\nfor your home\nCalphalon cookware: buy more, save more\nBuy 1 piece, save 10%;buy 2 pleces, save 20%; buy3pieces, save 30%.\nSavings are off reguliar prices. Sets not included.\nKitchen Aid stand mixer. 219.99 Professional quality mixer for home\nkitchens, modei #KSM90PS, Reg.325.00, Previous Sale 279.99\nFine china: a free place setting is yours if we do not have your china\npattern,in stock. Choose from selected best selling patterns from famous makers.\nDiscontinued cutlery sets & gadgets : take 15% & 35% off\nregular prices Savings apply to all discontinued cutlery sets and kitchen gadgets.\nFamous maker luggage: save 20%-65% off the regular prices of\nIuggage from Samsonite, Dakota Metro, hStudio, Detsey, Travelpro and more.\nCalvin Klein bed & bath: save 20%-25%\noff the regular prices of our entire coltection.\nLuxuiry sheet clearance: 14.99 twin choose from an assortment of\n220\u2013270-thread count cotton sheets, Orig.* 30.00\u2013175.00, Sale 14.99-44.99\nNova European white goose down comforter: 179.99\nAny size, one price, 33-Oz.\u221253-oz., 330-thread count, Reg. 250.00-350.00\nFurniture: Save 25%-50%. off regular prices of our entire collection.\nLuxury mattresses: save 50% off regular prioes of our entire coltection.\nOne-of-a-kind handmade Oriental and decorative rugs:\nsave 60% off regular prices of our entire coliection.\nDIC\n2084426031\nce to hs sade. Boo Marres rnay reteet setes areachy in progreon. Sorno mores are Crear Vay\nnun or extrn discourt ofter, Fumtuwe and mameeaacn are deevered wom or certn\nMARLB0RO4C 2183\nY 1D-G AVENTURA MALL, AVENTURA. 305-792-100O. SUNDAY NOONMIAM HERALD\nMLAMI, FL.\nNTERATBOCARATON, BOCA RATON,S61-304-200Q.SUNDAY NOON\nww.b)omingdalee.com\n3/17A00"
+}

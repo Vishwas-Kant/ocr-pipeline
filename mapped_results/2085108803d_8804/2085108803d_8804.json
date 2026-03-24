@@ -1,0 +1,32 @@
+{
+  "file_path": "data/email/2085108803d_8804.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document only contains a timestamp with no additional context or content. It appears incomplete. No meaningful information can be extracted.",
+    "body_preview": "2085108803D\nTuesday, July 17, 2001 3:16 PM",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 17, 2001"
+    ]
+  },
+  "raw_text": "2085108803D\nTuesday, July 17, 2001 3:16 PM"
+}

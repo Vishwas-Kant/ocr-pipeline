@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085726458.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cohen, Denise A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Cusato",
+      "Denise"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Carolyn?",
+    "date_sent": "",
+    "summary": "Denise A. Cohen inquires whether Carolyn will join a call and expresses interest in discussing a conversation with Mike. The email is brief and coordination-focused.",
+    "body_preview": "Carolyn?\nAny chance she'll be calling in? If she does, I would love to speak to her about a conversation I had\nwith Mike today. Let me know. Thanks.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Denise A. Cohen",
+        "Denise Cusato",
+        "Carolyn",
+        "Mike"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 01, 2001"
+    ]
+  },
+  "raw_text": "2085726458\nCohen, Denise A.\nFrom:\nCohen, Denise A.\nSent:\nThursday, November 01, 2001 12:06 PM\nTo:\nCusato, Denise\nSubject:\nCarolyn?\nAny chance she'll be calling in? If she does, I would love to speak to her about a conversation I had\nwith Mike today. Let me know. Thanks.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

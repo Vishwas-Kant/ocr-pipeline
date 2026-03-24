@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085279371.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Friday",
+      "January 04",
+      "2002 8:56 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Mitola. Michele",
+    "date_sent": "",
+    "summary": "Michael Pfeil forwards information regarding internet tobacco legislation to Michele Mitola for awareness. The message is brief and informational.",
+    "body_preview": "Mitola. Michele\nFW: Meehan Internet Tobaoco Legislation\nfyi",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Michael Pfeil",
+        "Michele Mitola"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Tobacco legislation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 04, 2002"
+    ]
+  },
+  "raw_text": "Mitola, Michele\n2085279371\nFrom:\nSent:\nPfei, Michael E.\nTo:\nFriday, January 04, 2002 8:56 AM\nSubject:\nMitola. Michele\nFW: Meehan Internet Tobaoco Legislation\nfyi"
+}

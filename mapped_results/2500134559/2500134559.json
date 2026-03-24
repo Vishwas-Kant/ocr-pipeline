@@ -1,0 +1,35 @@
+{
+  "file_path": "data/advertisement/2500134559.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "S 5239",
+    "product": "BRING'EM BACK",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "bring",
+      "back"
+    ],
+    "summary": "A promotional email for a product.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "S"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "BRING'EM BACK"
+      ]
+    }
+  },
+  "raw_text": "2\nS 5239\n\"BRING'EM BACK"
+}

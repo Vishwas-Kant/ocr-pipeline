@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2714401948.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Kowalski, Matt L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Nothofer",
+      "Mike"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Matt L. Kowalski communicates about LA20 switching boards with a colleague. The message is brief and technical in nature.",
+    "body_preview": "Nothofer, Mike\nMI\nYAS LA20 Switching\nBoards 1022....\nm",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Matt L. Kowalski",
+        "Mike Nothofer"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "LA20 Switching Boards"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "From:\nKowalski, Matt L.\nSent:\nNonday, Oclober 22, 2001 9:33 AM\nTo:\nNothofer, Mike\nMI\nYAS LA20 Switching\nBoards 1022....\nm"
+}

@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/2083772599.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Cigarette ProIolype iBing",
+    "product": "Smoke",
+    "tagline": "Smoke Contains Carbon Monoxide.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2083772599"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Onay",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "cigarette",
+      "ing",
+      "onay",
+      "smoke",
+      "contains",
+      "carbon",
+      "monoxide",
+      "surgeon",
+      "general",
+      "warning"
+    ],
+    "summary": "Onay's Smoke Contains Carbon Monoxide Warning from Surgeon General.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Surgeon General"
+      ],
+      "ORG": [
+        "Cigarette ProIolype iBing"
+      ],
+      "GPE": [
+        "Onay"
+      ],
+      "PRODUCT": [
+        "Smoke"
+      ]
+    }
+  },
+  "raw_text": "ONAY\nSmoke Contains Carbon Monoxide.\nSURGEON GENERAL'S WARNING: Cigarette\nPROIOLYPE\niB ing \"ter:\" 1.1 ing nicotine av, per cigarette by FTC metieg,\n2083772599"
+}

@@ -1,0 +1,53 @@
+{
+  "file_path": "data/advertisement/0000114851.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Specialevenls IYCO",
+    "product": "Gift Certificates",
+    "tagline": "GIFT CERTIFICATES!",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$100,000",
+      "$1,",
+      "$25"
+    ],
+    "contact_phone": [
+      "660117737"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Northgate Mall",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "mall",
+      "week",
+      "northgate",
+      "oct",
+      "appening",
+      "thetneater",
+      "aithemals",
+      "sewell",
+      "exhibition",
+      "specialevenls"
+    ],
+    "summary": "Northgate Mall offers a lottery game and special mall prizes up to $1,000.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Theaternater Aithemals Sewwell"
+      ],
+      "ORG": [
+        "Specialevenls IYCO"
+      ],
+      "GPE": [
+        "Northgate Mall"
+      ],
+      "PRODUCT": [
+        "Gift Certificates"
+      ]
+    }
+  },
+  "raw_text": "A\nappening\nThetneater\nAithemals\nSewell exhibition\nL\nms\nSpecialevenls\nIYCO\nStrictlymusic\nurnextpackofKool\n$100,000!\nViceroy couldbe worth\nP\nKQ\nash\nSKILLGAME\nThis week at Northgate Mall leam how you can win the\n\"Quest for Cash\" and special mall prizes ofup to $1,O00.\nSscp by the\"Quta ter Ca\" booth at oringte Ma hs wek 1o\nWahe yee thea have n playing smple games and mser to min\nlearn amone abcut the eciing \"Qctr ior Cai zame of sll.\nnorthgate\nSPECALNORTHGATE MALLPRESNN\nHOURLY DRAWINGSFOR\nmall\n\u00b7$25NORTHGATE MALL\nTHIS\nGIFT CERTIFICATES!\nWEEK!\nS1,OOONORTHGATEMALL\nWed.,Thurs,Fri.ISept.28-3OiNoon-8p.m.\nSaturday/Oct.1/11a.m.-7p.m.\nGIFTCERTIFICATE!\nSundayiOct.2/1 p.m.-4p.m.\nTO BE AWARDED SUN., OCT. 2!\nNo purthse necessry io ser te $25 or S1,Ooo C Cenin\nE%\nMarsoa The Seguss Cmeal Ja: Dnavsed\nDge Sndlig s Ingeoa a Tr Mam\n660117737"
+}

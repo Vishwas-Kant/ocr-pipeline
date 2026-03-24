@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085773928.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Camey, Alfonso",
+    "date_sent": "",
+    "summary": "Mark Berlind references a Corporate Codes of Conduct Task Force meeting and confirms prior discussion with Alfonso Carney. The message is brief.",
+    "body_preview": "Camey, Alfonso\nRE: July 13 Corporate Codes Of Conduct Task Force Meeting\nSteve came to me with this today, I assume after discussion with you.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Alfonso Carney"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Task Force meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 03, 2001"
+    ]
+  },
+  "raw_text": "2085773928\nBerlind, Mark\nFrom:\nBerlind, Mark\nSent:\nTuesday. July 03, 2001 9:19 AM\nTo:\nSubject:\nCamey, Alfonso\nRE: July 13 Corporate Codes Of Conduct Task Force Meeting\nSteve came to me with this today, I assume after discussion with you."
+}

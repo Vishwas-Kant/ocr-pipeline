@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/tob07907.01.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "The Family Course Consortium",
+    "product": "helping youth say no",
+    "tagline": "",
+    "offer": "coupon\nFamily",
+    "discount": [
+      "coupon\nFamily"
+    ],
+    "price": [],
+    "contact_phone": [
+      "1-800-342-9099"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "industry",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "tobacco",
+      "smoking",
+      "helping",
+      "growing",
+      "provide",
+      "youth",
+      "say",
+      "free",
+      "should",
+      "not"
+    ],
+    "summary": "Smoking should not be a part of growing up.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "educator"
+      ],
+      "ORG": [
+        "The Family Course Consortium"
+      ],
+      "GPE": [
+        "industry"
+      ],
+      "PRODUCT": [
+        "helping youth say no"
+      ]
+    }
+  },
+  "raw_text": "SMOKING SHOULD NOT BE\nA PART OF GROWING UP\nEducators strive to provide children with\naimed at helping adults provide children with the\nthe tools to make the right choices. In today's\ntools to resist peer pressure. The booklet,\ncomplex society, growing up involves facing\n\"Tobacco: Helping Youth Say No,\"is designed to\nmore pressures and choices than ever before\nstimulate communication about important issues\nStudies show that young people do some things\nlike smoking.\nbecause their friends do. Smoking is one of\nAs an educator, you have the opportunity to\nthose things.\nprovide your students with information to assist\nwe don't want young people to smoke.\nthem in making wise decisions. Join us in our\nThat's why The Tobacco Institute brought\ncommitment that smoking should not be a part\ntogcther a group of educators to form the\nof growing up. Return the coupon\nFamily COURSE Consortium. Together,\ntoday for your free copy of \"Tobacco\nthe industry and the\nHelpirg Youth Say No,\"or call toll\nConsortium are\nTdbaac\nroutb\noffering materials\nHelping\nfree,1-800-342-9099.\nSayN\nSIBIIUM\nMade possible by a grant from The Tobacco Institute\nPLEASE SEND ME MY FREE COPY OF\nParent's Guide\n\"TOBACCO: HELPING YOUTH SAY NO.\nP.0. Bcx41130\nWashington, DC 20018\nO EngllshO Spanlsh\nNAME\nADDRESS\nCITY\nSTATE\n4E"
+}

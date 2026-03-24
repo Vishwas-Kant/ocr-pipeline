@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085120587a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Murphy, Virginia",
+    "sender_email": "",
+    "recipient_name": [
+      "Oslem",
+      "Eric"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Importance: High",
+    "date_sent": "",
+    "summary": "Virginia Murphy forwards comments regarding The First Tee/Golf Foundation of Wisconsin and marks the message as important. The communication is brief and highlights minor feedback.",
+    "body_preview": "Importance: High\nFW: The First Tee/Golf Foundalion of Wisconsin\nMinor comments noted ERic",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Virginia Murphy",
+        "Eric Ostern"
+      ],
+      "ORG": [
+        "Golf Foundation of Wisconsin"
+      ],
+      "GPE": [
+        "Wisconsin"
+      ],
+      "PRODUCT": [
+        "The First Tee"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 02, 2001"
+    ]
+  },
+  "raw_text": ".Original Message\nFrom:\nMurphy, Virginia\nSent:\nThursday, August 02, 2001 10:02 AM\nTo:\nOslem, Eric\nSubject:\nImportance: High\nFW: The First Tee/Golf Foundalion of Wisconsin\nMinor comments noted ERic"
+}

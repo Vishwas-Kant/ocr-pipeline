@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085799142c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Joy Bugg requests availability for scheduling discussions on IOM and RH topics in New York, providing multiple time slots. The message is logistical.",
+    "body_preview": "-Original Message----\nrom:\nBugg, Joy J.\nent:\nDesel, Paula; Hunwitz, Even; Berind, Mark: Pfei, Michaol E.; Nicoll, David; Poole, Jay: Seruggs, John; Whidden, Rogor; Camovalo.\nMonday, June 11, 2001 2:43 PM\no:\nMary E.; McComick, Brendan J.; Wilson, Gregory B. (PMUSA)\nfubject:\nIOM / RH Discussions in NY",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joy Bugg",
+        "Paula Desel"
+      ],
+      "ORG": [],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "Discussion meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 11, 2001"
+    ]
+  },
+  "raw_text": "-Original Message----\nrom:\nBugg, Joy J.\nent:\nDesel, Paula; Hunwitz, Even; Berind, Mark: Pfei, Michaol E.; Nicoll, David; Poole, Jay: Seruggs, John; Whidden, Rogor; Camovalo.\nMonday, June 11, 2001 2:43 PM\no:\nMary E.; McComick, Brendan J.; Wilson, Gregory B. (PMUSA)\nfubject:\nIOM / RH Discussions in NY\nlease advise your avallabillty for a 3-hr discussion:\nune 19\nopen\nune\n21\n22\n9:30 - 12:30 (Solana will be in NY for an afternoon mtg)\nopen\nune\nune\n26\nune 28\nopen\nopen"
+}

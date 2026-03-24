@@ -1,0 +1,53 @@
+{
+  "file_path": "data/email/2085115905c_5906.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Carolyn Levy; Corky Newton'; Henry Femandez; Theresa Burch; Yuqlan Mao'"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Mignonl",
+      "Ellen"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Youth smoking prevention study articte",
+    "date_sent": "",
+    "summary": "Steve Farr shares a Washington Post article discussing a youth smoking prevention study and its potential negative implications on the PM/B&W LST initiative. He suggests discussing strategies to manage any negative impact.",
+    "body_preview": "The link below is to an article in today's Washington Post on the release of a new study on the impacts (or lack\nthereof) of a school-based youth smoking prevention program in Washington State. The article specifically\nreferences the PM/B&W LST initiative and casts doubt on it's prospective efficacy",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Steve Farr",
+        "Carolyn Levy",
+        "Corky Newton",
+        "Henry Fernandez",
+        "Theresa Burch",
+        "Yuqlan Mao",
+        "Ellen Mignoni"
+      ],
+      "ORG": [
+        "APCO Worldwide",
+        "Washington Post"
+      ],
+      "GPE": [
+        "Washington State",
+        "Washington D.C."
+      ],
+      "PRODUCT": [
+        "LST initiative"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Decamber 20, 2000"
+    ]
+  },
+  "raw_text": "--Original MessageFrom:\nFarr, Steve [SMTP:sfar@apcoworldwide.com]\nSont:\nWednesday, Decamber 20, 2000 8:37 AM\nTo:\nCarolyn Levy; Corky Newton'; Henry Femandez; Theresa Burch; Yuqlan Mao'\nCc:\nMignonl, Ellen\nSubject: Youth smoking prevention study articte\nThe link below is to an article in today's Washington Post on the release of a new study on the impacts (or lack\nthereof) of a school-based youth smoking prevention program in Washington State. The article specifically\nreferences the PM/B&W LST initiative and casts doubt on it's prospective efficacy.\nI wil try to get a copy of the study and, if you don't already have it, will forward copies to you ASAP. We may want\nto set up a call to discuss the potential impact of this news on the LST initiative and possible strategies to minimize\nany negative fallout. Let me know if you think that is a good idea and how you would like to proceed.\nI will also alert Interactive to this news.\n\u2264http://washingtonpost.com/wp-dyn/articles/A28559-2000Dec19.html>\nSteve Farr\nVice President\nAPCO Worldwide\n1615 L Street NW, Suite 900\nWashington, D.C. 20036\n140"
+}

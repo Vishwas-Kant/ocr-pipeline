@@ -1,0 +1,52 @@
+{
+  "file_path": "data/advertisement/3000107155.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Lung Cancer, Heart Disease, Emphysema",
+    "product": "free brochure",
+    "tagline": "NOT SMOKING. THEY'LL LISTEN.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "3000107155",
+      "800-662-3177"
+    ],
+    "contact_email": [],
+    "website": [
+      "www.PhiipMorrisUSA.com"
+    ],
+    "address": "Philip Morris USA",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "smoking",
+      "here",
+      "not",
+      "they",
+      "listen",
+      "free",
+      "brochure",
+      "help",
+      "talk",
+      "kids"
+    ],
+    "summary": "You can get a free brochure about lung cancer, heart disease, and emphysema from Lung Cancer, Heart Disease, and Emphysema.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Philip Morris USA"
+      ],
+      "ORG": [
+        "Lung Cancer, Heart Disease, Emphysema"
+      ],
+      "GPE": [
+        "Philip Morris USA"
+      ],
+      "PRODUCT": [
+        "free brochure"
+      ]
+    }
+  },
+  "raw_text": "w h e n\nYOU\nare here\n& your\nKI D\nis here\nT A L K T O Y O U R K I D S A B O U T\nNOT SMOKING. THEY'LL LISTEN.\nPM3000107155\nFor a free brochure to help you talk to your kids\nSURGEON GENERALS WARNING: Smoking Causes\nabout not smoking. piease visit our website at\nLung Cancer, Heart Disease, And Emphysema.\nwww.PhiipMorrisUSA.com or cal 800-662-3177.\n2on2 Pviis Moris utA\nYouth Smoking Prevention Philip Morris USA"
+}

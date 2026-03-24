@@ -1,0 +1,152 @@
+{
+    "total_documents": 2516,
+    "document_type_distribution": {
+        "email": "2516"
+    },
+    "ad_count": 0,
+    "top_brands": [],
+    "top_offers": [],
+    "top_ctas": [],
+    "top_keywords_ads": [],
+    "email_count": 2516,
+    "intent_distribution": {
+        "notification": 126,
+        "acknowledgment": 402,
+        "inquiry": 196,
+        "complaint": 257,
+        "other": 1180,
+        "request": 79,
+        "promotion": 257,
+        "spam": 19
+    },
+    "sentiment_distribution": {
+        "neutral": 2516
+    },
+    "urgency_distribution": {
+        "medium": 2185,
+        "high": 328,
+        "low": 3
+    },
+    "top_keywords_emails": [],
+    "top_senders": [
+        {
+            "value": "ktucker@bsfllp.com",
+            "count": 2
+        },
+        {
+            "value": "ccasarona@creativecounsel.com",
+            "count": 2
+        },
+        {
+            "value": "Jamie_Drogin@nyc.bm.com",
+            "count": 1
+        },
+        {
+            "value": "swilliams@bsmg.com",
+            "count": 1
+        },
+        {
+            "value": "PORSCHA_WILLIAMS@nyc.bm.cOm",
+            "count": 1
+        },
+        {
+            "value": "af1002@pop.erols.corn",
+            "count": 1
+        },
+        {
+            "value": "hfogelstrom@food-bag.com",
+            "count": 1
+        },
+        {
+            "value": "Garry.Sotnik@pmusa.com",
+            "count": 1
+        },
+        {
+            "value": "Cdow466@aol.com",
+            "count": 1
+        },
+        {
+            "value": "Tim_Bird@nyc.bm.oom",
+            "count": 1
+        },
+        {
+            "value": "Tim_Bird@myc.bm.com",
+            "count": 1
+        },
+        {
+            "value": "Mark.Berlind@us.pm.com",
+            "count": 1
+        },
+        {
+            "value": "Kim_Tucker@oag.state.fl.us",
+            "count": 1
+        },
+        {
+            "value": "jbecker@beerinstitute.org",
+            "count": 1
+        },
+        {
+            "value": "Dan@GUTHRIEMAYES.COM",
+            "count": 1
+        },
+        {
+            "value": "ebh@oaunxl.ctd.oxnl.gov",
+            "count": 1
+        },
+        {
+            "value": "hmitchell@cochranpi.com",
+            "count": 1
+        },
+        {
+            "value": "SFarr@apcoassoc.com",
+            "count": 1
+        },
+        {
+            "value": "fickes@ix.netcom.com",
+            "count": 1
+        },
+        {
+            "value": "sshing@gscenterprises.com",
+            "count": 1
+        },
+        {
+            "value": "issues@nwlink.com",
+            "count": 1
+        },
+        {
+            "value": "PHLM@RJRT.om",
+            "count": 1
+        },
+        {
+            "value": "Doug_Campbell@SWM-US.COM",
+            "count": 1
+        },
+        {
+            "value": "WCasey@MSA.com",
+            "count": 1
+        },
+        {
+            "value": "LBoissiere@prcnet.com",
+            "count": 1
+        },
+        {
+            "value": "mcheszek@chelsea-grp.com",
+            "count": 1
+        },
+        {
+            "value": "axeisonci@kingston.net",
+            "count": 1
+        },
+        {
+            "value": "Rick.P.Solana@pmusa.com",
+            "count": 1
+        },
+        {
+            "value": "jvasos@gmrmarketing.com",
+            "count": 1
+        }
+    ],
+    "avg_ocr_confidence": 0.9233,
+    "avg_processing_time_ms": 24041.0,
+    "error_count": 48
+}

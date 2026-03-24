@@ -1,0 +1,44 @@
+{
+  "file_path": "data/advertisement/2084513048_3049.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Austrian Chronicle",
+    "product": "photo",
+    "tagline": "AUSTIN, TX.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "6\n2084513048"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Austrian Chronicle",
+    "cta": [],
+    "valid_until": [
+      "10/22/99"
+    ],
+    "keywords": [
+      "camel",
+      "austinchronicle",
+      "austin"
+    ],
+    "summary": "AUSTIN Chronicle publishes a photo of a woman wearing a black dress.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Austrian Chronicle"
+      ],
+      "ORG": [
+        "Austrian Chronicle"
+      ],
+      "GPE": [
+        "Austrian Chronicle"
+      ],
+      "PRODUCT": [
+        "photo"
+      ]
+    }
+  },
+  "raw_text": "6\n2084513048\nCAMEL. L B/W #2663\nAUSTINCHRONICLE\nAUSTIN, TX.\n10/22/99"
+}

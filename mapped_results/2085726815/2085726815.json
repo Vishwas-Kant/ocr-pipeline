@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085726815.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Stacey Simmons provides interview preparation instructions, asking participants to describe leadership style and schedule interview times. The message is informational.",
+    "body_preview": "2085726815\nLast, the interviewer will ask you to describe your leadership style. Talk about how you approach\nleadership situations.\nPlease contact me, Stacey Simmons via e-mail to schedule a time for your interview, and to ask any\nquestions you might have.\nThank you in advance for your time. we look",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Stacey Simmons"
+      ],
+      "ORG": [
+        "Philip Morris USA",
+        "Virginia Slims Brand Team"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Interview process"
+      ]
+    },
+    "action_items": [
+      "contact me, Stacey Simmons via e-mail to schedule a time for your interview, and to ask any"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085726815\nLast, the interviewer will ask you to describe your leadership style. Talk about how you approach\nleadership situations.\nPlease contact me, Stacey Simmons via e-mail to schedule a time for your interview, and to ask any\nquestions you might have.\nThank you in advance for your time. we look forward to your participation in this project.\nStacey I. Simmons\nVirginia Slims Brand Team\nPhilip Morris U.S.A.\n(917) 663-2245\nStacey.I.Simmons@pmusa.com"
+}

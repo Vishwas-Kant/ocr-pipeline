@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085724761b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cohen, Denise A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Hopkins Hadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Follow-up on Direct Mail Piece and Brochure",
+    "date_sent": "",
+    "summary": "Denise Cohen agrees with a follow-up discussion regarding a direct mail piece and brochure and requests a call after a conversation is completed.",
+    "body_preview": "RE: Follow-up on Direct Mail Piece and Brochure\nAgree - give me a buzz when you get off the phone. Thanks.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise Cohen",
+        "Linda Hopkins Hadel"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Direct mail piece",
+        "Brochure"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 09, 2001"
+    ]
+  },
+  "raw_text": "Cohen, Denise A.\nFrom:\nCohen, Denise A.\nSent:\nTuesday, October 09, 2001 6:27 PM\nTo:\nHopkins Hadel, Linda L.\nSubject:\nRE: Follow-up on Direct Mail Piece and Brochure\nAgree - give me a buzz when you get off the phone. Thanks.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

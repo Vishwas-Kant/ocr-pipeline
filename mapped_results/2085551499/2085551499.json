@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085551499.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Von Maerestetten, Cynthia",
+    "sender_email": "",
+    "recipient_name": [
+      "Gadani",
+      "Ferruccio; Zuber",
+      "Jacques; Ryan",
+      "Lee"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Claveloux",
+      "Denise"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: N.C. growers object to genetically modified strain of tobacco",
+    "date_sent": "",
+    "summary": "Cynthia Von Maerestetten forwards a news item regarding North Carolina growers opposing genetically modified tobacco. The message is informational.",
+    "body_preview": ": FW: N.C. growers object to genetically modified strain of tobacco",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Cynthia Von Maerestetten",
+        "Ferruccio Gadani",
+        "Jacques Zuber",
+        "Lee Ryan"
+      ],
+      "ORG": [],
+      "GPE": [
+        "North Carolina"
+      ],
+      "PRODUCT": [
+        "GM tobacco"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 25, 2001"
+    ]
+  },
+  "raw_text": "-----Original Message-----\nFrom:\nVon Maerestetten, Cynthia\nSent:\nThursday, January 25, 2001 2:39 PM\nTo:\nGadani, Ferruccio; Zuber, Jacques; Ryan, Lee\n2085551499\nCc:\nClaveloux, Denise\nSubject:\n: FW: N.C. growers object to genetically modified strain of tobacco"
+}

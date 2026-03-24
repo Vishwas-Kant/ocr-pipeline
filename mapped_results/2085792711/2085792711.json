@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085792711.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Lewis, Jane Y.",
+    "sender_email": "",
+    "recipient_name": [
+      "Podraza",
+      "Ken F.; Williams",
+      "David L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Revised HHS cover letter",
+    "date_sent": "",
+    "summary": "Jane Lewis forwards a revised HHS cover letter and asks for feedback from recipients. The message is brief.",
+    "body_preview": "FW: Revised HHS cover letter\nDavid/Ken - Any issues?",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jane Lewis",
+        "Ken Podraza",
+        "David Williams"
+      ],
+      "ORG": [
+        "HHS"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Cover letter"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 29, 2001"
+    ]
+  },
+  "raw_text": "2085792711\nAllison, Jo\nFrom:\nLewis, Jane Y.\nSent:\nThursday, March 29, 2001 9:43 AM\nTo:\nPodraza, Ken F.; Williams, David L.\nSubject:\nFW: Revised HHS cover letter\nDavid/Ken - Any issues?"
+}

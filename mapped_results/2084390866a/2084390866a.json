@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2084390866a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Mao, Yuqian Y.",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "federicosada@nyc.bm.com"
+    ],
+    "cc_name": [
+      "Fernandez",
+      "Henry"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "corect address in Louisiana",
+    "date_sent": "",
+    "summary": "Yuqian Mao requests assistance in correcting an address for a Louisiana recipient after a mailing was returned. She emphasizes urgency due to an upcoming meeting. The email reflects coordination.",
+    "body_preview": "corect address in Louisiana\nT\nFederico,\nWe got one piece of mail to Louisiana returned to us by the post ofice stating that we sent to the wrong address. Henry\nwould like to find out the correct address and resend it. I went through our master list provided by Ernie Troy Huges and it\nwasn't on the l",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Yuqian Mao",
+        "Henry Fernandez",
+        "Federico Sada"
+      ],
+      "ORG": [
+        "Greater Ebenezer Baptist Church"
+      ],
+      "GPE": [
+        "Louisiana"
+      ],
+      "PRODUCT": [
+        "Mailing Address"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 14, 2000"
+    ]
+  },
+  "raw_text": "Mao, Yuqian Y.\nFrom:\nMao, Yuqian Y.\nSent:\nThursday, September 14, 2000 5:32 PM\nTo:\nfedericosada@nyc.bm.com'\nCc:\nFernandez, Henry\nSubject:\ncorect address in Louisiana\nT\nFederico,\nWe got one piece of mail to Louisiana returned to us by the post ofice stating that we sent to the wrong address. Henry\nwould like to find out the correct address and resend it. I went through our master list provided by Ernie Troy Huges and it\nwasn't on the list, so I turn it to you and see whether you could help us out. The address we sent to was: Reverend Lionel\nJohnson, Greater Ebenezer Baptist Church, 58105 Barrow Street, Plaquemine, LA 70764.\nThe meeting wil be held next Thursday, so if you would let me know what you find out tomorrow (Henry will be on\nbusiness trip tomorrow), that would be great. Thanks. Yuqian\nDiana Yuqian Mao\nYouth Smoking Prevention Programs\nphone:(917)663-2937\nfax: (917)663-0449\ne-mail:Yuqian.Y.Mao@pmusa.com\n25"
+}

@@ -1,0 +1,55 @@
+{
+  "file_path": "data/email/2085802375a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sorghini, Philip",
+    "sender_email": "",
+    "recipient_name": [
+      "Cemes",
+      "Cheryi M; Culley",
+      "Liz; Pfell",
+      "Michael E.; Hanson",
+      "Terry D; Koonig",
+      "Denise A.; Hemndon",
+      "Colloen B.; Warmen",
+      "James W."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "(PMUSAy: Tapie",
+      "Monique N."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Cormmunispond Contrect -Presontation Skills",
+    "date_sent": "",
+    "summary": "Philip Sorghini explains the selection of Communispond as a vendor for presentation skills training and provides attendee details. The message is informational.",
+    "body_preview": "Cormmunispond Contrect -Presontation Skills\nEllen - I wanted to get back io you on behalf of the Professional Development Council to address your questions\nabout the Cammunispond contract, the vendar thal the Professional Development Counci selectedi to conduct the\ntwo-day Executive Presentation Ski",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Philip Sorghini",
+        "Cheryl Sesterak"
+      ],
+      "ORG": [
+        "Communispond"
+      ],
+      "GPE": [
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Presentation skills training"
+      ]
+    },
+    "action_items": [
+      "let us knov If you have other questions or need additional information"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 06, 2001"
+    ]
+  },
+  "raw_text": ".-Originel Message\nFrom:\nSorghini, Philip\nSent:\nTueoday. November 06, 2001 1:03 PM\nTo:\nCemes, Cheryi M; Culley, Liz; Pfell, Michael E.; Hanson, Terry D; Koonig, Denise A.; Hemndon, Colloen B.; Warmen, James W.\nMerlo.Elen\nCC:\n(PMUSAy: Tapie, Monique N.\nSubject:\nCormmunispond Contrect -Presontation Skills\nEllen - I wanted to get back io you on behalf of the Professional Development Council to address your questions\nabout the Cammunispond contract, the vendar thal the Professional Development Counci selectedi to conduct the\ntwo-day Executive Presentation Skills Seminar in Richmond, Nov. 12 and i3th.\nYou asked:\n1.\nWho wil be attending?: and\n2. How did we choose this vendor?\nFirst, below is the most recent list of attendees .. We still have space for 4 additional attendees due to some\nrecent schedule conficts/travel concerns. Attendees were selected by their managers after Chery sent sn e-mai\nto Tey. Mike and Liz asking for nominations based on individual developmental needs and interests.\nSecond, we first heard of Communispond through Denise McQueen who was able to take the same course\noffered through Corporate, Corporate Affairs. We then spoke to Tara Stanley in that depertment to get more\nInformation and, It tums out, Comnunispond is ihe vendor they've used for a few years to do presentation skills\ntraining. Based on positive recommendations about the course, we then met with Communispond to make sure\ntheir prosram fit with our needs. We were all in agreement with this vendor and were especiaily recepthe to thelr\napparent ability to individualize the training for everyone in the group despite level of experience.\nLigtofattendees:\n1.\nHolly Borgmarn\n2.\nDenielle Burenstein\n3.\nAlexandra Crotty\n456\nKimFariow\nDenlse Koenig\nPhilipSerghini\n7\nChery! Sesterak\nRobin Stansel\n9.\nLiz Wilikes\n10.\nMoniqueTapie\n11.Mary Pearce\n12.Patty Wells\nPlease let us knov If you have other questions or need additional information. Thank you."
+}

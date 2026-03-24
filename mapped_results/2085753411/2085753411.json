@@ -1,0 +1,58 @@
+{
+  "file_path": "data/email/2085753411.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Goldman",
+      "Rochelle; Maheras",
+      "John P. (Kraft); Markut",
+      "Dianne; Mihas",
+      "Tracy; Donner",
+      "Sally"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Ashford",
+      "Milt; Beauchemin",
+      "Ed; Giles",
+      "Betsy"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Allanta",
+    "date_sent": "",
+    "summary": "John Hoel proposes scheduling a meeting to discuss regional needs and asks recipients to coordinate travel arrangements. The message is operational.",
+    "body_preview": "Allanta\nImportance:\nHigh\nIf I decided to have a meeting on Monday, October 22 from 3:OOpm to 5:00pm with you and\nthe RD's to go over their needs in the Tier 2 & 3 states, would you be able to arrange travel\nschedules to allow for this? Scott Fisher is doing a similar meeting next week. Please advise",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Rochelle Goldman",
+        "John Maheras",
+        "Melissa Hough"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Atlanta"
+      ],
+      "PRODUCT": [
+        "Regional meeting"
+      ]
+    },
+    "action_items": [
+      "be able to arrange travel",
+      "advise"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "10/15/2001",
+      "10/12/2001",
+      "October 12, 2001"
+    ]
+  },
+  "raw_text": "2085753411\nHoel, John\nFrom:\nHoel, John\nSent:\nFriday. October 12, 2001 8:18 AM\nTo:\nGoldman, Rochelle; Maheras, John P. (Kraft); Markut, Dianne; Mihas, Tracy; Donner, Sally\nHough, Melissa\nCc:\nAshford, Milt; Beauchemin, Ed; Giles, Betsy\nSubject:\nAllanta\nImportance:\nHigh\nIf I decided to have a meeting on Monday, October 22 from 3:OOpm to 5:00pm with you and\nthe RD's to go over their needs in the Tier 2 & 3 states, would you be able to arrange travel\nschedules to allow for this? Scott Fisher is doing a similar meeting next week. Please advise.\nTracking:\nReciplent\nRead\nGoldman, Rochelle\nRead: 10/12/20018:45AM\nMaheras, John P. (Kraft)\nRead: 10/12/200111:12AM\nMarkut, Dianne\nRead: 10/12/200111:46 AM\nMihas, Tracy\nRead: 10/12/20019:56AM\nDonner, Sally\nRead: 10/12/2001 9:34 AM\nHough, Melissa\nRead: 10/12/2001 10:10 AM\nAshford, Milt\nRead: 10/12/2001 1:47 PM\nBeauchemin, Ed\nRead: 10/15/2001 8:32 AM\nGles, Betsy\nRead: 10/12/2001 10:23AM"
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085754550a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Murphy, Virginia",
+    "sender_email": "",
+    "recipient_name": [
+      "Hoel",
+      "John"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Conference Call on Friday, December 7, 2001 Re: Model act Amendments and Jettei",
+    "date_sent": "",
+    "summary": "Virginia Murphy briefly confirms availability for a conference call and asks for assistance. The message is informal.",
+    "body_preview": "yup - can you?\nGotta run for a minute.",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Virginia Murphy",
+        "John Hoel"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Conference call"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 7, 2001",
+      "December 07, 2001"
+    ]
+  },
+  "raw_text": "-Original Message--\nFrom: Murphy, Virginia\nSent: Friday, December 07, 2001 8:51 AM\nTo: Hoel, John\nSubject: RE: Conference Call on Friday, December 7, 2001 Re: Model act Amendments and Jettei\nyup - can you?\nGotta run for a minute."
+}

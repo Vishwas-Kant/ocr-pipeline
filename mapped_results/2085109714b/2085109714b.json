@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085109714b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hyde, Jchn K.",
+    "sender_email": "",
+    "recipient_name": [
+      "Osterm",
+      "Eric; McFadden",
+      "Ben N."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Importance:",
+    "date_sent": "",
+    "summary": "John Hyde reiterates scheduling for YSP staff meetings and requests confirmation of timing. The email duplicates earlier communication. It reflects coordination.",
+    "body_preview": "Importance:\nHigh\nSounds good. I have penciled in 7/20 and 8/15 to meet with Programs. Let me know whien it is official and at what time.\nJohn",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hyde",
+        "Eric Ostern",
+        "Ben McFadden"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Staff Meetings"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 09, 2001"
+    ]
+  },
+  "raw_text": "-Original Message\nFrom:\nHyde, Jchn K.\nSent:\nMonday, July 09, 2001 10:40 AM\nTo:\nOsterm, Eric; McFadden, Ben N.\nCe:\nRE: YSP Staff Meetings\nManning. Michelle P.\nSubject:\nImportance:\nHigh\nSounds good. I have penciled in 7/20 and 8/15 to meet with Programs. Let me know whien it is official and at what time.\nJohn"
+}

@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/tob08107.38.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tobacco Safety Board",
+    "product": "sign",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "merchant",
+    "cta": [
+      "learn more"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "tobacco",
+      "law",
+      "more",
+      "program",
+      "material",
+      "state",
+      "products",
+      "not",
+      "sign",
+      "send"
+    ],
+    "summary": "The TSB (Tobacco Safety Board) distributes 'It's the Law' signs to merchants across the country to remind them of their responsibility to minors.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "ADESS",
+        "OTA TOBACCO LITIGATION"
+      ],
+      "ORG": [
+        "Tobacco Safety Board"
+      ],
+      "GPE": [
+        "merchant"
+      ],
+      "PRODUCT": [
+        "sign"
+      ]
+    }
+  },
+  "raw_text": "Kemember\nhe\nI\naw\nMore than 1.5 million decals, stickers and\nmaterial bearing this message have been\nT'STHE\ndistributed to businesses nationwide through\na voluntary program underwritten by the\ntobacco industry. Merchants across the\nLAW\ncountry are displaying \"It's the Law\" signs to\ndemonstrate that they observe state laws\nprohibiting the sale of tobacco products to\nminors.\nEDONOTSELL\nWe do not want our products in the hands\nA\nof young people. This sign on your window\nTOBACCOPROUUCTS\non product displays and at point-of-purchase\nserves as a reminder to customers of your\nTOPERS0NSUNDER18\nebligation-to verify age and obey the law.\nIs this sign on display in your store? If\nnot, write today to learn more about \"It's the\nLaw.\" We'll send you the free material you\nneed to get this program in your\nestablishment.\nCt\nN\nTQBACCO\u00b7INSTITUTE\nP.O.Box 41169, Washington, DC 20018\nPLEASE SEND ME MORE INFORMATION\nTha Tobacco Institute\nON THE \"IT'S THELAW\" PROGRAM\nP.O. Box41169\nWashington, DC20018\nPlease Print\n1\nNAME\nONFIDENTIAL:\nADORESS\nOTA TOBACCO LITIGATION\nCITY\nSTATE\nP\n24\nTIMN190374"
+}

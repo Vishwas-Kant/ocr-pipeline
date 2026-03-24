@@ -1,0 +1,54 @@
+{
+  "file_path": "data/advertisement/2084396111.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "MYC",
+    "product": "JAZZ CLUB",
+    "tagline": "Smoke Contgies Carbon Mgnoxide.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "212-576-2232",
+      "2084396111"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "MOIA, IGN",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "nov",
+      "thru",
+      "jazz",
+      "bar",
+      "sun",
+      "bruenote",
+      "womld",
+      "finest",
+      "club",
+      "restaurant"
+    ],
+    "summary": "A restaurant offering jazz music at 131 W. JAE ST in Phoenix.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "INVOIRNI",
+        "BOY"
+      ],
+      "ORG": [
+        "MYC",
+        "MOIA",
+        "IGN"
+      ],
+      "GPE": [
+        "MOIA",
+        "IGN"
+      ],
+      "PRODUCT": [
+        "JAZZ CLUB"
+      ]
+    }
+  },
+  "raw_text": "I\nBrueNote\nWOMLD'S FINEST JAZZ CLUB A RESTAURANT - 131 W. JAE ST. MYC 212 4TS-S92\nINYIRNI\nblvemote.n\n9\nMOIA\nIRAIKERE\nOM6\nIG\nLNBA\n0\n\u7535\nPHOENIX\n0\nONIOHT\nTHRU\n5\nMO\nROOM\n166 Fnt Auenat eien sreert\naeforgnnoe\nE\nT\n0\nHAEMOI\nFOn\nBRIAN LYNCH\nin\npety/o\n-+\ntandard\nd\nTABLE SIO OO MSC CHARGE PUS SS.EO MINMEM OR BAR SS.OO ADMISSION\nd\nRUns.\nDIOUEdSUNDAY\n212-576-2232\nVIBC\nMNIKN4UVIINS CIAV\neanet\nUARTET WII SPECIAL GLESTANDY BEY\nBnt\nSlephen Seodt \u00b7Sieve Novesef-Wleard sree\nMOMEM0E1Z.21\nLe\nRANDY WESTONS AFRICAN\nRITTYIMS OUNTEI\nKR\u00b7UEYPOWDL\nNYL.GARKE\nXLA\nROBERTA FLACK\nTHE BILL CLARLAP TRIO\nNORER\nTUES NOV I6 THRU SUN NOV ZI AT PM E II:3OPM\nETNMWEO0OPM\nDON'TMISS\nArightef livo mmrsic featuring\nTHE BLUE NOTE'S\n8ANNIVERSARY\nThe Nuff Brothers\nPARTY,NOV24\nTursdary, Novgrber 13\nDoees openat 8.00pum\nMGCOYTYNER*\nLe Bar Bat\n&SPEOIALGUEST:CHICOFREEMVAN\n31W.57SL.2t2.307.7228\nTUIS NOV Z3 THRU SUN NOV ZS AT PFN II:3OM\nOSO E: MCCOY TYNER, CHICO FREEMANASPECIAL INVTED CUSTS\nTHE BLU NOIE'S GALA SBN ANNVTRSARY A IAM STSUON +o +\nMC: WBGOS WMTER WRNE+WEDNENOA, NONEMMIM BA, AE T:OO A II3O\nCNL CUE FOR INIOEMAON\nLEGENOAN\nJAZZ\nMAX ROACH\nPEROUSSIONIST\n2084396111\n8THE-SOWHATBRASS5\nTUESNOVOTMRUSUMOEC5\nATM\n130\nCLERRATE THE NTW MIELENNEUM\nCTCXZZO AOI A\nWTM\nGATOBARBIERIAREGINA\nBELLE\nAYE NIGHT WITN\nCHARLES BLENZIG\n1atdoaae\nSURGEON GENERAL'S WARNING: Cigarette\nSmoke Contgies Carbon Mgnoxide.\n107"
+}

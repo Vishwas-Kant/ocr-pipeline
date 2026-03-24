@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085279282.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "-Original Message",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Pfoil Michael E.; Wison, Gregory B. (PMUSA)",
+    "date_sent": "",
+    "summary": "Michele Mitola discusses potential congressional focus shifts and the likelihood of reduced attention to specific regulatory issues due to broader national priorities. The message reflects political analysis.",
+    "body_preview": "Pfoil Michael E.; Wison, Gregory B. (PMUSA)\nRE: FYI re: Congress and FDA and RiP\nI think there wil be a desire by many in Congress to \"stay relevanr to whatever war effort eventuall materializes,\nwhichntostayinoras ogspehin ffianaeaingis\nexample ofa way to stay bus in Dc. Ithinisunlikely.gven that t",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Michele Mitola",
+        "Michael Pfeil",
+        "Gregory Wilson"
+      ],
+      "ORG": [
+        "Congress"
+      ],
+      "GPE": [
+        "Washington DC"
+      ],
+      "PRODUCT": [
+        "Regulatory discussion"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 26, 2001"
+    ]
+  },
+  "raw_text": "From:\n-Original Message\nMitola, Michele\nSent:\nWednesday. September 26, 2001 B:11 AM\n2085279282\nTo:\nSubject:\nPfoil Michael E.; Wison, Gregory B. (PMUSA)\nRE: FYI re: Congress and FDA and RiP\nI think there wil be a desire by many in Congress to \"stay relevanr to whatever war effort eventuall materializes,\nwhichntostayinoras ogspehin ffianaeaingis\nexample ofa way to stay bus in Dc. Ithinisunlikely.gven that there are alotof more timey issues members can\ndeive into an ge beter personal news coverage whileany action on ur issues is ikely toget buried but you neve\nknow!"
+}

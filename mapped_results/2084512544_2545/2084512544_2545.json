@@ -1,0 +1,55 @@
+{
+  "file_path": "data/advertisement/2084512544_2545.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Metropolitan Times",
+    "product": "hotel",
+    "tagline": "Nonparinhobleeanvod/nandeod:cn.",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$1",
+      "$3",
+      "$2"
+    ],
+    "contact_phone": [
+      "2084512544"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Detroit",
+    "cta": [],
+    "valid_until": [
+      "11/17/99"
+    ],
+    "keywords": [
+      "decenber",
+      "sealle",
+      "centar",
+      "snogualinio",
+      "roon",
+      "eorehencnoshrtt",
+      "foodfroood",
+      "bank",
+      "keed",
+      "lom"
+    ],
+    "summary": "A news article about a new hotel in Detroit.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "CAMELL B/W #2811"
+      ],
+      "ORG": [
+        "Metropolitan Times"
+      ],
+      "GPE": [
+        "Detroit"
+      ],
+      "PRODUCT": [
+        "hotel"
+      ]
+    }
+  },
+  "raw_text": "Decenber 5ih.1999\ng Sealle Centar Snogualinio Roon\nET\n10an-5pnAdnission $3$2winfood 9an\neoreheNcnosHrtt foodFroood bank.\nYour keed lom voovh $1 olf da prigg of odalaakon\nNonparinhobleeanvod/nandeod:cn.\nFormorelafocellJchnt42s.228.3537\nWnnles localeln rocu seld eacfa coave frteorve bamis\n3401eDBxe723Sn0813\nLPresents\nDTS\n2084512544\nHAMUSIG\nNEWSUNDAY SEMS: A8\nSiudenis2tocI\ne\nevene\nCAMELL B/W #2811\nEVAYHDAVSRRUMY:O-:30\nMETRO TIMES\nLVERSC\nDETROIT, ML.\n11/17/99"
+}

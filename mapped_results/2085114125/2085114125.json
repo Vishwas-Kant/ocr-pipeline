@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085114125.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "'Cavicchio",
+      "Carolyn'"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Concept Paper from the Phila Mentoring Partnership",
+    "date_sent": "",
+    "summary": "Eric Ostern forwards a concept paper related to the Philadelphia Mentoring Partnership. The email is brief and informational. It reflects coordination.",
+    "body_preview": "FW: Concept Paper from the Phila Mentoring Partnership\nHere you goEric Ostern,\nManager, Youth Smoking Prevention Programs",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Carolyn Cavicchio"
+      ],
+      "ORG": [
+        "Philadelphia Mentoring Partnership"
+      ],
+      "GPE": [
+        "Philadelphia"
+      ],
+      "PRODUCT": [
+        "Concept Paper"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 29, 2001"
+    ]
+  },
+  "raw_text": "2085114125\nOstern, Eric\nFrom:\nOstem, Eric\nSent:\nTuesday, May 29, 2001 9:00 AM\nTo:\n'Cavicchio, Carolyn'\nSubject:\nFW: Concept Paper from the Phila Mentoring Partnership\nHere you goEric Ostern,\nManager, Youth Smoking Prevention Programs"
+}

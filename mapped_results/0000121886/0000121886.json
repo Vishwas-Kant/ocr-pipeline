@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/0000121886.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Viceroy",
+    "product": "Cigaretta",
+    "tagline": "Thar Cigaretta Smoking Is Dangerous toYour Health.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "660033704"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Rich",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "viceroy",
+      "tar",
+      "kings",
+      "srich",
+      "called",
+      "rich",
+      "ihe",
+      "first",
+      "low",
+      "cigarette"
+    ],
+    "summary": "The first low tar cigarette is recommended for smokers.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Rich"
+      ],
+      "ORG": [
+        "Viceroy"
+      ],
+      "GPE": [
+        "Rich"
+      ],
+      "PRODUCT": [
+        "Cigaretta"
+      ]
+    }
+  },
+  "raw_text": "Kings and 100's\n660033704\nVICEROY\nVICEROY\n2rn\nSRich\no be called Rich\nIhe first low tar cigarette good enough\nYRichLights from Viceroy\nThar Cigaretta Smoking Is Dangerous toYour Health.\n0.8mg.nicatine av.per cigarettn, FTC Report Jlan.\"80.\nWarning: The Surgeon General Has Determined\nxings,Smg.\"tar\u00b0.0.7mg.nicotime:100's.10mg.1ar"
+}

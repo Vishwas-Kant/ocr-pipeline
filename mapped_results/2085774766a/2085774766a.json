@@ -1,0 +1,54 @@
+{
+  "file_path": "data/email/2085774766a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Guzzinati, Laurle",
+    "sender_email": "",
+    "recipient_name": [
+      "Berlind",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Brosius",
+      "Karen; Pabst",
+      "Joanne; Moore",
+      "Edna; Green",
+      "Rita (PMMC))"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Press Release for Legal revlew- 7/11/01 DRAFT",
+    "date_sent": "",
+    "summary": "Laurie Guzzinati requests legal review of a draft press release announcing the African-American Directory on the Philip Morris website before publication.",
+    "body_preview": "Press Release for Legal revlew- 7/11/01 DRAFT\nImportance:\nHigh\nMark:\nAttached is a DRAFT release announcing the on-line launch of the African-American Directory on the PM website. I would\nappreciate if you could review the release and let me know of any changes which should be made prior to posting",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Laurie Guzzinati",
+        "Mark Berlind"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Press release"
+      ]
+    },
+    "action_items": [
+      "don't hesitate to call me with any questions/concerms,"
+    ],
+    "attachments": [
+      "a DRAFT release announcing the on-line launch of the African-American Directory"
+    ],
+    "mentioned_dates": [
+      "July 11, 2001",
+      "7/12/2001",
+      "7/11/01"
+    ]
+  },
+  "raw_text": "----Original Message\nFrom:\nGuzzinati, Laurle\nSent:\nWednesday, July 11, 2001 2:55 PM\nTo:\nBerlind, Mark\nCc:\nBrosius, Karen; Pabst, Joanne; Moore, Edna; Green, Rita (PMMC))\nSubject:\nPress Release for Legal revlew- 7/11/01 DRAFT\nImportance:\nHigh\nMark:\nAttached is a DRAFT release announcing the on-line launch of the African-American Directory on the PM website. I would\nappreciate if you could review the release and let me know of any changes which should be made prior to posting the\nrelease to the philipmorris.com site and sharing it with extermnal media outlets.\n\u7f51\nA\nAA Directory online\nrelease 7...\nPlease don't hesitate to call me with any questions/concerms,\nManythanks,\naurie\nLarie M. Guzzinati\nCorporate Commnications\n20Park, 25thFloor\n917/663-3976\nRecipient\nRead\nTracking:\nRothsteln, Amy\nRead: 7/12/2001 10:30 AM\n36"
+}

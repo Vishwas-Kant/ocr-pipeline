@@ -1,0 +1,55 @@
+{
+  "file_path": "data/advertisement/0000126554.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Fort Knox",
+    "product": "VICEROY",
+    "tagline": "Discover Viceroy Satisfaction.",
+    "offer": "$1.50 OFF",
+    "discount": [
+      "$1.50 OFF"
+    ],
+    "price": [
+      "$1.50"
+    ],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Viceroy",
+    "cta": [
+      "discover"
+    ],
+    "valid_until": [
+      "5-25-83"
+    ],
+    "keywords": [
+      "viceroy",
+      "military",
+      "offer",
+      "discover",
+      "satisfaction",
+      "special",
+      "warning",
+      "sargeon",
+      "general",
+      "has"
+    ],
+    "summary": "The Sargeon General has determined that smoking cigarent smeling is dangerous for health.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "patrons"
+      ],
+      "ORG": [
+        "Fort Knox"
+      ],
+      "GPE": [
+        "Viceroy"
+      ],
+      "PRODUCT": [
+        "VICEROY"
+      ]
+    }
+  },
+  "raw_text": "Warning, The Sargeon General Has Determined\nThat Cigarent Smeling lsDangereus to Your Hsalth\n$1.50 OFF VICEROY\nREGULAR CARTON PRICE\n\u53cc\nTo the patrons of\n\u2605\nFORT KNOX\ncommissary\nDiscover'Viceroy\nWe want you to\nINERC\nSatisfaction\nSpecial Military Offer to\nThis Special Military Offer is good\non all Viceroy styles. See specially\nDiscover Viceroy Satisfaction.\nmarked Viceroy cartons.\nVICEROY\n5-25-83\nAPPROVALS\nSIGNATUNE\nOATE\nMILITARY OFFER INSERT\n8020\nM.785\n68.75SI\nExH\n7\nmT\nST62TTO2"
+}

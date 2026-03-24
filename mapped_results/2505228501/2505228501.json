@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2505228501.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Walk, Roger A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Oey",
+      "Jan; Elves",
+      "Robert G.; Reininghaus",
+      "Wolf; Viol",
+      "Brigitte; Podraza",
+      "Ken F.; Patskan",
+      "George J."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Solana",
+      "Rick P."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Roger Walk discusses testing approaches for compliance in EHC switching studies and suggests using specific smoke constituents. The message is technical.",
+    "body_preview": "Solana, Rick P.\nSubjeet:\nRE: EHC unique smoke constituent\nSent:\n1/24/01 11:32 PM\nImportance:\nNormal\nWell, my thinking goes into the opposite direction. To test for compliance in EHC switching studies\nconstituents that are unigue/abundant in conventional cigarettes but'absentaimost absent in EHC woul",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Roger Walk"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "EHC study"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "1/24/01"
+    ]
+  },
+  "raw_text": "RE: EHC unique smoke constituent\n= =*5+\n2505228501\nPage l of 2\n\u00d7\nFrom:\nWalk, Roger A.\nTo:\nOey, Jan; Elves, Robert G.; Reininghaus, Wolf; Viol,Brigitte; Podraza, Ken F.; Patskan, George J.\nCc:\nSolana, Rick P.\nSubjeet:\nRE: EHC unique smoke constituent\nSent:\n1/24/01 11:32 PM\nImportance:\nNormal\nWell, my thinking goes into the opposite direction. To test for compliance in EHC switching studies\nconstituents that are unigue/abundant in conventional cigarettes but'absentaimost absent in EHC would\nwork as a test for subjects smoking conventional products in combination with the EHC (non-compliance).\nWhat constituents would work this way?\n:\nRoger"
+}

@@ -1,0 +1,55 @@
+{
+  "file_path": "data/email/2085724279b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "Tim_Bird@nyc.bm.oom",
+    "recipient_name": [],
+    "recipient_email": [
+      "Eric.D.Ostem@pmusa.com",
+      "Linda.L.Hadel@pmusa.com",
+      "Karen.Chaikin@pmusa.com",
+      "Henry.LFemandez@pmusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [
+      "yen.chang@PMUSA.com",
+      "Nancy.A.Brosteman@pmusa.com"
+    ],
+    "reply_to": "",
+    "subject": "CZECH Study Comments",
+    "date_sent": "",
+    "summary": "Tim Bird shares a statement regarding the Czech study and outlines plans to distribute a legally approved communication to external stakeholders. The email focuses on coordination and messaging.",
+    "body_preview": "CZECH Study Comments\nYSP Team:\nFYI .. .Below is the statement PMMC released this morning to the wires\nregarding the Czech study. Also, I spoke with Carolyn Levy this morning and\nadvised her that we are working with Steve Parrish on a letter that can be\nsent to the extermal groups that PM works with",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Tim Bird",
+        "Eric Ostern",
+        "Henry Fernandez",
+        "Karen Chaikin",
+        "Linda Hopkins Hadel",
+        "Denise Cohen",
+        "Carolyn Levy",
+        "Steve Parrish"
+      ],
+      "ORG": [
+        "PMMC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Czech study statement"
+      ]
+    },
+    "action_items": [
+      "call me if you have any questions"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 26, 2001"
+    ]
+  },
+  "raw_text": "-Original Message\nFrom:\nTim_Bird@nyc.bm.oom [SMTP:Tim_Bird@nyc.bm.com]\nSont:\nThursday, July 26, 2001 11:32 AM\nTo:\nEric.D.Ostem@pmusa.com; Henry.LFemandez@pmusa.com; Karen.Chaikin@pmusa.com; Linda.L.Hadel@pmusa.com;\nDenise.A.Cohen@pmusa.com; Marti.N.Kirschbaum@pmusa.com; jeanne.v.bonhomme@pmusa.oom;\nCc:\nNancy.A.Brosteman@pmusa.com; yen.chang@PMUSA.com\nCarolyn.J.Levy@pmusa.com\nSubject:\nCZECH Study Comments\nYSP Team:\nFYI .. .Below is the statement PMMC released this morning to the wires\nregarding the Czech study. Also, I spoke with Carolyn Levy this morning and\nadvised her that we are working with Steve Parrish on a letter that can be\nsent to the extermal groups that PM works with that articulates the\nstatement below. She asked that I distribute this to you all when I have\nthe legally approved letter so that you can distribute this letter to your\ncontacts as appropriate.\nPlease call me if you have any questions.\nThanks, Tim\n196"
+}

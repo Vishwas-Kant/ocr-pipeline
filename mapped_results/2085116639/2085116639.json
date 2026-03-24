@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085116639.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostern, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Muire; Randolph",
+      "Jennifer"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Chaikin",
+      "Karen"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Mayberry",
+    "date_sent": "",
+    "summary": "Eric Ostern thanks colleagues for their input and mentions making an introduction related to Columbus. He indicates that he will follow up with a call.",
+    "body_preview": "RE: Mayberry\nThank you very much.\nKC/ll call her and then make the intro for you re: ColumbusEric Ostem\nManager, Youth Smoking Prevention Programs\nPhone: (917) 663-2043\nFax:(917) 663-0449",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Kristine Koelsch",
+        "Lisa Walker",
+        "Sandra Blau",
+        "Shawna Aarons",
+        "Brenda Ziegler",
+        "Jennifer Randolph",
+        "Karen Chaikin"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Columbus"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 12, 2000"
+    ]
+  },
+  "raw_text": "2085116639\nOstern, Eric\nFrom:\nOstern, Eric\nSent:\nKoelsch, Kristine; Walker, Lisa; Blau, Sandra; Aarons, Shawna; Ziegler, Brenda; Dougherty.\nThursday, October 12, 2000 12:21 PM\nTo:\nMuire; Randolph, Jennifer\nCc:\nChaikin, Karen\nSubject:\nRE: Mayberry\nThank you very much.\nKC/ll call her and then make the intro for you re: ColumbusEric Ostem\nManager, Youth Smoking Prevention Programs\nPhone: (917) 663-2043\nFax:(917) 663-0449"
+}

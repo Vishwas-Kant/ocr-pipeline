@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/2084425879_5880.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "CIIA",
+    "product": "race car",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "00\n2084425879"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Marlboro N2523",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "racing",
+      "marlboro",
+      "ciiampionship",
+      "wiet",
+      "qel",
+      "nexnet",
+      "bosch",
+      "ligelmin",
+      "powerware",
+      "champions"
+    ],
+    "summary": "Marlboro N2523 is a CIIA-sponsored race car for September 2084425879, featuring WIET, QEL, NEXNET, Bosch, and Powerware.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Marlboro"
+      ],
+      "ORG": [
+        "CIIA"
+      ],
+      "GPE": [
+        "Marlboro N2523"
+      ],
+      "PRODUCT": [
+        "race car"
+      ]
+    }
+  },
+  "raw_text": "MARLBORO N2523\nCIIAMPIONSHIP RACING\n9/00\n2084425879\nWIET\n0010\nQEL\nNEXNET\nBOSCH\n2\nLIGELMIN\nPOWERWARE\n4 CHAMPIONS-IP RACING\nSEPTEMBER 2OOO"
+}

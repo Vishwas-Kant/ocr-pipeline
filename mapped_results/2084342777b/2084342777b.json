@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2084342777b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "ONeill.Helene",
+    "sender_email": "",
+    "recipient_name": [
+      "Huber",
+      "Steve"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "REquest for Bible speech",
+    "date_sent": "",
+    "summary": "Helene O\u2019Neill follows up on a request to identify employees affiliated with specific colleges and asks about timeline feasibility. The email reflects coordination.",
+    "body_preview": "Steve,\nJust following up on Kathleen McNamara's request re: identifying employees (including Op cos) who have\nattended Virginia Union and Payne College. Is it reasonable to have this information by next week? Thanks.\n1",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Helene O\u2019Neill",
+        "Steve Huber",
+        "Kathleen McNamara"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Virginia"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 19, 1999"
+    ]
+  },
+  "raw_text": "From:\nONeill.Helene\nSent:\nTuesday, January 19, 1999 10:47 AM\nTo:\nHuber, Steve\nSubject: REquest for Bible speech\nSteve,\nJust following up on Kathleen McNamara's request re: identifying employees (including Op cos) who have\nattended Virginia Union and Payne College. Is it reasonable to have this information by next week? Thanks.\n1"
+}

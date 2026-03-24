@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085135321b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Tomb",
+      "Howard"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: In the Loop-YSP insert",
+    "date_sent": "",
+    "summary": "Karen Chaikin proposes scheduling a meeting with Howard Tomb for the following Thursday morning. The message is brief and focused on coordination.",
+    "body_preview": "RE: In the Loop-YSP insert\nHow's next Thursday - anytime in the morning?\nKC\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Howard Tomb"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 10, 2001"
+    ]
+  },
+  "raw_text": "Chaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nWednesday. October 10, 2001 4:31 PM\nTo:\nTomb, Howard\nSubject:\nRE: In the Loop-YSP insert\nHow's next Thursday - anytime in the morning?\nKC\nYouth Smoking Prevention"
+}

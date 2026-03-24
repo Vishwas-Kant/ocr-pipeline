@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085286438.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Tuesday",
+      "May 08. 2001 5:33 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Scruggs, John; Berlind, Mark",
+    "date_sent": "",
+    "summary": "Gregory Scott discusses revisions to tobacco legislation proposals, highlighting negotiation points and regulatory considerations involving RJR and government stakeholders. The message is detailed and strategic.",
+    "body_preview": "Scruggs, John; Berlind, Mark\nRJR FIRE SAFE REVISIONS TO MOAKLEY II\nImportance\nHigh\nnresafe.doc\nThe enclosure (below) is the latest revisions to Moakley II that is proposed\nby RJR which was discussed on a conference call at 4pm this afteznoon (note enclosure\narrived lo minutes before conference call)",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Gregory Scott",
+        "John Scruggs",
+        "Mark Berlind",
+        "Fish",
+        "Ellen"
+      ],
+      "ORG": [
+        "RJR",
+        "Lorillard",
+        "CPSC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Moakley II legislation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "(below) is the latest revisions to Moakley II that is proposed",
+      "arrived lo minutes before conference call), which included reps from BsW and Lor"
+    ],
+    "mentioned_dates": []
+  },
+  "raw_text": "Berlind, Mark\n2085286438\nFrom:\nSent:\nScott, Gregory\nTo:\nTuesday, May 08. 2001 5:33 PM\nSubject:\nScruggs, John; Berlind, Mark\nRJR FIRE SAFE REVISIONS TO MOAKLEY II\nImportance\nHigh\nnresafe.doc\nThe enclosure (below) is the latest revisions to Moakley II that is proposed\nby RJR which was discussed on a conference call at 4pm this afteznoon (note enclosure\narrived lo minutes before conference call), which included reps from BsW and Lorillard.\nAccording to Fish, RJR's Washington consultant met with Moakley's staff this morning\n(Ellen). According to Fish,_Elien wants to move quickiy, is not willing to make any\nfurther changes to satisfy CTEK or Gann, and wants to hear from the manufacturers AsAp on\nfinal languaqe to complete a draft bill for introduction.\nThe major item is that Ellen\nhas a problem with a io filter paper standard so RJR is proposing to adjust the pass/fail\nrate to 75s from 50s as a response. Is this acceptable?\nAccording to Fish, Ellen willing to modify timing so that no rule will take effoct prior\nto 36 months from the date of enactment. Issue: would this allow the New York standard to\ntake effect or does the date of enactment of a federal bill containing a standard meet the\nmandate of the NY statute regarding pre-emption?\nBaW agreed that language on exports must be added (inserting section l7 of the CPsa to\nsubsection \"(g)\") and no one appeared to have a problem with the inclusion of section 6 of\nthe CPsA to (g\u00ec, relating to trade secrets. RJR wants to exclude the possibility of a\nstate waiver and therefore limit inclusion of section 26 in (g) to section 26 (a) and (b).\nFish was unable to adequately explain what RJR intends by point number 5 lclarify judicial\nrights for any subsequent rules issued by the CPsc) and will get back to us.\nPoint 6, relating to \"toxicity,\" is included because, acoording to Fish, Ellen prefers the\noriginal language agreed to with us last July. According to Fish, Ellen called RJR's\noriginal position a\"non-starter,\" so they came up with the modifications in #6.\nLorillard had a problem with this and both BsW and Lorillard expressed interest upon\nhearing our draft changes to subsection \"(c) MANuFACTURERs.\" regarding toxicity.\nNote there is no language on consumer acceptability or conventional cigarettes. We need\nto present our recommended revisions\nAsAe before this process proceeds any further and it\ncertainly appears to be moving.\nGregory R. Scott\nDirector -- Federal Affairs, Tobacco\nTelephone:202-637-1530\nNEW FAX:202-637-1515\nNEW E-MAIL ADDRESS: Gregory.Scott@us.pm.com"
+}

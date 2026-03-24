@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085799044.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Solana, Rick P.",
+    "sender_email": "",
+    "recipient_name": [
+      "Gerry Nixon (E-mail); Joy Bugg (E-mail)"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Joumal Article Submission with INBlFO authors",
+    "date_sent": "",
+    "summary": "Rick Solana confirms approval for a journal article submission and requests signature confirmation. The message is brief.",
+    "body_preview": "FW: Joumal Article Submission with INBlFO authors\nthis OK to go.\nloy. dlid you print this for my signature?",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana",
+        "Gerry Nixon"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Journal article"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 22, 2001"
+    ]
+  },
+  "raw_text": "2085799044\nBugg, Joy J.\nFrom:\nSolana, Rick P.\nSent:\nSunday, July 22, 2001 12:30 PM\nTo:\nGerry Nixon (E-mail); Joy Bugg (E-mail)\nSubject:\nFW: Joumal Article Submission with INBlFO authors\nthis OK to go.\nloy. dlid you print this for my signature?"
+}

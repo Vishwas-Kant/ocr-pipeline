@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2505165508.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "95/06/2114:47:82",
+    "sender_email": "",
+    "recipient_name": [
+      "BRUNNER",
+      "Michael"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "PMCHZUG -MHEIMBUR *HEIMBURGER",
+      "Michael"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Docu for German Payment Mechanism",
+    "date_sent": "Alfred Eberhard",
+    "summary": "Michael Brunner requests legal documentation related to German payment mechanisms and outlines required details. The message is formal.",
+    "body_preview": "Alfred Eberhard\nJune 21, 1995\nRe:\nDocumentation for German Payment Mechanism\nDear Mike\nI am not sure whether we have told you this before:\nOur German affiliates, in particular our people in Bremen, are waiting for\nan addendum to the legal documentation, which will formalize\nthe delivery of Dayment o",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Michael Brunner",
+        "Michael Heimburger"
+      ],
+      "ORG": [
+        "Citibank"
+      ],
+      "GPE": [
+        "Frankfurt",
+        "Germany"
+      ],
+      "PRODUCT": [
+        "Legal documentation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "95/06/2114",
+      "June 21, 1995"
+    ]
+  },
+  "raw_text": "MSG:FROM: MBRUNNER--PMCHZUGTO: BVIOL\n--VCH0021A\nFrom:\n95/06/2114:47:82\nTo:\nBRUNNER, Michael\nIBMMAIL -FAX\ncC:\nPMCHZUG -MHEIMBUR *HEIMBURGER,Michael\nCC:\nCC:\nDEBGFHBO-TIEDEMA\n*\nCO\nCC:\nVCH0021A-BVIOL\n+\nVCH0021A-RKLOTZ\nsubject:\nDocu for German Payment Mechanism\nB\nTo:\nFrom:\nMike Mein, Citibank. Lewisham\nMichael Brunner, PM ETc, Zug\ncC:\nMichael Heimburger, Heiko Tiedemann, Renate Klotz.\nDate:\nAlfred Eberhard\nJune 21, 1995\nRe:\nDocumentation for German Payment Mechanism\nDear Mike\nI am not sure whether we have told you this before:\nOur German affiliates, in particular our people in Bremen, are waiting for\nan addendum to the legal documentation, which will formalize\nthe delivery of Dayment orders\nthe delivery of baiance and transaction reporting\nCentral Bank Reporting\"z1\"\nhrough your office in Frankfurt.\nFrom our point of view this piece of legal documentation can be fairly\nsimple, but it needs to be issued.\nWe appxeciate if you send the draft for this document to zug to the\nattention of Michael Heimburger.\nYours.\nMichael Brunner\n/BA\n/NO\nCOVER LOGO\n/AK\n/FAX\n181318 86 47\n/AFAX 181 318 8671\nC=44\nC=44\n/EA\n2505165508"
+}

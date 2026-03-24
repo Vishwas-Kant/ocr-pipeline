@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2083647686b_7687.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Sarah Lewis Seiders provides details for the Texas Wildlife Expo and asks whether a booth will be arranged. She offers assistance in preparing materials if needed. The email reflects coordination.",
+    "body_preview": "V\n> >=--Oriqinal Message-\n>>From:Sarah Lewis Seiders[SMTP:lewis@mcdonaldandassociates.com]\n>> Sent Wednesday. August 23, 2000 5:20 PM\n>>To:Tara Carraro:Jack.Dillard@PMMC.com\n>>Cc:Chuck:karen.m.daragan@pmusa.com;ali.t.curi@pmusa.com;Peggy Kasza\n> > Subject: Texas Wildlife Expo\nvv\n> > The date of the",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Sarah Lewis Seiders"
+      ],
+      "ORG": [
+        "McDonald & Associates"
+      ],
+      "GPE": [
+        "Texas"
+      ],
+      "PRODUCT": [
+        "Wildlife Expo Booth"
+      ]
+    },
+    "action_items": [
+      "let us know if you all",
+      "let us know what you have in mind for any other materials"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 23, 2000"
+    ]
+  },
+  "raw_text": "V\n> >=--Oriqinal Message-\n>>From:Sarah Lewis Seiders[SMTP:lewis@mcdonaldandassociates.com]\n>> Sent Wednesday. August 23, 2000 5:20 PM\n>>To:Tara Carraro:Jack.Dillard@PMMC.com\n>>Cc:Chuck:karen.m.daragan@pmusa.com;ali.t.curi@pmusa.com;Peggy Kasza\n> > Subject: Texas Wildlife Expo\nvv\n> > The date of the 2000 Texas Wildlife Expo is\n>>\n>>September 30-October 1\nvv\n> > Jack and Chuck are ready to move forward. Please let us know if you all\n> > have a booth or if we shouid take it from here.\n> > Aiso, please let us know what you have in mind for any other materials\nSO\n> >that we can begin to prepare them if necessary.\n>v\n> > Many thanks,\n>\n>>Sarah Lewis Seiders\n>>Account Coordinator\n>>McDonald & Associates\n>>512.708.8655\n138"
+}

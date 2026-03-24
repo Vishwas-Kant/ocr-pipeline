@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2505232719.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Viol, Brigitte",
+    "sender_email": "",
+    "recipient_name": [
+      "Ellis",
+      "Cathy L. (WSA); Nixon",
+      "Gerry M."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "June Agenda for SRRC Meeting",
+    "date_sent": "",
+    "summary": "Brigitte Viol forwards an agenda for a June SRRC meeting for informational purposes. The message is brief.",
+    "body_preview": "June Agenda for SRRC Meeting\nSent:\n5/20/99 1:25 PM\nImportance:\nNormal\nFor your information!\nAg_jun99.doc\n1000",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Brigitte Viol"
+      ],
+      "ORG": [
+        "SRRC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting agenda"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "5/20/99"
+    ]
+  },
+  "raw_text": "Page 1 of 1\nJune Agenda for SRRC Meeting\n2505232719\n\u00d7?\n01080\nFrom:\nViol, Brigitte\nTo:\nEllis, Cathy L. (WSA); Nixon, Gerry M.\nCe:\nSubject:\nJune Agenda for SRRC Meeting\nSent:\n5/20/99 1:25 PM\nImportance:\nNormal\nFor your information!\nAg_jun99.doc\n1000"
+}

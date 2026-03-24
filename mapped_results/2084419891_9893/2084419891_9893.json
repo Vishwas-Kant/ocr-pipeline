@@ -1,0 +1,34 @@
+{
+  "file_path": "data/advertisement/2084419891_9893.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "",
+    "product": "new product",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2084419891"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [],
+    "summary": "A promotional email for a new product.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Amazon"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "new product"
+      ]
+    }
+  },
+  "raw_text": "2084419891"
+}

@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/2084511293.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Cleveland",
+    "product": "Entertainment Club",
+    "tagline": "Music, DJs, Dancing, Food, Drinks. KDL.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2084511293"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Cleveland",
+    "cta": [
+      "dont miss"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "cleveland",
+      "ave",
+      "djs",
+      "club",
+      "clevelands",
+      "night",
+      "complex",
+      "wed",
+      "every",
+      "noble"
+    ],
+    "summary": "Entertainment club in Cleveland featuring live jazz, blues, and contemporary music.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "The Millennial"
+      ],
+      "ORG": [
+        "Cleveland"
+      ],
+      "GPE": [
+        "Cleveland"
+      ],
+      "PRODUCT": [
+        "Entertainment Club"
+      ]
+    }
+  },
+  "raw_text": "SALIN\nMITE SPOTS\nMusic, DJs, Dancing, Food, Drinks. KDL.\nENTERTANMENT\nTHE MILLENNIUM\nWING WAREHOUSE\n25440 Mles Rd.\nCLUB TOGO\n10802 Cedar Ave.\nCAFEBLUEBIRD\nCOPA\nCOMPLEX\nBedford Hts\nCleveland\n397E.156Uh SL.\n2183 East 21st St.\n1012 Sumner Ct.\n\"40 beers\n\"Clevelands\nCleveland\nClevieland\nCleveland\n\"Djs evoy\n\"Clevelands prennier\n\"DJs spin the tunes\ngreat wings.\"\nov tap and\nwpseale nilghvtelub,\"\nWed.-Sun. Nighrl\"\nLatino nightehub.\"\nevery weokend.\"\nTHE LANCER\n7707 Carnegle Ave.\nCLUB MONTICELLO\nTHE PLAZA LOUNGE\nTHE ROARDING\nTOP OF THE FLATS\n2573 Noble Rd.\nZ7573 Eudld Ave.\nHOUSE\nT100 West 9th St.\nCleveland\nCleveland\n\"Enjoy the friendly\n\"Home of\nCleveland\n\"Enjoy good times\nFudfld\nT13t1 Eudid Ave.\nCleveland\n\"Cleveland's\naemosphere.\"\nReaf Players\nand tasty drlnlest\"\nLive jazz banes\nUpseale danco\nchub,\"\nCOUPEONE\n& Drnlf\"\nSIXTH STREET UNDER\nWed.Sat. night.\"\nZEKE*S\nT\n18235 EudBd Ave.\nCleveland\nBEETHOVEN'S\nJAZZCLUB\nJO'S HOUSE\n1124 Old Rlver Rd.\n\"Cleveland's\n25820 Enery Rd.\n1266 West Sbxtih St.\nCleveland\nOFBLUES\nCleveland\nParty Centralr\"\nCleveland\n26191 Eudld Ave.\n\"Friday\n\"Clevelands Fine\n\"Featuring\nCleveland\nnlghts jam\nSUNNY SPOT\nPartyClub!\nFararmele\"\ncontemporary\nmWednesday ls Oldfles\non the rivert\"\n2204 Noble Rd.\n& Goodies night.\"\nClevelend Helghts\nTHE MILLENNUIM\nD0NT GI8S TMIS OME.\n\"One ef\nKept Secrets!\"\nthe Best\nENTERTAINMENT\nCOMPLEX\noneat\n\"Party with us onour\noutdoor.deck this summep\nhePlaza\nTony Toles,mamager\nCheck Out\n11009S\nDont Miss\nCleveland's Upscale\nLadies Night\nEvery Wednesday\nFeaturing Blazing\nDance Club!\nSummer Nights'99!\nNoCover!\nFor\nL\n2084511293\nSURGEON GENERAL'S WARNING: Cigarolte\nSmoke Contains Carbon Monoxide.\n26 - Augast S-11, 1999 - Cevelund Soene"
+}

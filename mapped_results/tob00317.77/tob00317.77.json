@@ -1,0 +1,64 @@
+{
+  "file_path": "data/advertisement/tob00317.77.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Public Service Advertising Association (PSA)",
+    "product": "advertising",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$85,000",
+      "$30,000",
+      "$ 95,000",
+      "$145,000",
+      "$205,000",
+      "$25",
+      "$44,000",
+      "$97,000",
+      "$155,000",
+      "$86,500"
+    ],
+    "contact_phone": [
+      "0017968"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Budget, Public Service Advertising Association (PSA), Minnesota Tobacco Company",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "budget",
+      "testing",
+      "total",
+      "production",
+      "ads",
+      "development",
+      "costs",
+      "existing",
+      "focus",
+      "group"
+    ],
+    "summary": "Minnesota tobacco litigation: Budget, public service advertisements, youth initiatives, development costs, focus group testing, script development, storyboarding, production of ads, mall intercepts, TV ad distribution.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Tobacco Litigation"
+      ],
+      "ORG": [
+        "Public Service Advertising Association (PSA)",
+        "Minnesota Tobacco Company"
+      ],
+      "GPE": [
+        "Budget",
+        "Public Service Advertising Association (PSA)",
+        "Minnesota Tobacco Company"
+      ],
+      "PRODUCT": [
+        "advertising",
+        "TV ads"
+      ]
+    }
+  },
+  "raw_text": "CONFIDENTIAL:\nMINNESOTA TOBACCO LITIGATIO\nBUDGET\nPUBLIC SERVICE ADVERTISEMENTS\nYOUTH INITIATIVES\nDevelopment Costs (trom existing budget)\n(\u03c4\nFocus group testing to\ndevelop basic themes\n$44,000\n2)\nscript development &\nstoryboards (e $25o/script)\n2,500\n3)\nFocus group testing of\nstoryboards\n40.000\nTotal\n$86,500\nInterim step/Quantitative Testing (from existing budget)\n1)\nProduction of 3 or 4 ads\n$85,000\n2)\nMall Intercepts of ads\n12,000\nTotal\n$97,000\nEstimated Production Costs (would reguire new budget authority)\n(\u03c4\nProduction of 6 - 8 television\nads ($30,000/ad)\n$ 95,000-$155,000\n2)\nDistribution and duplication\nthrough PsA Network\n50,000\nTotal\n$145,000-$205,000\nTIMN0017968"
+}

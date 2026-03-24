@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2505141587.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Mitchell, Kathy A. (Research Center)",
+    "sender_email": "",
+    "recipient_name": [
+      "DL PMUSA RD&E Technology"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Schedule forTSRC and CORESTA presentations",
+    "date_sent": "",
+    "summary": "Kathy Mitchell shares schedules for upcoming TSRC and CORESTA presentations, including locations and dates. The message is informational.",
+    "body_preview": "Schedule forTSRC and CORESTA presentations\nSent:\n8/23/00 10:12 PM\nImportance:\nNormal\nPresentations planned for the Tobacco Science Research Conference (Nashville TN, September24-27)\nand CORESTA (Lisbon, Portugal, October 15-19) will be held in the Lecture Hall. The schedule is\nattached.\n12000 aug CO",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kathy Mitchell"
+      ],
+      "ORG": [
+        "TSRC",
+        "CORESTA"
+      ],
+      "GPE": [
+        "Nashville",
+        "Lisbon"
+      ],
+      "PRODUCT": [
+        "Presentation schedule"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "8/23/00"
+    ]
+  },
+  "raw_text": "Schedule forTSRC and CORESTA presentations\n2505141587\nPage 1 of 1\n\u00d7\nFrom:\nMitchell, Kathy A. (Research Center)\nTo:\nDL PMUSA RD&E Technology\nCe:\nSubject:\nSchedule forTSRC and CORESTA presentations\nSent:\n8/23/00 10:12 PM\nImportance:\nNormal\nPresentations planned for the Tobacco Science Research Conference (Nashville TN, September24-27)\nand CORESTA (Lisbon, Portugal, October 15-19) will be held in the Lecture Hall. The schedule is\nattached.\n12000 aug CORESTA TSRC.xIs\nKathy\nPhone 804-274-2429\nFax\n804-274-2160"
+}

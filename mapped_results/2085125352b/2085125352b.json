@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085125352b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Femandez, Henry L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Chalkin",
+      "Karen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Guttman",
+    "date_sent": "",
+    "summary": "Henry Fernandez asks Karen Chaikin whether Kim Hayes is attending a Guttman-related event and questions attendance policies. The message is brief and clarificatory.",
+    "body_preview": "Guttman\nDo you know Kim is planning to attend? I thought Admins were not attending?\nHenry L. Fernandez, Ed.D.\nYouth Smoking Prevention\nPhilip Momis USA\n120 Park Avenue; Suite 100-4\nNew York, NY 10017\nPh. (917) 663-3695\nFax (917) 663-0449\n5",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Karen Chaikin",
+        "Kim Hayes"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Guttman event"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 28, 2001"
+    ]
+  },
+  "raw_text": "Original Mnssag\nFrom:\nFemandez, Henry L.\nSent:\nFrkday, September 28, 2001 4:37 PM\nTo:\nChalkin, Karen\nSubject:\nGuttman\nDo you know Kim is planning to attend? I thought Admins were not attending?\nHenry L. Fernandez, Ed.D.\nYouth Smoking Prevention\nPhilip Momis USA\n120 Park Avenue; Suite 100-4\nNew York, NY 10017\nPh. (917) 663-3695\nFax (917) 663-0449\n5"
+}

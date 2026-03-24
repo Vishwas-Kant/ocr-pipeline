@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085774351.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Wednesday",
+      "July 25",
+      "2001 11:53 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Scruggs, John",
+    "date_sent": "",
+    "summary": "Mark Berlind drafts language for a legislative statement on fire safety regulations for cigarettes, clarifying limits of regulatory authority.",
+    "body_preview": "Scruggs, John\nDraft Language for Floor Statement\nIs this the right idea?\nWhen confronted with proposals to regulate their operations for the benefit of consumers, tobacco\ncompanies have traditionally used the scare tactic of raising the spectre of Prohibition. They won't be able to\ndo that with this",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "John Scruggs"
+      ],
+      "ORG": [
+        "CPSC",
+        "FDA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Fire safety legislation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 25, 2001"
+    ]
+  },
+  "raw_text": "2085774351\nBerlind, Mark\nFrom:\nSent:\nBerlind, Mark\nTo:\nWednesday, July 25, 2001 11:53 AM\nSubject:\nScruggs, John\nDraft Language for Floor Statement\nIs this the right idea?\nWhen confronted with proposals to regulate their operations for the benefit of consumers, tobacco\ncompanies have traditionally used the scare tactic of raising the spectre of Prohibition. They won't be able to\ndo that with this fire-safoty initiative, because my bll makes it crystal clear that CPSC's only authority will be\nto promulgate rules to reduce the risk of fires -- my intention with this particular legislation is not to give the\nagency the authority to ban cigarettes for health or safety reasons, to change them in ways that adult\nsmokers will not accept, or to regulate them in any way other than specifically stated in the bill. Instead, this\nbill is only about the creation of reasonable, feasible standards that could help save lives from cigaretterelated fires. [The larger of issues relating to smoking-related diseases can - and should -- be dealt with by\nthe Food and Drug Administration, and I support separate legislation giving that agency the authority to\nregulate tobacco products.]"
+}

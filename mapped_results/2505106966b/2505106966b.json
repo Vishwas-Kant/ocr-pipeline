@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2505106966b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Valerie King requests feedback on a lead expert list in preparation for an upcoming staff meeting. The message is administrative.",
+    "body_preview": "2505106966B\n>..-Original Mcssage-\n>From: King, Valerie A.\n>Sent: Friday, June 02, 2000 8:13 AM\n>To:Davics, Bruce D.; Walk, Roger A.; Patskan, George J.; Sanders,\n>Edward; Solana, Rick P.; McAlpin, Lorecn; Reininghaus, Wolf;\n>walnutgrove@dellnet.com;rmgroup2000@\u2461aol.com'\n>Cc: Bugg, Joy J.; Putney, Re",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Valerie King",
+        "Rick Solana"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Expert list"
+      ]
+    },
+    "action_items": [
+      "provide me"
+    ],
+    "attachments": [
+      "for your reference is the most recent draft of the list (as of"
+    ],
+    "mentioned_dates": [
+      "June 02, 2000"
+    ]
+  },
+  "raw_text": "2505106966B\n>..-Original Mcssage-\n>From: King, Valerie A.\n>Sent: Friday, June 02, 2000 8:13 AM\n>To:Davics, Bruce D.; Walk, Roger A.; Patskan, George J.; Sanders,\n>Edward; Solana, Rick P.; McAlpin, Lorecn; Reininghaus, Wolf;\n>walnutgrove@dellnet.com;rmgroup2000@\u2461aol.com'\n>Cc: Bugg, Joy J.; Putney, Rebecca M.; Mawyer, Denise T.; Cash, Rose\n>B.; Viol, Brigitte; Gygax, Jill\n>Subjcct:\nLead Expert List\n>Dear all:\nV\n>la preparation for Rick's June 13th staff meeting, please provide me\n>any additional feedback you have on the \"Lead Expert\" list by June 9.\n>Attached for your reference is the most recent draft of the list (as of\nS\n>5-22).\n(\n>If questions, let me know.\n>Thanks,\nV\n>Valerie\n><<L.e0dExpertList5-22.xls>>\n>\n./read.asp?command-open&obj-00000000E3E328F94537D2119DD700805F8B95400700BA655B4D5EBSD1119DC 09-Jun-2000"
+}

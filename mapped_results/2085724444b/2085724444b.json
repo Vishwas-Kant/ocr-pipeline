@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085724444b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [
+      "Milan_McAlevey@nyc.bm.com"
+    ],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Veronica Maginnis shares a draft YSP presentation and offers to customize it based on feedback. She also acknowledges missing ads and commits to improving quality checks.",
+    "body_preview": "Milan_McAlevey@nyc.bm.com\n>Subject: YSPPresentation\n>Hi DeniseV\n>| am sending up a pretty basic YSP presentation with Milan that can be\n> tailored to your audience. Just let me know what your changes are and I\n> would be happy to start making the edits.\n> Also, Milan end I are looking into the missi",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Veronica Maginnis",
+        "Denise Cohen",
+        "Milan McAlevey"
+      ],
+      "ORG": [
+        "Burson-Marsteller"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP presentation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "s, may contain"
+    ],
+    "mentioned_dates": [
+      "July 05, 2001"
+    ]
+  },
+  "raw_text": ">-Original Message\n7\n>From: Veronica_Maginnis@nyc.bm.com [SMTP:Veronica_Maginnis@nyc.bm.com]\n>Sent: Thursday, July 05, 2001 4:03 PM\n>To:\nDenise.A.Cohen@pmusa.com\nCc:\nMilan_McAlevey@nyc.bm.com\n>Subject: YSPPresentation\n>Hi DeniseV\n>| am sending up a pretty basic YSP presentation with Milan that can be\n> tailored to your audience. Just let me know what your changes are and I\n> would be happy to start making the edits.\n> Also, Milan end I are looking into the missing ads, we are sorry for any\n> oversight on our part, and wil be more diligent in proofing what we give\n> you. Pis. let us know if you have any additional feedback. Thanks so\nmuch.\nV\n>Best,\nV\n>Veronica L. Maginnis\n>Burson-Marsteller\n>212-614-4009\n>212-598-5562\n>\nV\n\u4e13\n>\"The information in this e-mail, and in any attachments, may contain\n> confidential information and is intended solely for the attention and use\n> of the named addressee (s). It must not be disclosed to any person\n>without\n> aufthorization. If you are not the intended recipient, you are not\n> authorized to, and must not, disclose, copy, distribute, or retain this\n> mossage or any part of it.\"\nK\n361"
+}

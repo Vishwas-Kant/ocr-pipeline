@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085116112a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "-"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Model Cmties plan - presentation",
+    "date_sent": "",
+    "summary": "Karen Chaikin suggests that Tim Bird should convert a one-page document into a presentation deck for the Model Communities plan. She proposes reviewing the draft individually and then meeting together to provide feedback and establish a timeline.",
+    "body_preview": "Model Cmties plan - presentation\n12/18/2000\n08:50AM\nHow about we ask Tim to take the first stab at converting the \"one pager\"\ninto a presentation deck. We can end with the pie chart of the 3 cities to\nindicate differences in how budgets will be allocated against strategies as\nwell as a list of speci",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Tim Bird",
+        "Eric Ostern",
+        "Henry Fernandez"
+      ],
+      "ORG": [
+        "Y&R Inc"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Model Communities plan",
+        "presentation deck"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "12/18/2000"
+    ]
+  },
+  "raw_text": "\"Chaikin;\nKaren\"\nTo:\n-\nTim Bird/BM/Y&R Inc, \"Ostem; Eric\"<Eric.D.Osterm@pmusa.com>\n<Karen.Chaikin@\n\"Femandez; Henry L.\"<Henry.L.Femandez@pmusa.com>\npmusa.com>\nOC:\nSubject:\nModel Cmties plan - presentation\n12/18/2000\n08:50AM\nHow about we ask Tim to take the first stab at converting the \"one pager\"\ninto a presentation deck. We can end with the pie chart of the 3 cities to\nindicate differences in how budgets will be allocated against strategies as\nwell as a list of specific orgs/activities that we know and/or hope to\npartner with.\nWe can then review separately and meet together to provide feedback. If you\nagree, can we develop a timeline?\nKC\nYouth Smoking Prevention"
+}

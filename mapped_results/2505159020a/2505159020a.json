@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2505159020a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Townsend. Sue V.",
+    "sender_email": "",
+    "recipient_name": [
+      "Whetzal",
+      "Mary Allice; Bugg. Joy J.; Nyffeter",
+      "Urs; Cox",
+      "Richard H.: Beane",
+      "Tim P.: Lilly",
+      "A. Clitr; Alonso",
+      "Hector; Reininghaus",
+      "Wolf:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:SRRC Meeting",
+    "date_sent": "",
+    "summary": "Sue Townsend discusses rescheduling an SRRC meeting to accommodate participants\u2019 availability. The message is logistical.",
+    "body_preview": "RE:SRRC Meeting\nUrs usually has his staff meeting on Tuesday, November 16. but I will ask him to reschedule to another\nday to accommodate if the 16 & 17 are okay for everyone else.\nSue",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Sue Townsend",
+        "Urs Nyffeler"
+      ],
+      "ORG": [
+        "SRRC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Septermber 27, 1999"
+    ]
+  },
+  "raw_text": "Original MessBge\nFrom:Townsend. Sue V.\nSent: Monday, Septermber 27, 1999 2:43 PM\nTo:\nWhetzal, Mary Allice; Bugg. Joy J.; Nyffeter, Urs; Cox, Richard H.: Beane, Tim P.: Lilly, A. Clitr; Alonso, Hector; Reininghaus, Wolf:\nKassman, Allen\nCe:\nAlison, Jo; Engelking. Cheryt Viol, Brlgiltte: Guibent, Corinne; McAlpin, Loreen; Solana, Rick P.\nSubject:\nRE:SRRC Meeting\nUrs usually has his staff meeting on Tuesday, November 16. but I will ask him to reschedule to another\nday to accommodate if the 16 & 17 are okay for everyone else.\nSue"
+}

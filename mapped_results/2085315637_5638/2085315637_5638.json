@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085315637_5638.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Lipowicz, Peter J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Lpowicz",
+      "Peter J.; Piado",
+      "Joan-Jacquos; Saeman",
+      "Jeffrey I: Sandors",
+      "Edward"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: New Anticlo by RuR on Ammonia Evaporation in Denudior",
+    "date_sent": "",
+    "summary": "Peter Lipowicz forwards an article on ammonia evaporation and asks for it to be shared with colleagues. The message is short and informational.",
+    "body_preview": "RE: New Anticlo by RuR on Ammonia Evaporation in Denudior\nTed, I am faxing the article to you. Please send a copy to JU Piade.\n2",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Peter Lipowicz",
+        "Joan Piado",
+        "Jeffrey Seeman",
+        "Edward Sanders"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Ammonia evaporation article"
+      ]
+    },
+    "action_items": [
+      "send a copy to JU Piade"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "13 novembre 2001"
+    ]
+  },
+  "raw_text": "-OriginalMessagg\nFrom:\nLipowicz, Peter J.\nSent:\n13 novembre 2001 14:10\n2085315637\nTo:\nLpowicz, Peter J.; Piado, Joan-Jacquos; Saeman, Jeffrey I: Sandors, Edward\nSubject:\nRE: New Anticlo by RuR on Ammonia Evaporation in Denudior\nTed, I am faxing the article to you. Please send a copy to JU Piade.\n2"
+}

@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085133898d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hough,. Melissa",
+    "sender_email": "",
+    "recipient_name": [
+      "Chailkin",
+      "Karen"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Rivera",
+      "Darcie"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Latest Retail state complanoe info",
+    "date_sent": "",
+    "summary": "Melissa Hough asks Karen Chaikin whether Darcie Rivera has already responded regarding retail compliance information. The message is short and clarificatory.",
+    "body_preview": "RE: Latest Retail state complanoe info\nDid Darcie respond to you already?",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Melissa Hough",
+        "Karen Chaikin",
+        "Darcie Rivera"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Retail compliance information"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Original Messago\nFrom:\nHough,. Melissa\nSent:\nMonday, November 19,2001 12:30 PM\nTo:\nChailkin, Karen\nCc:\nRivera, Darcie\nSubject:\nRE: Latest Retail state complanoe info\nDid Darcie respond to you already?"
+}

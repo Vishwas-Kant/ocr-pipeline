@@ -1,0 +1,52 @@
+{
+  "file_path": "data/advertisement/okl00120.59.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "City",
+    "product": "",
+    "tagline": "",
+    "offer": "coupon todzy",
+    "discount": [
+      "coupon todzy"
+    ],
+    "price": [],
+    "contact_phone": [
+      "0002159"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "DC, Washington",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "law",
+      "not",
+      "tobacco",
+      "store",
+      "sell",
+      "prgvucts",
+      "persons",
+      "under",
+      "tobaleo",
+      "industry"
+    ],
+    "summary": "The law prohibits smoking in public places.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Name"
+      ],
+      "ORG": [
+        "City",
+        "State",
+        "Zip"
+      ],
+      "GPE": [
+        "DC",
+        "Washington"
+      ],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "IT'S THE\nLAW\nWE DO NOT SELL\nTOBACCO PRGVUCTS\nTO PERSONS UNDER 18\nThe tobaleo industry is commitad to soeing this sign\nand sps to helo store emgloyees werify ape and deal witn\npromunently ilispiayed tnroughout the natien wherever\ncustomers are also avalable tor your use.\ncigarenes aresoid.\nWorting with national. stale and local retail groups. the\nWhy? Viry simgly. we do not want our oroducts in the\ntobacco indastry's goal is to have tnis signage displayed\nNands ofyouny Deople. We bever tave. We never wd\nSL OPOS E SS J\nUsing s ocetront. window\npoinl-ol-ourchase\nyou need Io get this program in your store.\nLaw.\" return the coupon todzy. Weni send you me material\nsate taws proiiblting looacco saies 1o minons. Lagei butons\nsys.ision\nwil Peip you demonstrale Eut you observe\nThe Tooacoo Instute\nP.0.80x41189\nWashinglon, DC 20018\nPLEASE SENO ME MIORE INFORMATION\nOW THE \"ITS THE LAN PRDGRAM\nTQBACCOINSTITUTE\nPease Pnnt\nNAME\nO. 11. Wgn. DC RN\nADORESS\nCITY\nSTATE\nZIP.\nTIMN187572\nTIOK 0002159"
+}

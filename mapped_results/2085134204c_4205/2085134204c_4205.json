@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085134204c_4205.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Caruthers",
+      "Jessica B.; Hopkins Hadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Correct \"We Card\" Version",
+    "date_sent": "",
+    "summary": "Karen Chaikin emphasizes the importance of using the correct YSP graphic and avoiding outdated versions. She instructs the team to verify and correct any discrepancies.",
+    "body_preview": "Regarding the YSP graphic, in the past TPN has used the wrong art so please be sure you\nhave the correct one and that you no longer have the wrong art on file. if you or Amy do\nnot know the difference, someone should see me today so I can clarify.\nthanks.\nKC\n8",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Jessica Caruthers",
+        "Linda Hopkins Hadel",
+        "Amy"
+      ],
+      "ORG": [
+        "TPN"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "We Card graphic",
+        "YSP graphic"
+      ]
+    },
+    "action_items": [
+      "be sure you"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 14, 2001"
+    ]
+  },
+  "raw_text": "-.---Original Message----\nFrom:\nChaikin, Karen\nSent:\nFriday, December 14, 2001 11:39 AM\nTo: Caruthers, Jessica B.; Hopkins Hadel, Linda L.\nSubject: RE: Correct \"We Card\" Version\nRegarding the YSP graphic, in the past TPN has used the wrong art so please be sure you\nhave the correct one and that you no longer have the wrong art on file. if you or Amy do\nnot know the difference, someone should see me today so I can clarify.\nthanks.\nKC\n8"
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/advertisement/2083804385.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Rolling Stone",
+    "product": "",
+    "tagline": "Injury, Premature Birth, And Low Birth Weight.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2083804385"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "birth",
+      "salem",
+      "rolling",
+      "stone",
+      "surgeon",
+      "general",
+      "warning",
+      "smoking",
+      "pregnant",
+      "women"
+    ],
+    "summary": "Rolling Stone Surgeon General's Warning: Smoking may result in fetal injury, premature birth, and low birth weight.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "SALEM\n-\n\u221a\n2083804385\nROLLING STONE\nSURGEON GENERAL'S WARNING:Smoking\n9408\nBy Pregnant Women May Result in Fetal\nInjury, Premature Birth, And Low Birth Weight."
+}

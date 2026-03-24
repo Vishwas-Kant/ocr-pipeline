@@ -1,0 +1,52 @@
+{
+  "file_path": "data/advertisement/2084426730_6731.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Bomboy",
+    "product": "shawls",
+    "tagline": "No condeholders, evan o 34\"nat Font door seninel. Bomboy. Clossic. Mspiring. You.",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$12"
+    ],
+    "contact_phone": [
+      "00\n2084426730",
+      "1-000429778"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Bomboy",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "bombay",
+      "bomboy",
+      "parliament",
+      "style",
+      "craftsmen",
+      "crafts",
+      "selecion",
+      "shgwn",
+      "ronges",
+      "fiom"
+    ],
+    "summary": "Bomboy offers a selection of shawls from $12 to $35.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Bomboy"
+      ],
+      "ORG": [
+        "Bomboy"
+      ],
+      "GPE": [
+        "Bomboy"
+      ],
+      "PRODUCT": [
+        "shawls"
+      ]
+    }
+  },
+  "raw_text": "PARLIAMENT &L \u2192IS\nIN STYLE 1L:00\n2084426730\nBOMBAY CRAFTSMEN\nBOMBAY CRAFTS\nSelecion shgwn ronges fiom $12-35\nWhether yox're o veteron collector or jvat decoraing for the holidoys, let Bomboy be your\nBOMBAY\nNutoracker Heodquarters. Wa have them in ot ahopes ond sizesfrom ploce cord holder\nNo condeholders, evan o 34\"nat Font door seninel. Bomboy. Clossic. Mspiring. You.\nombnyeo.co\nn1-000429778e0e"
+}

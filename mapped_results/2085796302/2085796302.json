@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085796302.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Bugg, Joy J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Lilly",
+      "A. Cliff; Glenn",
+      "Charles"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Milby, Colleen B.; Morris, Debbie; Sanders, Edward",
+    "date_sent": "",
+    "summary": "Joy Bugg requests availability from colleagues for a phone meeting scheduled on December 17 and 18. The message is logistical.",
+    "body_preview": "Milby, Colleen B.; Morris, Debbie; Sanders, Edward\nRE: Phone Meeting\nPiease provide your availability for Dec. 17 and 18.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joy Bugg",
+        "Cliff Lilly",
+        "Charles Glenn"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Phone meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085796302\nBugg, Joy J.\nFrom:\nBugg, Joy J.\nSent:\nMonday. December 10. 2001 2:21 PM\nTo:\nLilly, A. Cliff; Glenn, Charles\nCc:\nSubject:\nMilby, Colleen B.; Morris, Debbie; Sanders, Edward\nRE: Phone Meeting\nPiease provide your availability for Dec. 17 and 18."
+}

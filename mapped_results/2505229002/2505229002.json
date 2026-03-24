@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2505229002.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Terpstra, Piter",
+    "sender_email": "",
+    "recipient_name": [
+      "Kassman",
+      "Allen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Preliminary budget for CRC laboratory facility project",
+    "date_sent": "",
+    "summary": "Piter Terpstra provides preliminary budget estimates for a laboratory facility project, including revised costs and timelines. The message is financial and planning-oriented.",
+    "body_preview": "Preliminary budget for CRC laboratory facility project\nSent:\n12/15/00 4:53 PM\nImportance:\nNormal\nDear Allen,\nAs promised, I would like to give you some preliminary information on the capital expenditure budget for our\nlaboratory facility project. Final budget numbers are not yet available, but the e",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Piter Terpstra"
+      ],
+      "ORG": [
+        "PM USA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Laboratory project"
+      ]
+    },
+    "action_items": [
+      "give me a call"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "12/15/00"
+    ]
+  },
+  "raw_text": "Preliminary budget for CRC laboratory facility project\n2505229002\nPage1of1\nX\u54c1\n+\nFrom:\nTerpstra, Piter\nTo:\nKassman, Allen\nCe:\nReininghaus, Wolf; Cox, Richard H\nSubject:\nPreliminary budget for CRC laboratory facility project\nSent:\n12/15/00 4:53 PM\nImportance:\nNormal\nDear Allen,\nAs promised, I would like to give you some preliminary information on the capital expenditure budget for our\nlaboratory facility project. Final budget numbers are not yet available, but the estimate is fairly precise and not\nlikely to change much. We expect the calculations to be completed early January 2001 and will'submit a 650\nimmediately afterwards.\nWhile we had nearly completed the laboratory design, the request came from PM-USA senior management to\nessentially double the capacity of this facility. Accordingly, the initially foreseen capital investrncnts, as mentioned\nin the \"Seed Money 650^ (Appropriation nunber A-30S1 dated 23 Nov.1999) have grown significantly. In\naddition, timing has slipped by about half a year.\nIn the aforementioned \"Seed Money 650\", 201.000 USD were foreseen for fixed assets and 187.000 USD were\nforeseen for lease expense. The total project at that time was estimated at 2.5 million USD in fixed assets and\nanother 2.S million USD in lease expense (1O-year accumulated rent).\nAt this time, we foresee 4.0 million USD in fixed assets and 3.7 million USD in lease expense (again, 10-year\naccumulated rent, non-indexed). We prepare to submit a 650 for these amouts (minus the already approved Seed\nMoney) as soon as we have more (and fornal) assurance on these numbers.\nwith respect to timing, we anticipate to start constructions next Summer. About one year Iater, we should be able\nto move in and clean up the old facility.\n1 hope this information is usefull, and should you have any questions, please give me a call.\nKind regards,\nPiter Terpstra\n0-2000"
+}

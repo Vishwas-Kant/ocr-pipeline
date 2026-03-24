@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2505413062.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Haussmann, Hans J.",
+    "sender_email": "",
+    "recipient_name": [
+      "BVIOL"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Vortragsentwurf",
+    "date_sent": "",
+    "summary": "Hans-Juergen Haussmann shares a draft presentation and requests feedback on its content and structure. The message is collaborative.",
+    "body_preview": "Priority: Urgent\nLieber Herr Reininghaus\nin der Anlage finden sie den ersten Entwurf meines Vortrages:\n(mit farbigen Abbildungen)\nIch waere Thnen fuar einen Kommentar dankbar. Die experimentellen Beispiele\nsind so ausgesucht, dass beim Laborrundgang Details zu erfahren sind. Das\ntrifft natuexlich ni",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Hans-Juergen Haussmann",
+        "Wolf Reininghaus"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Presentation draft"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "with this message"
+    ],
+    "mentioned_dates": [
+      "11/04/9821"
+    ]
+  },
+  "raw_text": "MSG:FROM: HAUSSMA1--PMU\nTO: BVIOL\n--VCH0021A\n11/04/9821:07:16\nTo:ROLFR\n--ENTUSHuB Reininghaus, Wolf\nFrom: Haussmann, Hans J.\n2505413062\nCory\nSubject:Vortragsentwurf\nPriority: Urgent\nLieber Herr Reininghaus\nin der Anlage finden sie den ersten Entwurf meines Vortrages:\n(mit farbigen Abbildungen)\nIch waere Thnen fuar einen Kommentar dankbar. Die experimentellen Beispiele\nsind so ausgesucht, dass beim Laborrundgang Details zu erfahren sind. Das\ntrifft natuexlich nicht fuer die Kobal'schen Sachen zu; ich wollte sie aber\ndrin haben, um zu zeigen, dass wir auch externe Forachung koordinieren. Ich\nbin mir nicht sicher, ob die Expert Evaluations zu meinem vortrag gehoexen.\nBei den angegeben zeitdauern und Kosten habe ich zum Teil geraten. Ueber die\nzuteilung der Beispiele zu den einzelnen Business Objectives kann man sich\nnatuerlich streiten. Allerdings glaube ich, dass gerade diese Ueberschneidung\nerheblich zur Effizienz des ganzen beitraegt.\nHaben sie noch etwas an der Liste mit fuer wsA relevanten\nPublikationsprojekten weitergemacht, die ich vor ca. lo Tagen als Entwurf\n-eschickt habe?\nviele Gruesse\nHang-Juergen Haussmann\nThere is/are 1 document(s) attached with this message.\nThey will arrive as separate documents in your mail.\nNov98-A.P\u03c1i"
+}

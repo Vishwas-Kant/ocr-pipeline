@@ -1,0 +1,51 @@
+{
+  "file_path": "data/email/2085140145a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Tuesday. May 01",
+      "2001 4:48 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Marlboro Menhol Brief",
+    "date_sent": "",
+    "summary": "Karen Marryshow shares a draft Marlboro Menthol brief and requests feedback before finalization. She highlights the need for flexible budgeting and planning.",
+    "body_preview": "Marlboro Menhol Brief\nCamisa, Richard J.\nAttached is a draft of the Marboro Menthol brief. Please note that Brand has not officially approved the brief, but it\nincludes the information that we received from Brand based on our last conference call.\nPlease review and include any items that you believe",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Marryshow",
+        "Daria Meredith",
+        "Amy Balls",
+        "Richard Camisa"
+      ],
+      "ORG": [
+        "StarCom Media",
+        "Leo Burnett"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Marlboro Menthol brief"
+      ]
+    },
+    "action_items": [
+      "note that Brand has not officially approved the brief, but it",
+      "review and include any items that you believe have been omitted",
+      "call with any questions"
+    ],
+    "attachments": [
+      "a draft of the Marboro Menthol brief"
+    ],
+    "mentioned_dates": [
+      "May 01, 2001"
+    ]
+  },
+  "raw_text": "OriginalMessagoFrom:\nSent:\nMarryshow, Karen S.\nTo:\nTuesday. May 01, 2001 4:48 PM\nMeredith, Daria (StarCom Media); Balls, Amy (Leo Burmett)\nCe:\nSubJect:\nMarlboro Menhol Brief\nCamisa, Richard J.\nAttached is a draft of the Marboro Menthol brief. Please note that Brand has not officially approved the brief, but it\nincludes the information that we received from Brand based on our last conference call.\nPlease review and include any items that you believe have been omitted. I have also included a bullet on a ROB\ngatefold. During Mack 6's first brainstorming session, this magazine unit was discussed to showcase continuity items. It\nwill also asslst with the team's name generation objective. We can discuss this in more detail after our Thursday meeting.\nSince budget and timing is still TBD, it is important for us to provide costs in a building block format. This wil enable\nBrand to \"cherry pick\" different options. A full preliminary plan document is not necessary (and not feasible) at this point.\nPlease call with any questions.\nThanks.\n\u56db\n\u56fd\nmarboro Menll\nNewport sdi2.xda\nquadmenthoimariets.xd\nbrkef.doe\nU\n1"
+}

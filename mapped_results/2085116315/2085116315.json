@@ -1,0 +1,37 @@
+{
+  "file_path": "data/email/2085116315.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem, Eric",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Jamle_Drogin@nyc.bm.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Catholic School Population",
+    "date_sent": "",
+    "summary": "Eric Ostern thanks Jamie Drogin for providing information on Catholic school population, stating that it was exactly what he needed. The email is brief and appreciative.",
+    "body_preview": "RE: Catholic School Population\nThank you very muchlI This is exactly what I neededEric Ostern\nManager, Youth Smoking Prevention Programs\nPhone: (917) 663-2043\nFax:(917) 663-0449",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Jamie Drogin"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 21, 2000"
+    ]
+  },
+  "raw_text": "Ostern, Eric\n2085116315\nFrom:\nOstem, Eric\nSent:\nTuesday, November 21, 2000 2:12 PM\nTo:\nJamle_Drogin@nyc.bm.com'\nSubject:\nRE: Catholic School Population\nThank you very muchlI This is exactly what I neededEric Ostern\nManager, Youth Smoking Prevention Programs\nPhone: (917) 663-2043\nFax:(917) 663-0449"
+}

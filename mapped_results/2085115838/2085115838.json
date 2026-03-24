@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085115838.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostern, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Hayes",
+      "Kim; Daragan",
+      "Karen M.; Fernandez",
+      "Henry L; Chaikin",
+      "Karen"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Manning. Michelle P."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Parent & INF Review Meeting",
+    "date_sent": "",
+    "summary": "Eric Ostern informs recipients about reviewing the Parent and Adult Influencer plans together. He notes that no response is needed unless there are issues.",
+    "body_preview": "RE: Parent & INF Review Meeting\nWe\" also be going through the Adult Iinfuencer Plan as wellsince theyll be presented togetherNo need to respond unless there's a problem wf thisEric Ostern,\nManager, Youth Smoking Prevention Programs",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Kim Hayes",
+        "Karen Daragan",
+        "Henry Fernandez",
+        "Karen Chaikin",
+        "Michelle Manning"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Adult Influencer Plan"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 04, 2001"
+    ]
+  },
+  "raw_text": "2085115838\nOstern, Eric\nFrom:\nOstern, Eric\nSent:\nThursday, January 04, 2001 9:24 PM\nTo:\nHayes, Kim; Daragan, Karen M.; Fernandez, Henry L; Chaikin, Karen\nCc:\nManning. Michelle P.\nSubject:\nRE: Parent & INF Review Meeting\nWe\" also be going through the Adult Iinfuencer Plan as wellsince theyll be presented togetherNo need to respond unless there's a problem wf thisEric Ostern,\nManager, Youth Smoking Prevention Programs"
+}

@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085784446.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "Jeffrey_Richman@aporter.com",
+    "recipient_name": [],
+    "recipient_email": [
+      "Mark.Berlind@us.pm.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Re: FW: Draft Legislation",
+    "date_sent": "",
+    "summary": "Jeffrey Richman informs Mark Berlind that he will send a draft legislation copy by the end of the week. The message is brief.",
+    "body_preview": "Re: FW: Draft Legislation\nI'l1 have a copy to you by the end of the week, or sooner if you'd like.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jeffrey Richman",
+        "Mark Berlind"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Draft legislation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 08, 2002"
+    ]
+  },
+  "raw_text": "2085784446\nPabst, Joanne\nFrom:\nJeffrey_Richman@aporter.com\nSent:\nTuesday, January 08, 2002 2:10 PM\nTo:\nMark.Berlind@us.pm.com\nSubject:\nRe: FW: Draft Legislation\nI'l1 have a copy to you by the end of the week, or sooner if you'd like."
+}

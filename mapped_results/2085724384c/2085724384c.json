@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2085724384c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Bonhomme",
+      "Jeanne V.; Cohen",
+      "Denise AL; Hadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Cusato",
+      "Denise"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "staff lunch on July 23",
+    "date_sent": "",
+    "summary": "Carolyn Levy invites team members to a staff lunch and asks them to confirm attendance. The email is short and logistical.",
+    "body_preview": "staff lunch on July 23\npls let Denise Cusato know if you'll be at our lunch on July23..if so, Il try to re-invite Ginny and Jamie to join us\nthanks\nCarolvn Levy\nYouth Smoking Prevention\n917-663-2253\n301",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Levy",
+        "Jeanne Bonhomme",
+        "Denise Cohen",
+        "Linda Hopkins Hadel",
+        "Denise Cusato"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Staff lunch"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 12, 2001"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nLevy. Carolyn J.\nSent:\nThursday, July 12, 2001 1:39 PM\nTo:\nBonhomme, Jeanne V.; Cohen, Denise AL; Hadel, Linda L.\nCc:\nCusato, Denise\nSubject:\nstaff lunch on July 23\npls let Denise Cusato know if you'll be at our lunch on July23..if so, Il try to re-invite Ginny and Jamie to join us\nthanks\nCarolvn Levy\nYouth Smoking Prevention\n917-663-2253\n301"
+}

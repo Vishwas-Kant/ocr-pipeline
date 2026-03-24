@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085795038b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Patskan",
+      "George J."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Introductory presentations for SAB meeting",
+    "date_sent": "",
+    "summary": "Rick Solana asks whether RD&E staff should be invited to a SAB meeting as previously discussed. The message is brief.",
+    "body_preview": "are we inviting the RD&E staff to the SAB meeting, as we had said in the past we wouid always do?",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana",
+        "George Patskan"
+      ],
+      "ORG": [
+        "RD&E"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "SAB meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 02, 2001"
+    ]
+  },
+  "raw_text": "-Oniginal MessageFrom:\nSolana, Rick P.\nSent:\nFriday. November 02, 2001 10:10 AM\nTo:\nPatskan, George J.\nSubject: RE: Introductory presentations for SAB meeting\nare we inviting the RD&E staff to the SAB meeting, as we had said in the past we wouid always do?"
+}

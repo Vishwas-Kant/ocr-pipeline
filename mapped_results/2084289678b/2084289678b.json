@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2084289678b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Murphy. Ken F.",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy",
+      "Carolyn J."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Ice Island",
+    "date_sent": "",
+    "summary": "Ken Murphy confirms participation in an event and mentions plans for a casual dinner beforehand. The email is brief and friendly. It reflects coordination.",
+    "body_preview": "RE: Ice Island\nYou are in. We are looking to schiedule a casual dinner before as well\nKen",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Ken Murphy",
+        "Carolyn Levy"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Ice Island Event"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 08, 1999"
+    ]
+  },
+  "raw_text": "Original Mossago\nFrom:\nMurphy. Ken F.\nSent:\nWednesday, December 08, 1999 10:42 AM\nTo:\nLevy, Carolyn J.\nSubject:\nRE: Ice Island\nYou are in. We are looking to schiedule a casual dinner before as well\nKen"
+}

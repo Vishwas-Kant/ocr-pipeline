@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob00603.92.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "American Medical Association",
+    "product": "Gas-Trap Filter",
+    "tagline": "AMERICAN MEDICAL ASS'N.TOLD.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0019888"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "American Medical Association",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "gas",
+      "cigarette",
+      "lark",
+      "smoke",
+      "may",
+      "problem",
+      "tar",
+      "medical",
+      "told",
+      "major"
+    ],
+    "summary": "The American Medical Association warned that the real problem may be in the gas content of cigarette smoke rather than tar and nicotine.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "American Medical Association"
+      ],
+      "ORG": [
+        "American Medical Association"
+      ],
+      "GPE": [
+        "American Medical Association"
+      ],
+      "PRODUCT": [
+        "Gas-Trap Filter"
+      ]
+    }
+  },
+  "raw_text": "GAS IN CIGARETTE SMOKE\nMAY BE A BIGGER PROBLEM\nTHAN TAR AND NICOTINE,\nAMERICAN MEDICAL ASS'N.TOLD.\nSan Francisco, June 19: (As reported\nby major newspapers and ire\nservices) The A.M.A.Conveintion\nwas told by an important medical\nresearcher from one of the major\nU.S. universities that the real problem\nmay be in the gas content sf eigarette\nsmoke and not\"tar'\nandnic:otine.\nONLYLARK HAS\nTHEGAS-TRAPFILTER\nLark's unigue Gas-Trap Filtr (U.S.\nPatent No. 3,251,365)redues certain\nharsh gasesby nearhytwicas much as\nany other popular brand.Tre reduction\nof these gases\ngives Lark a smooth\ntaste no other\ncigarette can imitate.\nPerhaps your\nLARK\ncigarette sheuld\nhavcthe\nGas-TraprFiter.\nSy\nTE\nFULY 12\n196\nTIMN0019888"
+}

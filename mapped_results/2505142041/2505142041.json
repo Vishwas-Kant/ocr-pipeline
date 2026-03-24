@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2505142041.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Roemer, Ewald",
+    "sender_email": "",
+    "recipient_name": [
+      "Mahon",
+      "Jean"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Requested materials",
+    "date_sent": "",
+    "summary": "Ewald Roemer shares requested research materials and notes delivery details, including unpublished work. The message is informational.",
+    "body_preview": "Dear Ms. Mahon:\nPkcase find attached the requested materials in electronically form, exccpt the posters which will be send by courier today.\nPlease nole that 2 of the publications are not pablished:\nSchlage and Tereesai, book chapter: in press (5 files attached)\nStabbert et al. poster: in preparatio",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Ewald Roemer",
+        "Barbara Rapkewitz"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Research materials"
+      ]
+    },
+    "action_items": [
+      "nole that 2 of the publications are not pablished:",
+      "call or send an c-mail (fax number"
+    ],
+    "attachments": [
+      "the requested materials in electronically form, exccpt the posters which will be"
+    ],
+    "mentioned_dates": []
+  },
+  "raw_text": "Requested materials\nPage I of 1\n\u00d7\n2505142041\nFrom:\nRoemer, Ewald\nTo:\nMahon, Jean\nCe:\nSubject:\nRequested materials\nSent:\nS/29/00 1:39 PM\nImportance:\nHigh\nFrom: Barbara Rapkewitz on bchalfof Dr. Roemer\nDear Ms. Mahon:\nPkcase find attached the requested materials in electronically form, exccpt the posters which will be send by courier today.\nPlease nole that 2 of the publications are not pablished:\nSchlage and Tereesai, book chapter: in press (5 files attached)\nStabbert et al. poster: in preparation (1 file with abstract attached)\nIn parallel, we scnt the paper materials by courier to Mr. Moss today.\nExpected delivery time is Tuesday or Wednesday. If this is not sufficient, please call or send an c-mail (fax number?)\nIf you have any guestion, nlcase don't hesitate to contacl me or\nDr. Roener (will be back on Tucsday).\nSincerely yours,\nBarbara Rapkewitz\n3169 rep.doc Ets f1.2.doc Ets fig3.docEts_fig4.docEts fig5.docEts rev.docFriedrichs.PDFHock.pd\nstabbert.doc stinn.doc"
+}

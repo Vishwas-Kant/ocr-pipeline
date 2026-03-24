@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/tob14421.57.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tobacco Institute",
+    "product": "sign",
+    "tagline": "",
+    "offer": "coupon today",
+    "discount": [
+      "coupon today"
+    ],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "country",
+    "cta": [
+      "learn more"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "tobacco",
+      "state",
+      "displayed",
+      "wherever",
+      "help",
+      "store",
+      "sold",
+      "have",
+      "never",
+      "will"
+    ],
+    "summary": "The tobaeco industny is committed to displaying this sign throughout the country.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "tobaeco industny"
+      ],
+      "ORG": [
+        "Tobacco Institute"
+      ],
+      "GPE": [
+        "country"
+      ],
+      "PRODUCT": [
+        "sign"
+      ]
+    }
+  },
+  "raw_text": "ST\nI\nA\n-\nOU646\nThe tobaeco industny is committed to seeing this slgn\nDrominently displayed throughout the nation wherever\nand tips to help store employees verify age and deal with\ncioarettes are sold.\ncustomers are also available for vour use\nWhy? Very simply, we do not want our products in the\ntobacco industry''s goal is to have this signage displayed\nWorking with national, state and local retail groups, the\nhands of young people. We never have. We never will.\nwherever cigarettes are sold. To learn more about \"it's the\nUsing storefront, window and point-of-purchase\ndisolavs, this sign will help you demonstrate that you observe\nLaw,\" return the coupon today. We'Tl send you the material\nstate lanws prohibiting tobacco sales to minors, Lapel buttons\nyou need to get this program tn your store.\nThe Tobacco Institute\nP.0.Box41169\nWashington, DC 20018\n5\nPLEASE SEND ME MORE INFORMATION\nON THE \"IT'S THE LAW\" PROGRAM\nTQBACCO INSTiTUTE\nPlease Print\nNAME\nP.O. Box +1169, Washington, DC 20018\nADDRESS\nCITY\nSTATE\nZIP\n01"
+}

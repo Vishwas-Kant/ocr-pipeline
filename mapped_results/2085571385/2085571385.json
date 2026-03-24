@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085571385.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "Cdow466@aol.com",
+    "recipient_name": [
+      "Thursday. August 09",
+      "2001 12:41 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "kent.j.zerangue@pmusa.com",
+    "date_sent": "",
+    "summary": "Brendan McCormick shares a press release distribution with multiple recipients. The message appears to be informational and broadly distributed.",
+    "body_preview": "kent.j.zerangue@pmusa.com\nEOl Press Release",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Brendan McCormick"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Press release"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 09, 2001"
+    ]
+  },
+  "raw_text": "2085571385\nMcCormick, Brendan J.\nFrom:\nCdow466@aol.com\nSent:\nTo:\nThursday. August 09, 2001 12:41 AM\nTKBENTLER@Qaol.com;MikeJBurg@aol.com;ginny.oorwin@us.pm.Com;\nJJoedaniels@cs.com;ganos@nwrain.com;gdgillham@rcip.com;franz@sgwcreative.com;\ntom@sgwcreative.com;stuhalsan@localaccess.com;issues14@home.com;\nkpaulson@usthq.com;brendan.j.mccormick@pmusa.com;tracy.mihas@us.pm.com;\nphillim@rjrt.com; Eltopanga@aol.com; DGTanya@aol.com; mt-oly@msn.com;\nsubject:\nkent.j.zerangue@pmusa.com\nEOl Press Release"
+}

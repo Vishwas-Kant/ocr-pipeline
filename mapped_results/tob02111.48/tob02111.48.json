@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/tob02111.48.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "National Association of State Boards of Education",
+    "product": "HELPING YOUTH DECIDE",
+    "tagline": "T:enaser Talkingtoyou.",
+    "offer": "coupon today",
+    "discount": [
+      "coupon today"
+    ],
+    "price": [],
+    "contact_phone": [
+      "0050287"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "The Tobacco Institute",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "get",
+      "free",
+      "tobacco",
+      "helping",
+      "youth",
+      "state",
+      "teenager",
+      "worth",
+      "talking",
+      "decide"
+    ],
+    "summary": "Free book on how to talk to teenagers about tobacco",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "The Tobacco Institute"
+      ],
+      "ORG": [
+        "National Association of State Boards of Education"
+      ],
+      "GPE": [
+        "The Tobacco Institute"
+      ],
+      "PRODUCT": [
+        "HELPING YOUTH DECIDE"
+      ]
+    }
+  },
+  "raw_text": "CONFIDENTIAL:\nMINNESOTA TOBACCO LITIGATION\nHow to Get Your\nT:enaser Talkingtoyou.\nIf you believe your young teenager is worth talking to, this free book is\nworth reading and using.\nDevc!oped by professional educators, \"HELPING YOUTH DECiDE\" can\nhelp yot help with the important decisions too many teens are silenty\nmaking alone ...whether or not to take a job, drink, smoke, borrow\nmoney, \u00b7uit school, get maried.\nSingl:: copies of\"HELPING YOUTH DECIDE\" are free to parents of\nteens, ith funding from The Tobacco Institute.\nGet y-ur free copy and get your teenager talking to you. Fill out and\nsend th:y coupon today.\nPlease send my free copy of\nENGLISH\nD\n\"HELPING YOUTH DECDE.\"\nSPANISH\nNAME.\nADCRESS\n=\nOTY\nSTATE\nZIP\nMail to: The National Assodation of State Board\nof Educatlon\nP.O. Box 1176, Alexandria, VA 22313\nA PJBLC SERVICE OFTHE NATIONAL ASSOGATION OF\nSTATE BOARDS OF EDUCATION\nAND THE TOBACCO INSTITUTE.\nTIMN0050287"
+}

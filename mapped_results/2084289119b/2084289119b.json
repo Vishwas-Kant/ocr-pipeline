@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2084289119b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sansone, Jocl M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy",
+      "Carolyn J."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Asian Parent YSP Print",
+    "date_sent": "",
+    "summary": "Jodi Sansone discusses difficulty scheduling time with a colleague due to travel and legal commitments. She suggests finding a suitable date later. The email reflects coordination.",
+    "body_preview": "RE: Asian Parent YSP Print\nFinding time with Mike in the next few weeks sounds kind of tough. Karen W. says\nhe's travelling a lot and he's doing depositions again. We\"ll find a good date though.\nTalk to you later this week from your home town.\nJodi",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jodi Sansone",
+        "Carolyn Levy"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Print"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 10, 1999"
+    ]
+  },
+  "raw_text": "-..-Origlnal Messago--\nFrom:\nSansone, Jocl M.\nSont:\nSunday, October 10, 1999 7:53 PM\nTo:\nLevy, Carolyn J.\nSubject:\nRE: Asian Parent YSP Print\nFinding time with Mike in the next few weeks sounds kind of tough. Karen W. says\nhe's travelling a lot and he's doing depositions again. We\"ll find a good date though.\nTalk to you later this week from your home town.\nJodi"
+}

@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2084030301c_0302.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Friday",
+      "August 11",
+      "2000 2:33 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Cummings, Lewis ML.",
+    "date_sent": "",
+    "summary": "Becky Tobey shares an updated primary records list and highlights classification decisions made during a meeting. She requests review and further distribution. The email reflects documentation.",
+    "body_preview": "Cummings, Lewis ML.\nPrimary Records List\nLewis,\nThe STS Primary Records List with changes is attached.\nDuring a meeting with Dr. Cox, Pat Grantham, and me this a.m., Doug Miler indicated he was in agreement that the\nProduct Requirements records are one of the very few primary record categories that",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Becky Tobey",
+        "Lewis Cummings",
+        "Doug Miller"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Primary Records List"
+      ]
+    },
+    "action_items": [
+      "review this and fonward it to the appropriate records mgt"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 11, 2000"
+    ]
+  },
+  "raw_text": "-Origlnal Message---\nFrom:\nSent:\nTobey, Becky A.\nTo:\nFriday, August 11, 2000 2:33 PM\nSubject:\nCummings, Lewis ML.\nPrimary Records List\nLewis,\nThe STS Primary Records List with changes is attached.\nDuring a meeting with Dr. Cox, Pat Grantham, and me this a.m., Doug Miler indicated he was in agreement that the\nProduct Requirements records are one of the very few primary record categories that should be assigned the Company\nHistorical retention classification from the beginning.\nPlease review this and fonward it to the appropriate records mgt. personnel.\n141"
+}

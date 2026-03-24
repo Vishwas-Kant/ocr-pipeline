@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085779926a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Saruggs, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Berlind",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: McConnell About Buyout",
+    "date_sent": "",
+    "summary": "John Scruggs forwards a high-priority message regarding McConnell and a buyout topic to Mark Berlind. The message is minimal.",
+    "body_preview": "FW: McConnell About Buyout\nImportance: High",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Scruggs",
+        "Mark Berlind",
+        "McConnell"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Buyout discussion"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 27, 2001"
+    ]
+  },
+  "raw_text": "-Original Message-..\nFrom:\nSaruggs, John\nSent:\nTuesday, November 27, 2001 2:55 PM\nTo:\nBerlind, Mark\nSubject:\nFW: McConnell About Buyout\nImportance: High"
+}

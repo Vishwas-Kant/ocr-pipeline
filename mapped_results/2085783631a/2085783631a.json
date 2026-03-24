@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085783631a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Harris",
+      "Peter L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Document Pilot",
+    "date_sent": "",
+    "summary": "Mark Berlind discusses document review conducted by a legislative group, noting their sensitivity to issues compared to litigators. The message is analytical.",
+    "body_preview": "The review was done by the legislative group at AeP, on the theory that\nthey have the sensitivity that the litigators would not.\nsamples, I'll see if there are any. There were not many documents that\nIf you want\neven mentioned the names of the decisionmakers that came up through the\nsearch.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Peter Harris",
+        "Jay Poole",
+        "David Nicoli"
+      ],
+      "ORG": [
+        "AeP"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Document review"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "7/16/019"
+    ]
+  },
+  "raw_text": "-----Original Message---\nFrom: Berlind, Mark\nTo: Harris, Peter L.\n(PLH): Poole, Jay: Nicoli, David; Pfeil, Michael E.\nSent:7/16/019:14 AM\nSubject: RE: Document Pilot\nThe review was done by the legislative group at AeP, on the theory that\nthey have the sensitivity that the litigators would not.\nsamples, I'll see if there are any. There were not many documents that\nIf you want\neven mentioned the names of the decisionmakers that came up through the\nsearch."
+}

@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085763810a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "Kim_Tucker@oag.state.fl.us",
+    "recipient_name": [],
+    "recipient_email": [
+      "hogank@sso.org",
+      "John.Hoel@PMMC.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Possible health angle",
+    "date_sent": "",
+    "summary": "Kim Tucker suggests exploring a public health angle for a gray market bill and proposes seeking endorsement from Satcher through coalition members.",
+    "body_preview": "I saw the following angle and it occurred to me that we may want to have\nour \"public\" coalition members go to Satcher for an endorsement of our gray\nmkt bill. Any thoughts on whether this is a lost cause or an idea worth\npursuing in the next few weeks?\nK",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kim Tucker",
+        "John Hoel"
+      ],
+      "ORG": [
+        "OAG"
+      ],
+      "GPE": [
+        "Florida"
+      ],
+      "PRODUCT": [
+        "Gray market bill"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 09, 2000"
+    ]
+  },
+  "raw_text": "-----Original Message----\nFrom: Kim Tucker@oag.state.fl.us {mailto:Kim_Tucker@oag.state.fl.us]\nSent: Wednesday, August 09, 2000 10:I1 AM\nTo: John.Hoel@PMMC.com; hogank@sso.org\nSubject: Possible health angle\nI saw the following angle and it occurred to me that we may want to have\nour \"public\" coalition members go to Satcher for an endorsement of our gray\nmkt bill. Any thoughts on whether this is a lost cause or an idea worth\npursuing in the next few weeks?\nK"
+}

@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2085269332.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Orginal Message",
+    "sender_email": "",
+    "recipient_name": [
+      "Thursday",
+      "December27",
+      "200112:10 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Fuer, Stuart G.; Teltelbaum, Shari Z; Saloun, Tom; Katz, David H;Falvo, JeffJ.",
+    "date_sent": "",
+    "summary": "Cheryl Favale provides detailed guidance on writing and reviewing PPP documents, emphasizing clarity, behavioral examples, and alignment with ratings. She also highlights the importance of tracking employee mobility.",
+    "body_preview": "Fuer, Stuart G.; Teltelbaum, Shari Z; Saloun, Tom; Katz, David H;Falvo, JeffJ.\nPPPs\nTve now had the opportunity to read a handful of PPPs from your groups and here are a few suggestions to keep in mind\nwhen you are writing and/or reviewing PPPs:\n:\nWhen reading the documents make sure that there is e",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Cheryl Favale",
+        "Shari Teitelbaum",
+        "Tom Saloun",
+        "David Katz",
+        "Jeff Falvo"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "PPP guidelines"
+      ]
+    },
+    "action_items": [
+      "ensure sornething in the document ilustrates this)",
+      "let me know",
+      "ensure that your managers are"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "From:\nOrginal Message\nSent:\nFavale, Chery J.\nTo:\nThursday, December27, 200112:10 PM\n2085269332\nSubject:\nFuer, Stuart G.; Teltelbaum, Shari Z; Saloun, Tom; Katz, David H;Falvo, JeffJ.\nPPPs\nTve now had the opportunity to read a handful of PPPs from your groups and here are a few suggestions to keep in mind\nwhen you are writing and/or reviewing PPPs:\n:\nWhen reading the documents make sure that there is enough detail around the situation and demonstrated behaviors\n- the model we recommend includes:\ndescribe the situation\ndescribe the task given to employee\n+\ndescribe the action taken by employee (with behavioral examples)\ndescribe the result - or impact\nPPP's should be written to the employee, not in third person\nCheck to make sure messages are in line with final PiPP rating and the \"boxes\" at the end of the document (i.e., if you\nsay \"integrity, trust, and respect\" is a\"development need, please ensure sornething in the document ilustrates this)\nNothing personal should be included in PPP document (i.e., if someone was out on a medical leave it should just\nstate\"leave\"or don't ention it at all)\nI wil review the forms as needed, but I would ask that you (the directors) review first and then if you need assistance or\nfeel I need to look at something, please let me know. fhave also been reviewing all the ME and UPs and providing\nfeedback to the managers. That should continue.\nFinally, as the PPP forms are completed, employees are indicating their mobiities. Please ensure that your managers are\nPlanning in the future. If a list is not kept, we'I need to go through all 60 PPPs to get the mobilities which will be a waste of\ncapturing mobility ratings in a llst which can be sent to me later on. Mobiity wil be critical as we conduct Advancement\nresources.\nFeel free to pass this note on as appropriate.\nThanks!\nCheryl Favale\nHR Manager - Decision Support\nNYOext.3316\n124"
+}

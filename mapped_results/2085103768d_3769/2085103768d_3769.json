@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085103768d_3769.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "Tim_Bird@nyc.bm.com",
+    "recipient_name": [
+      "Subject:RE: Thank you for your time"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Thank you for your time",
+    "date_sent": "",
+    "summary": "Tim Bird requests scheduling assistance for a follow-up meeting after a prior discussion. The email includes standard confidentiality disclaimers. It reflects coordination.",
+    "body_preview": "michelile.p.manning@pmusa.com\nCan you please set this up.\n\"The information in this email, and in any aftachments, may contain\n76",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Tim Bird",
+        "Michelle Manning"
+      ],
+      "ORG": [
+        "Burson-Marsteller"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting Setup"
+      ]
+    },
+    "action_items": [
+      "please set this up"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 23, 2001"
+    ]
+  },
+  "raw_text": "--Original Mossage--\nFrom:\nTim_Bird@nyc.bm.com [SMTP:Tim_Bird@nyc.bm.com]\nSent:\nMonday. July 23, 2001 2:44 PM\nTo:\nSubject:RE: Thank you for your time\nmichelile.p.manning@pmusa.com\nCan you please set this up.\n\"The information in this email, and in any aftachments, may contain\n76"
+}

@@ -1,0 +1,54 @@
+{
+  "file_path": "data/advertisement/2501092934.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "GmbH. & Co. Am L\u00fcBbach 8, D-8131 H\u00f6henrain",
+    "product": "Rednerpult",
+    "tagline": "Kapitel des Buches.",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$17.50"
+    ],
+    "contact_phone": [
+      "3-540-08419"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Riumen",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "und",
+      "die",
+      "der",
+      "ein",
+      "mit",
+      "von",
+      "biophysik",
+      "sind",
+      "den",
+      "des"
+    ],
+    "summary": "Die Neufolger f\u00fcr Physikalische Chemie und Biophysik, einschlie\u00dflich der Hochschultext und dem Rednerpult.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "G.Adam",
+        "P.Lauger",
+        "G.Stark"
+      ],
+      "ORG": [
+        "GmbH. & Co. Am L\u00fcBbach 8, D-8131 H\u00f6henrain"
+      ],
+      "GPE": [
+        "Riumen"
+      ],
+      "PRODUCT": [
+        "Rednerpult",
+        "Lecturer's desk"
+      ]
+    }
+  },
+  "raw_text": "Neues f\u00fcir Labor\nG.Adam, P.Lauger, G.Stark\nund Unterricht\nPhysikalische Chemie\nund Biophysik\nF\u00fcr akustische Anlisse der verschiedensten Art, z.B. Seminare, Schulungen, Vortrige usw. in Riumen, die dafur nicht\nentsprechend ausgestamtet sind, bietet Typoklett, Hafttafeln\nHochschultext\nGmbH. & Co. Am L\u00fcBbach 8, D-8131 H\u00f6henrain, ein\nvielseitig verwendbares Rednerpult an, den Korting Talkmaster RP 211C. Im handlichen Koffer (im Deckel ist ein\n217 Abbildungen. XI, 465 Seiten. 1977\nLautsprecher mit 8 m AnschluBkabel untergebracht) findet\nDM 38,-; US $17.50\nsich cin Mikrofon zum Aufstecken oder um den Hals zu\nISBN3-540-08419-3\ntragen, ein Cassetten-Recorder fir Aufnahme und WiederPreisanderungen vorbehalten\ngabe, cine schwenkbare Leselampe und 5 m Neczkabel. Die\nStromversorgung kann entweder \u00fcber Netz, Batterien oder\n12 V-Autobatterie erfolgen. Dieses transportable Rednerpult\nDas Buch yermittelt Grundlagen in physikalischer\nist mit allerlei Zubeh\u014dr weiter auszubauen.\n[bi-78]\nChemie und Biophysik, die fur ein vertieftes Verstandnis modernerbiologischer Arbeitsgebiete\nZur Vermeidung von Gefahrenquellen beim Postversand\nnotwendig sind; hierzu gehoren Thermodynamik,\nvon Untersuchungsmaterial z.B. an Speziallaboratorien\nElektrochemie,Grenzflachenerscheinungen,Transwurden in die Postordnung schon 1917 besondere Vorportvorgange in LOsungen und Membranen, Kinetik\nschriften \u00fcber die Versendung von Krankheitserregern\" aufund St: ahlen-Biophysik. Inhalt und Umfang des\ngenommen. VorschrifsmaBiges Verpackungsmaterial, das\naus verschlieBbarem Glasr\u00f6hrchen in einer Blechkapsel,\nBuches decken sich weitgehend mit einer zweisemestrigen Vorlesung, die von den Autoren an der\nUniversitat Konstanz fur Biologie-Studenten im\nzweiten und dritten Semester gehalten wird.\nUoungsbeispiele, die zu einem gr\u00fcndlichen Durchdenken des Stoffes anregen, erganzen die einzelnen\nKapitel des Buches.\nInhaltsibersicht:\nThermodynamische Grundbegriffe.-Hauptsatze\nder Thermodynamik.-Thermodynamische\nPotentiale und Gleichgewichte.-Mehrkomponentensysteme.\u2014Chemische Gleichgewichte.-\nElektrochemie.-Grenzfachenerscheinungen.-\nTransporterscheinungen in kontinuierlichen\nSystemen.-Biologische Membranen.-Kinetik.-\ndiese wiederum in stabilem Holzkistchen mit Versandbeutel\nbesteht, erhilt man bei der Firma SuBe & Sdhmidt KG..\nStrahlenbiophysik.-Sachverzeichnis.\nPostfach 3140, D-3502 Vellmar. Plastikbehalter sind hierf\u00fcr\nwegen ihrer Empfindlichkeit gegen\u00fcber Hitze (Sterilisation)\nwenig geeignet.\n[bi-79]\nMikroskope\nBitte fordern Sie unseren\nneuen 32-seitigen\nKatalog an\ninfo-Scheck\nName\nSpringer-Verlag\nw//oocs\nAnschrift\nBerlin Heidelberg NewYork\n:G.KESchrOder\nDammtorstr:22,2Hamburg36,Tel.040/344841\n(A 56)\nBiologie in mmserer Zeit / 7. Jabrg. 1977 1 Nr."
+}

@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/2083894148.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "",
+    "product": "eMap",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2083894148"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Garmin",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "garmin",
+      "once",
+      "lost",
+      "but",
+      "now",
+      "found",
+      "map",
+      "emaptheelectronicmapfromgarmin",
+      "wavaro",
+      "sous"
+    ],
+    "summary": "A new electronic map from Garmin, offering GPS navigation.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "GARMIN"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Garmin"
+      ],
+      "PRODUCT": [
+        "eMap"
+      ]
+    }
+  },
+  "raw_text": "I once was lost,\nbut now I'm found.\nmap\nGARMIN\neMaptheelectronicmapfromGARMIN\nWavaro sous,receMeeteMap:ee3s.o-useecrcrcmao angGPSeMap showsweenaeon themap\nrgw ctes.seets aramcnmore.saeougosonoet.outbgenougtoeondowrtoade\n2083894148\nasoasoCD-Re.eeatedeSoCanvsnessaees.\nuzeu Erooos Due su Tececsai saeau av soc u u pue sssvcpe on\neMap-5~a2.1o02a\n:5.se.rgowwwgamin.cm\nceden.\nGARMIN"
+}

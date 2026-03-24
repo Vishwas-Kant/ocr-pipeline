@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085726383b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "This email discusses a technology launch aiming for large subscriber growth and internal role responsibilities. It also includes motivational comments directed at Denise Cohen.",
+    "body_preview": "Original Message-.\nstore or the U-Access website or to other sites for special offers.\nSuter, Norma\nmuch more to tell about this technology and I think it might be something you'd like to learn more\nThursday, October 11, 2001 7:17 PM\nDaragan, Karen M.; Sansone, Jodi M.\nCohen, Denise A.\nThey're launc",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise A. Cohen",
+        "Norma Suter"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "BlackBerry Wireless Handheld"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 09, 1999",
+      "October 11, 2001"
+    ]
+  },
+  "raw_text": "Original Message-.\nstore or the U-Access website or to other sites for special offers.\nSuter, Norma\nmuch more to tell about this technology and I think it might be something you'd like to learn more\nThursday, October 11, 2001 7:17 PM\nDaragan, Karen M.; Sansone, Jodi M.\nCohen, Denise A.\nThey're launching in Feb and hope to have 1.2 million families subscribed by year-end 2000. Basic\nLet me know and I\"ll ask Ed to come in again to meet with all of us.\nNew manager thing..that's what you should be doing. It's very important and you can add a lot of value. There are others\nwho can do recruiting...\nThough you are very special and unique. Ther is only 1 denise cohen! Ns\nSent from my BiackBerry Wireless Handheld.\nTuesday, November 09, 1999 6:16 PM"
+}

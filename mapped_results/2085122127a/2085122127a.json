@@ -1,0 +1,30 @@
+{
+  "file_path": "data/email/2085122127a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains fragmented and incomplete text with no meaningful content available for summarization.",
+    "body_preview": "[\n[]\nca\naOsteEro\n[Te\n[\n[\n[]\nBest regards,\n[\n2067227731\n[\n[]\n[]\nRegards,\n[\nDearHans,\n[\n[]\nDear Hans,",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "[\n[]\nca\naOsteEro\n[Te\n[\n[\n[]\nBest regards,\n[\n2067227731\n[\n[]\n[]\nRegards,\n[\nDearHans,\n[\n[]\nDear Hans,"
+}

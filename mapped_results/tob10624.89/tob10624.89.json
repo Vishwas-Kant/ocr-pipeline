@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/tob10624.89.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "minneapolis tobacco litigatio",
+    "product": "smoking",
+    "tagline": "BEFORE YOU TAKE SIDES.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "adults",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "most",
+      "about",
+      "smoke",
+      "smoking",
+      "answers",
+      "asked",
+      "questions",
+      "cigarettes",
+      "matter",
+      "fact"
+    ],
+    "summary": "The tobacco industry argues that smoking is an adult activity and that adults have the right to decide whether or not to smoke.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "tobacco industry"
+      ],
+      "ORG": [
+        "minneapolis tobacco litigatio"
+      ],
+      "GPE": [
+        "adults"
+      ],
+      "PRODUCT": [
+        "smoking"
+      ]
+    }
+  },
+  "raw_text": "Answers to the\nmost asked questions about cigarettes.\nQUESTION\nDO\nNo. As a matter of policy. No. As a matter of practice. No. As a\nmatterof fact.Nol\nThe unfortunate fact is that some kids do smoke. But, while\nCIGARETTE\ncigarette sales continue to increase, fewer teenagers are smoking.\nFor example, acoording to the American Cancer Society, smoking\nCOMPANIES\namong young women has decreased 17 peroent sinoe 1974.\nAll of us need a time of \"growing up\" to develop the mature\njudgment to do so many thinqs. Like driving. Voting. Raising a\nWANT KIDS\nfamily. And knowing enough to make an informed decision about\nall sorts of adult activities.\nIn our view, smoking is an adult cugtom and the decision to\nTO SMOKE?\nsmoke should be based on mature and informed individual freedomofchoioe\n\"Answers to the most as'ced questions about\nFor more information, write for our booklet\ncigarettes.\" Address: The Tobacco Institute, Suite\n841, 1875 Eye Street Northwest Washington, D.C.\nthe most asked\nAnswerste\n20OO6. We offer it in the balief that full and free\ncuzestions\ndiscussion of these important public issues is in the\nsbout\npublic interoet.\nciearettes\nCONFIDENTIAL:\nMINNESOTA TOBACCO LITIGATIO\nWEIGH BOTH SIDES\nBEFORE YOU TAKE SIDES.\nTIMN 253125"
+}

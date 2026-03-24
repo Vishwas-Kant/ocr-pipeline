@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/2084396888_6890.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Parliament",
+    "product": "cigars",
+    "tagline": "Causes Lung Canci:. Heart Diseass.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2084396888"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Cigar",
+    "cta": [],
+    "valid_until": [
+      "6/21/99"
+    ],
+    "keywords": [
+      "parliament",
+      "sports",
+      "ilustrated",
+      "distincti",
+      "full",
+      "flavor",
+      "lights",
+      "havor",
+      "surgeongeneral",
+      "sarning"
+    ],
+    "summary": "A humorous light-hearted advertisement for cigarettes featuring a character named Surgeong General who is trying to cure lung cancer by smoking cigars.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Surgeong General"
+      ],
+      "ORG": [
+        "Parliament"
+      ],
+      "GPE": [
+        "Cigar"
+      ],
+      "PRODUCT": [
+        "cigars"
+      ]
+    }
+  },
+  "raw_text": "D\nPARLIAMENT & L#I01\nSPORTS ILUSTRATED\n6/21/99\nDISTINCTI\nY\nSN\n2084396888\nParliament\nParliament\nFULL FLAVOR\nLIGHTS\nHavor\nSURGEONGENERAL'SARNING:SmO\u00d73\n06\n1\nCauses Lung Canci:. Heart Diseass.\npercigarette bvFTCmetl\nEmphvsema,And May Ccmgi:cate Preqnar"
+}

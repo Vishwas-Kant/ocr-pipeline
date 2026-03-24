@@ -1,0 +1,45 @@
+{
+  "file_path": "data/advertisement/2084420058_0059.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Ifyou Liked \"Hobble\"",
+    "product": "",
+    "tagline": "YOU'LL LOVE \"DRAG\"!!",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "37\n2084420058"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [
+      "10/3/00"
+    ],
+    "keywords": [
+      "drag",
+      "ifyou",
+      "liked",
+      "hobble",
+      "love",
+      "stan",
+      "pantsley",
+      "jersey",
+      "post",
+      "prooucedby"
+    ],
+    "summary": "Stan Pantsley provides a humorous email about liking 'Hobble' and 'Drag', which is part of a show titled 'Come Lick Me'. The sender mentions that the show has been running for 3 hours and 4 minutes.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Stan Pantsley"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "IFYOU LIKED \"HOBBLE\"\nYOU'LL LOVE \"DRAG\"!!\n- Stan Pantsley, Jersey Post\nAN0800\nPROOUCEDBY JMMYTHEPIRATEFEANCYPANTSPRODUCTIONS-NODOGSWEREHARMEOCAUSETHISISNOTREAL\nSHOWTIMES: 3:02 AND 4:37\n2084420058\nhau\nBRING YOUR DRAG\nTICKET STUB INTO YOUR\nYe\nFAVORITE BAR AND SEE\nIF THEY'LL GIVE YOU A\nCIDER JACK FOR\nCAMELTGB/W #417\nVILLAGEVOICE\nN.Y.\n10/3/00\nciderjack.com\n1\n.\nnn-oAnn.DEOracuVe.VnIOcPunIrEC.1A"
+}

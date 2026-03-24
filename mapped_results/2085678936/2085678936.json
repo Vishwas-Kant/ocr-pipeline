@@ -1,0 +1,54 @@
+{
+  "file_path": "data/email/2085678936.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin,Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Wednesday",
+      "December 12",
+      "2001 9:33 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Christopher Brown"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Goodman, Taryn H; Hopkins Hadel, Linda L.",
+    "date_sent": "",
+    "summary": "Karen Chaikin updates stakeholders on leadership transitions within the YSP program and assigns Eric Ostern as the key contact. She also outlines roles and responsibilities for ongoing projects.",
+    "body_preview": "Goodman, Taryn H; Hopkins Hadel, Linda L.\nRE: NFI 3-City Project Update\nChris,\nThank you for this report. Yes, I am moving on however, my transition was postponned until after the\nNew Year. My last day at YSP is Fri, Dec 21.\nFor now, Eric Ostern is your key lead. He also oversees our efforts in Phil",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Christopher Brown",
+        "Roland Warren",
+        "Heather Thurman",
+        "Eric Ostern",
+        "Henry Fernandez"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [
+        "Philadelphia",
+        "San Antonio"
+      ],
+      "PRODUCT": [
+        "NFI 3-City Project"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "report, we'll be in touch with"
+    ],
+    "mentioned_dates": [
+      "December 12, 2001"
+    ]
+  },
+  "raw_text": "2085678936\nOstern, Eric\nFrom:\nChaikin,Karen\nSent:\nTo:\nWednesday, December 12, 2001 9:33 AM\nCc:\n\"Christopher Brown\nRoland Warren (Work); Heather Thurman; Randy Turner; Ostern, Eric; Fernandez, Henry L;\nSubject:\nGoodman, Taryn H; Hopkins Hadel, Linda L.\nRE: NFI 3-City Project Update\nChris,\nThank you for this report. Yes, I am moving on however, my transition was postponned until after the\nNew Year. My last day at YSP is Fri, Dec 21.\nFor now, Eric Ostern is your key lead. He also oversees our efforts in Philadelphia. Henry\nFernandez oversees our efforts in San Antonio and will probably be in direct touch with you at\nsometime next year.\nTaryn supports all of us and will be a day-to-day contact for you and Heather, particularly as it relates\nto our Brochure to help parents talk to their kids about not smoking and the newsletter, Parenting\nTEENS, which I recently sent to Randy.\nIf you have any questions, let me know. If we have any on the enclosed report, we'll be in touch with\nyou.\nPhiiip Morrln Profeet\nUpdate D...\nKC\nYouth Smoking Prevention"
+}

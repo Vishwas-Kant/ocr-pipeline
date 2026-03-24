@@ -1,0 +1,36 @@
+{
+  "file_path": "data/email/2085038443.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains fragmented names and lacks meaningful structure or context. It appears corrupted. No reliable information can be extracted.",
+    "body_preview": "ColegroveDaniel:Wison,Gregory B.(PMUsA):Goldman,Rochelle;Kendell, NicoleT.\n[\n[\n[\n[\n[]\n[\n[\n[]\n[\n]\n[\n[]\n[\n[\n[\n[\n[\n[]\n[]\n[]",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Gregory Wilson",
+        "Rochelle Goldman",
+        "Nicole Kendell"
+      ],
+      "ORG": [
+        "PM USA"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "ColegroveDaniel:Wison,Gregory B.(PMUsA):Goldman,Rochelle;Kendell, NicoleT.\n[\n[\n[\n[\n[]\n[\n[\n[]\n[\n]\n[\n[]\n[\n[\n[\n[\n[\n[]\n[]\n[]"
+}

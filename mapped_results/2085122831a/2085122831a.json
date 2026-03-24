@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085122831a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Dan Smith shares information about the Greater Washington Urban League Parent Expo and asks recipients if they are interested in participating. He mentions the event\u2019s expected timing and prior engagement.",
+    "body_preview": "> --Original Message--\n>From:Smith, Dan (DC)\n>Sent: Wednesday, August 01, 2001 6:33 PM\n>To:Chaikin, Karen; Hoze,Corey;Kennedy, Nancy\n>Subject: GWUL- Parent Expo\n>\n>Earlier this month, I distributed information on the Greater Washington\n>Urban League (GWUL) Parent Expo. I believe that PM USA and Mill",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Dan Smith",
+        "Karen Chaikin",
+        "Corey Hoze",
+        "Nancy Kennedy"
+      ],
+      "ORG": [
+        "Greater Washington Urban League",
+        "PM USA",
+        "Miller"
+      ],
+      "GPE": [
+        "Washington"
+      ],
+      "PRODUCT": [
+        "Parent Expo"
+      ]
+    },
+    "action_items": [
+      "advise of your interest in receiving",
+      "advise"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 01, 2001"
+    ]
+  },
+  "raw_text": "> --Original Message--\n>From:Smith, Dan (DC)\n>Sent: Wednesday, August 01, 2001 6:33 PM\n>To:Chaikin, Karen; Hoze,Corey;Kennedy, Nancy\n>Subject: GWUL- Parent Expo\n>\n>Earlier this month, I distributed information on the Greater Washington\n>Urban League (GWUL) Parent Expo. I believe that PM USA and Miller found\n> this productive iast year. Please advise of your interest in receiving\n> information and participating in this years program - the event will\n> likely take place in September again. If there is another contact I\n> should be working with, please advise.\n>Thank you.\nV\n>Dan Smith\nV\n> Director, Government Affairs Outreach\n>G.A. Strategy & Development\n>(202)637-1502\n112"
+}

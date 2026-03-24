@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085134562a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Cohen",
+      "Denise A."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Hopkins Hadol",
+      "Linda L."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Message request",
+    "date_sent": "",
+    "summary": "Terry Hanson forwards a request from a Houston-based individual seeking a video related to youth smoking for educational use. He asks Denise Cohen\u2019s team to respond.",
+    "body_preview": "Message request\nHi Denise,\nSory I was unable to connect with you via phone, but I wanted to let you know that we received a call here in Community\nRelations from a lady in Houston,Tx and I think her request falls in your group.\nHere is the informmation:\nCarolyn Johnson\nAlldean ISN School \u2013 Houston,",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Terry Hanson",
+        "Denise Cohen",
+        "Carolyn Johnson",
+        "John Turner"
+      ],
+      "ORG": [
+        "Community Relations"
+      ],
+      "GPE": [
+        "Houston, TX"
+      ],
+      "PRODUCT": [
+        "Youth smoking video"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Novenber 13, 2001"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nHanson, Terry D.\nSent:\nTuesday, Novenber 13, 2001 2:10 PM\nTo:\nCohen, Denise A.\nCc:\nHopkins Hadol, Linda L.\nSubject:\nMessage request\nHi Denise,\nSory I was unable to connect with you via phone, but I wanted to let you know that we received a call here in Community\nRelations from a lady in Houston,Tx and I think her request falls in your group.\nHere is the informmation:\nCarolyn Johnson\nAlldean ISN School \u2013 Houston, TX\n(281) 878-6800,Or(281) 875-4417\nRequesting a copy of a video being un on TV there, dealing with kids - smoking. Wants to use in presentation to a\ncommittee she belongs to dealing with after school programs.\nJohn Tumer in Houston, TX (Section 36) PM Sales refered her to us.\nCould you, or someone in your group get back to her?\nThanks,\nT\nI"
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085765506a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Parish, Sleve",
+    "sender_email": "",
+    "recipient_name": [
+      "Hoel",
+      "John"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Thanks",
+    "date_sent": "",
+    "summary": "Steve Parrish asks John Hoel to coordinate a discussion with Peggy regarding Missouri. The message is brief and logistical.",
+    "body_preview": "RE: Thanks\nLet me know when you want to talk with Peggy re Mo.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Steve Parrish",
+        "John Hoel",
+        "Peggy"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Missouri"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 11, 2001"
+    ]
+  },
+  "raw_text": "Orlginal Messago\nFrom:\nParish, Sleve\nSent:\nThursday, January 11, 2001 1:48 PM\nTo:\nHoel, John\nSubject:\nRE: Thanks\nLet me know when you want to talk with Peggy re Mo."
+}

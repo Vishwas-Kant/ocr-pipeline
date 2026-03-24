@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/ti16571894.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Western Union HotLineServices",
+    "product": "Western Union Mailgram",
+    "tagline": "Letyour supporters sit down anduseHelineServices.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "11-800-373-6245"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "West, Union, HotLineServices",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "western",
+      "union",
+      "call",
+      "people",
+      "stand",
+      "counted",
+      "sit",
+      "down",
+      "mailgram",
+      "supporters"
+    ],
+    "summary": "Western Union HotLine Services offers easy organization for phone calls.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Nesteen"
+      ],
+      "ORG": [
+        "Western Union HotLineServices"
+      ],
+      "GPE": [
+        "West",
+        "Union",
+        "HotLineServices"
+      ],
+      "PRODUCT": [
+        "Western Union Mailgram"
+      ]
+    }
+  },
+  "raw_text": "A LOT MORE\nPEOPLE WOULD\nSTAND UP AND BE\nCOUNTED IF THEY\nCOULD SIT DOWN\nAND CALL.\n,\n216\n)\nNESTEEN\nMAILGRAM\n1041\nNomaterhew manw people wou hae to mchilize.Western Union HotLineServicesmakes organizing theiresponse as easas making a phone call\nAllyou have to do is alert your supporters to call a special 800 mamber Our trained operators will help them senda pre-write: Western Union Mailgram\nInesage ior dietate their ownI to theopinion leader of your choice. And only HotLine Servioes lets yoursupporters send Western Union Mailgrams,\nthe only message alhways deivered overnight with maximum impact, co ersure their voice is heard and counted.\nSo.whether youre a grassroetsorganization or a political advocacy group, stand up fir what ywu belie ve.\nLetyour supporters sit down anduseHelineServices.\nFarmore infrmstion cal11-800-373-6245 DEPT.9100\nWESTERN\nUNION\nOTLE"
+}

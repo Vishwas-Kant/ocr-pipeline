@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2084327667.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Jennifer Riat/PhilipMorris/Bravo@Bravo"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Kenneth J Parsigian/GoodwinProcterHoar/Bravo@Bravo"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Re: Maine AG Litigation",
+    "date_sent": "",
+    "summary": "John Mulderig emphasizes tracking a deposition in the Maine AG litigation within a critical witness calendar. The email is brief and directive. It reflects coordination.",
+    "body_preview": "This is a deposition we should track on the critical witness calendar.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "John Mulderig",
+        "Jennifer Riat"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Maine"
+      ],
+      "PRODUCT": [
+        "Litigation Tracking"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "09/30/9807"
+    ]
+  },
+  "raw_text": "2084327667\nPrinted By: Jennifer Riat\nCONFIDENTIAL ATTORNEY-CLIENT COMMUNICATIONS CONTAINING OPINION WORK\nPRODUCT OF RETAINED OUTSIDE COUNSEL\nJohn Mulderig\n09/30/9807:51 AM\nTo:\nJennifer Riat/PhilipMorris/Bravo@Bravo\nCC:\nKenneth J Parsigian/GoodwinProcterHoar/Bravo@Bravo\nSubject: Re: Maine AG Litigation\nThis is a deposition we should track on the critical witness calendar."
+}

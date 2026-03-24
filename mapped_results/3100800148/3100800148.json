@@ -1,0 +1,30 @@
+{
+  "file_path": "data/email/3100800148.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains fragmented and unclear text with no reliable information.",
+    "body_preview": "FTCm\nnAmeI1\nTraAe120X2P\nFe\nAtLEF\u5165H\narAg.1202P\nTLzFcHoEma:SstBT:e@xI'\nMk\nPEIMaERTOsV.VOE.BCeI PEeOTEiO\nAVLBYPePgE NeSmEiam\nO1\nYAA,LzFzIonn\u2212x:Sak_Ba.T:meb xI\u4e8c\"\nSet!:\nKA,1\nHVL Bhy PeIPonm nkae\nforo 8 the hn3 csetl dd lomorTo's vgus ai\u2265z0e. his vll be sond xo tre agants ris\nkernoon and re meda 0.ets to5",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "FTCm\nnAmeI1\nTraAe120X2P\nFe\nAtLEF\u5165H\narAg.1202P\nTLzFcHoEma:SstBT:e@xI'\nMk\nPEIMaERTOsV.VOE.BCeI PEeOTEiO\nAVLBYPePgE NeSmEiam\nO1\nYAA,LzFzIonn\u2212x:Sak_Ba.T:meb xI\u4e8c\"\nSet!:\nKA,1\nHVL Bhy PeIPonm nkae\nforo 8 the hn3 csetl dd lomorTo's vgus ai\u2265z0e. his vll be sond xo tre agants ris\nkernoon and re meda 0.ets to5 oa moming\nHe s the lina cretl cl lomorow's 19we elsese. hs xl be send 0 1reagents :Tis\netlernoon and :c he media o.kets tom2 w moming\nke-aL:you 3tmcve ac w Te notrcaton D scems\nk:omceacrencaonems\n-ere ee wo ueraions cne wih a headeaic cre w:fcul\nT-ere ee wo ersions cnewiheheadan: cre wrcu.\nM\nNEL1DC4\nA.\nKAU-X\nTeuecatf2Raur-pxeee\nTezne car1 2 -\nRau1 -pcate\nfer\nDlcim,nhon\nN: Fern\nE\nCotmnaril\neadia,Rahoo\n043274-56023\n60274-563\nPV3200\u210300\n30"
+}

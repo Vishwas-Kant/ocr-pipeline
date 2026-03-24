@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085785583.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Solana,Rick P.",
+    "sender_email": "",
+    "recipient_name": [
+      "Keane",
+      "Denise; Nelson",
+      "John R. (Jack); Ohlemeyer",
+      "William; Harris",
+      "Don; Parrish",
+      "Steve;"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Re[2]: Oslo",
+    "date_sent": "",
+    "summary": "Rick Solana forwards a message related to Oslo discussions to multiple recipients. The message is minimal.",
+    "body_preview": "FW: Re[2]: Oslo",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana",
+        "Joy Bugg"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Oslo"
+      ],
+      "PRODUCT": [
+        "Discussion"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 27, 2000"
+    ]
+  },
+  "raw_text": "2073528976\nBugg, Joy J.\nFrom:\nSolana,Rick P.\nSent:\nMonday, March 27, 2000 5:55 PM\nTo:\nKeane, Denise; Nelson, John R. (Jack); Ohlemeyer, William; Harris, Don; Parrish, Steve;\nDavies, Bruce; Patskan, George; Sanders, Edward; Walk, Roger\nsubject:\nFW: Re[2]: Oslo"
+}

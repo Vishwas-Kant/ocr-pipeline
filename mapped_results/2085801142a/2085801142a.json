@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085801142a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cualley. Llz",
+    "sender_email": "",
+    "recipient_name": [
+      "Merlo",
+      "Ellen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Liz Cualley asks for clarification on meeting planning, including agenda preparation and team composition. The message is collaborative.",
+    "body_preview": "Merlo, Ellen\nSubjoct:\nFW: Mieebing Roquest\neilen -i've been getting questions about this meeting- in fact, sabrina gissendaner called me today, and henry long\nasked her to partlcipate as well, but i don't even see henry on the list. neither here nor there, but what 'm really\nwondering is if you want",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Liz Cualley",
+        "Ellen Merlo"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting planning"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "-OriginalMessage--\nFrom:\nCualley. Llz\nSent:\nWedresday, lanuary 09, 2002 10:03 Pht\nTo:\nMerlo, Ellen\nSubjoct:\nFW: Mieebing Roquest\neilen -i've been getting questions about this meeting- in fact, sabrina gissendaner called me today, and henry long\nasked her to partlcipate as well, but i don't even see henry on the list. neither here nor there, but what 'm really\nwondering is if you want us to develop an agenda and work through objectives for this meeting for you and dave milby\nto reviewiapprove? also. have you decided who the team is? thanks!"
+}

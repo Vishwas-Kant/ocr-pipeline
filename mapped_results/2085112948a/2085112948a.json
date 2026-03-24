@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085112948a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem, Erie",
+    "sender_email": "",
+    "recipient_name": [
+      "Rigglo",
+      "Robert AL; Manning",
+      "Michelle P.; Nelson",
+      "Melodee L"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Retai Matching Grant Program-Upcoming Meeting",
+    "date_sent": "",
+    "summary": "Eric Ostern confirms preparation for an upcoming meeting and requests confirmation of additional materials such as zip codes. The email reflects coordination.",
+    "body_preview": "RE: Retai Matching Grant Program-Upcoming Meeting\ngreat and thanks! Just wanted to confirm.\nAlso, Is there anything else you need frorm me or do you have the Model Community Zip codes ? Please confirm and\nI'm looking forward to Part liEric Ostern,\nManager, Youth Smoking Prevention Programs",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Robert Riggle",
+        "Michelle Manning"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Matching Grant Meeting"
+      ]
+    },
+    "action_items": [
+      "confirm and"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 18, 2001"
+    ]
+  },
+  "raw_text": "Original Message\nFrom:\nOstem, Erie\nSent:\nMonday, June 18, 2001 3:57 PM\nTo:\nRigglo, Robert AL; Manning, Michelle P.; Nelson, Melodee L\nComes, Chery M.\nCc:\nSubject:\nRE: Retai Matching Grant Program-Upcoming Meeting\ngreat and thanks! Just wanted to confirm.\nAlso, Is there anything else you need frorm me or do you have the Model Community Zip codes ? Please confirm and\nI'm looking forward to Part liEric Ostern,\nManager, Youth Smoking Prevention Programs"
+}

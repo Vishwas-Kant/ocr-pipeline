@@ -1,0 +1,36 @@
+{
+  "file_path": "data/email/2505167563b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Willy Gomm requests rescheduling a visit due to a public holiday conflict in Germany. The message is logistical.",
+    "body_preview": ">>----Original Message----\n>>From: Gomm, Willy\n>>Sent: Thursday. February 24. 2000 8:15 AM\n>>To:Hellemons, Frans\n>>Subject:\nOur visit in BOz\n>\n>>Hello Frans,\n>\n>>during our telephone call I did not recognize that the 21. April 2ooo\n>>is a public holiday in Germany. I would like to ask your for anoth",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Willy Gomm"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Germany"
+      ],
+      "PRODUCT": [
+        "Visit schedule"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": ">>----Original Message----\n>>From: Gomm, Willy\n>>Sent: Thursday. February 24. 2000 8:15 AM\n>>To:Hellemons, Frans\n>>Subject:\nOur visit in BOz\n>\n>>Hello Frans,\n>\n>>during our telephone call I did not recognize that the 21. April 2ooo\n>>is a public holiday in Germany. I would like to ask your for another\n>>date, if possible not in CW 16 and 17 (Easter holiday in Germany).\n>>\n>>Best regards\n>\n>>Willy\n../read.asp?command-open&obj=00000000D7BFCB5DF043D2119DD700805F8B95415-Mar-2000"
+}

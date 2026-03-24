@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085798617.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Solana. Rick P.",
+    "sender_email": "",
+    "recipient_name": [
+      "Sanders",
+      "Edward"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Tricker",
+      "Anthony; Kevin Osborme (E-mail); Dave Beran (E-mail); Urs Nyffeler (E-mail)"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: FW: 2001 TSRC reviewmanuscript (#57-01.#62-01)",
+    "date_sent": "",
+    "summary": "Rick Solana discusses affiliation labeling for international employees in a manuscript submission and suggests a neutral approach. The message is advisory.",
+    "body_preview": "RE: FW: 2001 TSRC reviewmanuscript (#57-01.#62-01)\nAlthough I'm not clear, my current guess would be that you should write the international affiliation, without WSA. That\neflects the fact that you are international employees, but it also is not clear about your relationship to W SA! hopefully we\nvi",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana",
+        "Edward Sanders"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Manuscript submission"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 12, 2001"
+    ]
+  },
+  "raw_text": "Bugg, Joy J.\n2085798617\nFrom:\nSolana. Rick P.\nSent:\nTuesday, June 12, 2001 3:43 PM\nTo:\nSanders, Edward\nCc:\nTricker, Anthony; Kevin Osborme (E-mail); Dave Beran (E-mail); Urs Nyffeler (E-mail)\nSubject:\nRE: FW: 2001 TSRC reviewmanuscript (#57-01.#62-01)\nAlthough I'm not clear, my current guess would be that you should write the international affiliation, without WSA. That\neflects the fact that you are international employees, but it also is not clear about your relationship to W SA! hopefully we\nvilt be clearing things like this up in the near future."
+}

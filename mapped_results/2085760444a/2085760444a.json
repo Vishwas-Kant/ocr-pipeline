@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085760444a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Beauchemin, Ed",
+    "sender_email": "",
+    "recipient_name": [
+      "Hoel",
+      "John"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: VirgInia News-Comment",
+    "date_sent": "",
+    "summary": "Ed Beauchemin responds positively to a Virginia news-related update, expressing appreciation. The message is brief.",
+    "body_preview": "RE: VirgInia News-Comment\nThank you, thank you, One should never \"Miss A Genuine Opportunity\".",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Ed Beauchemin",
+        "John Hoel"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Virginia"
+      ],
+      "PRODUCT": [
+        "News commentary"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Mardh 23, 2001"
+    ]
+  },
+  "raw_text": "----Oriqinal Message--.-\nFrom:\nBeauchemin, Ed\nSent:\nFriday, Mardh 23, 2001 8:49 AM\nTo:\nHoel, John\nSubject:\nRE: VirgInia News-Comment\nThank you, thank you, One should never \"Miss A Genuine Opportunity\"."
+}

@@ -1,0 +1,34 @@
+{
+  "file_path": "data/email/2085795712e_5713.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Solana, Rick P",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains minimal metadata without meaningful content.",
+    "body_preview": "Sent: Friday, November 09, 2001 12:20 PM",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 09, 2001"
+    ]
+  },
+  "raw_text": "2085795712E\nOriginal Message-.\nFrom:Solana, Rick P\nSent: Friday, November 09, 2001 12:20 PM"
+}

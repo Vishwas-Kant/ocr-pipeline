@@ -1,0 +1,54 @@
+{
+  "file_path": "data/advertisement/2084412882a_2883.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Food City",
+    "product": "Yal BRISTOL HOTOR",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "208442882",
+      "2199\n3300"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Monte Carlo, Food City",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "food",
+      "city",
+      "foodcit",
+      "bristolmjotor",
+      "sreedlay",
+      "cit",
+      "see",
+      "rnhardt",
+      "theag",
+      "delco"
+    ],
+    "summary": "The article discusses the upcoming event at Food City in Monte Carlo.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "RNHARDT, JR.",
+        "the AG Delco/Food City"
+      ],
+      "ORG": [
+        "Food City",
+        "Food City 250"
+      ],
+      "GPE": [
+        "Monte Carlo",
+        "Food City"
+      ],
+      "PRODUCT": [
+        "Yal BRISTOL HOTOR",
+        "SPEEDWAY"
+      ]
+    }
+  },
+  "raw_text": "32\nI\n208442882A\nFOODCIT\nBRISTOLMJOTOR\nSREEDLAY\nFridayAugysf2199\n3300\nFOOD\nCIT\nC\n5napom\nSee\nRNHARDT, JR. and theAG Delco/Food CityMonte Carlo\ngo for the\nwhen the green flag drops of the Food City 250 on Friday night!\nAnd be sure\nto stock-up\nFood City\nls the Omicial\nbefore.the\nSupenmarket of\nrace with these\nunbeatable\nYal\nBRISTOL HOTOR\nSPEEDWAY"
+}

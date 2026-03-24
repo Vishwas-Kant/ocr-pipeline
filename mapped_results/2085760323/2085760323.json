@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085760323.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Randolph",
+      "Jennifer"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Conference Calli",
+    "date_sent": "",
+    "summary": "John Hoel acknowledges a message from Jennifer Randolph with a brief response. The email is minimal.",
+    "body_preview": "RE: Conference Calli\nhanks.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Jennifer Randolph"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Conference call"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 19, 2001"
+    ]
+  },
+  "raw_text": "2085760323\nHoel,John\nFrom:\nHoel, John\nSent:\nMonday, March 19, 2001 8:21 AM\nTo:\nRandolph, Jennifer\nSubject:\nRE: Conference Calli\nhanks."
+}

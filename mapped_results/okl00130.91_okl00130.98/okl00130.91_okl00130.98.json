@@ -1,0 +1,41 @@
+{
+  "file_path": "data/advertisement/okl00130.91_okl00130.98.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Is Cigarette",
+    "product": "",
+    "tagline": "Answers to the most asked questions about cigarettes.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "sides",
+      "answers",
+      "most",
+      "asked",
+      "questions",
+      "about",
+      "cigarettes",
+      "confidentlal",
+      "cigarette",
+      "advertising"
+    ],
+    "summary": "Confidentially answers questions about cigarettes, emphasizing their advertising as a major reason for smoking.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "ION"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "Answers to the most asked questions about cigarettes.\nCONFIDENTLAL:\nIS CIGARETTE\nADVERTISING\nA MAJOR REASON\nION\nWHY KIDS SMOKE?\nNO.\nTIMN 338824\nWEIGH BOTH SIDES BEFORE YOU TAKE SIDES."
+}

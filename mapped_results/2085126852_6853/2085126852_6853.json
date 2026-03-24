@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085126852_6853.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Mohmann, Christine",
+    "sender_email": "",
+    "recipient_name": [
+      "Culley",
+      "Liz"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "World Class CA",
+    "date_sent": "",
+    "summary": "Christine Mohrmann discusses a corporate affairs project aimed at improving strategic capabilities and learning from best practices. She references collaboration, research efforts, and upcoming discussions.",
+    "body_preview": "World Class CA\nLrld\nCA Fintu\n7\n1-)53./2ldcas\nCSA\ny\nOur conference call has been confirmbd fbr Monday, however J. Lenzi would also like to\nparticipate because he believes he may benefit from the conversation. If you are ok with\nthis, then I will be in his office instead (8 \u2013 011 - 41 21 618 4588) or",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Christine Mohrmann",
+        "Liz Culley",
+        "Jack Lenzi",
+        "Bob May",
+        "David",
+        "Kevin"
+      ],
+      "ORG": [
+        "PM USA",
+        "PMI"
+      ],
+      "GPE": [
+        "London"
+      ],
+      "PRODUCT": [
+        "Corporate Affairs project",
+        "CSR strategy"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "a couple of emails from Bob May"
+    ],
+    "mentioned_dates": [
+      "November 01, 2001"
+    ]
+  },
+  "raw_text": "A5ocichelcbut\nCulley, Liz\ncse\"/niin/ale\nFrom:\nMohmann, Christine\n2Aho\nSent:\nThursday, November 01, 2001 12:36 PM\nTo:\nCulley, Liz\n5kFc\n= CA ftin-Bus\nSubject:\nWorld Class CA\nLrld\nCA Fintu\n7\n1-)53./2ldcas\nCSA\ny\nOur conference call has been confirmbd fbr Monday, however J. Lenzi would also like to\nparticipate because he believes he may benefit from the conversation. If you are ok with\nthis, then I will be in his office instead (8 \u2013 011 - 41 21 618 4588) or we'll give you a call.\nTo give a little more background on the world Class Corporate Affairs project, I've attached\na couple of emails from Bob May. The first explains the project, including the Sales\npresentation, which we are using as a base. The second email note is a result of our\nmeeting when we looked at each function and decided what was working and what is not.\nAs a group, we are looking at how to make the Corporate Affairs organization \"the best\" in\nthe world and really focus on \"how\" we do things. we thought that we did not have enough\ninformation to really determine \"world class\" so we have gone back to the drawing board\nand are researching different areas.\nJack forwarded me the information you sent to him. I found it all very helpful especially\nthe presentation on \"Footprints\" and the \"how\". Corporate Responsibility does not seem to\nbe an area that this company has really focused on achieving in a strategic way. we do bits\nhere and there, but it is not what it could be.\nFor the short term, Jack will be trying to learn more about what you and PM USA has\nachieved, pitch/work with Don to decide what PMI should be doing. The WCCA needs to\nplan how PMI can do this via strategy/tactics - what do we need to do? For example, one\nstrategy may be to set-up a group to research how other companies make this part of their\nbusiness. As you know, this is a major project and not a two week assignment.\nIf I remember correctly, this past year you and others met with other companies in London\non CSR. My initial thought in contacting you was to hear more about what you learned\nabout from these companies that helped you in your work (Did they do things differently\nthat you could adapt to PM USA achieve your goals?). However, now that I provided you\nmore information on the project and you will be looking through your work, there may be\nother things you think will assist me in this project.\nThanks for thinking of me during your meeting on issues tracking. I will reach out to\nDavid/Kevin if I don't hear from them.\nIf you have any questions or comments\nme know. Otherwise Tll talk with you on\nMonday.\nB\nMinusam\n2085126852\n.BSR\nPn=1UsA\nCAMeti\nBAT\nChris Mohrmann\nu\n2ns+\n-2-10\u03b3x5.\n31"
+}

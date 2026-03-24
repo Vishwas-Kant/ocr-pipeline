@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085786116a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Tovar, David",
+    "sender_email": "",
+    "recipient_name": [
+      "Berlind",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: The Hill chat",
+    "date_sent": "",
+    "summary": "David Tovar shares instructions for an online chat with The Hill and mentions ongoing coordination with a contact. The message is operational.",
+    "body_preview": "Here are the instructions for the e-chat. I am calling the contact at The Hill right now\nand will call you with an update.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "David Tovar",
+        "Mark Berlind"
+      ],
+      "ORG": [
+        "The Hill"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "E-chat instructions"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 14, 2002"
+    ]
+  },
+  "raw_text": "-----Oriqinal Message-----\nFrom: Tovar, David\nSent: Monday, January 14, 2002 9:48 AM\nTo: Berlind, Mark\nSubject: FW: The Hill chat\nHere are the instructions for the e-chat. I am calling the contact at The Hill right now\nand will call you with an update."
+}

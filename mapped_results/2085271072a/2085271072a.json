@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085271072a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "-Original Message--",
+    "sender_email": "",
+    "recipient_name": [
+      "RE: Print Estlmate Explanation"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "To:",
+    "date_sent": "",
+    "summary": "Lauren Finster expresses disappointment with a print estimate explanation and proposes proceeding with communication to Suzanne. The message reflects feedback on documentation quality.",
+    "body_preview": "RE: Print Estlmate Explanation\nSampsonSteveF.\nDisappointing..I gathered she was going to put together more of a memo. What she provided is not much more than\nwhat's typically captured on the estimate cover page. Im comfortable moving ahead with a note to Suzanne, are you?",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Lauren Finster",
+        "Steve Sampson",
+        "Suzanne"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Print estimate"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 17, 2001"
+    ]
+  },
+  "raw_text": "From:\n-Original Message--\nFinster, Lauren E.\nSent:\nManday, December 17, 2001 5:04 PM\nSubject:\nTo:\nRE: Print Estlmate Explanation\nSampsonSteveF.\nDisappointing..I gathered she was going to put together more of a memo. What she provided is not much more than\nwhat's typically captured on the estimate cover page. Im comfortable moving ahead with a note to Suzanne, are you?"
+}

@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085124673b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Hayes",
+      "Kim"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Goodman",
+      "Taryn H"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Contract Numbers",
+    "date_sent": "",
+    "summary": "Karen Chaikin asks Kim Hayes to clarify whether a contract number corresponds to a parenting teens initiative or a parent brochure. The message is brief and seeks clarification.",
+    "body_preview": "RE: Contract Numbers\nIs the JLJ number for Parenting Teens or the new number for the Parent Brochure?\nKC\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Kim Hayes",
+        "Taryn Goodman"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Parenting Teens",
+        "Parent Brochure"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 29, 2001"
+    ]
+  },
+  "raw_text": "Chaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nWednesday, August 29, 2001 3:29 PM\nTo:\nHayes, Kim\nCc:\nGoodman, Taryn H\nSubject:\nRE: Contract Numbers\nIs the JLJ number for Parenting Teens or the new number for the Parent Brochure?\nKC\nYouth Smoking Prevention"
+}

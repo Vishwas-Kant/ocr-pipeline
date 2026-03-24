@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085115396b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Daragan",
+      "Karen M"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: draft proposal",
+    "date_sent": "",
+    "summary": "Eric Ostern asks Karen Daragan to discuss a draft proposal before responding to Greg. He raises concerns about budget estimates, the RFP process, and the proposed timeline for board discussions.",
+    "body_preview": "FW: draft proposal\nImportance: High\nKarenSee note below from Greg. We need to discuss before I get back to him and I know that tomorrow is tight but is there\nanyway we can do it then????\nThree topline thougts on my end:\n1) Budget breakdown--I thought it would be more along the lines of $50-S65M but",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Karen Daragan",
+        "Greg"
+      ],
+      "ORG": [
+        "SGMA",
+        "PM YSP"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "1-4/20",
+      "February 07, 2001"
+    ]
+  },
+  "raw_text": "OrginalMessage\nFrom:\nOstem, Eric\nSent:\nWednesday, February 07, 2001 5:32 PM\nTo:\nDaragan, Karen M\nSubject:\nFW: draft proposal\nImportance: High\nKarenSee note below from Greg. We need to discuss before I get back to him and I know that tomorrow is tight but is there\nanyway we can do it then????\nThree topline thougts on my end:\n1) Budget breakdown--I thought it would be more along the lines of $50-S65M but we\"ll need him to justify.\n2) Would like to discuss the whole RFP process as I have some concerns about SGMA sending out an RFP yet the\n$$s is primarily awarded from PM YSP--maybe our best bet is to give them the funds to award and they handle i\nsoup to nuts so-to-speak. However, there are lssues if if's done that way as well.\n3) The timellne seems quite long--I thought Greg was troubleshooting his BOD and from the sound of it, there is stilt\nwork that needs to be done --which is actually ok, but I'm not sure why he has specified 3 weeks meeting w/ the BOD\n(4/1-4/20) vs. a single presentation to the BOD.\nLet me know if you think we can squoeze this in tomorrow or if our discussion needs to take place on Monday, I can\nhave MM schedule.\nEric Ostern,\nManager, Youth Smoking Prevention Programs"
+}

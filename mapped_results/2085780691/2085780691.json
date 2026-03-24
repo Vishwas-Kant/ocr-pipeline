@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085780691.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "mglenn@omm.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Legal Manual",
+    "date_sent": "",
+    "summary": "Mark Berlind forwards a legal manual for consideration while developing a training module narrative. The message is brief and advisory.",
+    "body_preview": "FW: Legal Manual\nFor your consideration as you work on the narrative for the training module.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Legal manual"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 13, 2001"
+    ]
+  },
+  "raw_text": "2085780691\nPabst, Joanne\nFrom:\nBerlind, Mark\nSent:\nTuesday. November 13, 2001 9:53 AM\nTo:\n'mglenn@omm.com'\nSubject:\nFW: Legal Manual\nFor your consideration as you work on the narrative for the training module."
+}

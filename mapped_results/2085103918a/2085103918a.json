@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085103918a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Bonhomme, Jeanne V.",
+    "sender_email": "",
+    "recipient_name": [
+      "Suydam",
+      "Loraine"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Assistance from Cigna Behavioral Health",
+    "date_sent": "",
+    "summary": "Jeanne Bonhomme thanks a colleague for assistance related to Cigna Behavioral Health. The email is brief and polite. It reflects communication.",
+    "body_preview": "RE: Assistance from Cigna Behavioral Health\nthank you Jeanne",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jeanne Bonhomme",
+        "Loraine Suydam"
+      ],
+      "ORG": [
+        "Cigna Behavioral Health"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 18, 2001"
+    ]
+  },
+  "raw_text": "Bonhomme, Jeanne V.\nFrom:\nBonhomme, Jeanne V.\nSent:\nTuesday, September 18, 2001 12:40 PM\nTo:\nSuydam, Loraine\nSubject:\nRE: Assistance from Cigna Behavioral Health\nthank you Jeanne"
+}

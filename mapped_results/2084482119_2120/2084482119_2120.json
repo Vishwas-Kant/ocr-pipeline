@@ -1,0 +1,58 @@
+{
+  "file_path": "data/advertisement/2084482119_2120.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "The Connelleys",
+    "product": "concert ticket",
+    "tagline": "ROBYN HITCHKOCK TIM KEEGAN& DEPARTURE!",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "(410)558-1880",
+      "410.337.7210",
+      "2084482119"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Love Seed Mama Jump, Dark Star Orchestra, Bloodhugger",
+    "cta": [],
+    "valid_until": [
+      "10/22/90"
+    ],
+    "keywords": [
+      "thu",
+      "oct",
+      "all",
+      "fri",
+      "band",
+      "sat",
+      "mon",
+      "star",
+      "hippos",
+      "doois"
+    ],
+    "summary": "The article is about a concert featuring various bands including Love Seed Mama Jump, Dark Star Orchestra, Bloodhugger, and The Hippos.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Mike Watt"
+      ],
+      "ORG": [
+        "The Connelleys",
+        "The Gathering",
+        "The Hippos"
+      ],
+      "GPE": [
+        "Love Seed Mama Jump",
+        "Dark Star Orchestra",
+        "Bloodhugger",
+        "The Hippos"
+      ],
+      "PRODUCT": [
+        "concert ticket"
+      ]
+    }
+  },
+  "raw_text": "AGHNGCOORENEGHMNGGRA\nBENLEEWPETERHAYES\n7015\nForInfoCal:(410)558-1880\nBONDSTREET\nSPIRITCARAVANDOGFASHIONDISCOAD\nA3130\nSIDESTAGE\nDJSHADOVwSpecial Gaest Ur Cr\nLAUGHNG\nI\n1,MIKEWATT\nFIGHTING\nTHU.OCT 7TH\nCOLORS\n22\nTHEDISMEMBERMENT PLAI\nGRAVITY\nW'OOLOURING LEARON\nW CLARKS'DITCH\nSUPERDRAG\nBENLEE\nW THE SHEILA DIVINE & THE PUT,\nROBYN HITCHKOCK TIM KEEGAN& DEPARTURE!\n28AGNOSTIC FRONTWNOINNOCENTVICTIMLESS\n29THE CIRCLE SIXANGRY POCKETS&LOST INTHE SAU\nFRI.OCT8m\nV\n30KELLYBELL BAND\nWNOV3\nTHECONNELLSwMAYRESUS\nSAT. OCT 9YH\nFat Possum Presents\nW/PITER HAYES\n4T-MODEL FORDm PAUL JONES\nNR\nNSTAIRS BAROPTN\nTABLES.FOOSBALL.CHEAPSUPS\nPAYSA\nMEEY\nWWW.93O.COIm Emter the Forum, MakeTrou\nFLETCHER'S TICKETS AVAILABLE AT ALL TICKETMASTER LOCATIONS INCLUDING THE SOUND GARDEN: PHONE CHARGE: 41O-48\nO.M.U.PATRIOT CENTER\nPRESENY\nBA.U.STUOENT UNION BOARD\nATA.U\nNDERARENA\nBALTIMORE ARENA\nWASHINGTON\nBENHIARPER\nBOB DYLAN\nNDIGO GIRS\nGETHEINNOCEANZEL\nTCRIMINALS\nPHIL LESH &.FRIEND\nBUN\nNOY\nMON.NO\nSE\nIm.P.IYVITES YOU TO OUR NEW HOME IN BALTIM\nTHIS WEEK!\nRECIER\nTHU OCT 7\nLOVE SEED MAMA JUMP \u00b7ssmDoons\nFRI\nDARK STAR ORCHIESTRA aaek oy Popular Dem\nMEATRE\nSAT\nBLOODH\nUg a Past GRATEFUL DEAD Show I Rs Entieyt9pm OoO\n512YORK RD.TOWSON.MD.410.337.7210\nIOUND GANG&GOLDFINGER\nw/ THE HIPPOS & ISABELLE'S GIFT \u00b7 TpN DOOIS\nJOINOUREMAL.\nST\nTWWW.RECHERTHEATRE.COM\nSUN\n10\nPAT MCGEE BAND W/THE GATHERINO PIELO:TOm DOON\nMON\nIOTH ANNUAL MUSIC MONTHLY ALL-STAR JA!\nCOMING FROMIM.PIN CONCERT\nBene for CYSTc FiBROss\nH1OU02O\nnat\nmueleians come Ioaeer to donate t\nTUE\nLES NUBIANS\u00b77pm Doois\nBLOODHOUND QANG&GOLDFINGE\n2\nTHE HIPPOS & 1SI\nEEBANDWTHGAERM\nGAEU\nCIESENCDE\nDINCO BISOUITS w/HVE YAANIN NOOO\nTHU\n102\nALL MIOHTY SENAT\n\u25a1\n2084482119\nBUNIO/B1\n10/00\nGODtEAD w/sovEnts\nMMETSI\nWINSNN.7\nEMETERS\nAUG\nAUSTINCIIRUNR'LE\nLUCINDA WILLIAMS\n-\nAUSTIN.TX.\nwf-very upoeial\n10/22/90\nMIENESS\n$y5.oo lneludep Ope\nALLIIPSHOWSARE ALLAGEST"
+}

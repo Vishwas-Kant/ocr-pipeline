@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085215186.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "White. Vicki",
+    "sender_email": "",
+    "recipient_name": [
+      "Conroy",
+      "Mary (Leo Burnett); Denhart",
+      "Jay (Leo Burnett);Lydon",
+      "Kristen (Leo"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Kelley",
+      "Loren L."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "ICOM Conference Call Recap",
+    "date_sent": "",
+    "summary": "Vicki White summarizes an ICOM conference call, detailing data delivery timelines, batch sizes, and contract updates. The email focuses on operational planning.",
+    "body_preview": "ICOM Conference Call Recap\nHi Everyone,\nFollowing is a re-cap of today's conference call\nICOMDelivery\nICOM will conduct the microfilm/tape preparation process by survey database, and will\nprovide batches of names at the end of October, November & December. The minimum\nbatch size is to be 250,000. Al",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Vicki White",
+        "Mary Conroy",
+        "Jay Denhart",
+        "Kristen Lydon",
+        "Loren Kelley"
+      ],
+      "ORG": [
+        "Leo Burnett",
+        "ICOM"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Conference call recap",
+        "Data batches"
+      ]
+    },
+    "action_items": [
+      "let me know if you have any questions/changes and have a great weekend"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085215186\nKelley, Loren L.\nFrom:\nWhite. Vicki\nSent:\nFriday, September 17,1999 11:05 AM\nTo:\nConroy, Mary (Leo Burnett); Denhart, Jay (Leo Burnett);Lydon, Kristen (Leo\nBurnett)\nCc:\nKelley, Loren L.\nSubject:\nICOM Conference Call Recap\nHi Everyone,\nFollowing is a re-cap of today's conference call\nICOMDelivery\nICOM will conduct the microfilm/tape preparation process by survey database, and will\nprovide batches of names at the end of October, November & December. The minimum\nbatch size is to be 250,000. All names will hopefully be delivered by the end of\nDecember (ICOM to confirm).\nICOM will provide estimated quantities/delivery dates for microfilm and tapes for each of\nthe three months, and will forward to me asap.\nOnce we receive the October microfilm & tapes, conduct MSCI Q/C, and determine\nNew/Update quantities, we will decide if there are enough names for a December \"New\nName\" recertification mailing - to include the first of 3 batches of ICOM Names only.\nProaram Set-Up Instructions\n1. ICOM will revise the estimated quantity of names for program #99128 and #99129\nand I will forward to Mary.\n2. The data tape test dump will consist of 50 randomly selected names from each of\nICOM's surveys (Spring 98, Fall 98, Spring 99).\nContract\nI willfollow-up with the 2nd draft of the contract and forward to ICOM for review.\nPlease let me know if you have any questions/changes and have a great weekend!\nThanks,\nVicki\nPage 1"
+}

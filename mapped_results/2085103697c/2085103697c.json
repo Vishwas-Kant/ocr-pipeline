@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085103697c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Bonhomme, Jeanne V.",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy",
+      "Carolyn J.; Cohen",
+      "Denise A.; Hopkins Hadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Big Apple Presentation",
+    "date_sent": "",
+    "summary": "Jeanne Bonhomme confirms that Nancy has volunteered for participation in a Big Apple presentation. The email is brief and confirms coordination. It reflects communication.",
+    "body_preview": "RE: Big Apple Presentation\nI believe Nancy already volunteered. Jeanne",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jeanne Bonhomme",
+        "Carolyn Levy",
+        "Denise Cohen",
+        "Nancy"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Big Apple Presentation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Seplember 07, 2001"
+    ]
+  },
+  "raw_text": "Bonhomme, Jeanne V.\nFrom:\nBonhomme, Jeanne V.\nSent:\nFriday, Seplember 07, 2001 9:36 AM\nTo:\nLevy, Carolyn J.; Cohen, Denise A.; Hopkins Hadel, Linda L.\nSubject:\nRE: Big Apple Presentation\nI believe Nancy already volunteered. Jeanne"
+}

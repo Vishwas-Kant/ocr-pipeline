@@ -1,0 +1,56 @@
+{
+  "file_path": "data/advertisement/2084420981_0982.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Harveys",
+    "product": "Trivia Games",
+    "tagline": "DENVER, CO.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "303-422-6575",
+      "303-798-1167",
+      "(303)582-0810",
+      "2084420981",
+      "303-293-3540"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Casino",
+    "cta": [],
+    "valid_until": [
+      "1/27/00"
+    ],
+    "keywords": [
+      "casino",
+      "black",
+      "hawk",
+      "free",
+      "great",
+      "walttoae",
+      "wheneve",
+      "harveys",
+      "wagon",
+      "wheel"
+    ],
+    "summary": "A promotional ad for a casino featuring trivia games and cash prizes.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Walttoae"
+      ],
+      "ORG": [
+        "Harveys"
+      ],
+      "GPE": [
+        "Casino"
+      ],
+      "PRODUCT": [
+        "Trivia Games",
+        "Cash Prizes"
+      ]
+    }
+  },
+  "raw_text": "8:00 am\n12:00\n4:00pm\n8:00pm1\nWalttoae\n9.00am\n1:00\npm\n5:00pm\n9.00pem\n10:00 am\npm\nWheneve\n11:00 am\n200\npm\n6:00 pm\n10:00pm\n3:00\npn\n7:00prm\n11:00pm\nHarveys\n303-422-6575\nWagon Wheel Hotel/Casino\nomewin\nONTRALCITY.COLORADO\nOUSANDS\na S2O bain Addond Sanpede LrrininL\nRoundeserwce 1o Haveys in Cmtr CtyisFEE.U\nMourdn.Cd303-798-1167orindosnaton\ne5chba\nEDOLLARS\nat the\nRICHMAN\n/\nCASINO\n10JRieManSGoBlackHaw\nI\nREDDOHLY\nCASINO\u5fc5\nSunday, anuary 30,2000 SUPERB0WLXXXIV\nRBSTUARANT\nTITANS VS.RAMS\n\"Where the Fun Starts and the Winning Begins'\n25 TVs-Trivia Durine Game \u2022 Cash & Prize Giveaways\nCut this ad out for\nAo/\nBull Durham Saloen & Casino\n110 Main Streef Black Hawk, Co(303)582-0810\non y\n2084420981\nJOIN OUR SLOTCLUB RECIEVE FREE GIFT\n\"ant\none coupoi\nvarties of 4\nGreat Food \u2022 Great Customer Servic\nINTERESTED INADVERTISING\nFull Service Restau\nKAMELRED3C#266\nPrime Rib Dit\nWESTWORD\nCALL303-293-3540\nFree Self Parking. Both Sides\nDENVER, CO.\nUpper Black Hawk on Your W\n1/27/00\n530Gregory\u00b7Blac"
+}

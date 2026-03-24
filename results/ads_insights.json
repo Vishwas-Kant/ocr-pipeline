@@ -1,0 +1,286 @@
+{
+    "total_documents": 2516,
+    "document_type_distribution": {
+        "advertisement": 2460,
+        "email": 56
+    },
+    "ad_count": 2460,
+    "top_brands": [
+        {
+            "value": "Minnesota Tobacco Document Depository",
+            "count": 41
+        },
+        {
+            "value": "Surgeon General",
+            "count": 35
+        },
+        {
+            "value": "Virginia Slims",
+            "count": 27
+        },
+        {
+            "value": "Marlboro",
+            "count": 22
+        },
+        {
+            "value": "Viceroy",
+            "count": 17
+        },
+        {
+            "value": "FDA",
+            "count": 17
+        },
+        {
+            "value": "Cigarettes",
+            "count": 16
+        },
+        {
+            "value": "Tobacco Company",
+            "count": 16
+        },
+        {
+            "value": "Cigarette Company",
+            "count": 13
+        },
+        {
+            "value": "Parliament",
+            "count": 12
+        },
+        {
+            "value": "Merit",
+            "count": 12
+        },
+        {
+            "value": "Winston",
+            "count": 11
+        },
+        {
+            "value": "Camels",
+            "count": 11
+        },
+        {
+            "value": "Belair",
+            "count": 10
+        },
+        {
+            "value": "Philip Morris",
+            "count": 9
+        },
+        {
+            "value": "Kent",
+            "count": 9
+        }
+    ],
+    "top_offers": [
+        {
+            "value": "coupon today",
+            "count": 6
+        },
+        {
+            "value": "save 25",
+            "count": 3
+        },
+        {
+            "value": "code and",
+            "count": 3
+        },
+        {
+            "value": "$3 off",
+            "count": 2
+        },
+        {
+            "value": "save $1.75",
+            "count": 2
+        },
+        {
+            "value": "get 6",
+            "count": 2
+        },
+        {
+            "value": "coupon below",
+            "count": 2
+        },
+        {
+            "value": "$2 off",
+            "count": 2
+        },
+        {
+            "value": "code\\njun810",
+            "count": 1
+        },
+        {
+            "value": "coupon expires",
+            "count": 1
+        },
+        {
+            "value": "coupon\\ncode2033",
+            "count": 1
+        },
+        {
+            "value": "$2.00 off",
+            "count": 1
+        },
+        {
+            "value": "save 75",
+            "count": 1
+        },
+        {
+            "value": "coupon\\nexpires",
+            "count": 1
+        },
+        {
+            "value": "$1 off",
+            "count": 1
+        }
+    ],
+    "top_ctas": [
+        {
+            "value": "discover",
+            "count": 33
+        },
+        {
+            "value": "exclusive",
+            "count": 22
+        },
+        {
+            "value": "call us",
+            "count": 11
+        },
+        {
+            "value": "claim",
+            "count": 11
+        },
+        {
+            "value": "redeem",
+            "count": 6
+        },
+        {
+            "value": "checkout",
+            "count": 6
+        },
+        {
+            "value": "learn more",
+            "count": 4
+        },
+        {
+            "value": "dont miss",
+            "count": 3
+        },
+        {
+            "value": "money back",
+            "count": 3
+        },
+        {
+            "value": "money-back",
+            "count": 3
+        },
+        {
+            "value": "hurry",
+            "count": 3
+        },
+        {
+            "value": "don't miss",
+            "count": 2
+        },
+        {
+            "value": "register",
+            "count": 2
+        },
+        {
+            "value": "enroll",
+            "count": 2
+        },
+        {
+            "value": "find out more",
+            "count": 2
+        },
+        {
+            "value": "order today",
+            "count": 2
+        }
+    ],
+    "top_keywords_ads": [
+        {
+            "value": "cigarette",
+            "count": 290
+        },
+        {
+            "value": "tar",
+            "count": 278
+        },
+        {
+            "value": "surgeon",
+            "count": 266
+        },
+        {
+            "value": "general",
+            "count": 249
+        },
+        {
+            "value": "warning",
+            "count": 217
+        },
+        {
+            "value": "smoking",
+            "count": 216
+        },
+        {
+            "value": "taste",
+            "count": 206
+        },
+        {
+            "value": "smoke",
+            "count": 182
+        },
+        {
+            "value": "new",
+            "count": 133
+        },
+        {
+            "value": "camel",
+            "count": 114
+        },
+        {
+            "value": "low",
+            "count": 86
+        },
+        {
+            "value": "lights",
+            "count": 73
+        },
+        {
+            "value": "not",
+            "count": 69
+        },
+        {
+            "value": "winston",
+            "count": 68
+        },
+        {
+            "value": "camels",
+            "count": 66
+        }
+    ],
+    "email_count": 56,
+    "intent_distribution": {
+        "spam": 2,
+        "acknowledgment": 5,
+        "other": 30,
+        "notification": 2,
+        "complaint": 5,
+        "promotion": 12
+    },
+    "sentiment_distribution": {
+        "neutral": 55,
+        "positive": 1
+    },
+    "urgency_distribution": {
+        "medium": 53,
+        "high": 3
+    },
+    "top_keywords_emails": [],
+    "top_senders": [],
+    "avg_ocr_confidence": 0.8102,
+    "avg_processing_time_ms": 47181.0,
+    "error_count": 6
+}

@@ -1,0 +1,54 @@
+{
+  "file_path": "data/advertisement/2084412871.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "GPC",
+    "product": "Double Quick",
+    "tagline": "UALITY&VALUE?",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "1-800-341-5211",
+      "2084412871"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Cigarettes",
+    "cta": [
+      "call us"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "find",
+      "stores",
+      "gpc",
+      "ooking",
+      "uality",
+      "value",
+      "then",
+      "ask",
+      "gpci",
+      "out"
+    ],
+    "summary": "Offering discounts on GPC cigarettes, including Double Quick and Circle K@.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Dodge's Storey"
+      ],
+      "ORG": [
+        "GPC"
+      ],
+      "GPE": [
+        "Cigarettes"
+      ],
+      "PRODUCT": [
+        "Double Quick",
+        "Circle K@",
+        "GPC"
+      ]
+    }
+  },
+  "raw_text": "OOKING\nFOR\nD\nUALITY&VALUE?\nThen ask for GPCI Find out why GPChas becomea\nbest-selling brand ineven more stores across Americal\nGPC is available at many fine stores like these:\nCheap Cigs\nDouble Quick\nCircle K@\nExxonExpressShops\nDodge'sStorey\nofNorth Miss.\nSavings Station\nIf you can't find GPC, call us at\n1-800-341-5211forthestorenearestvou\n[]\n2084412871\nSURGEON GENFRAL'S WARNING: Ouitting Smoking\nNow Greatly Reduces Serious Risks to Your Health\nr0Sgaye"
+}

@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085122884.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hopkins Hadel, Linda L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Manning. Michelle P."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Robert DeSimone Interview re: Denise Cohen",
+    "date_sent": "",
+    "summary": "Linda Hopkins forwards a request regarding a Robert DeSimone interview related to Denise Cohen and asks Michelle Manning to respond. The message is brief and directive.",
+    "body_preview": "FW: Robert DeSimone Interview re: Denise Cohen\nPlease respond for me.\nLinda Hadel Hopkins\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins Hadel",
+        "Michelle Manning",
+        "Robert DeSimone",
+        "Denise Cohen"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Interview"
+      ]
+    },
+    "action_items": [
+      "respond for me"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 09, 2001"
+    ]
+  },
+  "raw_text": "2085122884\nHopkins Hadel, Linda L.\nFrom:\nHopkins Hadel, Linda L.\nSent:\nThursday, August 09, 2001 1:58 PM\nTo:\nManning. Michelle P.\nSubject:\nFW: Robert DeSimone Interview re: Denise Cohen\nPlease respond for me.\nLinda Hadel Hopkins\nYouth Smoking Prevention"
+}

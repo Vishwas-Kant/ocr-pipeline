@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085136814a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Hubbard",
+      "Jennifer S."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Grde K \"We Card\" payment",
+    "date_sent": "",
+    "summary": "Kevin Roche outlines requirements related to We Card signage for Circle K, including permissions, supply status, and cost comparisons. The message is detailed and operational.",
+    "body_preview": "Grde K \"We Card\" payment\nJenny,\nAfter speaking with Elisa about Circle K, she asked me to follow up with you a few things.\n1. We need to see a copy of the permission tetter from the we card\" coalition to Circle K allowing\nthem to create their own\"we card\" signage.\n2. Are we currently supplying any \"",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kevin Roche",
+        "Jennifer Hubbard",
+        "Elisa"
+      ],
+      "ORG": [
+        "Circle K",
+        "We Card Coalition"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "We Card signage"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 17, 2001"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nRodhe, Kevin\nSent:\nThursday, May 17, 2001 5:53 PM\nTo: Hubbard, Jennifer S.\nSubject:\nGrde K \"We Card\" payment\nJenny,\nAfter speaking with Elisa about Circle K, she asked me to follow up with you a few things.\n1. We need to see a copy of the permission tetter from the we card\" coalition to Circle K allowing\nthem to create their own\"we card\" signage.\n2. Are we currently supplying any \"we card\" signage to Circle K?\n3. We would like to take a look at these newly created we card graphics.\n4. We need to determine the average per store cost of our \"we card\" signage vs. the $4 Circle K is\nproposing.\nLet me know if you need my heip with any of this. Talk to you soon.\nKevin Roche\nFinance - National Accounts\n917-663-2856"
+}

@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/3000107245.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "WWRW PHILIP MCRRIS USA",
+    "product": "Carcinoma pulmonar",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Fumadores",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "del",
+      "philip",
+      "morris",
+      "usa",
+      "cualofarmomento",
+      "bueno",
+      "para",
+      "evitar",
+      "que",
+      "los"
+    ],
+    "summary": "Advertencia sobre el riesgo de fumar y la enfermedad pulmonar, coraz\u00f3n y enfisema.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Philip Morris USA"
+      ],
+      "ORG": [
+        "WWRW PHILIP MCRRIS USA"
+      ],
+      "GPE": [
+        "Fumadores"
+      ],
+      "PRODUCT": [
+        "Carcinoma pulmonar",
+        "Coraz\u00f3n",
+        "Enfisema"
+      ]
+    }
+  },
+  "raw_text": "CUALOFARMOMENTO ES BUENO\n\u00a92000 Philip Morris USA\nPARA EVITAR QUE LOS JOVENES FUMEN\nPHILIP MORRIS USA\nwwrwphilipmcrrisusa.uorm\nADVERTENCIA DEL CIRUJANO GENERAL: Fumar Causa Cancer del Pulmon, Enfermedades del Coraz\u00f3n y Enfisema."
+}

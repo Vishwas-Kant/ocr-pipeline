@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2505487185c_7186.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "-Original MossageDempsey, Ruth",
+    "sender_email": "",
+    "recipient_name": [
+      "Cc:"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Walk",
+      "Roger; Sancders",
+      "Edward"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:CO",
+    "date_sent": "",
+    "summary": "Ruth Dempsey informs that a meeting occurred but certain topics were deferred to a follow-up session. The message is informational.",
+    "body_preview": "RE:CO\nJust to let you know - we did have the meeting .... but we didn't get a chance to discuss CO - we will\nbe continueing the discussions next Wednesday (Mar 3), after which I will let you know the outcome.\nwith kind regards\n2",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Ruth Dempsey"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting discussion"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "From:\n-Original MossageDempsey, Ruth\nSent:\nDavies, Bruce D.\nFriday.February\n26.19993:43PM\nTo:\nCc:\nWalk, Roger; Sancders, Edward\nSubject:\nRE:CO\nJust to let you know - we did have the meeting .... but we didn't get a chance to discuss CO - we will\nbe continueing the discussions next Wednesday (Mar 3), after which I will let you know the outcome.\nwith kind regards\n2"
+}

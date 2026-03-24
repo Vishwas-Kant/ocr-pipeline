@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085795846d_5847.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Solana, Rick P.",
+    "sender_email": "",
+    "recipient_name": [
+      "Tricker. Anchony"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Patskan"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Pending lung Ca study / product design",
+    "date_sent": "",
+    "summary": "Rick Solana requests scheduling a conference call to discuss findings related to a lung cancer study and product design. The message is operational.",
+    "body_preview": "Joy.\nCouid you please set up a conferencc call to discuss the findings of this work with the\n1",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana",
+        "Anthony Tricker"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Lung cancer study"
+      ]
+    },
+    "action_items": [
+      "set up a conferencc call to discuss the findings of this work with the"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "Noverber 09, 2001"
+    ]
+  },
+  "raw_text": "- \u2212 -\u2212OriginalMessage==.\nFrom: Solana, Rick P.\nSert: Friday.Noverber 09, 2001 12:20 PM\nTo: Tricker. Anchony\nCc:Patskan,\nGeorgeJ.; Bugg. Joy J.; Walk, Roger A.; Sanders, Edward;\nReininghaus, Wolf\nSubject: RE: Pending lung Ca study / product design\nJoy.\nCouid you please set up a conferencc call to discuss the findings of this work with the\n1"
+}

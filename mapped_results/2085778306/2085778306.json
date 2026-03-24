@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085778306.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Johns, Sharleen",
+    "sender_email": "",
+    "recipient_name": [
+      "L;Han",
+      "Vic; Haris",
+      "Peter L (PLH); Heck",
+      "Hank; Krigbaum",
+      "Stephen; Lindheim",
+      "Jarmes (JL): McKeithan",
+      "Patti; Merlo",
+      "EBen;"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "THE DIAL IN NUMBERS FOR THIS CALL ON WEDNESDAY, OCTOBER 6TH AT 9:OO A.M. EASTERN TIME ARE AS",
+    "date_sent": "",
+    "summary": "Sharleen Johns provides dial-in details for a conference call related to the Website Taskforce and Global Corporate Affairs members. The message is logistical.",
+    "body_preview": "THE DIAL IN NUMBERS FOR THIS CALL ON WEDNESDAY, OCTOBER 6TH AT 9:OO A.M. EASTERN TIME ARE AS\nFOLLOWS:\nTOLL FREE WTHIN THE U.S. 1-800-242-7055\nINTERNATIONALCALLERS: 1-423-523-7899\nPARTICIPANTCODE:256367",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Sharleen Johns"
+      ],
+      "ORG": [
+        "Global Corporate Affairs"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Conference call"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 04, 1999"
+    ]
+  },
+  "raw_text": "Original Message--\nFrom:\nJohns, Sharleen\nSent:\nKeane,Denise: Dangoor, David:Greenberg,David:Adkins, Cart: Berind, Mark:Donner,Jonathan Gussle, Gloria:Gannon, Sean\nMonday, October 04, 1999 12:40 PM\nTo:\nL;Han, Vic; Haris, Peter L (PLH); Heck, Hank; Krigbaum, Stephen; Lindheim, Jarmes (JL): McKeithan, Patti; Merlo, EBen;\nMichaelchuck, Ken; Mudd Michaet Nicol David:Pleil, Michael E.:Purceil Clare;Rolfi, Nicholas;Smlth,Owen; Burrer, Wendy:\nCelentano, Clodoaido;Collamore,Tom;Davies,David; Haris, Don; Imai, Shinichiro; Knox,George; Laufer, David;Liebengood,\nHoward; Leiber, Cathy;Unehan, Kathleen; Parrish, Steve; Poole, Jay; Scruggs, John; White, Andrew, White, Andrew;White,\nRE: WEBSITE TASKFORCE AND GLOBAL CORP. AFFAIRS MEMBERS\nAndrew;Woodward.Eilis;WindholzEnic\nSubject:\nTHE DIAL IN NUMBERS FOR THIS CALL ON WEDNESDAY, OCTOBER 6TH AT 9:OO A.M. EASTERN TIME ARE AS\nFOLLOWS:\nTOLL FREE WTHIN THE U.S. 1-800-242-7055\nINTERNATIONALCALLERS: 1-423-523-7899\nPARTICIPANTCODE:256367"
+}

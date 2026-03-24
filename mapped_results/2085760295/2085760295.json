@@ -1,0 +1,51 @@
+{
+  "file_path": "data/email/2085760295.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Walsh",
+      "Molly; Turmer",
+      "Henry",
+      "Smith",
+      "Dan"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Petty.Willa; Sutton",
+      "Joann (FGA); Persekian",
+      "Kelly"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: RGA Calendar of Events",
+    "date_sent": "",
+    "summary": "John Hoel confirms his availability for specific dates related to an RGA calendar event. The message is brief.",
+    "body_preview": "RE: RGA Calendar of Events\nThe 23rd and 26th work for me.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Molly Walsh",
+        "Henry Turner",
+        "Dan Smith"
+      ],
+      "ORG": [
+        "RGA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Calendar event"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 13, 2001"
+    ]
+  },
+  "raw_text": "2085760295\nHoel, John\nFrom:\nHoel, John\nSent:\nTuesday, March 13, 2001 3:17 PM\nTo:\nWalsh, Molly; Turmer, Henry, Smith, Dan\nCc:\nPetty.Willa; Sutton, Joann (FGA); Persekian, Kelly\nSubject:\nRE: RGA Calendar of Events\nThe 23rd and 26th work for me."
+}

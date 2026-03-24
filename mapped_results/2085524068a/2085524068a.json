@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085524068a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Alison, Jo",
+    "sender_email": "",
+    "recipient_name": [
+      "Monday",
+      "Merch 26",
+      "2001 2:06 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Importance: High",
+    "date_sent": "",
+    "summary": "Jo Allison informs Kevin Osborne about resignation letters submitted to TIRL and asks if copies are needed. The message provides status information.",
+    "body_preview": "Importance: High\nPW: TTTL\n9085524068A\nKevin: Just FYI- Dick sent a letter of resignation to TIrL. stating Jane Lewis as his replacement. Also, Ken Podraza\ndid the same stating Mary Ellen Counts as his replacement. I don't believe you need to do anything. Do you want\ncopies of these letters?\nJo",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jo Allison",
+        "Kevin Osborne",
+        "Jane Lewis",
+        "Ken Podraza",
+        "Mary Ellen Counts"
+      ],
+      "ORG": [
+        "TIRL"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Resignation letters"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "*-\n.riginal Message-.\nFrom:\nAlison, Jo\nSent:\nTo:\nMonday, Merch 26, 2001 2:06 PM\nOsborme, Kevin (PMMC Legal)\nSubject:\nImportance: High\nPW: TTTL\n9085524068A\nKevin: Just FYI- Dick sent a letter of resignation to TIrL. stating Jane Lewis as his replacement. Also, Ken Podraza\ndid the same stating Mary Ellen Counts as his replacement. I don't believe you need to do anything. Do you want\ncopies of these letters?\nJo"
+}

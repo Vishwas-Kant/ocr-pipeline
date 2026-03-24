@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085802860.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "LeVan, Suzanne",
+    "sender_email": "",
+    "recipient_name": [
+      "Maggio",
+      "Melinda K."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Roles & Initiatives",
+    "date_sent": "",
+    "summary": "Suzanne LeVan shares her roles and initiatives and asks if any additional information is needed. The message is brief.",
+    "body_preview": "Roles & Initiatives\nnole Initiatives.dcc\nHere's my role & my initiatives.\n'm working on the Parliament story.\no I owe you anything else??\nSuzanne",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Suzanne LeVan",
+        "Melinda Maggio"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Initiatives document"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 18, 2002"
+    ]
+  },
+  "raw_text": "2085802860\nLeVan, Suzanne\nFrom:\nLeVan, Suzanne\nSent:\nFriday, January 18, 2002 5:31 PM\nTo:\nMaggio, Melinda K.\nSubject:\nRoles & Initiatives\nnole Initiatives.dcc\nHere's my role & my initiatives.\n'm working on the Parliament story.\no I owe you anything else??\nSuzanne"
+}

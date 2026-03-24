@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085726613b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cohen, Denise A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Jannetta",
+      "Susan"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Lunch now?",
+    "date_sent": "",
+    "summary": "Denise Cohen asks Susan Jannetta if she is available for lunch at the moment. The message is brief and informal.",
+    "body_preview": "Lunch now?\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise Cohen",
+        "Susan Jannetta"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Lunch"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 13, 2001"
+    ]
+  },
+  "raw_text": "Cohen, Denise A.\nFrom:\nCohen, Denise A.\nSent:\nTuesday, November 13, 2001 12:37 PM\nTo:\nJannetta, Susan\nSubject:\nLunch now?\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

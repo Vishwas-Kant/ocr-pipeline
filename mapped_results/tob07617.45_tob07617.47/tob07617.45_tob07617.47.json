@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/tob07617.45_tob07617.47.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Minnesota Tobacco Association",
+    "product": "tobacco",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Minneapolis",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "confidential",
+      "minnesota",
+      "tobacco",
+      "litigation",
+      "helping",
+      "teenagers",
+      "decide",
+      "ads",
+      "media",
+      "plan"
+    ],
+    "summary": "Minneapolis tobacco litigation",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Tobacco Litigation"
+      ],
+      "ORG": [
+        "Minnesota Tobacco Association"
+      ],
+      "GPE": [
+        "Minneapolis"
+      ],
+      "PRODUCT": [
+        "tobacco"
+      ]
+    }
+  },
+  "raw_text": "CONFIDENTIAL:\nMINNESOTA TOBACCO LITIGATION\n\"HELPING TEENAGERS DECIDE\"\nADS AND MEDIA PLAN\nTIMN 175891\n.2"
+}

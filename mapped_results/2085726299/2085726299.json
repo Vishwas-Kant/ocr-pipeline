@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085726299.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cohen, Denise A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Carraro",
+      "Tara"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Voice Over",
+    "date_sent": "",
+    "summary": "Denise A. Cohen responds regarding a voice-over request, indicating the list is not needed for now. She provides her contact details and affiliation with Youth Smoking Prevention.",
+    "body_preview": "RE: Voice Over\nThanks so much, I don't think we need that list, but I'll let you know if it changes.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise A. Cohen",
+        "Tara Carraro"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085726299\nCohen, Denise A.\nFrom:\nCohen, Denise A.\nSent:\nThursday, October 18,2001 3:29 PM\nTo:\nCarraro, Tara\nSubject:\nRE: Voice Over\nThanks so much, I don't think we need that list, but I'll let you know if it changes.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

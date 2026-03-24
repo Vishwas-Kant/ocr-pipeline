@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085125246.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Goodman",
+      "Taryn H"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: CEDit transmittal",
+    "date_sent": "",
+    "summary": "Karen Chaikin asks Taryn Goodman to incorporate additional edits into a transmittal document, specifically adding a paragraph regarding content considerations. The message is directive and brief.",
+    "body_preview": "RE: CEDit transmittal\nTaryn,\nI've made some edits. You need to insert the paragraph about developing copy with content PM may\nnot agree with, etc.\nCEDet Tracsnltal\nlelerdoc\nthanks.\nKC\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Taryn Goodman"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Transmittal document"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 21, 2001"
+    ]
+  },
+  "raw_text": "2085125246\nChaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nFriday, September 21, 2001 5:11 PM\nTo:\nGoodman, Taryn H\nSubject:\nRE: CEDit transmittal\nTaryn,\nI've made some edits. You need to insert the paragraph about developing copy with content PM may\nnot agree with, etc.\nCEDet Tracsnltal\nlelerdoc\nthanks.\nKC\nYouth Smoking Prevention"
+}

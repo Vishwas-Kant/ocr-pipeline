@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085794209.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Bumiey, Harold G.",
+    "sender_email": "",
+    "recipient_name": [
+      "Crowe",
+      "Frank"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Harold Burnley follows up on recommendations for handling PPP in large projects and seeks input from a colleague. The message is brief.",
+    "body_preview": "Crowe,Frank\nFrank,\nfust following up on the recommendation for handling PPP on large projects.\nrhanks\nHaroid",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Harold Burnley",
+        "Frank Crowe"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "PPP handling"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085794209\nTownsend, SueV.\nFrom:\nBumiey, Harold G.\nSent:\nWednesday. March 07. 2001 11:43 AM\nTo:\nCrowe,Frank\nFrank,\nfust following up on the recommendation for handling PPP on large projects.\nrhanks\nHaroid"
+}

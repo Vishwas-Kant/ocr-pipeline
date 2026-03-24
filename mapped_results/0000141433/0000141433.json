@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/0000141433.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Barclays",
+    "product": "Cigareme Soling Is Oangerts",
+    "tagline": "The pleasure is back.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "521006460"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "The Surgoon Generaf Nas Deceraintd",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "barclay",
+      "tar",
+      "firee",
+      "smotar",
+      "pleasure",
+      "back",
+      "waming",
+      "surgoon",
+      "generaf",
+      "nas"
+    ],
+    "summary": "Barclays announces new products, including a cigar Soling Is Oangerts.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "King's 100"
+      ],
+      "ORG": [
+        "Barclays"
+      ],
+      "GPE": [
+        "The Surgoon Generaf Nas Deceraintd"
+      ],
+      "PRODUCT": [
+        "Cigareme Soling Is Oangerts"
+      ]
+    }
+  },
+  "raw_text": "99%o tar firee.\nBARCLAY\nKings100's\nSMOTAR\nThe pleasure is back.\nBARCLAY\nA\n27\nWaming: The Surgoon Generaf Nas Deceraintd\nFtA\nCigaremeSolingIsOangerts toYoureel\n521006460"
+}

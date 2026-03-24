@@ -1,0 +1,36 @@
+{
+  "file_path": "data/email/2505287910a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Hans-Juergen Haussmann discusses evaluation approaches for cigarette additives and raises questions about experimental assumptions. The message is analytical.",
+    "body_preview": "2505287910A\n-Oriqinal Message--\n>From: Haussmann, Hans J.\n>Sent: Tuesday. November 14, 2000 5:36 AM\n>To:\nCarmines, Edward L: Viol, Briqitte; Roemer, Ewald\n>Cc:Andriot, Michelle D.; Nixon, Gerry M.; Podraza, Ken F.; Patskan,\n>George J.\n>Subject\nRE: LIST\n7\n>DearEd:\nV\n>I think in order to evaluate the",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Hans-Juergen Haussmann"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Cigarette study"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 14, 2000"
+    ]
+  },
+  "raw_text": "2505287910A\n-Oriqinal Message--\n>From: Haussmann, Hans J.\n>Sent: Tuesday. November 14, 2000 5:36 AM\n>To:\nCarmines, Edward L: Viol, Briqitte; Roemer, Ewald\n>Cc:Andriot, Michelle D.; Nixon, Gerry M.; Podraza, Ken F.; Patskan,\n>George J.\n>Subject\nRE: LIST\n7\n>DearEd:\nV\n>I think in order to evaluate the potential link between vanillin\n>addition and the propionaidehyde yield, a study on the old and newly\n>rmanufactured cigarettes would be useful because you then would have\n>almost 6 dose levels. However, I still have doubts about the notion\n>that under PI we have to test the freshly added ingredients at the\n>levels of addition. I would be satisfied with referring to the level\n>the smoker would encounter when buying the cigarettes in a store. We\n>had a similar discussion on menthol.\nV\n>By the way: Have we excluded that the soivent used for vanillin is\n>responsible for the propionaldehyde yield increase?\n>Best regards,\n>Hans-Juergen\n>\n../read.asp?command=open&obj=00000000E3E328F94537D2119DD700805F8B9540 18-Dec-2000"
+}

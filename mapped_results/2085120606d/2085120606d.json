@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085120606d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Murphy",
+      "Virginia"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: The First Tee/Golf Foundation of Wisconsin",
+    "date_sent": "",
+    "summary": "Eric Ostern follows up with Virginia Murphy regarding feedback on the Golf Foundation of Wisconsin and confirms that he will send a transmittal letter. He assumes there are no major concerns based on her comments.",
+    "body_preview": "Thanks GinnyI am assuming based on this note that you don't have concerns regarding anything I should include in the\ntransmittal letter for the Golf Foundation of Wl.\nI'm sending that out tomorrowThanksEric Osterm,\nManager, Youth Smoking Prevention Programs\n14",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Virginia Murphy"
+      ],
+      "ORG": [
+        "Golf Foundation of Wisconsin"
+      ],
+      "GPE": [
+        "Wisconsin"
+      ],
+      "PRODUCT": [
+        "Transmittal letter"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 02, 2001"
+    ]
+  },
+  "raw_text": "--Original MessageFrom:\nOstern, Eric\nSent:\nThursday, August 02, 2001 5:29 PM\nTo:\nMurphy, Virginia\nSubject: RE: The First Tee/Golf Foundation of Wisconsin\nThanks GinnyI am assuming based on this note that you don't have concerns regarding anything I should include in the\ntransmittal letter for the Golf Foundation of Wl.\nI'm sending that out tomorrowThanksEric Osterm,\nManager, Youth Smoking Prevention Programs\n14"
+}

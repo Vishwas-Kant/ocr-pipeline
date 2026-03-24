@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085781168d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Christopher Beard forwards a message to James Prince asking for thoughts on external organizations linking to the PM USA website. The message is brief.",
+    "body_preview": ">-----Original Message---.\n>From:\nBeard, Christopher\n>Sent:\nThursday, November 15, 2001 2:11 PM\n>To:\nPrince,James\n>Subject:\nFW: Outside organizations linking to the PM UsA website\n>Any thoughts\n>\n>",
+    "intent": "spam",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Christopher Beard",
+        "James Prince"
+      ],
+      "ORG": [
+        "PM USA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Website linking"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 15, 2001"
+    ]
+  },
+  "raw_text": ">-----Original Message---.\n>From:\nBeard, Christopher\n>Sent:\nThursday, November 15, 2001 2:11 PM\n>To:\nPrince,James\n>Subject:\nFW: Outside organizations linking to the PM UsA website\n>Any thoughts\n>\n>"
+}

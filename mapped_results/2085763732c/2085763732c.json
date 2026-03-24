@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085763732c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hemdon, Colleen B.",
+    "sender_email": "",
+    "recipient_name": [
+      "Hoel",
+      "John"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Business Council",
+    "date_sent": "",
+    "summary": "Colleen Herndon proposes including national association contacts in a Business Council meeting and seeks John Hoel\u2019s feedback on the idea.",
+    "body_preview": "Business Council\nHi John,\nWe're putting together the invite list for the Business Council (wil let you know the date ASAP-probably\nOct.) and thought we might want to also include the contact from the Nat'l Associations, like Marc Katz,\nJackie Cohen, etc. All other attendees will be suppliers both di",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Colleen Herndon",
+        "John Hoel",
+        "Marc Katz",
+        "Jackie Cohen"
+      ],
+      "ORG": [
+        "Business Council"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Business Council meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 20, 2000"
+    ]
+  },
+  "raw_text": "-OrginalMessage\nFrom:\nHemdon, Colleen B.\nSent:\nThursday. July 20, 2000 3:21 PM\nTo:\nHoel, John\nSubject:\nBusiness Council\nHi John,\nWe're putting together the invite list for the Business Council (wil let you know the date ASAP-probably\nOct.) and thought we might want to also include the contact from the Nat'l Associations, like Marc Katz,\nJackie Cohen, etc. All other attendees will be suppliers both direct material and vendors such as Madden,\nVon Pok & Chang.\nIt will be a similar format to the last meeting in January. Thought the NatI Assoc would also be interested\nin the agenda topics.\nWhat do you think???\nColleen\nracking:\nReclplent\nHerndon, Colleen B.\nWilison, Gregory B. (PMUSA)\n19"
+}

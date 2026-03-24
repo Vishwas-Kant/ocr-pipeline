@@ -1,0 +1,55 @@
+{
+  "file_path": "data/advertisement/ton01426.75.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Merit",
+    "product": "Bowl AFree Game",
+    "tagline": "Buy2Packs, Bowl AFree Game.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "1-800-440-2695",
+      "0526948",
+      "0171627"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "MRE, CITY",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "merit",
+      "pickupa",
+      "spare",
+      "bowl",
+      "afree",
+      "game",
+      "call",
+      "fornearest",
+      "participatingbowling",
+      "centers"
+    ],
+    "summary": "Customer receives free bowls from participating bowling centers.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Merit",
+        "Nat"
+      ],
+      "ORG": [
+        "Merit",
+        "TVGOH",
+        "AU"
+      ],
+      "GPE": [
+        "MRE",
+        "CITY"
+      ],
+      "PRODUCT": [
+        "Bowl AFree Game"
+      ]
+    }
+  },
+  "raw_text": "MP>\n1NIG\nE\nPickUpA Spare\n2\nBuy2Packs, Bowl AFree Game.\nCall 1-800-440-2695 fornearest participatingbowling centers\nBuy2Packs.Bo1A\nMERIT\nMERIT\nm two UPCa trom 2 caos o Mre and aet\nNat\nW OurOU Ov O an a U\nTV GOPOH SADAO AU\nA56\noran\nrLmd t seks2 yeandf age or\nCty\nlget Cougon gooe tor ane trre gane df Dowting at parEupu\nn HcUPCshoMetaen\nHom\nad or puond No facnamdes aooepted\nA\no0duA\nA\nn cuhmrnd Dy uaodotnd agantVeid ata\ngSaore.Mes-ood Casg.2299Ct\nsR\n30gta\n5\nMoon wtay oer Met\nTIFL0526948\nTIMN0171627"
+}

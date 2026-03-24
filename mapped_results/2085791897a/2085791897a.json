@@ -1,0 +1,55 @@
+{
+  "file_path": "data/email/2085791897a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Lowis",
+      "Jane Y."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Alison",
+      "Jo; Carcich",
+      "Cleire; Laffoon",
+      "Susan"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "TX follow-up final draft",
+    "date_sent": "",
+    "summary": "Mary Ellen Counts shares a finalized follow-up letter draft for Texas DOH and requests feedback before sending. The message is collaborative.",
+    "body_preview": "TX follow-up final draft\n<< File: 6-1-01 followup TX.-draft3.doc >> <<File: 2001 TX brand list.xls >>\nJane:\nClaire has reviewed the follow-up letter for Texas DOH. Please let me know if you have questions or if you see\nsomething that should be changed. I put you as sender since you signed the first",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mary Ellen Counts",
+        "Jane Lewis",
+        "Claire Carcich"
+      ],
+      "ORG": [
+        "Texas DOH"
+      ],
+      "GPE": [
+        "Texas"
+      ],
+      "PRODUCT": [
+        "Follow-up letter"
+      ]
+    },
+    "action_items": [
+      "let me know if you have questions or if you see",
+      "put in format, change to correct date, and also attach a copy of the",
+      "send a copy of the signed letter to Claire, me, and Susan"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 01, 2001",
+      "6-1-01"
+    ]
+  },
+  "raw_text": "Original MessagoFrom:\nCounts, Mery Ellen\nSent:\nFriday, June 01, 2001 11:52 AM\nTo:\nLowis, Jane Y.\nCc:\nAlison, Jo; Carcich, Cleire; Laffoon, Susan\nSubject:\nTX follow-up final draft\n<< File: 6-1-01 followup TX.-draft3.doc >> <<File: 2001 TX brand list.xls >>\nJane:\nClaire has reviewed the follow-up letter for Texas DOH. Please let me know if you have questions or if you see\nsomething that should be changed. I put you as sender since you signed the first one. OK with you?\nJo: if Jane is ok with this, it is ready to go. Please put in format, change to correct date, and also attach a copy of the\nbrands list. Finally, please send a copy of the signed letter to Claire, me, and Susan.\nThanks to all."
+}

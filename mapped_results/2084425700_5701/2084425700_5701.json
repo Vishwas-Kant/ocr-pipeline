@@ -1,0 +1,56 @@
+{
+  "file_path": "data/advertisement/2084425700_5701.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Lucky Strike",
+    "product": "20 sessions",
+    "tagline": "TIME OUTN. Y.",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$1,32"
+    ],
+    "contact_phone": [
+      "00\n2084425700",
+      "(212)780-0300"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Lucky Strike #237",
+    "cta": [
+      "find out more"
+    ],
+    "valid_until": [
+      "6/15/00"
+    ],
+    "keywords": [
+      "make",
+      "out",
+      "lucky",
+      "strike",
+      "time",
+      "outn",
+      "laz",
+      "meet",
+      "tom",
+      "his"
+    ],
+    "summary": "Lucky Strike #237 offers 20 sessions for $1,320.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Tom"
+      ],
+      "ORG": [
+        "Lucky Strike"
+      ],
+      "GPE": [
+        "Lucky Strike #237"
+      ],
+      "PRODUCT": [
+        "20 sessions"
+      ]
+    }
+  },
+  "raw_text": "LUCKY STRIKE #237\nTIME OUTN. Y.\n6/15/00\n2084425700\nLAZ\nY?\n\u3002\nMEET Tom. His constant encouragement and hands-on\ntraining will make your workout really count. Like all of our\ntrainers he wants to see your body change as much as you do.\nJust show up at our gy he \u01d0 make sure you work out\nNowfor a limited\n20sessions for $1,32s\nTo find out more abo\ncall(212)780-0300.\nDE FINITIONS\nRATNING"
+}

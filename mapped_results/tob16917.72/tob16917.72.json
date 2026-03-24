@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob16917.72.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tobacco Institute",
+    "product": "Open Talk",
+    "tagline": "Pressure from friends and classmates can lead to bad decisions.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "1-800-342-9099"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Parent",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "their",
+      "make",
+      "about",
+      "smoking",
+      "tough",
+      "decisions",
+      "they",
+      "pressure",
+      "help",
+      "talk"
+    ],
+    "summary": "A Parent's Guide to Helping Children Make Good Choices Through Open Talk About Peer Pressure",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Adoress"
+      ],
+      "ORG": [
+        "Tobacco Institute"
+      ],
+      "GPE": [
+        "Parent"
+      ],
+      "PRODUCT": [
+        "Open Talk"
+      ]
+    }
+  },
+  "raw_text": "jces Ever\nO1\n.t\n.\n-\n-\nA Parent's Guide\nTo Helping Tbem Make\nThe Rigbt One About Not Smoking\nKids face a lot of tough decisions while growing up. Studies\nshow that a major factor in the choices they make is peer pressure.\nPressure from friends and classmates can lead to bad decisions.\nYou can help them make good decisions through open and\nfrank talk about the tough issues they face, by showing interest in\ntheir activities and by listening with respect to their views.\nTalk to your teens about smoking and other tough issues.\nBecause the tobacco industry doesn't want young people to smoke,\nit brought together a group of educators to form the Family\nCOURSE Consortium for advice on programs to help parents talk to\ntheir kids. The industry, working with the Consortium, is offering a\nfree booklet to help parents give their children the tools they need\nto cope with peer pressure. write today for your free copy of\nTobacco: Helping Youth Say No,\" or call toll free, 1-800-342-9099.\nSmoking should not be a part of growing up.\nCOURSE\n-TO8ACCO: HEUPINO YOUTH SAY NO.\"\nT\nPYOF\nParent's Gulde\nYouth\nWashington, DC 20018\nPo.Bcx41130\nPiease Print\nNAME\nADORESS\nTOBACCOINSTITUTE\nCITY\n1\nTIMN447435"
+}

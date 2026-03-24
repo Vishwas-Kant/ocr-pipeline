@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2505168123a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Bugg",
+      "Joy J."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Brigitte Viol provides travel and scheduling details for an SRRC meeting in Cologne and asks for confirmation. The message is logistical.",
+    "body_preview": "Bugg, Joy J.\nSublect:\nSRRC Meeting Iin Cologne\nHi Joy:\nJo sent me the arrival/departure times for the SSRC group with the exception of Dr. Solana. They\nintend to leave Cologne Friday. Feb. 25, by train to take the flight 1:00 pm from Frankfurt to\nDulles. I will take care of the train tickets and res",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Brigitte Viol",
+        "Rick Solana"
+      ],
+      "ORG": [
+        "SRRC"
+      ],
+      "GPE": [
+        "Cologne",
+        "Frankfurt"
+      ],
+      "PRODUCT": [
+        "Travel plan"
+      ]
+    },
+    "action_items": [
+      "let me know asap"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 03, 2000"
+    ]
+  },
+  "raw_text": "--Original MessageFrom: Viol, Brigitle\nSent: Thursday, February 03, 2000 8:19 AM\nTo:\nBugg, Joy J.\nSublect:\nSRRC Meeting Iin Cologne\nHi Joy:\nJo sent me the arrival/departure times for the SSRC group with the exception of Dr. Solana. They\nintend to leave Cologne Friday. Feb. 25, by train to take the flight 1:00 pm from Frankfurt to\nDulles. I will take care of the train tickets and reservations and therefore would like to know\nwhether Rick Solana wants to join them.\nPlease let me know asap.\nKind regards,\nBrigitte\n../read.asp?command=open&obj=00000000E3E328F94537D2119DD700805F8B9540 03-Feb-2000"
+}

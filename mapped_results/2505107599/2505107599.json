@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2505107599.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Viol, Brigitte",
+    "sender_email": "",
+    "recipient_name": [
+      "Sanders",
+      "Edward"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Brigitte Viol forwards a document related to an IOM response for review. The message is brief.",
+    "body_preview": "Sanders, Edward\nCe:\nSubjeet:\nFW: IOM response\nSent:\n03-Feb-20001:46PM\nImportance;\nNormal\nTopic.doc",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Brigitte Viol",
+        "Edward Sanders"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "IOM response"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "FW: IOM response\n2505107599\n-\nPage 1of 1\nCOPV\n\u00d7?\nFrom:\nViol, Brigitte\nTo:\nSanders, Edward\nCe:\nSubjeet:\nFW: IOM response\nSent:\n03-Feb-20001:46PM\nImportance;\nNormal\nTopic.doc"
+}

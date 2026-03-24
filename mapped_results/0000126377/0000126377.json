@@ -1,0 +1,30 @@
+{
+  "file_path": "data/advertisement/0000126377.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "",
+    "body_preview": "8%\n8%\nPOSITIONONLY\nLowtar Belair\nSTAT FOR\nPOSITION OLY\nBELAIR\nThe crigihrad\nieiht mirnthoi\nFORPOSINLY\nNAM uS CICO\n670117732\nEreyud ba Teendnal Aosana\nzea SaCsah\"\nD_OOOVENL NNIT NO\nax2,00.ala)\n030_w4.[t.\nWami1 DhIht 8\n& N: so pt. (aetal adw)\nKings,8mg.\"taro.7mg.nicotine av.per cigarette,FTCReporDec.8",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "8%\n8%\nPOSITIONONLY\nLowtar Belair\nSTAT FOR\nPOSITION OLY\nBELAIR\nThe crigihrad\nieiht mirnthoi\nFORPOSINLY\nNAM uS CICO\n670117732\nEreyud ba Teendnal Aosana\nzea SaCsah\"\nD_OOOVENL NNIT NO\nax2,00.ala)\n030_w4.[t.\nWami1 DhIht 8\n& N: so pt. (aetal adw)\nKings,8mg.\"taro.7mg.nicotine av.per cigarette,FTCReporDec.81"
+}

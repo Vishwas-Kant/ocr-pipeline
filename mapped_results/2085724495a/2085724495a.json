@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085724495a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Denise.A.Cohen@pmusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [
+      "Vincenzo.P.Fasciani@pmusa.com"
+    ],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "A system-generated message indicates that an email related to We Card training seminars failed to reach the intended recipient due to a host issue. The message includes delivery error details.",
+    "body_preview": "Vincenzo.P.Fasciani@pmusa.com\nMcCormick, Brendan J.\nSent: Thu, 20 Sep 2001 11:28:27 -0400\ndid not reach the following recipient(s)\nRE: GA We Card training seminars\nTuesday, August 03, 1999 8:12 AM\nThe MTS-ID of the original message is: c=us;a=\nGreat, thanks Brendan.\nMSEXCH:IMS:QUINTEL:DOMAIN1:SRV-MA",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Brendan McCormick",
+        "Vincenzo Fasciani"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "We Card training seminars"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 03, 1999",
+      "20 Sep 2001"
+    ]
+  },
+  "raw_text": "-Original MessagoFrom:\nYouth Smoking Prevention\nSent:\nThursday, September20,2001 4:18 PM\nTo:\nDenise.A.Cohen@pmusa.com\nSubjoct:\nChaikin,Karen\nYour message\nTo:\nhelpdesk@traffixinc.com\nCc:\nVincenzo.P.Fasciani@pmusa.com\nMcCormick, Brendan J.\nSent: Thu, 20 Sep 2001 11:28:27 -0400\ndid not reach the following recipient(s)\nRE: GA We Card training seminars\nTuesday, August 03, 1999 8:12 AM\nThe MTS-ID of the original message is: c=us;a=\nGreat, thanks Brendan.\nMSEXCH:IMS:QUINTEL:DOMAIN1:SRV-MAIL1 3499 (000B09AA) Host unreachable\nRE: You were\nravndorrly seieched.."
+}

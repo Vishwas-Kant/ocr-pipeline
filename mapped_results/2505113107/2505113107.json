@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2505113107.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Viol, Brigitte",
+    "sender_email": "",
+    "recipient_name": [
+      "Cash",
+      "Rose B."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "1998 SOT posters",
+    "date_sent": "",
+    "summary": "Brigitte Viol sends PDF versions of figures from SOT posters to resolve printing issues and offers further assistance if needed. The message is technical.",
+    "body_preview": "Rose:\nGerry asked for the artached figures on behalf of Rick. Since Gerry is on vacation, we're sending them to you.\nThese are the figures of the I998 SOT posters that you'Il had problems to print. We transferred them to PDF files\n(Acrobat Reader) which we hope you will be able to print. If you woul",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Brigitte Viol",
+        "Hans-Juergen Haussmann"
+      ],
+      "ORG": [
+        "SOT"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Poster figures"
+      ]
+    },
+    "action_items": [
+      "call or e-mail if you need further help"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "4/7/99"
+    ]
+  },
+  "raw_text": "1998 SOT posters\n2505113107\nPage 1 of 1\nci:)\n\u00d7?\nFrom:\nViol, Brigitte\nTo:\nCash, Rose B.\nCe:\nNixon, Gerry M.\nSubject:\n1998 SOT posters\nSent:\n4/7/99 4:21 PM\nImportance:\nNormal\nFrom: Hans-Jirgen Haussmann\nRose:\nGerry asked for the artached figures on behalf of Rick. Since Gerry is on vacation, we're sending them to you.\nThese are the figures of the I998 SOT posters that you'Il had problems to print. We transferred them to PDF files\n(Acrobat Reader) which we hope you will be able to print. If you would like to import these figures into another\nsofhware package, e.g., Power Point, you might find more problems; in this case we will need to find another\nsolution.\nPlease call or e-mail if you need further help.\nBest regards,\nHans-Jurgen\ncig_gvp.pdfCig_tpm.pdfMut 100.pofMut 98.pdfSpe 100.pdfspe 98.pdfTpm gyp.pdf\nTpm_tpm.pdf"
+}

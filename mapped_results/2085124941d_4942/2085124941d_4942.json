@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085124941d_4942.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Washington",
+      "Shuanise; Femandez",
+      "Henry L.; Moore",
+      "Edna"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Karen Chaikin forwards or references communication related to Experience Education, though the content is minimal and lacks detail.",
+    "body_preview": "Washington, Shuanise; Femandez, Henry L.; Moore, Edna\nSubjoct:\nRE: Experience Education\n7",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Shuanise Washington",
+        "Henry Fernandez",
+        "Edna Moore"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Experience Education"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 18, 2001"
+    ]
+  },
+  "raw_text": "-Original Message--\nFrom:Chaikin, Karen\nSent:\nMonday, June 18, 2001 7:12 PM\nTo:\nWashington, Shuanise; Femandez, Henry L.; Moore, Edna\nSubjoct:\nRE: Experience Education\n7"
+}

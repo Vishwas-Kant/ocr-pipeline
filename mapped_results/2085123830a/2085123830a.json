@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085123830a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Levy, Carolyn J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Femandez",
+      "Hienry L; Hopikins Hadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Cusato",
+      "Denise"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Possible Meeting/New Colfaboration",
+    "date_sent": "",
+    "summary": "Carolyn Levy suggests postponing a potential collaboration meeting until after Labor Day due to workload constraints. She indicates that the team is currently too busy.",
+    "body_preview": "RE: Possible Meeting/New Colfaboration\nI haven't had a chance to speak to Rick Solana yet; I think this needs to wait until after Labor Day, if possible\nwe all have too much on our plates\nthanks\nCarolyn Levy\nYouth Smoking Prevention\n917-663-2353",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Levy",
+        "Henry Fernandez",
+        "Linda Hopkins Hadel",
+        "Denise Cusato",
+        "Rick Solana"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 20, 2001"
+    ]
+  },
+  "raw_text": "\u2014OriginalMessage\nFrom:\nLevy, Carolyn J.\nSent:\nMonday, August 20, 2001 10:26 AM\nTo:\nFemandez, Hienry L; Hopikins Hadel, Linda L.\nCc:\nCusato, Denise\nSubject:\nRE: Possible Meeting/New Colfaboration\nI haven't had a chance to speak to Rick Solana yet; I think this needs to wait until after Labor Day, if possible\nwe all have too much on our plates\nthanks\nCarolyn Levy\nYouth Smoking Prevention\n917-663-2353"
+}

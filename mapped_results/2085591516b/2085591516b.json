@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085591516b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Jones, Constance (Connie) S",
+    "sender_email": "",
+    "recipient_name": [
+      "Holleran",
+      "Jack"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Schrnidt",
+      "Gary Richard; Smith",
+      "Sallie S."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: MSA Training",
+    "date_sent": "",
+    "summary": "Constance Jones shares a list of team leaders for MSA training, including individuals based in New York. The email is informational and lists personnel assignments.",
+    "body_preview": "FW: MSA Training\nTeam leaders are as follows (please note two are located in New York):\nJeff Simon\nLaVita Johnson\nWilson Friend\nLacy Edwards\nTerry Sue Boney\nMary Rader\nTim Cohan\nArlene Hallatt\nJeri Haynes\nJeff Shawl\nCliff Fleet\nDoug Villani\nAdam Lovine\nLenny Kosco\nNick Recine (NY)\nDenize Kesner (NY)",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Constance Jones",
+        "Jack Holleran",
+        "Jeff Simon",
+        "LaVita Johnson",
+        "Wilson Friend",
+        "Lacy Edwards"
+      ],
+      "ORG": [],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "MSA training"
+      ]
+    },
+    "action_items": [
+      "note two are located in New York):"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 30, 1999"
+    ]
+  },
+  "raw_text": "OriginalMessage\nFrom:\nJones, Constance (Connie) S\nSent:\nWednesday, June 30, 1999 10:02 AM\nTo:\nHolleran, Jack\nCc:\nSchrnidt, Gary Richard; Smith, Sallie S.\nSubject:\nFW: MSA Training\nTeam leaders are as follows (please note two are located in New York):\nJeff Simon\nLaVita Johnson\nWilson Friend\nLacy Edwards\nTerry Sue Boney\nMary Rader\nTim Cohan\nArlene Hallatt\nJeri Haynes\nJeff Shawl\nCliff Fleet\nDoug Villani\nAdam Lovine\nLenny Kosco\nNick Recine (NY)\nDenize Kesner (NY)"
+}

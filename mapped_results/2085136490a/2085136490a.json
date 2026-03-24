@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085136490a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Karen.Chaikin@pmusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: JLJ amendment",
+    "date_sent": "",
+    "summary": "Susan Atkinson asks for clarification regarding the duration of a JLJ amendment related to brochure printing. The message is short and clarificatory.",
+    "body_preview": "RE: JLJ amendment\nthanks! and i's one year from on the date on which the first brochure is\nprinted?",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Susan Atkinson",
+        "Karen Chaikin",
+        "Virginia Murphy"
+      ],
+      "ORG": [
+        "Hunton"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "JLJ amendment"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Original MessageFrom:\nAtkinson, Susan [SMTP:SAtkinson@@hunton.com]\nSent:\nThursday, July 05.2001 3:12 PM\nTo:\nKaren.Chaikin@pmusa.com'\nCo:\nMurphy. Virginia\nSubject:\nRE: JLJ amendment\nthanks! and i's one year from on the date on which the first brochure is\nprinted?"
+}

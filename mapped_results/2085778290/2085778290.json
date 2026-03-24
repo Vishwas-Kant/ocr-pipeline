@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085778290.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Thursday",
+      "October 11",
+      "2001 8:50 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Mark Berlind forwards an article criticizing tobacco companies\u2019 role in public policy, highlighting anti-smoking advocacy perspectives. The message shares external commentary.",
+    "body_preview": "Thursday, October 11, 2001 8:50 AM\nHurwitz, Even\nWe shouldn't allow a company that creates a product that kills over 430,000 every year in the United\nStates to create public policy.\nCathy Callaway, director of the Ames, IA, Division of Tobacco Prevention, Use and Control. Philip Morris'\nfinancial su",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Even Hurwitz",
+        "Cathy Callaway"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [
+        "United States",
+        "Ames"
+      ],
+      "PRODUCT": [
+        "Anti-smoking article"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 11, 2001"
+    ]
+  },
+  "raw_text": "2085778290\nPabst, Joanne\nFrom:\nSent:\nBerlind, Mark\nTo:\nThursday, October 11, 2001 8:50 AM\nHurwitz, Even\nWe shouldn't allow a company that creates a product that kills over 430,000 every year in the United\nStates to create public policy.\nCathy Callaway, director of the Ames, IA, Division of Tobacco Prevention, Use and Control. Philip Morris'\nfinancial support for 7 business' legal challenge has galvanized groups previously on the sidelines. Grebe, D.\nPhilip Morris involvement unites anti-smoking forces <http://www.zwire.com/site/news.cfm?newsid=2474366\n&BRD=2035&PAG=461&deptid=238101&rfi=6>,Wednesday,October10,2001\nTracking:\nRecipient\nRead\nHurwitz, Even\nRead: 10/11/20018:51AM"
+}

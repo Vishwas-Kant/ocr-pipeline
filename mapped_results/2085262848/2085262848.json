@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085262848.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FMI",
+    "date_sent": "",
+    "summary": "Donald Nelson shares a news update about Philip Morris Czech Republic closing its external communications department. The message is brief and speculative.",
+    "body_preview": "FMI\njust in cese you didn't see this. I wonder what prompted unis action. Hmmm\nPhilip Morris Czech Republic said it has closed its external comrnunications\ndepartnent (Czcch News Agency 10/23).",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Donald Nelson",
+        "Peggy Roberts"
+      ],
+      "ORG": [
+        "Philip Morris Czech Republic"
+      ],
+      "GPE": [
+        "Czech Republic"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 24, 2001"
+    ]
+  },
+  "raw_text": "Original MessagOFrom:\nNelson, Donald (WashDC)\nSent:\nWednesday, October 24, 2001 2:47 PM\nRoberts, Peggy\n2085262848\nTo:\nSubject:\nFMI\njust in cese you didn't see this. I wonder what prompted unis action. Hmmm\nPhilip Morris Czech Republic said it has closed its external comrnunications\ndepartnent (Czcch News Agency 10/23)."
+}

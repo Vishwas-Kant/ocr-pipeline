@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2505425140.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cash, Rose B.",
+    "sender_email": "",
+    "recipient_name": [
+      "Viol",
+      "Brigitte"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Change in room reservations",
+    "date_sent": "",
+    "summary": "Rose Cash confirms limousine arrangements for a group and provides coordination details for arrival logistics. The message is logistical.",
+    "body_preview": "RE: Change in room reservations\nSent:\n11/1/99 8:19 PM\nImportance:\nNormal\nBrigitte: A limo has been reserved on November 28 for the group of SchaffernichtVerbeeck,\nRoemer, Haussmann and Reininghaus. The limo will wait until all the passengers have arrived at\nDultes.\nRose\nP.S.: Please make sure that s",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rose Cash",
+        "Ewald Roemer",
+        "Hans-Juergen Haussmann",
+        "Wolf Reininghaus"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Transportation service"
+      ]
+    },
+    "action_items": [
+      "make sure that someone in the group covers this sorvice with their credit card"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "11/1/99"
+    ]
+  },
+  "raw_text": "RE: Change in room reservations\n2505425140\nPage 1 of2\n\u00d7?\nDske\nFrom:\nCash, Rose B.\nTo:\nViol, Brigitte\nCe:\nNixon, Gerry M.\nSubject:\nRE: Change in room reservations\nSent:\n11/1/99 8:19 PM\nImportance:\nNormal\nBrigitte: A limo has been reserved on November 28 for the group of SchaffernichtVerbeeck,\nRoemer, Haussmann and Reininghaus. The limo will wait until all the passengers have arrived at\nDultes.\nRose\nP.S.: Please make sure that someone in the group covers this sorvice with their credit card."
+}

@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085113248a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Osterm",
+      "Erlc"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Move fles to production - YSP",
+    "date_sent": "",
+    "summary": "The PMUSA Intranet Development Center confirms that YSP updates have been moved to production and requests review for accuracy. The email reflects technical deployment coordination.",
+    "body_preview": "FW: Move fles to production - YSP\nOk. We're all set. The last updates are in production. Please review them and let me know if they look right.\n- Amy Rush",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Amy Rush",
+        "Eric Ostern"
+      ],
+      "ORG": [
+        "PMUSA Intranet Development Center"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Updates"
+      ]
+    },
+    "action_items": [
+      "review them and let me know if they look right"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 05, 2001"
+    ]
+  },
+  "raw_text": "-Original Mossago\nFrorm:\nPMUSA Intranet Development Center\nSent:\nTuesday, June 05, 2001 4:55 PM\nTo:\nOsterm, Erlc\nSubject:\nFW: Move fles to production - YSP\nOk. We're all set. The last updates are in production. Please review them and let me know if they look right.\n- Amy Rush"
+}

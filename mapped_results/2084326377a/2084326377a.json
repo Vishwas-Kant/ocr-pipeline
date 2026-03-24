@@ -1,0 +1,51 @@
+{
+  "file_path": "data/email/2084326377a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "John Mulderig/PhilipMomis/Bravo@Bravo",
+      "Chip Nunley/HuntonWilliams/Bravo@Bravo",
+      "Steve"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Thomas J Frederick/WinstonStrawn/Bravo@Bravo",
+      "Alan Howard/WinstonStrawn/Bravo@Bravo. Brad"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Deposition of Helmut Wakeham",
+    "date_sent": "",
+    "summary": "Kevin Narko shares scheduling details for a deposition hearing involving Helmut Wakeham in Richmond. He notes timing and plans to circulate further documentation. The email reflects legal coordination.",
+    "body_preview": "Deposition of Helmut Wakeham\nI just learned that the hearing on Heimut Wakeham's motion to quash Plaintiffs' deposition\nsubpoena has been scheduled for 2:00 p.m., January 27 in Richmond. I will forward a copy of the notice\nof hearing to each of you.",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kevin Narko",
+        "Helmut Wakeham",
+        "John Mulderig"
+      ],
+      "ORG": [
+        "Hunton & Williams",
+        "Winston & Strawn"
+      ],
+      "GPE": [
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Deposition Hearing"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "01/06/99",
+      "01/06/9906"
+    ]
+  },
+  "raw_text": "Forwarded by John Mulderig/PhilipMorris/Bravo on 01/06/99 07:36 PM\nCONFIDENTIAL ATTORNEY-CLIENT COMMUNICATIONS CONTAINING OPINION WORK\nPRODUCT OF RETAINED OUTSIDE COUNSEL\nKevin J Narko\n01/06/9906:10PM\nTo:\nJohn Mulderig/PhilipMomis/Bravo@Bravo, Chip Nunley/HuntonWilliams/Bravo@Bravo, Steve\nRissman/PhilipMorris/Bravo@Bravo\nCC:\nThomas J Frederick/WinstonStrawn/Bravo@Bravo, Alan Howard/WinstonStrawn/Bravo@Bravo. Brad\nLermanWinstonStrawn/Bravo@Bravo\nSubject:\nDeposition of Helmut Wakeham\nI just learned that the hearing on Heimut Wakeham's motion to quash Plaintiffs' deposition\nsubpoena has been scheduled for 2:00 p.m., January 27 in Richmond. I will forward a copy of the notice\nof hearing to each of you."
+}

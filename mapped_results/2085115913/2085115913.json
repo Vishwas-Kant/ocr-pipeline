@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085115913.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostern, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Comes",
+      "Chery M."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: PASE Breakfast Event",
+    "date_sent": "",
+    "summary": "Eric Ostern forwards information about a PASE Breakfast Event to Cheryl Comes for awareness. The message is brief and informational.",
+    "body_preview": "FW: PASE Breakfast Event\nFYI.\nEric Ostern,\nManager, Youth Smoking Prevention Programs",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Cheryl Comes"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "PASE Breakfast Event"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 21, 2000"
+    ]
+  },
+  "raw_text": "2085115913\nOstern, Eric\nFrom:\nOstern, Eric\nSent:\nThursday, December 21, 2000 12:33 PM\nTo:\nComes, Chery M.\nSubject:\nFW: PASE Breakfast Event\nFYI.\nEric Ostern,\nManager, Youth Smoking Prevention Programs"
+}

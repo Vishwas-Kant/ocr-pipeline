@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085780059d_0060.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Parrish",
+      "Steve"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Berind",
+      "Mark; Tovar",
+      "David"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Jay Poole suggests preparing a holding statement in response to media attention on cease-and-desist efforts, anticipating increased press inquiries. The message is strategic.",
+    "body_preview": "Berind, Mark; Tovar, David\nSubjoct:\nPossible Statement\nImportance: High\nIt appears that the \"cease and desist\" efforts may have captured the attention of the media.\nAccordingly, I suggest that we create a simple holding statement, which we can pass out if\nthere are any press inquiries today, which c",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Jay Poole",
+        "Steve Parrish",
+        "Mark Berlind"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Holding statement"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 21, 2001"
+    ]
+  },
+  "raw_text": ".riginal MessageFrom:\nPoole, Jay\nSent:\nWednesday, November 21, 2001 1:32 PM\nTo:\nParrish, Steve\nCc:\nBerind, Mark; Tovar, David\nSubjoct:\nPossible Statement\nImportance: High\nIt appears that the \"cease and desist\" efforts may have captured the attention of the media.\nAccordingly, I suggest that we create a simple holding statement, which we can pass out if\nthere are any press inquiries today, which could also be used over the weekend if there are\nfurther inquiries. Given this holiday weekend, and since it's likely to be a slow news time,\nthis may get a little unusual traction.\nHere's my shot: what do you guys think?\n300"
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085133686.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Hopkins Hadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Tulsa Kids Magazine",
+    "date_sent": "",
+    "summary": "Karen Chaikin clarifies that a colleague works within the YSP team alongside Tara Dentino. The message is brief and informational.",
+    "body_preview": "RE: Tulsa Kids Magazine\nShe works on the YSP team, togother with Tara Dentino.\nKC\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Linda Hopkins Hadel",
+        "Tara Dentino"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 12, 2001"
+    ]
+  },
+  "raw_text": "2085133686.\nChaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nMonday, November 12, 2001 9:13 AM\nTo:\nHopkins Hadel, Linda L.\nSubject:\nRE: Tulsa Kids Magazine\nShe works on the YSP team, togother with Tara Dentino.\nKC\nYouth Smoking Prevention"
+}

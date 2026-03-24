@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085135594d_5595.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Diggs, Randy",
+    "sender_email": "",
+    "recipient_name": [
+      "Smigelsidi",
+      "Cheryl L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "YSP Data flag",
+    "date_sent": "",
+    "summary": "Randy Diggs mentions a large-scale Parent Brochure mailing campaign targeting 2 million consumers and highlights related communication details.",
+    "body_preview": "YSP Data flag\nCheryl (and Kathy you may have received a call from Karen Chaiken related to this already)..\nYSP is doing a Parent Brochure mailing to 2mil consumers in November. It includes a letter from MES.\n22",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Randy Diggs",
+        "Cheryl Smigelski",
+        "Kathy McMahon",
+        "Karen Chaikin"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Parent Brochure mailing"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Original Message\nFrom:\nDiggs, Randy\nSent:\nMonday. October22, 2001 10:40 AM\nTo:\nSmigelsidi, Cheryl L.\nCe:\nMcMahon, Katthy\nSubject:\nYSP Data flag\nCheryl (and Kathy you may have received a call from Karen Chaiken related to this already)..\nYSP is doing a Parent Brochure mailing to 2mil consumers in November. It includes a letter from MES.\n22"
+}

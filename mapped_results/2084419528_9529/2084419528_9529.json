@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/2084419528_9529.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Belltown",
+    "product": "Lava Flows",
+    "tagline": "Belltowns Newest aDDition to tHe fooD aND Bar sceNe.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "(206)956-9329",
+      "2084419528"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Belltown",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "bar",
+      "hana",
+      "get",
+      "when",
+      "tiki",
+      "food",
+      "trkiehgcld",
+      "tar",
+      "nicotine",
+      "per"
+    ],
+    "summary": "A new addition to Belltown's bar and snack menu.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Belltown"
+      ],
+      "ORG": [
+        "Belltown"
+      ],
+      "GPE": [
+        "Belltown"
+      ],
+      "PRODUCT": [
+        "Lava Flows"
+      ]
+    }
+  },
+  "raw_text": "TRKIEHGCLD\n10 mg, \"tar\". 0.8 mg. nicotine av. per cigarette by FTC method\nFUMC\npreseNts\nWHat Do you Get WHeN you Get WHeN you Mix SusHi, aND a\ntiki Bar aND PoLyNesiaN fooD iN oNe PLace? O'HaNa!\nBelltowns Newest aDDition to tHe fooD aND Bar sceNe.\nFPieNDLy Stafe, cozy atMosphere aND the tiki Bar Make\no'HaNa a Must see.\nCome try our Lava fLoW DriNk!\n000\nO'HaNa\n2207 iSt Ave\n(206)956-9329\nAll eveNts ape 2l aND otDer\nBURN\n2084419528\nSURGEON GENERAL'S WARNING: Ouiting Smoking\nNow Greatly Reduces Serious Risks to Your Health.\nSINCE I9I3"
+}

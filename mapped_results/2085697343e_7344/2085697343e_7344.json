@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085697343e_7344.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "-Original Message-",
+    "sender_email": "",
+    "recipient_name": [
+      "Daragan",
+      "Karen M."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "To: Daragan, Karen M.",
+    "date_sent": "",
+    "summary": "This email appears to be part of a thread involving Karen Chaikin and Karen M. Daragan about a CJL staff meeting. The content is fragmented but indicates internal communication.",
+    "body_preview": "-Original Message-",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Karen M. Daragan"
+      ],
+      "ORG": [
+        "CJL"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Febnuary 16, 2001"
+    ]
+  },
+  "raw_text": "ObT\nTPC at CJL staff mtg\nSubject:\nTo: Daragan, Karen M.\nFriday, Febnuary 16, 2001 12:34 PM\nuos\nChaikin, Karen\nFrom:\n-Original Message-"
+}

@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2083768237d_8238.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Desel",
+      "Paula"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Fermandez",
+      "Jeane; Caputo",
+      "Christine"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: New MAN",
+    "date_sent": "",
+    "summary": "David Quast urges immediate action on a new MAN process and recommends contacting a colleague to proceed with contract preparation. The email reflects urgency and coordination.",
+    "body_preview": "RE: New MAN\nJeane -- let's move on this right away. I'm not sure I know the\nprocess any better than you do, so please contact Chris ASAP. If we\ncan get a contract by November 1, then the confidentiality agreement\nPage 1",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "David Quast",
+        "Paula Desel",
+        "Christine Caputo"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "MAN Process"
+      ]
+    },
+    "action_items": [
+      "contact Chris ASAP"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 23, 1998"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nQuast, David C.\nSent:\nWednesday. September 23, 1998 2:56 PM\nTo:\nDesel, Paula\nCc:\nFermandez, Jeane; Caputo, Christine\nSubject:\nRE: New MAN\nJeane -- let's move on this right away. I'm not sure I know the\nprocess any better than you do, so please contact Chris ASAP. If we\ncan get a contract by November 1, then the confidentiality agreement\nPage 1"
+}

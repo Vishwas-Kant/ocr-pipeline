@@ -1,0 +1,60 @@
+{
+  "file_path": "data/email/2085754396b_4397.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Rivera, Dardie",
+    "sender_email": "",
+    "recipient_name": [
+      "Amador",
+      "Jennifer; Bertlind",
+      "Mark; Borgmann",
+      "Holly L; Carmovale",
+      "Mary E.; Church",
+      "Cynttia S.; Desel",
+      "Paula; Donner",
+      "Sally; Durmpert"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Baodeau",
+      "Jil;Boreii",
+      "Thomas; Callahan",
+      "Steve; Colegrove",
+      "Daniel; Daragan",
+      "Karen (PMMC );Greenberg",
+      "David; Hamis",
+      "Peter L."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Assodlated Press - A Maryland County Passes Smoking Measure",
+    "date_sent": "",
+    "summary": "Dardie Rivera shares an Associated Press article about a new anti-smoking regulation in Maryland that restricts smoke crossing property lines. The message distributes news content.",
+    "body_preview": "Assodlated Press - A Maryland County Passes Smoking Measure\n<< OLE Object: Picture (Metafile) >>\nA Maryland County Passes Smoking Measure\nAn amuent, populous county just outside the nation's capital has approvcd\none of the most restrictive anti-smoking measures in the nation, allowing\nresidents to b",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Dardie Rivera",
+        "Douglas Duncan",
+        "Isiah Leggett"
+      ],
+      "ORG": [
+        "Associated Press"
+      ],
+      "GPE": [
+        "Maryland"
+      ],
+      "PRODUCT": [
+        "Anti-smoking regulation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 21, 2001"
+    ]
+  },
+  "raw_text": "Original Message--\nFrom:\nRivera, Dardie\nSent:\nWednesday,November 21, 2001 1:05 PM\nTo:\nAmador, Jennifer; Bertlind, Mark; Borgmann, Holly L; Carmovale, Mary E.; Church, Cynttia S.; Desel, Paula; Donner, Sally; Durmpert\nJessica; Fisher, Scott; GImbel,, Tod; Goldman, Rochelle; Grant, Ellen; Hanson, Terry D.; Hoel, John; Inmann, Pam; Larson,\nLynn E.; Lindheim, Jim; McCormick, Brendan J.; McKittrick, Beverly; Merlo, Ellen; Mitcla, Michele; Mohrnann, Christine;\nMurphy, Virginia; Preil, Michael E; Reese, Robert; Riggle, Robert A; Ryan, Thormas M; Scott, Gregory; Scruggs, John; Turner,\nHenry; Wallk, Roger A.; Wiliams, Scott (BSMG); Wilson, Gregory B. (PMUSA)\nCc:\nBaodeau, Jil;Boreii,Thomas; Callahan, Steve; Colegrove, Daniel; Daragan, Karen (PMMC );Greenberg, David; Hamis, Peter L.\n(PUH);Hatcher, Joy; Hough, Melssa;Ingram, Cary;Kley, Deborah;Lenllng,Amy; Uptrot, Martin (PMMC ); Lowy, David;\nMangrobang, Christopher; Nicoli, David; Pierre, Karen; Richter, Jon; Rivera, Dardie; Schar, Courtney (PMMC );Stojsavljevich,\nMichael; Syivia, David; Yoshida, Christine ( PMMC )\nSubject:\nAssodlated Press - A Maryland County Passes Smoking Measure\n<< OLE Object: Picture (Metafile) >>\nA Maryland County Passes Smoking Measure\nAn amuent, populous county just outside the nation's capital has approvcd\none of the most restrictive anti-smoking measures in the nation, allowing\nresidents to be fincd up to $75o if neighbors complain about odor from their\nhomes.\nThe measure stems from Montgomery County's attempt to regulate indoor\nair quality. County Executive Douglas Duncan initially excluded tobacco\nsmoke from a list of pollutants covered by the measure, but a committee\nrestored it and six of the nine members of the council agreed after a heated\ndebate Tuesday.\nThe measure would treat tobacco smoke in the same manner as asbestos,\nradon, molds, pesticides or other pollutants. If the smoke gets into a\nneighbor's home, the neighbor would be able to complain to the county's\nDepartment of Environmental Protection.\n\"'This does not say that you cannot smoke in your house,\" said council\nmember Isiah Leggett. \"What it does say is that your smoke cannot cross\nproperty lines.\n3"
+}

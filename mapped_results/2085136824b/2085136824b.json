@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085136824b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Bonhomme. Jeanne V."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Inten",
+    "date_sent": "",
+    "summary": "Karen Chaikin reassures Jeanne Bonhomme about receiving a t-shirt for an event and wishes her good luck. The message is casual and supportive.",
+    "body_preview": "RE: Inten\nI believe I saw Kim bringing you a t-shirt so you should be all set. Good luck tomorrow!\nKC\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Jeanne Bonhomme",
+        "Kim Hayes"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "T-shirt"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 26, 2001"
+    ]
+  },
+  "raw_text": "Chaikin,Karen\nFrom:\nChaikin, Karen\nSont:\nThursday. July 26, 2001 8:44 AM\nTo:\nBonhomme. Jeanne V.\nSubject:\nRE: Inten\nI believe I saw Kim bringing you a t-shirt so you should be all set. Good luck tomorrow!\nKC\nYouth Smoking Prevention"
+}

@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085779941.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Poole",
+      "Jay"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Altrla- AL",
+    "date_sent": "",
+    "summary": "Mark Berlind informs Jay Poole that letters related to Altria will be sent soon and promises to keep him updated. The message is brief.",
+    "body_preview": "RE: Altrla- AL\nWe're preparing letters that should go out today or tomorrow. Will keep you advised. (SCP is in the loop with Chuck W.)",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Jay Poole"
+      ],
+      "ORG": [
+        "Altria"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Letters"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085779941\nPabst,Joanne\nFrom:\nBerlind, Mark\nSent:\nTuesday, November 27. 2001 11:37 AM\nTo:\nPoole, Jay\nSubject:\nRE: Altrla- AL\nWe're preparing letters that should go out today or tomorrow. Will keep you advised. (SCP is in the loop with Chuck W.)"
+}

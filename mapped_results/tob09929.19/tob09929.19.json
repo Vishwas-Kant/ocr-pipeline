@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob09929.19.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "tobacco companies",
+    "product": "tobacco",
+    "tagline": "COPY DEPT.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Minnesota",
+    "cta": [],
+    "valid_until": [
+      "12/1/67"
+    ],
+    "keywords": [
+      "not",
+      "cigarette",
+      "young",
+      "they",
+      "tobacco",
+      "copy",
+      "urge",
+      "decision",
+      "smoke",
+      "medical"
+    ],
+    "summary": "A tobacco company urges young people not to smoke cigarettes.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "young people"
+      ],
+      "ORG": [
+        "tobacco companies"
+      ],
+      "GPE": [
+        "Minnesota"
+      ],
+      "PRODUCT": [
+        "tobacco"
+      ]
+    }
+  },
+  "raw_text": "TOBACCO IF3TITUTE\nCOPY DEPT.\nCLIENT\nPUBLICATION\nPRODUCT\n12/1/67\njs\nISSUE\nHEADLINE:\nREAD WHY THE CIGARDITE KAKERS\nURGE YOUNG POPLE NOT TO SIOKE\nIILUS:\nGRCUP OF YOUNG PSOPLE SNOKING.\nCOPY:\nThe cigarette makers believe the decision to smoke\nor not to smoke must be an adult judgment.\nThat's because the recently published material on\ncigarette smoking merits the considered study of\nmature minds.\nwhat youngster has the experience and education to\ndeal with all the statistical data found in today's\nmedical journals and press? Can they understand the\ncompiex testimony of dedicated doctors set down in the\nCongressional Record? How would they evaluate the\nvaried findings of medical specialists ... their\nintricate scientific reports?\nD\nThe cigarette malkers urge our young people not to\nsmokce ... not to touch a cigarette until they can\nmake a more resnonsible decision.\n\u00b1+\nCONFIDENTIAL:\nMINNESOTA TOBACCO LITIGATION\nTIMN 272553"
+}

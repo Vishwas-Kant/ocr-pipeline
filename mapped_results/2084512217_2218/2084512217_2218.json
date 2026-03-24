@@ -1,0 +1,41 @@
+{
+  "file_path": "data/advertisement/2084512217_2218.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "New York Press",
+    "product": "New York Press",
+    "tagline": "NEWYORK,N.Y.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2591\n2084512217"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "newyork",
+      "new",
+      "york",
+      "press",
+      "camell"
+    ],
+    "summary": "New York, NY - New York Press releases information about a product.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "CAMELL.B/W"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "New York Press",
+        "product"
+      ]
+    }
+  },
+  "raw_text": "66/22/6\nNEWYORK,N.Y.\nNEW YORK PRESS\nCAMELL.B/W #2591\n2084512217"
+}

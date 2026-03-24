@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2084591130.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Wall. Chuck",
+    "sender_email": "",
+    "recipient_name": [
+      "Bible",
+      "Geoffrey",
+      "Camilleri",
+      "Louis; Webb",
+      "William"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Blankenship",
+    "date_sent": "",
+    "summary": "Chuck Wall reports that a judge declared a mistrial due to improper introduction of addiction issues during trial proceedings. A hearing has been scheduled to revisit class certification. The email reflects legal updates.",
+    "body_preview": "Blankenship\nThe judge has declared a mistrial and ended the trial because, contrary to his orders, the individual issue of addiction was\nintroduced inlo the \"common issues\" portion of the trial, by Farone. A hearing to revisit the issue of class certification has\nbeen set for February 19. Tnere is n",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Chuck Wall"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Trial Update"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 22, 2001"
+    ]
+  },
+  "raw_text": "2084591130.\nFrost, Madeline\nFrom:\nWall. Chuck\nSn.a1+\nSent:\nMonday. January 22, 2001 10:31 AM\nTo:\nBible, Geoffrey, Camilleri, Louis; Webb, William\nSubject:\nBlankenship\nThe judge has declared a mistrial and ended the trial because, contrary to his orders, the individual issue of addiction was\nintroduced inlo the \"common issues\" portion of the trial, by Farone. A hearing to revisit the issue of class certification has\nbeen set for February 19. Tnere is no new trial date.\nChuck"
+}

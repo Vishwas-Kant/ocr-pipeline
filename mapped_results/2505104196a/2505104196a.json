@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2505104196a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Caminns",
+      "Edward L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Gerry Nixon forwards a draft report on carob bean extract cytology for review. The message is brief.",
+    "body_preview": "Caminns, Edward L.\nSubjectDrat Report-Carob Bean Extract Cytolcx\n<<File: 3337.doc>>\n2505104196A\n\u2026.readap0mand-Oebj00332945372119D0005F8B954002-Jan-008017",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Gerry Nixon",
+        "Edward Carmines"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Draft report"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 05, 2000"
+    ]
+  },
+  "raw_text": "Original Messoge\nFrom;Nxon, GemyM.\nSent:Wednesday, January 05, 2000 8:15 AM\nTo:\nCaminns, Edward L.\nSubjectDrat Report-Carob Bean Extract Cytolcx\n<<File: 3337.doc>>\n2505104196A\n\u2026.readap0mand-Oebj00332945372119D0005F8B954002-Jan-008017"
+}

@@ -1,0 +1,54 @@
+{
+  "file_path": "data/email/2085787651.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Koller",
+      "Debbie; McKinney",
+      "Willie J; Holt",
+      "Klaus von; Hopkins",
+      "Roger L.; Desel",
+      "Paula; Driver"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "GregoryCummlngs; HeclorAlonso; JaneLewis; Newman",
+      "Ken A.; RickSolana"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "PamelaWashington; Russ, Janice W.; Shade, Charlene R.",
+    "date_sent": "",
+    "summary": "Sue Townsend shares the agenda for an upcoming RD&E staff meeting scheduled for January 25 and provides logistical details. The message is informational.",
+    "body_preview": "PamelaWashington; Russ, Janice W.; Shade, Charlene R.\nRD&E Staff Meeting - Friday, January 25\nPlease find attached the RD&E Staff Meeting agenda for Friday, January 25. The portion after lunch\nvill be for RD&E Staff only.\nRDE_Agenda\nJan2502.doc\nhe meeting will be held in the OBT Conference Room.\nrha",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Sue Townsend",
+        "Debbie Koller",
+        "Willie McKinney"
+      ],
+      "ORG": [
+        "RD&E"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Staff meeting agenda"
+      ]
+    },
+    "action_items": [
+      "find attached the RD&E Staff Meeting agenda for Friday, January 25"
+    ],
+    "attachments": [
+      "the RD&E Staff Meeting agenda for Friday, January 25"
+    ],
+    "mentioned_dates": [
+      "January 18, 2002"
+    ]
+  },
+  "raw_text": "2085787651\nDierkes,JoS.\nFrom:\nSent:\nTownsend,SueV.\nFriday, January 18, 2002 10:30 AM\nTo:\nKoller, Debbie; McKinney, Willie J; Holt, Klaus von; Hopkins, Roger L.; Desel, Paula; Driver,\nRob E.: Greenberg. Pete (MDF): Johnson, Earl J.; Lipowicz, Peter J.: Milby, David L.;\nOsbome, Kevin (PMMC Legal); Patskan, George J.; Riegel, Dan; Sanders, Edward; A.Lilly;\nCc:\nGregoryCummlngs; HeclorAlonso; JaneLewis; Newman, Ken A.; RickSolana\nCannon, Eleanor H.: ColleenMilby: Dierkes, Jo S.; JoyBugg; MaryWhetzal; SueTownsend;\nBaird, Annette M.; Condrey, Sharon; Gunn, Betsy; Lobosco, Enza; Mardock, Marta S.;\nSubject:\nPamelaWashington; Russ, Janice W.; Shade, Charlene R.\nRD&E Staff Meeting - Friday, January 25\nPlease find attached the RD&E Staff Meeting agenda for Friday, January 25. The portion after lunch\nvill be for RD&E Staff only.\nRDE_Agenda\nJan2502.doc\nhe meeting will be held in the OBT Conference Room.\nrhanks,\nSue"
+}

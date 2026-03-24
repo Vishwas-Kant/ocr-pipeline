@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/tob13303.27.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "New York State Association of Chiefs of Police",
+    "product": "Public Smoking Bill",
+    "tagline": "MarstellerInc.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "New York State Police",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "state",
+      "association",
+      "new",
+      "york",
+      "police",
+      "public",
+      "smoking",
+      "law",
+      "they",
+      "member"
+    ],
+    "summary": "New York State Police Chief William H. Ecroyd opposes a public smoking bill due to its unenforceability.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "William H. Ecroyd"
+      ],
+      "ORG": [
+        "New York State Association of Chiefs of Police"
+      ],
+      "GPE": [
+        "New York State Police"
+      ],
+      "PRODUCT": [
+        "Public Smoking Bill"
+      ]
+    }
+  },
+  "raw_text": "MarstellerInc.\nSTATE LEGISLATIVE\nADVERTISINGCOPY\nCLIENT\nTOBACCO INSTITUTE\nSPACE\nJOB NUMBER\n42651\nPUBLICATION\nDATE\nDecember 8. 1981\nISSUE\nHEADLINE:\nTIIE 75O-MEMBER NEW YORK STATE ASSOCIATION OF CHIEFS\nOF POLICE WANTS THE PUBLIC SMOKING BILL DEFEATED\nBECAUSE IT'S UNENFORCEABLE.\nLEAD:\nWilliam H. Ecroyd, President of the New York State\nAssociation of Chiefs of Police, is against the bill.\nCOPY:\nEcroyd has voiced his Association's opposition, in\nwriting to the New York State Assembly.\nHe says, \"It's we, the police who would be called upon\nto enforce this law and it's unenforceable.'\nLaws which seek to convert adult social customs\ninto crimes don't work. They never have.\nWe're presenting this message to show our support for\nthe police chiefs. They are not alone in opposing\na public smoking law.\nThe 2OO,Ooo member New York State AFL-CIO is agains:\nit. The United Restaurant. Hotel, Tavern Association\nwith 50 members feels the same. So does the 50\nmember State Bowling Proprietors Association.\nThis list could go on and on because the concern is real\nUnenforceable laws cause disrespect for all laws.\nIf you agree, find out how your representatives in\nAlbany stand. They want to hear from you.\nThey need\nyour support to vote down the public smoking law.\nThis message is sponsored by The Tobacco Institute\nin support of all those opposed to the public smoking\nlaw.\nCONFIDENTIAL:\nTIMN 349563\nSOTA TORACCO LITIGATION"
+}

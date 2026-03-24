@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085125321.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Bonhomme",
+      "Jeanne V."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Goodman",
+      "Taryn H"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Parent brochure research meeting",
+    "date_sent": "",
+    "summary": "Karen Chaikin confirms a research meeting with teams from Triad Communications and StrategyOne to discuss promotion of the Parent Brochure. She shares agenda details and meeting logistics.",
+    "body_preview": "Parent brochure research meeting\nJeanne,\nThis is to confirm that we will meet with Mike Malik and Phil Lombardo from Triad Communications\nand Steve Lombardo and Amy Baker from Strategyone to discuss research plan in support of our\nefforts to promote the Parent Brochure on Wed, Oct 3 from 10-12:00 no",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Jeanne Bonhomme",
+        "Mike Malik",
+        "Phil Lombardo",
+        "Steve Lombardo",
+        "Amy Baker"
+      ],
+      "ORG": [
+        "Triad Communications",
+        "StrategyOne"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Parent Brochure research plan"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "an Agenda for this meeting"
+    ],
+    "mentioned_dates": [
+      "September 26, 2001"
+    ]
+  },
+  "raw_text": "2085125321\nChaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nWednesday, September 26, 2001 1:50 PM\nTo:\nBonhomme, Jeanne V.\nCc:\nGoodman, Taryn H\nSubject:\nParent brochure research meeting\nJeanne,\nThis is to confirm that we will meet with Mike Malik and Phil Lombardo from Triad Communications\nand Steve Lombardo and Amy Baker from Strategyone to discuss research plan in support of our\nefforts to promote the Parent Brochure on Wed, Oct 3 from 10-12:00 noon in Conference Room 4A.\nEnclosed is an Agenda for this meeting.\nPhil confirmed with Steve that Strategyone has extensive experience in quantitative research and\nsuggests their website for infommation on their services and experience:\nhttp://www.strategyone.net/default.htm.\nI look forward to seeing you then. Let me know if anyone else from your team will join with us.\nThanks.\nYSP_ResearchMg_Ag\nenda_100301..\nKC\nYouth Smoking Prevention"
+}

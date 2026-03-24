@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob08306.42_tob08306.46.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tobacco Institute",
+    "product": "minimum age laws",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "193030\n0848"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Washington",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "tobacco",
+      "age",
+      "law",
+      "identification",
+      "products",
+      "state",
+      "help",
+      "not",
+      "customer",
+      "washington"
+    ],
+    "summary": "Tobacco Institute develops a program to inform retail community about minimum age laws, helping customers uphold the law and raising awareness.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Tobacco Institute"
+      ],
+      "ORG": [
+        "Tobacco Institute"
+      ],
+      "GPE": [
+        "Washington"
+      ],
+      "PRODUCT": [
+        "minimum age laws"
+      ]
+    }
+  },
+  "raw_text": "A Campaign for You\nCosponsoring Organizations\nThe Tobacco Institute has developed a program\nto inform the retail community about minimum\nage laws for the purchase of tobacco products,\nto help you uphold the law in your establishment,\nand to help raise awareness of your commitment\namong your customers. The following guidelines\nIT'STHE\nand accompanying materials should help you\nreinforce the simple message that your store\ndoes not sell tobacco products to anyone\nLAW\nunderage. We encourage you to use them.\nVerifying a Customer's Age\nWhen in doubt, check 1.D. Your store should\nhave a firm policy on procedures for checking\ncustomer I.D. When someone asks to buy\ntobacco products, if there is any doubt about\nwhether he or she is at least 18, ask for proof of\nage. Simply assuming that the person is of legal\nage could get you into trouble. Breaking the law\ncould cost you a hefty fine, a jail term, or the loss\nofvour license.\nAll identification must inchude a picture and date\nof birth. Under Washington state law, aoceptable\nforms of L.D. are as follows\n. Driver's license, instruction pemit, or\nidentification card of any state or Canadian\nprovince, or \"identicard\" issued by the\nWashington State Department of Licensing\n.U.S.passport\nU.S. active duty military identification\n\u2022 Merchant Marine identification card issued by\nthe U.S. Coast Guard\n\u2022 Liquor control authority card of identification of\nanv state, or Canadian province\nNotes from parents or guardians are not\nacceptable as a means of exempting anyone\nunder 18 from the law. Unless you are certain\nthat the customer is of legal age, do not sell that\nperson tobacco products.\nThe Tobacco Institute\nP.O. Box 41169\nWashington, DC 20018\nTIMN 193030\n0848"
+}

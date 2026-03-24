@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2505167553b_7554.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Denis, Jean",
+    "sender_email": "",
+    "recipient_name": [
+      "Bryan",
+      "Martyn R; Asavavatana",
+      "Lee X; Tripodi",
+      "John; Moloney",
+      "Brendan; Hand",
+      "Evan; Galka."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Winkler",
+      "Erich; Shah",
+      "Nitesh J."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Data Logging bug of RSViEW",
+    "date_sent": "",
+    "summary": "Jean Denis reports a Y2K-related bug in RSView software affecting data logging during leap year conditions. The message is technical.",
+    "body_preview": "FW: Data Logging bug of RSViEW\nImportance:\nHigh\nRS VIEW: Y2K -LEAP YEAR BUG\nDear All,\nSurprise. Surprise, Y2K Bug with Leap Year combinaison.\n.../read.asp?command=open&obj=00000000D7BFCB5DF043D2119DD700805F8B954 16-Mar-2000",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jean Denis"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "RSView software"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 02, 2000"
+    ]
+  },
+  "raw_text": "-----Original Message----\nFrom:Denis, Jean\nSent: Wednesday. February 02, 2000 03:39\nTo:\nBryan, Martyn R; Asavavatana, Lee X; Tripodi, John; Moloney, Brendan; Hand, Evan; Galka.\nWolfgang\nCc: Winkler, Erich; Shah, Nitesh J.\nSubject:\nFW: Data Logging bug of RSViEW\nImportance:\nHigh\nRS VIEW: Y2K -LEAP YEAR BUG\nDear All,\nSurprise. Surprise, Y2K Bug with Leap Year combinaison.\n.../read.asp?command=open&obj=00000000D7BFCB5DF043D2119DD700805F8B954 16-Mar-2000"
+}

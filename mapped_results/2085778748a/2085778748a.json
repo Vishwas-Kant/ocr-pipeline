@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085778748a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Desel, Paula",
+    "sender_email": "",
+    "recipient_name": [
+      "Desel",
+      "Paula; Berlind",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: DRAFT BUYOUT DOCUIMENT",
+    "date_sent": "",
+    "summary": "Paula Desel relays that Denise is requesting a status update on a draft buyout document and suggests adding it to the agenda.",
+    "body_preview": "RE: DRAFT BUYOUT DOCUIMENT\nI just spoke with Denise - she would like an update on the status - can you let John know and I\"I put it on the agenda?",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Paula Desel",
+        "Denise",
+        "John"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Buyout document"
+      ]
+    },
+    "action_items": [
+      "let John know and I\"I put it on the agenda"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 28, 2001"
+    ]
+  },
+  "raw_text": "-Original Messago-\u2026\nFrom:\nDesel, Paula\nSent:\nFriday, September 28, 2001 6:04 PM\nTo:\nDesel, Paula; Berlind, Mark\nSubject:\nRE: DRAFT BUYOUT DOCUIMENT\nI just spoke with Denise - she would like an update on the status - can you let John know and I\"I put it on the agenda?"
+}

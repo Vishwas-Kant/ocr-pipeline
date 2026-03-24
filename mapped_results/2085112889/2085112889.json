@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085112889.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "neal@marlinent.com",
+    "recipient_name": [
+      "Eric Osterm"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Work it Out.",
+    "date_sent": "",
+    "summary": "Neal Frank requests a suitable time to discuss a proposal with Eric Ostern following a previous submission. The email is polite and business-focused. It reflects coordination.",
+    "body_preview": "Work it Out.\nHello Eric , I hope all is well. Can you recommend a good time to call you\nto discuss the proposal we sent over yesterday.\nBest Regards...Neal\nPresident/CEO\nMarlin Entertainment\n767 Third Ave\nNew York,NY 10017\n212-888-5890x28\nwww.marlinent.com",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Neal Frank",
+        "Eric Ostern"
+      ],
+      "ORG": [
+        "Marlin Entertainment"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "Proposal"
+      ]
+    },
+    "action_items": [
+      "recommend a good time to call you"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 19, 2001"
+    ]
+  },
+  "raw_text": "2085112889\nOstern, Eric\nFrom:\nNeal Frank [neal@marlinent.com]\nSent:\nTuesday, June 19, 2001 11:24 AM\nTo:\nEric Osterm\nSubject:\nWork it Out.\nHello Eric , I hope all is well. Can you recommend a good time to call you\nto discuss the proposal we sent over yesterday.\nBest Regards...Neal\nPresident/CEO\nMarlin Entertainment\n767 Third Ave\nNew York,NY 10017\n212-888-5890x28\nwww.marlinent.com"
+}

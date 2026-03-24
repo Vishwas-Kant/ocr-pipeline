@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2083647876b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Kirschbaum, Marti N",
+    "sender_email": "",
+    "recipient_name": [
+      "Balgley",
+      "Annemarie"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Absolutely Florida and Phillip Morris !",
+    "date_sent": "",
+    "summary": "Marti Kirschbaum discusses how to respond to an external inquiry related to a website, noting it targets adults while current efforts focus on youth. She seeks guidance on response format. The email reflects decision-making.",
+    "body_preview": "FW: Absolutely Florida and Phillip Morris !\nAnnemarie,\nThis guy has contacted Loraine, Kim and myself. His website is for adults and our current efforts are only for kids.\nWhat do you think-send a letter or an e-mail reply? He didn't send a proposal, but I don't know our position on\ndeclining by e-m",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Marti Kirschbaum",
+        "Annemarie Balgley"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Website Inquiry"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 19, 2000"
+    ]
+  },
+  "raw_text": "OriginalMessage---\nFrom:\nKirschbaum, Marti N\nSent:\nThursday, October 19, 2000 4:OB PM\nTo:\nBalgley, Annemarie\nSubject:\nFW: Absolutely Florida and Phillip Morris !\nAnnemarie,\nThis guy has contacted Loraine, Kim and myself. His website is for adults and our current efforts are only for kids.\nWhat do you think-send a letter or an e-mail reply? He didn't send a proposal, but I don't know our position on\ndeclining by e-mail. Thanks, Marti"
+}

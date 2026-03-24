@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085778082.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Scruggs",
+      "John"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Revised Markup",
+    "date_sent": "",
+    "summary": "Mark Berlind provides a brief status update regarding revised markup to John Scruggs. The message is minimal.",
+    "body_preview": "RE: Revised Markup\nStatus update.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "John Scruggs"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Revised markup"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Pabst, Joanne\n2085778082\nFrom:\nBerlind, Mark\nSent:\nTuesday.October 16,2001 2:58 PM\nTo:\nScruggs, John\nSubject:\nRE: Revised Markup\nStatus update."
+}

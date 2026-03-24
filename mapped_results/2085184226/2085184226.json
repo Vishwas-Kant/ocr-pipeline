@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085184226.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Gimbel, Tod",
+    "sender_email": "",
+    "recipient_name": [
+      "Aleece Weycker; Bll Lynch; Irene Geczi; Kenneth Seda; Kristy Bernard; Linda Laurienti; MaryAnne Smlth; Mit Ashford; Parm Molitor; Tilffany Wallace"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Tod Gimbel shares a draft presentation for review ahead of an upcoming meeting and asks for feedback. The message is collaborative and preparatory.",
+    "body_preview": "Aleece Weycker; Bll Lynch; Irene Geczi; Kenneth Seda; Kristy Bernard; Linda Laurienti; MaryAnne Smlth; Mit Ashford; Parm Molitor; Tilffany Wallace\nSubjeot:\npresentation\nhere is a look at what I am thinklng of using for my presentation next week. Ive kept it basic and wil fil in the details as I\npres",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Tod Gimbel",
+        "Bill Lynch",
+        "Irene Geczi",
+        "Kenneth Seda",
+        "Kristy Bernard"
+      ],
+      "ORG": [
+        "State Government Affairs"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Presentation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 07, 2001"
+    ]
+  },
+  "raw_text": "2085184226\nLynch, BilI\nFrom:\nGimbel, Tod\nSent:\nThuraday, June 07, 2001 11:42 AM\nTo:\nAleece Weycker; Bll Lynch; Irene Geczi; Kenneth Seda; Kristy Bernard; Linda Laurienti; MaryAnne Smlth; Mit Ashford; Parm Molitor; Tilffany Wallace\nSubjeot:\npresentation\nhere is a look at what I am thinklng of using for my presentation next week. Ive kept it basic and wil fil in the details as I\npresent.\n\u56fd\nSGA FILE TEAM.ppt\nThoughts?\nTod Gimbel\nDistrict Director - East\nState Government Affairs\n(202) 637-1558\n1"
+}

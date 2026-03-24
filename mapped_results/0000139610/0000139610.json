@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/0000139610.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "True",
+    "product": "cigarette",
+    "tagline": "",
+    "offer": "coupon below",
+    "discount": [
+      "coupon below"
+    ],
+    "price": [],
+    "contact_phone": [
+      "660062655"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "True",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "true",
+      "nicotine",
+      "tar",
+      "mgs",
+      "both",
+      "cigarette",
+      "tear",
+      "regular",
+      "menthol",
+      "here"
+    ],
+    "summary": "Compare your cigarette against True for both tar and nicotine.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "ihan"
+      ],
+      "ORG": [
+        "True"
+      ],
+      "GPE": [
+        "True"
+      ],
+      "PRODUCT": [
+        "cigarette"
+      ]
+    }
+  },
+  "raw_text": "Here's your chance to\ncompare your cigarette against True\nfor both tarand nicotine.\nRUE\nChances are there's an ad foryour cigarette\nin this magazine. Sojust tear outthe coupon below\nand check yournumbers with True's.You'llbe surprised\nathow lowTrue'snumbersreally are. But,after all,\nTrue is lowest in both tar and nicotine of the\n20best-seling cigarettes-Regular and Menthol.\ne\nihan\nC\nlinkab\ntar\nboth\nadd\nal\nTear and compar\nmenthol:13 mgs.tar,0.7 mgs. nicotine.\nTrue regular: 12 mgs. tar,0.6 mgs. nicotine\n660062655\nRegda.12 mg.Tur.Osmg.aicatne\nTrue\nWenthol 13ms.a.97 mgnieaine, w.pet cigrzne,FTC Fepont Aag.T"
+}

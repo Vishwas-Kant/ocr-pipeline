@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085726469a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Caino, Amy",
+    "sender_email": "",
+    "recipient_name": [
+      "Cohon",
+      "Denlse A."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Y&R question",
+    "date_sent": "",
+    "summary": "Amy Caine questions internal commission charges on research work and requests estimates for further analysis. The email reflects financial and operational concerns.",
+    "body_preview": "RE: Y&R question\nDenise,\nIt sounds a little odd to me that they are charging commission on research done within their internal department. Can you\nprovide me some estimate numbers and I will have a look at the support for these charges to get a better handle on what\nis going on.\nArmy Caine",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Amy Caine",
+        "Denise A. Cohen"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [
+      "provide me some estimate numbers and I will have a look at the support for these charges to get a better handle on what"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 30, 2001"
+    ]
+  },
+  "raw_text": "-OriginalMessage\nFrom:\nCaino, Amy\nSent:\nTuosday, October 30, 2001 6:36 PM\nTo:\nCohon, Denlse A.\nSubject:\nRE: Y&R question\nDenise,\nIt sounds a little odd to me that they are charging commission on research done within their internal department. Can you\nprovide me some estimate numbers and I will have a look at the support for these charges to get a better handle on what\nis going on.\nArmy Caine"
+}

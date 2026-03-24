@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085791526c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sampson, Jeff A.",
+    "sender_email": "",
+    "recipient_name": [
+      "RE: STS Day 2001! - July 13 - 8:30 AM\u00b7 4:00 PM- Hoiday Inn Select - Koger Center"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Jeff Sampson notifies Jo Allison that an incorrect attachment was included in a previous email regarding an event. The message is corrective.",
+    "body_preview": "RE: STS Day 2001! - July 13 - 8:30 AM\u00b7 4:00 PM- Hoiday Inn Select - Koger Center\nAllison, Jo\nSublect:\nJo,\nI think you have the wrong attachment on this e-mail\nJeff Sampson\nProduct Testing Laboratory, RD&E\nMall Drop: O/C T2W\nPhone: (804)274-2137\nPager: (804) 905-2137\nFAX: (804)274-2755\nE-mail: Jeffre",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jeff Sampson",
+        "Jo Allison"
+      ],
+      "ORG": [
+        "Product Testing Laboratory"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Event attachment"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "on this e-mail"
+    ],
+    "mentioned_dates": [
+      "July 02, 2001"
+    ]
+  },
+  "raw_text": "Original Mossage\nFrom:\nSampson, Jeff A.\nSent:\nMonday, July 02, 2001 3:57 PM\nTo:\nRE: STS Day 2001! - July 13 - 8:30 AM\u00b7 4:00 PM- Hoiday Inn Select - Koger Center\nAllison, Jo\nSublect:\nJo,\nI think you have the wrong attachment on this e-mail\nJeff Sampson\nProduct Testing Laboratory, RD&E\nMall Drop: O/C T2W\nPhone: (804)274-2137\nPager: (804) 905-2137\nFAX: (804)274-2755\nE-mail: Jeffrey.ASampson@pmusa.com"
+}

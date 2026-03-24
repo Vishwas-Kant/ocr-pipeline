@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2505946800.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Lipowicz, Peter J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Counts.Mary Ellen;Sanders",
+      "Edward:Tricker",
+      "Anthony:Piade. Jean-Jacqucs;Kassman.Allen;Podraza",
+      "KenF.:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Peter Lipowicz shares a research abstract on cigarette burn time and its correlation with nicotine intake for an upcoming scientific meeting. The message is scientific.",
+    "body_preview": "Counts.Mary Ellen;Sanders, Edward:Tricker,Anthony:Piade. Jean-Jacqucs;Kassman.Allen;Podraza, KenF.:\nNyffeler, Urs: Carmines, Edward L.;Walk. Roger A.; Lau, Raymond; McAlpin, Loreen: Lilly,A. Cliff; Lewis, Jane\nY.\nCe:\nLipowiez, Peter J.: Dwyer. R. W. (Bill)\nSubjeet:\n2505946800\nCigareite Burn Time Abs",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Peter Lipowicz"
+      ],
+      "ORG": [
+        "Philip Morris",
+        "SRNT"
+      ],
+      "GPE": [
+        "Seattle",
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Research abstract"
+      ]
+    },
+    "action_items": [
+      "contact me"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "10/20/00"
+    ]
+  },
+  "raw_text": "Cigarette Burm Time Abstract\nHHM KRU. WRE,ERO,HSA\nPage I of I\nX\nC\n27\nsciose\nFrom:\nLipowicz, Peter J.\nSeeman, Jenrey I: Kinser, Robin D.; Davies, Bruce D.; Haussmann, Hans J.: Gullotta, Frank P.: Hayes, Cindy S.:\nTo:\nCounts.Mary Ellen;Sanders, Edward:Tricker,Anthony:Piade. Jean-Jacqucs;Kassman.Allen;Podraza, KenF.:\nNyffeler, Urs: Carmines, Edward L.;Walk. Roger A.; Lau, Raymond; McAlpin, Loreen: Lilly,A. Cliff; Lewis, Jane\nY.\nCe:\nLipowiez, Peter J.: Dwyer. R. W. (Bill)\nSubjeet:\n2505946800\nCigareite Burn Time Abstract\nSent:\n10/20/00 3:15 PM\nImportance:\nNormal\n! have submitted an abstract to SRNT(Soc. for Research on Nicotine and Tobacco ) for their annua! meeting this\nMarch in Seattle. I have altached the abstract.\nCigarette burn time may prove to be a useful estimator for human nicotine intake. The study confirms the correlation\nof machine derived yields to decreased cigarette burn time for research cigarettes. The study also provides useful\ndata on yields of nicotine, tar, water, and CO from 27 different puffing regimens, including FTC, Mass. and Canada.\nIf you are interested in knowing more about the study, please contact me.\nPeter Lipowicz, Ph. D.\nSenior Principal Scientist\nPhilip Morris\nPO Box 26583\nRichumondVA 23261 USA\nPhone: 804-274-4126\nFax:\n804-274-5360\ne-mailPeter.J.Lipowicz@pmusa.com\nMapuscript Review Board Info Sheet smoking time3.doc"
+}

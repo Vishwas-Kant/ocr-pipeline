@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2084055531a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Femandez Henry L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Chaikin",
+      "Karen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: note",
+    "date_sent": "",
+    "summary": "Henry Fernandez clarifies a previous note regarding whether to discuss a joint presentation at a staff meeting or postpone it. He mentions that a colleague will draft the presentation. The email reflects planning.",
+    "body_preview": "RE: note\n( Sorry, my note was not clearly written. I was asking if we should discuss at today's staff meeting how to proceed with\nplanning the joint Model Comm. presentation, or if we should wait until January. We touched upon this briefly at the staff\nmeeting, and agreed that Tim would draft the de",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Karen Chaikin",
+        "Tim"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Model Comm Presentation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 15, 2000"
+    ]
+  },
+  "raw_text": "Fernandez, Henry L.\nFrom:\nFemandez Henry L.\nSent:\nFriday, December 15, 2000 4:06 PM\nTo:\nChaikin, Karen\nSubject:\nRE: note\n( Sorry, my note was not clearly written. I was asking if we should discuss at today's staff meeting how to proceed with\nplanning the joint Model Comm. presentation, or if we should wait until January. We touched upon this briefly at the staff\nmeeting, and agreed that Tim would draft the deck.)"
+}

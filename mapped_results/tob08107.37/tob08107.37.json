@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob08107.37.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tobacco Institute",
+    "product": "Tobacco Litigation",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Minneapolis",
+    "cta": [
+      "sign up"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "law",
+      "tobacco",
+      "program",
+      "sign",
+      "more",
+      "material",
+      "state",
+      "isn",
+      "send",
+      "washington"
+    ],
+    "summary": "A nationwide initiative distributing 'Tt's the Law' signs reminding consumers of their responsibility to verify age and comply with laws against selling tobacco products to minors.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "IAJAC"
+      ],
+      "ORG": [
+        "Tobacco Institute"
+      ],
+      "GPE": [
+        "Minneapolis"
+      ],
+      "PRODUCT": [
+        "Tobacco Litigation"
+      ]
+    }
+  },
+  "raw_text": "Iianks\non!\na m\nMore than 1.5 million pieces of material bearing the\n\"Tt's the Law\"message already have been distributed\nnationwide through a voluntary program underwritten by\nthe tobacco industry.\nWe applaud the thousands of participating businesscs\nwho are demonstrating that they observe state and fodoral.\nlaws prohibiting the sale of tobacco products to minors. This\nsign on eir front windows, on product displays and at\npoint-of-purchase reminds customers of your obljgatien to\ncmuu\nverify age and obey the law. wu Uuui\nIf this sign isn't in your windowtt should be. We can\nt\nhelp you if it isn't. No one wants tobaccd produeis in-the\nhands of young peeple. Join us in reaching the goal of\nhaving this signage displayed wherever cigarettes are sold.\nSign up today. Return the coupon, and we will send yo\nthe free material necded to get this program in your\nestablishment.\nTQBACCOINSTiTUTE\nP.O. Box 41169, Washington, DC 20018\nPLEASE SEND ME MORE INFORMATION\nThe Tobacco Institute\nCONFIDENTIAL:\nON THE\"T'STHE LAW\" PROGRAM\nP.0. Bax 41169\nITSTHE\nWashington, DC 20018\nPlease Print\nLAW\nNAME\nADDRESS.\nMINNESOTA TOBACCO LITIGATION\nWEDONOTSELL\nTOEACCOPRODUCTS\nTOPERSONSUNDER18\nCITY\nSTATE.\nZIP\n24\ne\nTIMN190373\n1"
+}

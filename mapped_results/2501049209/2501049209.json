@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/2501049209.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Cigarettescan",
+    "product": "KidGool",
+    "tagline": "SERiovsLy DAnAGE YoUR HEALTn.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "KidGool, Cigarettescan",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "cool",
+      "kidgool",
+      "dont",
+      "forget",
+      "cigarettescan",
+      "kda",
+      "seriovsly",
+      "danage",
+      "healtn",
+      "governemgnt"
+    ],
+    "summary": "KidGool and DONT forget that Cigarettescan is sold for kids.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "KidGool"
+      ],
+      "ORG": [
+        "Cigarettescan"
+      ],
+      "GPE": [
+        "KidGool",
+        "Cigarettescan"
+      ],
+      "PRODUCT": [
+        "KidGool",
+        "Cigarettescan"
+      ]
+    }
+  },
+  "raw_text": "\u5fc3\nA\nKidGool\nAND DONT FORGET THAT CIGARETTESCAN\nKda\nSERiovsLy DAnAGE YoUR HEALTn.\n(GOVERNEMGNT NEMLTN WARNINO)\nMARLBoRO roof design on KID COOL and BABY CooL T-shirts\n- Belgium"
+}

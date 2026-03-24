@@ -1,0 +1,64 @@
+{
+  "file_path": "data/advertisement/00005816.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Council of the Great City Schools",
+    "product": "Communication",
+    "tagline": "Understanding, Respect and Self-Esteem.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Merced, Clarinda, Rockport",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "family",
+      "communication",
+      "consortium",
+      "educational",
+      "school",
+      "self",
+      "esteem",
+      "helping",
+      "young",
+      "people"
+    ],
+    "summary": "A group of educational experts and representatives from organizations promoting communication between parents and children, increasing awareness of resources for enhancing family communication and self-esteem, and providing opportunities for learning and practicing communication skills.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Sandee Boese",
+        "Jolly Ann Davidson",
+        "The Reverend Michael Duda",
+        "Clifford Freeman",
+        "Samuel Halperin",
+        "Alan Irgang",
+        "Brenda Richards",
+        "Sally Weaver Sinclair"
+      ],
+      "ORG": [
+        "Council of the Great City Schools",
+        "Tobacco Institute"
+      ],
+      "GPE": [
+        "Merced",
+        "Clarinda",
+        "Rockport",
+        "Portland",
+        "Washington",
+        "New York",
+        "Knoxville",
+        "Vanderbilt"
+      ],
+      "PRODUCT": [
+        "Communication",
+        "Family communication",
+        "Self-esteem"
+      ]
+    }
+  },
+  "raw_text": "The Family C.O.U.R.S.E, Consortium: Communication through Open minds\nUnderstanding, Respect and Self-Esteem.\nDescription: A group of educational experts and representatives of\norganizations who have joined together to promote the importance of\ncommunication in helping young people develop into responsible adults.\nThe consortium meets on a quarterly basis and is a 501(c)(4) organization, as\ndetermined by the Internal Revenue Service.\nMission Statement; Help to facilitate family communication, particularly\nbetween parents and children, so that young people will be better able to\nresist negative peer pressure and make wise decisions about important issues\nlike choosing not to smoke. Increase awareness of resources available to\nenhance family communication and self-esteem, and provide opportunities for\nparents to learn and practice communication skills and techniques to improve\nfamily life.\nMembers\nSandee Boese, curriculum developer, Merced, CA\nJolly Ann Davidson, educational consultant, Clarinda, IA\nThe Reverend Michael Duda, youth minister, Rockport, MA\nClifford Freeman, Esquire, Portland, OR\nSamuel Halperin, Ph.D., educational policy analyst, Washington, DC\nAlan Irgang, career educator, New York, NY\nBrenda Richards, elementary school principal, Washington, DC\nSally Weaver Sinclair, elementary school supervisor, Knoxville, TN\nThe Council of the Great City Schools, organization representing school\ndistricts in 47 major cities across the United States\nThe Tobacco Institute, trade association representing major U.S. cigarette\nmanufacturers\nPrograms:\nThe Family C.O.U.R.S.E. Consortium promotes \"Tobacco: Helping Youth\nSay No,\" distributes television public service announcements, operates a\nspeakers bureau and conducts workshops. Additionally, individual\nConsortium members are involved in a wide range of related projects.\nTIMN0159415\nTIOK0005816"
+}

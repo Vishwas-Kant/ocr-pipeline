@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085120513.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostern, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Goodman, Taryn H",
+    "date_sent": "",
+    "summary": "Eric Ostern forwards updates to a legal log and asks Taryn Goodman to handle further updates. He acknowledges that the changes should have been made in a shared folder.",
+    "body_preview": "Goodman, Taryn H\nFW: legal log\nEnclosed are my additions to the Legal Log--probably should have made the changes Iin the shared folder--my mistake.\ncan you handle from here?\nEric Ostern,\nManager, Youth Smoking Prevention Programs",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Taryn Goodman"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Legal Log"
+      ]
+    },
+    "action_items": [
+      "handle from here"
+    ],
+    "attachments": [
+      "my additions to the Legal Log--probably should have made the changes Iin the sha"
+    ],
+    "mentioned_dates": [
+      "July 30, 2001"
+    ]
+  },
+  "raw_text": "2085120513\nOstern, Eric\nFrom:\nOstern, Eric\nSent:\nMonday. July 30, 2001 1:52 PM\nTo:\nSubject:\nGoodman, Taryn H\nFW: legal log\nEnclosed are my additions to the Legal Log--probably should have made the changes Iin the shared folder--my mistake.\ncan you handle from here?\nEric Ostern,\nManager, Youth Smoking Prevention Programs"
+}

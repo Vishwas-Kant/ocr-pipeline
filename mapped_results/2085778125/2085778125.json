@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085778125.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Poole",
+      "Jay"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: PMTV Script Language",
+    "date_sent": "",
+    "summary": "Mark Berlind provides feedback on PMTV script language, suggesting inclusion of a concrete example to clarify references to Philip Morris entities. The message is advisory.",
+    "body_preview": "RE: PMTV Script Language\n1 think this kind of stuff should be problematic, so try it if you like (I can't guarantee that it will pass full-scale review, but Ill\nadvocate for you).\nIt may help if you add a concrete example, like \"For example, newspapers in this country often refer to \"Philip Morris\nC",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Jay Poole"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "PMTV script"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085778125\nPabst, Joanne\nFrom:\nBerlind, Mark\nSent:\nMonday. October 15.2001 11:50 AM\nTo:\nPoole, Jay\nSubject:\nRE: PMTV Script Language\n1 think this kind of stuff should be problematic, so try it if you like (I can't guarantee that it will pass full-scale review, but Ill\nadvocate for you).\nIt may help if you add a concrete example, like \"For example, newspapers in this country often refer to \"Philip Morris\nCompanies\" when in fact they are talking about something involving PMUSA.\""
+}

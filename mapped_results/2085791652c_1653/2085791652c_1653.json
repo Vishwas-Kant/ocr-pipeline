@@ -1,0 +1,30 @@
+{
+  "file_path": "data/email/2085791652c_1653.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains fragmented and incomplete content with insufficient context.",
+    "body_preview": "Sent:",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085791652C\nWednesday,July18,20018:22AM\n1\nViol, Brigiltlo\nOriginalMess\nFrom:\nSent:"
+}

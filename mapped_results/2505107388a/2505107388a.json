@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2505107388a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Putney, Rcbecca M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Viol",
+      "Brigitte"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Conference Call",
+    "date_sent": "",
+    "summary": "Rebecca Putney requests scheduling a conference call and checks availability of key participants. The message is logistical.",
+    "body_preview": "Greeting Brigitte: How are you?\nI am trying to set up a conference call for Robin Kinser on March 17, 8\na.m. to 11 a.m. (our time). I would like to see if Drs. Haussmann and\nReininghaus would be available at that time.\nThank you for your assistance.\nBest regards,\nRebecca\n\u2026/read.asp?command=Open&obj=",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rebecca Putney",
+        "Brigitte Viol"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Conference call"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "3/8/00"
+    ]
+  },
+  "raw_text": "-.Original Message-----\nFrom: Putney, Rcbecca M.\nTo: Viol, Brigitte\nSent: 3/8/00 3:12 PM\nSubject: Conference Call\nGreeting Brigitte: How are you?\nI am trying to set up a conference call for Robin Kinser on March 17, 8\na.m. to 11 a.m. (our time). I would like to see if Drs. Haussmann and\nReininghaus would be available at that time.\nThank you for your assistance.\nBest regards,\nRebecca\n\u2026/read.asp?command=Open&obj=00000000E3E328F94537D2119DD700805F8B9540 08-Mar-2000"
+}

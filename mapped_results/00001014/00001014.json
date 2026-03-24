@@ -1,0 +1,33 @@
+{
+  "file_path": "data/advertisement/00001014.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "",
+    "product": "",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [],
+    "summary": "The document represents over-sized documents.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Audio Tape",
+        "Video Tape",
+        "Slide",
+        "Microfiche"
+      ]
+    }
+  },
+  "raw_text": "0009\nARCHIVE LOCATION SHEET\nTHE NUMBER(RANGE)O0Oo/00/-00001026\nREPRESENTS (CHECK ONE):\n(\u00d71\nOVERSIZE DOCUMENTS\n)\n1\nAUDIO TAPE(S)\n)\n)\nVIDEO TAPE(S)\n)\n)\nSLIDE(S)\n)\n,\nMICROFICHE\n)\n)\nOTHER (DESCRIBE)\n)\n0009"
+}

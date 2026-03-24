@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2084289096b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "I.vy. Carolyn J.",
+    "sender_email": "",
+    "recipient_name": [
+      ".limoni",
+      "Ellen'"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "/ sato",
+      "Denise"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "'E:New Mexico--Can vr:r C",
+    "date_sent": "",
+    "summary": "Carolyn Levy discusses scheduling logistics for a New Mexico-related meeting and travel arrangements. The email is partially corrupted but indicates coordination. It reflects planning.",
+    "body_preview": "'E:New Mexico--Can vr:r C\n>18th?\nEllen,\nIve responded to sr m.inv -ails today, Im not st:.! got back to yo:. ll figure out how to do the 1gth at 4:00.\nDenise, I think therc's .I vcry earlv flight out the nex! - :\nal gets you bar- to New York by noon...we need to set\nthis stufl up ASAP ) II:at I c an",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Levy",
+        "Denise Cusato"
+      ],
+      "ORG": [],
+      "GPE": [
+        "New Mexico",
+        "New York"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Levy, Carolyn J.\nFrom:\nI.vy. Carolyn J.\nSent:\n:ulay,October03,1gr:\n1\nTo:\n\".limoni, Ellen'\nCc:\n/ sato, Denise\nSubject:\n'E:New Mexico--Can vr:r C\n>18th?\nEllen,\nIve responded to sr m.inv -ails today, Im not st:.! got back to yo:. ll figure out how to do the 1gth at 4:00.\nDenise, I think therc's .I vcry earlv flight out the nex! - :\nal gets you bar- to New York by noon...we need to set\nthis stufl up ASAP ) II:at I c an jungle the rest of nv. i:.\nCarolyn lrvy\nYSP\n917-663-2253"
+}

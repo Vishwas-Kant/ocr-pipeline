@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085116740.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostern, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "'Doni DeNuccl"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Best Wishes on Your New Position!",
+    "date_sent": "",
+    "summary": "Eric Ostern responds to Doni, sharing updates about his new job, relocation, and travel plans. He reflects on leaving his previous team and expresses interest in staying in touch.",
+    "body_preview": "RE: Best Wishes on Your New Position!\nHi DoniThanks so much for your note-everything is good on my end-quite busy and w/ the new job I have so much to learn\nbut that's what makes it fun! Leaving the Options team is so strange after so many years but it was time.\nI will be traveling alot upfront but",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Doni DeNucci"
+      ],
+      "ORG": [
+        "ISRAE"
+      ],
+      "GPE": [
+        "Philadelphia"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [
+      "send my best to May and all at ISRAE,etc"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 03, 2000"
+    ]
+  },
+  "raw_text": "2085116740\nOstern, Eric\nFrom:\nOstern, Eric\nSent:\nTuesday, October 03, 2000 1:10 PM\nTo:\n'Doni DeNuccl\nSubject:\nRE: Best Wishes on Your New Position!\nHi DoniThanks so much for your note-everything is good on my end-quite busy and w/ the new job I have so much to learn\nbut that's what makes it fun! Leaving the Options team is so strange after so many years but it was time.\nI will be traveling alot upfront but it's much more local (eg: Philadelphia, etc). Yes, I did move and all is well--we love the\nhouse and living w/ the in-laws was not too bad-however, there is no house that is big enough for 2 families-however, I\nwas grateful for having a place to live for 2 months.\nBe well and please send my best to May and all at ISRAE,etc..I will miss working w/ you but let's keep in touch--\nEric Ostem\nManager, Youth Smoking Prevention Programs\nPhone: (917) 663-2043\nFax:(917)663-0449"
+}

@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085774006.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Carnoy. Alfonso",
+    "date_sent": "",
+    "summary": "Mark Berlind questions whether participants listed for FDA coordination were formally selected by senior management to represent their groups. The message is evaluative.",
+    "body_preview": "Carnoy. Alfonso\nRE: FDA Coordinating Commilttee\nThis email, to a large client group, states that each of the listed participants (including Amy)\"has been selected by [their]\nsenior management to represent [uheir] functional area or group\"for FDA coordination. Insofar as CA Legal is concerned.\nis tha",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Alfonso Carney"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "FDA coordination"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 09, 2001"
+    ]
+  },
+  "raw_text": "2085774006\nBerlind, Mark\nFrom:\nSent:\nBerlind, Mark\nMonday. July 09, 2001 9:49 AM\nTo:\nSubject:\nCarnoy. Alfonso\nRE: FDA Coordinating Commilttee\nThis email, to a large client group, states that each of the listed participants (including Amy)\"has been selected by [their]\nsenior management to represent [uheir] functional area or group\"for FDA coordination. Insofar as CA Legal is concerned.\nis that accurate?"
+}

@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2085776885a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Fawlk",
+      "Michael; Murilfo",
+      "Joe; Handal",
+      "Kennetth; Rissman",
+      "Steve; Camey",
+      "Afonso"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Proposed Amendments",
+    "date_sent": "",
+    "summary": "Mark Berlind outlines proposed amendments to money laundering laws, including expanded jurisdiction and enforcement provisions. The message is detailed and policy-oriented.",
+    "body_preview": "Proposed Amendments\nPrivileged and Confidential\nWe've learned that the Administration is considering proposing some extensive amendments to the existing moneylaundering statute, including provisions that would:\nprovide long-arm jurisdiction (including seizure authority) over foreign persons violatin",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Michael Fawlk",
+        "Joe Murillo"
+      ],
+      "ORG": [
+        "U.S. Government"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Money laundering amendments"
+      ]
+    },
+    "action_items": [
+      "let me know If you would like additional details"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 20, 2001",
+      "9/4/2001"
+    ]
+  },
+  "raw_text": "---Original Message-.\nFrom:\nBerlind, Mark\nSent:\nMonday, August 20, 2001 11:59 AM\nTo:\nFawlk, Michael; Murilfo, Joe; Handal, Kennetth; Rissman, Steve; Camey, Afonso\nSubject:\nProposed Amendments\nPrivileged and Confidential\nWe've learned that the Administration is considering proposing some extensive amendments to the existing moneylaundering statute, including provisions that would:\nprovide long-arm jurisdiction (including seizure authority) over foreign persons violating the statute\nenlarge the list of foreign crimes for which money-laundering prosecutions may be brought, including the addition of\nfrauds against foreign govemments and crimes of public corruption\npermit the government to charge a defendant who engages in a series of money-laundering offenses with a single\nviolation\nclarify venue requirements\nresolve conflicting case law by specifying that a defendant need only know that the proceeds it receives are derived\nfrom some form of unlawful activity (that happens to be a felony): there would not be a need for the govemment to\ncharge that the defendant knew that the activity in fact constitutes a felony\npreclude an exporter from asserting that it is unaware that payment for its goods is derived from laundered funds\nunless it took all reasonable affirmative steps to determine the source of the funds used for payment\nauthorize the U.S. to institute its own action against the proceeds of foreign criminal offenses when such proceeds are\nfound in this countny\nPlease let me know If you would like additional details.\nTracking\nRecipient\nRoad\nSoruggs, John\nRead: 9/4/2001 10:04 AM\n406"
+}

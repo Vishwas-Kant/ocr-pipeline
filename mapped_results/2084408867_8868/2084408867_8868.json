@@ -1,0 +1,44 @@
+{
+  "file_path": "data/advertisement/2084408867_8868.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Lts Advertising Services (516)265-0404",
+    "product": "",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "(516)265-0404",
+      "212-245-5656\n2084408867"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [
+      "3/18/98"
+    ],
+    "keywords": [
+      "march",
+      "lts",
+      "new",
+      "york",
+      "street",
+      "sunday",
+      "kansas",
+      "city",
+      "thursday",
+      "night"
+    ],
+    "summary": "Kansas City, Thursday night March 19th, Fallin's Baseme, LTL Advertising Services (516)265-0404, Camel LTS BW #1970, New York Press, New York, steaklobster chick peas, 3/18/98, 240 W.52nd St., (Bet BWay&8th), Phone:212-245-5656, 2084408867, 511 Graenwich Street, Corner of Sbring Street, 2860, mnliiers &laccessomes, Squeezebox, Saturday March 21, Black Book Party, OJ Frankie Inglese, Sunday March 22, Hot Fudge, 21221:9, Bender, Sunday.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "kansas'city\nThursday Night March 19th\nFellini's Baseme\nLTS ADVERTISING SERVICES (516)265-0404\nCAMEL LTS BW #1970\nNEW YORK PRESS\nNEW YORK\nsteaklobster*chick peas\n3/18/98\n240 W.52nd St., (Bet BWay.&8th)\nPhone:212-245-5656\n2084408867\n511 Graenwich Street\nCorner of Sbring Street\n2860\nmnliiers &lccessomes\nSqueezebox\nSaturday March 21\nBlack Book Party\nOJ Frankie Inglese\nSunday March 22\nHot Fudge\n21221:9\nBender\nSunday\nI"
+}

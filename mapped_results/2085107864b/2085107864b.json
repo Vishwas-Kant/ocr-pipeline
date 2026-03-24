@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085107864b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy",
+      "Carolyn J."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Femandez",
+      "Henry L: Riggle",
+      "Robert A."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: NY Post",
+    "date_sent": "",
+    "summary": "Linda Hopkins responds regarding a New York Post issue and suggests discussing it further upon Henry\u2019s return. The email is brief and reflective. It reflects coordination.",
+    "body_preview": "I believe it is exactly the same and I would like to discuss when Henry returns.\nLinda Hadel Hopkins\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins",
+        "Carolyn Levy",
+        "Henry Fernandez"
+      ],
+      "ORG": [
+        "New York Post"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 09, 2001"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nHopkins Hadel, Linda L.\nSent:\nThursday, August 09, 2001 2:01 PM\nTo:\nLevy, Carolyn J.\nCc:\nFemandez, Henry L: Riggle, Robert A.\nSubject: RE: NY Post\nI believe it is exactly the same and I would like to discuss when Henry returns.\nLinda Hadel Hopkins\nYouth Smoking Prevention"
+}

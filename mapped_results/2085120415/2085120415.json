@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085120415.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Osterm, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Hopkins",
+      "Linda B.; Manning",
+      "Michelle P."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Lunch with Lopiano and Snyder",
+    "date_sent": "",
+    "summary": "Eric Ostern asks Michelle Manning to arrange a lunch reservation at Tropica in Grand Central and coordinate with Nancy. The message is related to scheduling a meeting with Lopiano and Snyder.",
+    "body_preview": "FW: Lunch with Lopiano and Snyder\nPlease note on the calendar-\u2014MM: please make a 12:30 pm reservation at Tropica in grand Central and let Nancy K.\nknow and provide her w/ the exact info (location, etc).\nThanksErlc Osterm,\nManager, Youth Smoking Prevention Programs",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Linda Hopkins",
+        "Michelle Manning",
+        "Nancy K."
+      ],
+      "ORG": [],
+      "GPE": [
+        "Grand Central"
+      ],
+      "PRODUCT": [
+        "Lunch meeting"
+      ]
+    },
+    "action_items": [
+      "note on the calendar-\u2014MM: please make a 12:30 pm reservation at Tropica in grand Central and let Nancy K"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 23, 2001"
+    ]
+  },
+  "raw_text": "2085120415\nOstern, Eric\nFrom:\nOsterm, Eric\nSent:\nMonday. July 23, 2001 4:16 PM\nTo:\nHopkins, Linda B.; Manning, Michelle P.\nSubject:\nFW: Lunch with Lopiano and Snyder\nPlease note on the calendar-\u2014MM: please make a 12:30 pm reservation at Tropica in grand Central and let Nancy K.\nknow and provide her w/ the exact info (location, etc).\nThanksErlc Osterm,\nManager, Youth Smoking Prevention Programs"
+}

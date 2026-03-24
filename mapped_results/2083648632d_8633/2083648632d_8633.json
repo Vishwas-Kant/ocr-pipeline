@@ -1,0 +1,33 @@
+{
+  "file_path": "data/email/2083648632d_8633.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document is highly corrupted and contains only fragmented metadata with no meaningful content. No useful interpretation can be derived. It reflects data loss.",
+    "body_preview": "2083648632D\n272\nFriday,December01,20004:31PM\nHolis,ChristinaM:Chang.Yen\negIcV.Ancn\nSent:",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Christina Hollis",
+        "Yen Chang"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2083648632D\n272\nFriday,December01,20004:31PM\nHolis,ChristinaM:Chang.Yen\negIcV.Ancn\nSent:"
+}

@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085125466c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Chaikin",
+      "Karen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Workplan for 2002",
+    "date_sent": "",
+    "summary": "David Compton shares a draft workplan for 2002 and requests feedback, noting the need for updated pricing information for program materials. The email is focused on planning and budgeting.",
+    "body_preview": "Workplan for 2002\nThis is the draft workplan for 2002. One thing we really need is a current price list for program materials from WAl.\nLet me know your comments and I will work this back through Willie and Roberta.\nDavid Compton\nThis electronic messago (and/or the documents acoompanying il) may con",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "David Compton",
+        "Karen Chaikin",
+        "Willie",
+        "Roberta"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "2002 workplan",
+        "Program materials"
+      ]
+    },
+    "action_items": [
+      "immediately notify the sender by retum e-mail and detete te message and any attachrments frorm your systom"
+    ],
+    "attachments": [
+      "notifed that any disclosure, copying"
+    ],
+    "mentioned_dates": [
+      "Septombor 07, 2001"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nSent:\nCompton, David A\nFriday. Septombor 07, 2001 8:22 AM\nTo:\nChaikin, Karen\nSubject:\nWorkplan for 2002\nThis is the draft workplan for 2002. One thing we really need is a current price list for program materials from WAl.\nLet me know your comments and I will work this back through Willie and Roberta.\nDavid Compton\nThis electronic messago (and/or the documents acoompanying il) may contain confidential infcrmation belonging to tha sender. The intoemation is\nIntended only for the use of the acdressee. If you are not the intended reciplent, you are hereby notifed that any disclosure, copying. forwarding.\nor the taking of any action (other than retum of the contents) based on the contents of this information is prohibited. if you have reoeived this\ntransmission in error, please immediately notify the sender by retum e-mail and detete te message and any attachrments frorm your systom.\n16"
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2083649040a_9041.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Annemarie Balgley provides logistics and shipment details for a Philip Morris holiday party in Ashland, Virginia, including expected attendance and suggested giveaway items. She discusses distribution planning. The email reflects event coordination.",
+    "body_preview": ">>>>>>>\"Balgley, Annemarie\"<Annemarie.Balgley@pmusa.com>12/11/00\n>>11:06AM\n>\n>>>>Britt: Here is the contact and shipping information for the PM\n>Holiday\n>>>>Party\n> > >>in Ashland, Virginia. The party is on Thursday, December 21 from\n>>8:30am\n>>-\n> > > > 2:30pm. There wil be approximately 80 kids th",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Annemarie Balgley",
+        "Britt"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [
+        "Ashland, Virginia"
+      ],
+      "PRODUCT": [
+        "Holiday Party Materials"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "12/11/00"
+    ]
+  },
+  "raw_text": ">>>>>>>\"Balgley, Annemarie\"<Annemarie.Balgley@pmusa.com>12/11/00\n>>11:06AM\n>\n>>>>Britt: Here is the contact and shipping information for the PM\n>Holiday\n>>>>Party\n> > >>in Ashland, Virginia. The party is on Thursday, December 21 from\n>>8:30am\n>>-\n> > > > 2:30pm. There wil be approximately 80 kids there of all ages\n>(toddler\n>>>>-18).\n> > >> As we discussed on the phone, there is not a need to send 80 of\n>>>>everything.\n> >> >just send what you can. As discussed, pens, balls and t-shirts will\n> > be\n> > > > great. Do you happen to have a bag that all of these items can go\n> in\n>-\nwe\n>>>>can then distribute goody bags?"
+}

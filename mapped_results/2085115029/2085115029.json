@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085115029.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem,Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Manning. Michelle P."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Materials for Philadelphia",
+    "date_sent": "",
+    "summary": "Eric Ostern forwards information regarding materials for Philadelphia and asks Michelle Manning to provide direction to Jamie. He emphasizes that Michelle should step back from the work after guiding Jamie due to her workload.",
+    "body_preview": "FW: Materials for Philadelphia\nFYI.i did this b/c you have enough on your plate right now so I am asking that you just provide Jamie wf the direction she\nneeds and REMOVE YOURSELF FROM THE WORK on this from that point fonwardEric Ostern,\nManager, Youth Smoking Prevention Programs",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Michelle Manning",
+        "Jamie"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Philadelphia"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 07, 2001"
+    ]
+  },
+  "raw_text": "2085115029\nOsterm, Eric\nFrom:\nOstem,Eric\nSent:\nMonday, May 07, 2001 11:08 AM\nTo:\nManning. Michelle P.\nSubject:\nFW: Materials for Philadelphia\nFYI.i did this b/c you have enough on your plate right now so I am asking that you just provide Jamie wf the direction she\nneeds and REMOVE YOURSELF FROM THE WORK on this from that point fonwardEric Ostern,\nManager, Youth Smoking Prevention Programs"
+}

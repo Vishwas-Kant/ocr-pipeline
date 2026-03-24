@@ -1,0 +1,51 @@
+{
+  "file_path": "data/email/2085116509a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Cc:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [
+      "Veronica_Maginnis@nye.bm.com"
+    ],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Tim Bird shares the final agenda for an in-market Model Community meeting and asks program managers to adapt it for their respective markets. The email includes a confidentiality notice and an attached document.",
+    "body_preview": "Veronica_Maginnis@nye.bm.com;Jamle_Drogingonyc.bm.oom\nSubjoct:\nFlnal Agenda: In Market Model Community Meeting\nYSP Program Managers\nAttached is the final model community In-Market meeting agenda. Moving\nforward, please adapt for your specific market.\nThanks, Tim\n(See attached file:Finalagenda3.doc)",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Tim Bird",
+        "Eric Ostern",
+        "Henry Fernandez",
+        "Karen Chaikin",
+        "Veronica Maginnis",
+        "Jamie Drogin"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Model Community Meeting agenda"
+      ]
+    },
+    "action_items": [
+      "adapt for your specific market"
+    ],
+    "attachments": [
+      "the final model community In-Market meeting agenda",
+      "file:Finalagenda3",
+      "s, may contain"
+    ],
+    "mentioned_dates": [
+      "October 20, 2000"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nTim_Bird@nyc.bm.corn [SMTP:Tim_Bird@nyc.bm.com]\nSent:\nEric.D.Ostern@pmusa.oom; Henry.LFemandez@pmusa.con; Karen.Chaikin@pmusa.ccm\nFriday, October 20, 2000 4:55 PM\nTo:\nCc:\nVeronica_Maginnis@nye.bm.com;Jamle_Drogingonyc.bm.oom\nSubjoct:\nFlnal Agenda: In Market Model Community Meeting\nYSP Program Managers\nAttached is the final model community In-Market meeting agenda. Moving\nforward, please adapt for your specific market.\nThanks, Tim\n(See attached file:Finalagenda3.doc)\n\"The information in this email, and in any attachments, may contain\nconfidential information and is intended solely for the altention and use\nof the named addressee (s). It must not be disclosed to any person without\nauthorization. If you are not the intended recipient, you are not\nauthorized to, and must not, disclose, copy. distribute, or retain this\nmessage or any part of it.\"\n<<File:MicrosoftWord4>>\n430"
+}

@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/tob12712.77.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Nicotine Addiction",
+    "product": "Nicotine",
+    "tagline": "Most smokers are addicted to nicotine. Are you one of them?",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "314265\n04242.553"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Nicotine",
+    "cta": [],
+    "valid_until": [
+      "Dec 30, 1988"
+    ],
+    "keywords": [
+      "nicotine",
+      "most",
+      "smoking",
+      "usa",
+      "have",
+      "smokers",
+      "get",
+      "quit",
+      "become",
+      "can"
+    ],
+    "summary": "Is it true that many people smoke cigarettes?",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "USA"
+      ],
+      "ORG": [
+        "Nicotine Addiction"
+      ],
+      "GPE": [
+        "Nicotine"
+      ],
+      "PRODUCT": [
+        "Nicotine"
+      ]
+    }
+  },
+  "raw_text": "USA\nDoyou have a\nsmokirg habit?\nOra nicotine\naddiction?\nMost smokers are addicted to nicotine. Are you one of them?\nIf you're like most smokers, you have a physical dependence on the\nnicotine you get from smoking. That means when you quit smoking.\nyou deprive your body of the nicotine it's become dependent upon, which\ncan start a whole series of unpleasant withdrawal symptoms. Nenvousness,\nheadache,dizziness, and stomach upset can become so severe that even\nthe most determined quitters start smoking again. To get the help you\nneed to quit for good, see your doctor.\nCngY\nTaike It To Your Doctor,\nTke This Nilootine Dep\nmn\n1.\n2\nNo\n3.\n1-15\n16-25\n2\n4.\nNo\n6\nNo\n1\n10mc\n7.\nL4m\nB\nCEUTCAS\nTIMN314265\n04242.553\nLakeside Pharmaceuticals\nDedicated to improving the health of Americans\n8-1167CR (NI122)\nUSA Taday,Fri., Dec 30, 1988, p. 2A"
+}

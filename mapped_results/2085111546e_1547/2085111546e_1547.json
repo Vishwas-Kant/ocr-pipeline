@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085111546e_1547.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Fernandez",
+      "Henry L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Tentative: Updaled: INTERACTIVE",
+    "date_sent": "",
+    "summary": "Linda Hopkins schedules a tentative interactive meeting at Columbia University Faculty Club. The email provides timing and location details. It reflects planning.",
+    "body_preview": "Tentative: Updaled: INTERACTIVE\nWhen:\nThursday, May 17, 2001 1:00 PM-3:00 PM (GMT-05:00) Eastem Time (US & Canada)\nWhere:\nColumbia Univ./Faculty Club\n57",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins",
+        "Henry Fernandez"
+      ],
+      "ORG": [
+        "Columbia University"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Interactive Meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 09, 2001",
+      "May 17, 2001"
+    ]
+  },
+  "raw_text": "2085111546E\n-Orniginal AppointmentFrom:\nHadel, Linda L.\nSent:\nWednesday, May 09, 2001 2:16 PM\nTo:\nFernandez, Henry L.\nSubject:\nTentative: Updaled: INTERACTIVE\nWhen:\nThursday, May 17, 2001 1:00 PM-3:00 PM (GMT-05:00) Eastem Time (US & Canada)\nWhere:\nColumbia Univ./Faculty Club\n57"
+}

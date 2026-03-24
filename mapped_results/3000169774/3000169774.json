@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/3000169774.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Smokescreen Action Network Response to PM Campaign",
+    "date_sent": "",
+    "summary": "A response from Smokescreen Action Network critiques Philip Morris\u2019 campaign and calls for regulatory accountability. The message is advocacy-oriented.",
+    "body_preview": "Smokescreen Action Network Response to PM Campaign\nImportance:\nHigh\nA follow-up e-mail from Smokescreen Action Network responding to PM campaign:\nOUR RESPONSE -- Now that Philip Morris has decided to stop publicly denying the health\nrisks and addictiveness of smoking, the question advocates need to",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Steven Parrish",
+        "Martin Feldman"
+      ],
+      "ORG": [
+        "Philip Morris",
+        "Smokescreen Action Network",
+        "FDA"
+      ],
+      "GPE": [
+        "USA"
+      ],
+      "PRODUCT": [
+        "Public campaign"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Subject:\nSmokescreen Action Network Response to PM Campaign\nImportance:\nHigh\nA follow-up e-mail from Smokescreen Action Network responding to PM campaign:\nOUR RESPONSE -- Now that Philip Morris has decided to stop publicly denying the health\nrisks and addictiveness of smoking, the question advocates need to ask is: How are they going to\nchange their behavior?\nResearch shows 4,800 children try their first cigarette every day in the US. What changes will\nthe company make in its marketing practices now that it acknowledges the addictive qualities of\ncigarettes? Will Philip Morris agree to common-sense regulations to youth access to tobacco,\nsuch as behind-the-counter sales in retail stores?\nPhilip Morris senior vice president Steven Parrish said the company's legal defense strategies\nwould not change in light of their acknowledgements. In fact the whole campaign may have\nbeen developed with the courtroom in mind.\nIndustry analyst Martin Feldman said the campaign was motivated by juror research the\ncompany has conducted over the past year and may help to \"reduce the degree of juror anger that\nis out there.\" why should Philip Morris not be responsible for damages to smokers with diseases\nthe company now understands to be caused by smoking?\nPhilip Morris' newfound understanding of the health risks and addictiveness of cigarettes also\nwon't stop their opposition to Food and Drug Administration authority to regulate tobacco.\nPerhaps the company should explain exactly why tobacco products should remain the ONL Y\naddictive drug not regulated by the FDA.\nThe NEW YORK TIMES says that Philip Morris should now voluntarily agree to FDA\nregulation (see News Summaries). Advocates should follow the TIMES' lead and keep public\nattention on the industry's behavior by meeting with local editorial boards and writing letters to\nthe editor urging the company to agree to FDA regulation and asking what changes the company\nplans to make. It's not enough to simply acknowledge the risks when so many lives are at stake.\n2078115147"
+}

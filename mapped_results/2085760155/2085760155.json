@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085760155.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Reed",
+      "Tom; Fisher",
+      "Scott; Markut",
+      "Dianne"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Spring Dept. Meeting",
+    "date_sent": "",
+    "summary": "John Hoel shares his availability for a spring department meeting, noting specific time constraints. The message is logistical.",
+    "body_preview": "RE: Spring Dept. Meeting\nI'm open both days, except for 11:00 to 12:00 on Wednesday and before 4 on Thursday.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Tom Reed",
+        "Scott Fisher",
+        "Dianne Markut"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Spring department meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 06, 2001"
+    ]
+  },
+  "raw_text": "2085760155\nHoel, John\nFrom:\nHoel, John\nSent:\nTuesday, March 06, 2001 6:08 PM\nTo:\nReed, Tom; Fisher, Scott; Markut, Dianne\nSubject:\nRE: Spring Dept. Meeting\nI'm open both days, except for 11:00 to 12:00 on Wednesday and before 4 on Thursday."
+}

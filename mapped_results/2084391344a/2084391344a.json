@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2084391344a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Lau, Raymond W.",
+    "sender_email": "",
+    "recipient_name": [
+      "Callahan",
+      "Kevin (NYO)"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Mao",
+      "Yuqlan Y."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Thank you",
+    "date_sent": "",
+    "summary": "Raymond Lau thanks Kevin Callahan for an invitation to a Lunar New Year celebration and provides feedback on improving event organization. He highlights areas such as engagement, program quality, and logistics. The email reflects evaluation.",
+    "body_preview": "Thank you\nDear evin,\nHaving ust returned from my travel, I would ust like to thank you for inviting me along for the unar New Y\ncele ration last week. It was good to have the opportunity to meet you and your colleague. I heard from Y\nthat you were interested in some feed ack on the event. Not eing a",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Raymond Lau",
+        "Kevin Callahan"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Lunar New Year Event"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 01, 2001"
+    ]
+  },
+  "raw_text": "2084391344A\n-Original Message-\u2026\nFrom:\nLau, Raymond W.\nSent:\nThursday, February 01, 2001 2:48 PM\nTo:\nCallahan, Kevin (NYO)\nCc:\nMao, Yuqlan Y.\nSubject:\nThank you\nDear evin,\nHaving ust returned from my travel, I would ust like to thank you for inviting me along for the unar New Y\ncele ration last week. It was good to have the opportunity to meet you and your colleague. I heard from Y\nthat you were interested in some feed ack on the event. Not eing an e pert in this line of work, I can only\nyou some of my personal o servations ased on similar events I e perienced in sia. In my view, the\norgani ation of the event could have een etter regarding the following aspects:\nless time should e spent on the promotion of the organi ing ody and more emphasis should e pla\nthe o ective and spirit of the event\nmore emphasis on the interactions of the attendees of the event, including the invited officials\n-\nthe relevance and duration of the entertainment programs could e improved,\nsitting, viewing, audio, food and everage services could e improved with the issues mentioned a"
+}

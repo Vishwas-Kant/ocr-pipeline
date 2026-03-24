@@ -1,0 +1,55 @@
+{
+  "file_path": "data/advertisement/2084396110.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "BAM Hervey Theater",
+    "product": "tickets",
+    "tagline": "Two Shows Only!",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$25,"
+    ],
+    "contact_phone": [
+      "13\n201.962.3400",
+      "718.636.4100",
+      "212.307.4100"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "BAM Box Office",
+    "cta": [],
+    "valid_until": [
+      "November 6, 1999"
+    ],
+    "keywords": [
+      "bam",
+      "new",
+      "york",
+      "theater",
+      "roger",
+      "guenveur",
+      "smith",
+      "gets",
+      "ets",
+      "oatur"
+    ],
+    "summary": "New York City's Big Orange Cone presents two shows on Friday at 8 PM in BAM Hervey Theater. Tickets start at $25, 520 and get you a brilliant performance.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Roger Guenveur Smith"
+      ],
+      "ORG": [
+        "BAM Hervey Theater"
+      ],
+      "GPE": [
+        "BAM Box Office"
+      ],
+      "PRODUCT": [
+        "tickets"
+      ]
+    }
+  },
+  "raw_text": "ets\n0\n.oatur\n6SI ARTSPRESENTS\nBig Orange Cone\nHUEY P\nFlbar29\nu00m.\nksBar\nNEWTON\nsTOry\n5Vlaslontreet,Hnhost13\n201.962.3400\nEncore New york Engagemsent! -I\nFriday, Nevenber 5 end\nTwo Shows Only!\nSaturday, November 6, 1999, 8 pm\nBAM Hervey Theater\nCreated and performed by\n(Formerly BAN Majestie Theater)\nRoger Guenveur Smith\nLive sound design by\nBoth presentatioas will be\nfollowed by a post-performance\nMare Anthony Thompson\ndiseueelon wlth the artlsts.\n\"... Roger Guenveur Smith gets\nTickets $25, 520\nit oll and gets it brilliantly ...\"\nCall BAM Tieket Servlces!\n- The New York Times\n718.636.4100 or\nTicketmaster: 212.307.4100\nBAM Box Office,\nSURGEON GENERAL'S WARNING: CigerOTte\n30 Lafayette Avenue, Broeklyn\nFor iaformation and group retes"
+}

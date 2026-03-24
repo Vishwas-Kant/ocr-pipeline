@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085535649_5650.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Friday",
+      "January25",
+      "2002 4:54PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Richard.R.tzac@pmusa.com",
+    "date_sent": "",
+    "summary": "Richard Flagan apologizes for a delayed progress report and commits to completing it soon. The thread includes prior communication requesting submission details.",
+    "body_preview": "Richard.R.tzac@pmusa.com\nRe: Prcgress report for external research program\nDear Dr. Izac,\nI realize that we are late with the progress report and apologize for\nthat. I have a meeting with the entire group in just a few minutes, and\nwill get work on the report going immediately.\nSincerely.\nRick Flaga",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Richard Flagan",
+        "Richard Izac"
+      ],
+      "ORG": [
+        "California Institute of Technology",
+        "Philip Morris USA"
+      ],
+      "GPE": [
+        "Pasadena",
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Research progress report"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "some information and forms (as attachments) which I hope",
+      "s are in Word 97 and if",
+      "s (Word/Excel 97 or pdf compatible)"
+    ],
+    "mentioned_dates": [
+      "June 1, 2001",
+      "January 25, 2002"
+    ]
+  },
+  "raw_text": "Original Message\nFrom:\nSent:\nRichard Flegan [SMTP:flagan@chemex.che.catech.edu]\nTo:\nFriday, January25, 2002 4:54PM\nSubject:\nRichard.R.tzac@pmusa.com\nRe: Prcgress report for external research program\nDear Dr. Izac,\nI realize that we are late with the progress report and apologize for\nthat. I have a meeting with the entire group in just a few minutes, and\nwill get work on the report going immediately.\nSincerely.\nRick Flagan\nOn Friday, January 25, 2002, at 10:03 AM, Richard.R.Izac@pmusa.com wrote:\n4\nV\n>Richard C. Flagan, Ph.D.\n> California Institute of Technology\n> Department of Chemical Engineerinc\n> 1200 E. California Blvd., Mailstop 210-41\ntaCal ted\n>Pasadena, CA 91125\n> Re: Establlshing a Link Between Pollen Allergens and the Rising\nV\n>Incidence\n626 3954383\n>ofAsthma\n>Dear Dr.Flagan,\nV\n210r\n>\nThe award date for your project was June 1, 2001, as listed in the\nefareesy\n> Agreement and we are somewhat overdue for a progress report.\n12:3^s\n>Fortunately.\n> have enclosed some information and forms (as attachments) which I hope\n>wil\nto call bah\n>make writing this report easier. The attachments are in Word 97 and if\n>you\n>would use them in wniting the report, it would be very helpful to me.\nhe callel 2m\n> The\n> purpose of the \"executive \"summary is to summarize reports for our\nat 2:06 esr\n>executives. Any of the reports, forms or invoices can be sent\n>directly to\n>me via E-mail as attachments (Word/Excel 97 or pdf compatible)\nwnll sal ton\n>Thank you for your attention to this and I look forward to hearing from\n> you,\nV\nRichard Izac, Ph.D.\nV\nPhilip Morris U.S.A.\nV\nResearch Center\nV\n615 Maury Street\n>Richmond.VA23224\nV\n804-274-3220\n2085535649\n>804-274-4167(Fax)\n>Richard.R.lzac@pmusa.com\nV"
+}

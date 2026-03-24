@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085774750.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Walshe",
+      "Liz"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Pabst",
+      "Joanne"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Compliance Task Force Dinner",
+    "date_sent": "",
+    "summary": "Mark Berlind proposes dates for a Compliance Task Force dinner and seeks confirmation from Liz Walshe.",
+    "body_preview": "RE: Compliance Task Force Dinner\nDoes the 19th work, or, if not, the 26 or 27th of Sept.? Thanks for your help with this.",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Liz Walshe",
+        "Joanne Pabst"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Task Force dinner"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 12, 2001"
+    ]
+  },
+  "raw_text": "2085774750\nBerlind, Mark\nFrom:\nBerlind, Mark\nSent:\nThursday, July 12, 2001 10:28 AM\nTo:\nWalshe, Liz\nCc:\nPabst, Joanne\nSubject:\nRE: Compliance Task Force Dinner\nDoes the 19th work, or, if not, the 26 or 27th of Sept.? Thanks for your help with this."
+}

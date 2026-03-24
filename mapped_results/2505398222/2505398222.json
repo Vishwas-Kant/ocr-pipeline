@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2505398222.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cash, Rose B.",
+    "sender_email": "",
+    "recipient_name": [
+      "Nixon",
+      "Gery M.:Werley",
+      "Michael S.;Carinines",
+      "Edward L;Reininghaus",
+      "Wolf",
+      "Dempsey.Ruth;"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Rose Cash informs recipients that a scheduled tox meeting has been canceled. The message is brief.",
+    "body_preview": "Nixon,Gery M.:Werley,Michael S.;Carinines, Edward L;Reininghaus,Wolf, Dempsey.Ruth;\nGaworski, Charles L.; Terpstra, Piter; Walk, Roger A.; McKinney, WillieJ\nCe:\nViol, Brigitte; Bugg, Joy J,; Mawyer, Denise T:; Putney, Rebecca M; Gygax, Jill\nSubjeet:\nRE: Tox Mecting, May 17\nSent:\n5/16/00 7:43 PM\nImpo",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rose Cash"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "5/16/00"
+    ]
+  },
+  "raw_text": "KL: 1ox Meeting, May 1/\nPage 1 of 1\n2505398222\n\u00d7\nFrom:\nCash, Rose B.\n.\nCahRoseBPknGrKolrDebiDaviBeD;EveRbeGSoa\nTo:\nNixon,Gery M.:Werley,Michael S.;Carinines, Edward L;Reininghaus,Wolf, Dempsey.Ruth;\nGaworski, Charles L.; Terpstra, Piter; Walk, Roger A.; McKinney, WillieJ\nCe:\nViol, Brigitte; Bugg, Joy J,; Mawyer, Denise T:; Putney, Rebecca M; Gygax, Jill\nSubjeet:\nRE: Tox Mecting, May 17\nSent:\n5/16/00 7:43 PM\nImportance:\nHigh\nI have canceiled this meeting. Thank you for your reply\nRose"
+}

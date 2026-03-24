@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085793952a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Burnley",
+      "Harold G."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Holleran",
+      "Jack"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: LaBelle Case",
+    "date_sent": "",
+    "summary": "Christopher Nelson shares an update regarding the LaBelle case and indicates that further developments will be communicated. The message is informational.",
+    "body_preview": "FW: LaBelle Case\nHarold- FYI. i let you know if I hear of any more developments.\nChris",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Christopher Nelson",
+        "Harold Burnley"
+      ],
+      "ORG": [
+        "PMMC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "LaBelle case"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 13, 2001"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nNelson, Christopher ( PMMC )\nSent:\nMonday, August 13, 2001 9:24 AM\nTo:\nBurnley, Harold G.\nCC\nHolleran, Jack\nsubject:\nFW: LaBelle Case\nHarold- FYI. i let you know if I hear of any more developments.\nChris"
+}

@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2505413075.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "JRUZKOVA-PMI"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "ftro netting 1998 november",
+    "date_sent": "",
+    "summary": "Damien Carroll shares detailed financial netting information across multiple regions and entities for November 1998. The message is financial and transactional.",
+    "body_preview": "967520 ch-ftro owes to\n05\nne wd\nbbischof mttran\n967510 ch-eec chf\n133609.41\n66\npm eema\ngvalenti\n967515ch-eema chf 1081'997.46\n40\nftrh\ndcarroll ifiluehma\n967525 ch-ftrh chf 2'112'870.15\n34\ntabak\njruzkova ppitel\n867620 cz-taba usd\n13273.90\n34\ntabak\n867620 cz-taba chf\n31388.00\n07\npmg\nhwolfstu bbarker\n3",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Damien Carroll"
+      ],
+      "ORG": [
+        "PMI",
+        "FTR Treasury"
+      ],
+      "GPE": [
+        "Spain",
+        "Germany",
+        "Netherlands",
+        "Hungary",
+        "Italy",
+        "Poland",
+        "Portugal",
+        "UK"
+      ],
+      "PRODUCT": [
+        "Financial netting report"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 03, 1998"
+    ]
+  },
+  "raw_text": "COO\nFrom:\nSent:\nCarroll, Damien\nTuesday, November 03, 1998 11:26\n:OL\nRuzkova Jana; Pitel, Petr; Wolf-Stutz, Hannelore; Lezniak, Marek; Lourinho, Jose;\nCrespo,Susana; Arroyo,Cecilia; VCH0021A(LRIVA): Kent, Stephen; MacMillan, Keith;\nKiraly.Rita; Milletti, Luisa; Angeretti, Gianpietro;Etienne, Hans; Hardcopy (PROFS Only):\nSubject:\nftro netting 1998 november\nTO: JRUZKOVA-PMI\nRuzkova. Jana\nPPITEL-PMI\nPitel, Petr\nHWVOLFSTU--PMI\nJLOURINH-PMI\nWolf-Stutz, Hannel MLEZNIAK-PMI\nLezniak, Marek\nCARROYO--PMI\nLourinho. Jose\nSCRESPO --PMI\nCrespo, Susana\nSKENT--PMI\nArroyo, Cecilia\nLRIVA --VCH0021A\nRKIRALY--PMI\nKent.Stephen\nKMACMILL-PMI\nMacMillan, Keith\nKiraly, Rita\nLMILLETT--PMI\nMilletti. Luisa\nHARDCOPY--#PRINTER\nAngeretti, Gianpie HETIENNE--PMI\nEtienne, Hans\nGVALENTI--PMI\nesiunueen\nBBISCHOF--PMI\nBarker, Birgi JGEFFE --PMI\nGeffe, Johann\nBischoff,Bas\nFrom:Damien Carroll\nSubject: ftro netting 1998 november\n967520 ch-ftro owes to\n05\nne wd\nbbischof mttran\n967510 ch-eec chf\n133609.41\n66\npm eema\ngvalenti\n967515ch-eema chf 1081'997.46\n40\nftrh\ndcarroll ifiluehma\n967525 ch-ftrh chf 2'112'870.15\n34\ntabak\njruzkova ppitel\n867620 cz-taba usd\n13273.90\n34\ntabak\n867620 cz-taba chf\n31388.00\n07\npmg\nhwolfstu bbarker\n307605de-pmg\ndem 2118740.89\n03\ninbifo\nigeffe\n307650de-inbidem2386192.00\n91\npm spain\ncarroyo Iriva\n737640 es-pme esp 228'718908.--\n4.3\npm engi serv skent\nkmacmill\n367620gb-eng gbp 14'961.21\n24\nchs\nbbischof mttran\n367680 gb-csl gbp\n127737.88\n65\neger\nrkiraly\n527612 hu-eqer usd\n1516194.61\ninm\nImilleft gangeret 597620 it-inm itl 350'353'300.--\n08\npmh\nhetiennejkooistr997605 nl-pmh dem 2'543'353.07\n08\npmh\n997605ni-pmh nlg\n189224.32\n25\ndumas\nbbischof mttran\n997635 nl-duma nlg\n16345.00\n31\nzpt\nmlezniak\n797630 pl-zpt usd\n144254.40\n87\ntabaqueirajlourinh screspo\n717660 pt-tab pte 2039'822.-\n17\npn productsvglardon cmartens\n107530us-pmp usd\nDamien Carroll\nFTR Treasuny\npho 041 32 888 7213\nfax041328887731"
+}

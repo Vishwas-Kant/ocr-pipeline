@@ -1,0 +1,57 @@
+{
+  "file_path": "data/email/2085798141b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Alen-Hawkins",
+      "LInda E.; Alonso",
+      "Hector; Chemla",
+      "Marc R.; Cummings",
+      "Greg A; Fenner",
+      "Robert; Flelschhauer",
+      "Grier S.; Holland"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Townsend",
+      "Sue V.;Pugh",
+      "Charles; Ray",
+      "Shirley W."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RD&E Leadership Fonum Facilitators",
+    "date_sent": "",
+    "summary": "Urs Nyffeler invites ELF graduates to participate as facilitators in RD&E Leadership Forums, outlining dates and expectations. The message is organizational.",
+    "body_preview": "RD&E Leadership Fonum Facilitators\nDear ELF Graduates\nAs an ELF graduate, you made a commitment to provide leadership support and development to\nPhilip Morris USA. ELF provided you the tools to carry forward this commitment. I am providing a\nforum for you to fulfill your commitment and to deliver yo",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Urs Nyffeler",
+        "Charles Pugh"
+      ],
+      "ORG": [
+        "Philip Morris USA",
+        "RD&E"
+      ],
+      "GPE": [
+        "Virginia"
+      ],
+      "PRODUCT": [
+        "Leadership forum"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "1/24/2002",
+      "1/23/2002",
+      "January 23, 2002"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nNyffeler, Urs\nSent:\nWednesday, January 23, 2002 1:56 PM\nTo:\nAlen-Hawkins, LInda E.; Alonso, Hector; Chemla, Marc R.; Cummings, Greg A; Fenner, Robert; Flelschhauer, Grier S.; Holland,\nTom C.; Keen, Billy J; Lewis, Jane Y.; Lily, A. Cliff; Lipowicz, Peter J.; Murray, Tyrone T.; Newman, Ken A.; Nyffeler, Urs; Patskan,\nGeorge J.; Podraza, Ken F.; Solana, Rick P.; Walk, Roger A.; Zirnmermann, Mike\nCc:\nTownsend, Sue V.;Pugh, Charles; Ray, Shirley W.\nSubject:\nRD&E Leadership Fonum Facilitators\nDear ELF Graduates\nAs an ELF graduate, you made a commitment to provide leadership support and development to\nPhilip Morris USA. ELF provided you the tools to carry forward this commitment. I am providing a\nforum for you to fulfill your commitment and to deliver your ELF skills.\nI am sponsoring RD&E Leadership Forums throughout the year as a reinforcement of my\ncommitment to leadership development within Research Development and Engineering.' By this\nnote, ! am soliciting your support to serve as facilitators and coaches in the scheduled RD&E\nLeadershipForums.\nThe first leadership forum will be heid on Thursday, February 21st at the Virginia Crossings\nConference Center. Your attendance on Wednesday, February 2oth at a pre-forum\ncoaching/facilitation meeting is requested.\nYou will receive further instructions from Charles Pugh, Human Resources Decision Support,\nregarding location and time.\nThanks,\nJrs\nTracking:\nRecipient\nRead\nBalrd, Annette M.\nRead: 1/24/2002 8:05 AM\nCash, Rose B.\nRoad: 1/24/2002 8:31 AM\nMawyer, Deniso T.\nR0ad: 1/23/2002 4:43 PM"
+}

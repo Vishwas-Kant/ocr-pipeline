@@ -1,0 +1,41 @@
+{
+  "file_path": "data/advertisement/2084426229_6230.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Playboy Magazine",
+    "product": "latest issue",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "00\n2084426229"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Marlboro2528",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "playboy",
+      "aephlaurrn"
+    ],
+    "summary": "Playboy magazine is offering a special deal on their latest issue.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Marlboro2528"
+      ],
+      "ORG": [
+        "Playboy Magazine"
+      ],
+      "GPE": [
+        "Marlboro2528"
+      ],
+      "PRODUCT": [
+        "latest issue"
+      ]
+    }
+  },
+  "raw_text": "0\nMARLBORO2528\nPLAYBOY 10/00\n2084426229\nAEPHLAURRN"
+}

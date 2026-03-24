@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2708800020_0021.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ferry. Denise M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Diggs",
+      "Randy; Warren",
+      "James W."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Femy",
+      "Denise M."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: SkyMail timeline",
+    "date_sent": "",
+    "summary": "Team members discuss scheduling and concerns around the SkyMail project timeline and system readiness. The message is operational.",
+    "body_preview": "Ferry. Denise M.: Diggs, Randy: Copple, Carol B.:'Chris Beard'\n1",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "James Warren",
+        "Alisia Rudd"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "SkyMail system"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 01, 2000"
+    ]
+  },
+  "raw_text": "From:\nFerry. Denise M.\nSent:\nMonday. December 04. 2000 1:13 PM\nTo:\nDiggs, Randy; Warren, James W.\nSubject:\nRE: SkyMail timeline\nEllen needs to make that decision based on the info we give her today...\n--Original Message\nFrom:\nDiggs, Randy\nSent:\nFriday. December 01. 2000 4:10 PM\nTo:\nWarren, James W.\nCc:\nFemy, Denise M.\nSubject:\nRE: SkyMail timeline\nJan 3..we can start training then and launch on 8th\n--Original Message---\nFrom:Warren, James W.\nSenl:\nFriday. December 01. 2000 3:56 PM\nTo:\nDiggs, Randy; Ferry, Denise M\nSubject:\nFW: SkyMail timeline\nso... whaddaya wanna do?\n----Original Message---\nFrom:\nRudd, Alisia\nSent:\nFriday. December 01, 2000 3:43 PM\nTo:\nCopple. Carol B.: Warren, James W\nCc:\nFerry. Denise M.; Diggs, Randy: 'Chris Beard'\nSubject:\nRE: SkyMail timeline\nJames,\nI have a few reservations about this. I can't give you my commitment until I see the application. Yes, Vantive is our\npriority and in order lo meet the'go live' date of December 18lh we are going to be working weekends and possibly\nextended hours to make this happen. Judy Carboni has been very understanding and I assured her that we would not let\nanything compromise the current Vantive schedule. Is it possible that we can launch SkyMail the first week of the new\nyear?\nAlisia A. Rudd\nComplaint Handling & Analysis\nExt.45048\nPager 905-5048\n---Original MessageFrom:\nCopple, Carol B.\nSent:\nFriday. December 01, 2000 1:58 PM\nTo:\nWarren, James W.; Rudd, Alisia\nCc:\nFerry. Denise M.; Diggs, Randy:'Chris Beard'\nSubject:\nRE: SkyMail timeline\nDon't we need the e-gain application loaded on our server/PCs? When is that scheduled?\n---Original Message--\nFrom:\nWarren, James W.\nSent:\nFriday, December 01, 2000 1:46 PM\nTo:\nRudd, Alisia\nCC:\nFerry. Denise M.: Diggs, Randy: Copple, Carol B.:'Chris Beard'\n1"
+}

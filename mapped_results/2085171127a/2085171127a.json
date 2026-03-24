@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085171127a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cummings, Lewis M.",
+    "sender_email": "",
+    "recipient_name": [
+      "White",
+      "J. Tom"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Dlsposal Suspenslon Status",
+    "date_sent": "",
+    "summary": "Lewis Cummings forwards a message regarding disposal suspension status to Tom White. The email contains minimal context and is primarily a forward.",
+    "body_preview": "FW: Dlsposal Suspenslon Status",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Lewis Cummings",
+        "Tom White"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Disposal suspension status"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 28, 2001"
+    ]
+  },
+  "raw_text": ".Original Message\nFrom:\nCummings, Lewis M.\nSent:\nFriday, September 28, 2001 10:04 AM\nTo:\nWhite, J. Tom\nSubject:\nFW: Dlsposal Suspenslon Status"
+}

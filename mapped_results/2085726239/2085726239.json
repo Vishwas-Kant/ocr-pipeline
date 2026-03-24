@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085726239.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cohen, Denise A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Prince",
+      "James"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Baseball",
+    "date_sent": "",
+    "summary": "Denise Cohen informs James Prince about a mix-up with baseball tickets and hopes he was still able to attend the game. The message is informal.",
+    "body_preview": "Baseball\nI found out last night that we had mixed up the tickets. I hope you and/or your brother were still able\nto get in on Saturday, though it was a game worth missing.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415",
+    "intent": "spam",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise Cohen",
+        "James Prince"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Baseball tickets"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 22, 2001"
+    ]
+  },
+  "raw_text": "2085726239\nCohen, Denise A.\nFrom:\nCohen, Denise A.\nSent:\nMonday, October 22, 2001 2:32 PM\nTo:\nPrince, James\nSubject:\nBaseball\nI found out last night that we had mixed up the tickets. I hope you and/or your brother were still able\nto get in on Saturday, though it was a game worth missing.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

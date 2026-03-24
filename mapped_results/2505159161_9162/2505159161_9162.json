@@ -1,0 +1,58 @@
+{
+  "file_path": "data/email/2505159161_9162.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Girona,Ramon",
+    "sender_email": "",
+    "recipient_name": [
+      "Wong",
+      "Yip; Legin",
+      "Dennis; Hardwick",
+      "Philip; Duarte",
+      "An Gomm",
+      "Willy; Lamonica",
+      "Giorgio; Jalass"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Ramon Girona distributes CDC quarterly report templates and provides guidance on submission deadlines and reporting requirements. The message is detailed.",
+    "body_preview": "Wong, Yip; Legin, Dennis; Hardwick, Philip; Duarte, An Gomm, Willy; Lamonica, Giorgio; Jalass,\nh\nGert; Bruylandts, Rudy; Scarabello, Achille; van Amstel, Rot\nDiserens, Georges; Hazen, Lood; Christen, Heinrich; Schoeffel, Walter; Rastelli, Francesco; Caleff,\nDario; Lestrange, Paul; Magnoni, Sergio; C",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Ramon Girona"
+      ],
+      "ORG": [
+        "CDC"
+      ],
+      "GPE": [
+        "Lausanne",
+        "New York"
+      ],
+      "PRODUCT": [
+        "Quarterly report"
+      ]
+    },
+    "action_items": [
+      "make use of the report templates attached to this note",
+      "ensure the 1999 figures",
+      "provide an update of the risk assessment status and action plans relative to individual High",
+      "distribute this"
+    ],
+    "attachments": [
+      "the CDC report templates for the September 1999 quarteriy update",
+      "to this note"
+    ],
+    "mentioned_dates": [
+      "9/23/99",
+      "9/9/99"
+    ]
+  },
+  "raw_text": "FW: Year 2000 CDC Quarterly Status update for September 1999\nPage1 of2\n2505159161\n\u00d7?\n2\n18\nFrom:\nGirona,Ramon\nFox, Liliana; Legrain, Michel; Batlli, FrancescoxGeffe, Johannes, Kamovsky, Alexander; Konsta,\nVana; Leopold, Bertrand; Pfeil, Reinhard; Bauer, Stefan; Dortland,Sander:Van Eyck, Jean Pierre;\nTo:\nWong, Yip; Legin, Dennis; Hardwick, Philip; Duarte, An Gomm, Willy; Lamonica, Giorgio; Jalass,\nh\nGert; Bruylandts, Rudy; Scarabello, Achille; van Amstel, Rot\nDiserens, Georges; Hazen, Lood; Christen, Heinrich; Schoeffel, Walter; Rastelli, Francesco; Caleff,\nDario; Lestrange, Paul; Magnoni, Sergio; Cayetano, Davide; Weder, Marc-Alain; Galante, Ezio;\nVroemen, Frank; Reininghaus, Wolf Pozzali, Giovanni; Davies, David; Hames, Tony; Bueren, Uwe;\nCe:\nPsotta, Joachim; Giner, Frederic; Pellegrini, Matteo; Pardo, Manuel; Voirol, Pascal; Stahle, Fredrik;\nKing, Andrew; Muster, Jean-Claude; Nopper, Philippe; Giustiniani, Alvise; Rocco, Paolo; Contreras,\nCecilia; Zeboudj, Nora\nSubjeet:\nFW: Year 2000 CDC Quarterly Status update for September 1999\nSent:\n9/23/99 6:34 PM\nImportance:\nNormal\nDear all\nAttached are the CDC report templates for the September 1999 quarteriy update.\nAlthough the PMMC submission deadline is October 13th, 1999, we need to receive your reports in\nLausanne by TUESDAY OCTOBER 5th, THE LATEST, to allow for regional review and consolidation.\nThere are no significant changes from the June report format, except that we move forward one quarter\nin the tables. Therefore, please make use of the report templates attached to this note.\nImportant reminder\n- These reports are official documents that provide inputs to external disclosures. Approval by the CDo\nProject Director AND the Finance Director is required.\n- These reports are positioned as an important vehicle to communicate and accurately represent your\norganisation's progress, status, plans and target dates for completion of the tasks involved. You are\nrequested to provide enough details to clearly understand where you stand and what remains to be done.\nTarget dates should be_realistic.\nKeep in mind that this is the last estimate for 1999 spending, so please ensure the 1999 figures\nreported are realistic.\nRegarding the status report, one important remark from K. Michaelchuck's memo. We are getting\ncloser to the new year (100 days to go). we have already crossed over 9/9/99, and therefore it is\nimportant for our organizations to share any information on failures, either internal or external, as they\nare uncovered. These incidents should be noted in the monthly status reports.\nBusiness Partner Status and Plans update\nPlease provide an update of the risk assessment status and action plans relative to individual High\nCritical / High Risk and High Critical / Medium Risk Business Partners, including Government / Public\nSector, licensees and major distribution partners. Use the templates used for June report\nAithough this report will NOT be sent to New York, its content will be reviewed by EU Senior\nManagement. Approval by the CDC Director and the Finance Director is also required.\nAs usual, in your capacity of Global Coordinators for your organisation, please distribute this\nreporting package to the project leaders responsible for Mis, Factories, Buildings and Business\nPartners and ensure a timely consolidation for your site.\n./read.asp?command=open&obj=00000000E3E328F94537D2119DD700805F8B9540 24-Sep-1999"
+}

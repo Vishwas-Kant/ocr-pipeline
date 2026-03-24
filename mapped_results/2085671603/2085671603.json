@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085671603.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Daragan",
+      "Karen M.; Ostern",
+      "Eric"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: SGMA FolloW-up",
+    "date_sent": "",
+    "summary": "Carolyn Levy responds regarding a potential SGMA meeting and expresses hope that it may not be necessary. The message is brief and informal.",
+    "body_preview": "RE: SGMA FolloW-up\nhope we don't need the meeting. but if we doI hope itli be ok with MES\nCarolynLey\nYouth Smoking Prevention\n917-663-2253",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Levy",
+        "Karen Daragan",
+        "Eric Ostern"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "SGMA meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085671603\nOstern, Eric\nFromr:\nLevy. Carolyn J.\nSent:\nWednesday, February 21. 2001 12:26 PM\nTo:\nDaragan, Karen M.; Ostern, Eric\nSubject:\nRE: SGMA FolloW-up\nhope we don't need the meeting. but if we doI hope itli be ok with MES\nCarolynLey\nYouth Smoking Prevention\n917-663-2253"
+}

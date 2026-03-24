@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085786883a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Baldaino, Marlene M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Weber. Michelle"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Jim Maffezzoi- CBD",
+    "date_sent": "",
+    "summary": "Marlene Baldaino confirms she will try to schedule a meeting involving Pete and provides coordination details. The message is brief.",
+    "body_preview": "RE: Jim Maffezzoi- CBD\nOkay, I had the same feeling. ri do my best to see if Pete can accommodate this meeting. He is in the office that day.\nThanks.\nMarlene Baldaino\nX3004",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Marlene Baldaino",
+        "Michelle Weber",
+        "Pete"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting coordination"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 01, 2002"
+    ]
+  },
+  "raw_text": "Baldaino, Marlene M.\nFrom:\nBaldaino, Marlene M.\nSent:\nFriday, February 01, 2002 10:51 AM\nTo:\nWeber. Michelle\nSubject:\nRE: Jim Maffezzoi- CBD\nOkay, I had the same feeling. ri do my best to see if Pete can accommodate this meeting. He is in the office that day.\nThanks.\nMarlene Baldaino\nX3004"
+}

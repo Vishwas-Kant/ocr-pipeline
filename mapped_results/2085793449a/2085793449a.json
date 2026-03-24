@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085793449a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Pugh, Robbie F.",
+    "sender_email": "",
+    "recipient_name": [
+      "Bumley",
+      "Harold G."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: DRB Download Request",
+    "date_sent": "",
+    "summary": "Robbie Pugh asks whether to distribute copies of a report and confirms coordination with a colleague. The message is logistical.",
+    "body_preview": "RE: DRB Download Request\nI will coordinate with Rohn. Do you want evenybody to have copies of the report? If so t'll will bring handouts.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Robbie Pugh",
+        "Harold Burnley"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Report"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 07, 2002"
+    ]
+  },
+  "raw_text": "-Original Message----\nFrom:\nPugh, Robbie F.\nSent:\nMonday, January 07, 2002 12:19 PM\nTo:\nBumley, Harold G.\nSubject:\nRE: DRB Download Request\nI will coordinate with Rohn. Do you want evenybody to have copies of the report? If so t'll will bring handouts."
+}

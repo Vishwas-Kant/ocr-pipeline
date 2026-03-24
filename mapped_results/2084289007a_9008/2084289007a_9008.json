@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2084289007a_9008.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy",
+      "Carolyn J;Daragan",
+      "Karen M."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Desel",
+      "Paula"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Merchandising Principles/new We Card materials",
+    "date_sent": "",
+    "summary": "Karen Chaikin outlines plans for merchandising principles and We Card materials, including new signage and retailer engagement strategies. She discusses collaboration with coalition partners. The email reflects strategic planning.",
+    "body_preview": "Merchandising Principles/new We Card materials\nWant you to know that Ive been talking with Bill ler about an effort that is on a very fast track.\nBill advises that, as part of PM's effort to make YAP a part of our business, we will begin affixing a\nlabel to all shipments containing POS and displays",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Carolyn Levy",
+        "Paula Desel"
+      ],
+      "ORG": [
+        "We Card Coalition"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "We Card Materials",
+        "Marlboro Milds"
+      ]
+    },
+    "action_items": [
+      "retailers have a choice of We Card elements from which to select 3, Bill has asked"
+    ],
+    "attachments": [
+      "copy for this label which apparently has been cleared by legal (assume that's Ja"
+    ],
+    "mentioned_dates": [
+      "January 18, 2000"
+    ]
+  },
+  "raw_text": "OrlginalMessageFrom:\nChalkin, Karen\nSent:\nTuesday, January 18, 2000 4:24PM\nTo:\nLevy, Carolyn J;Daragan, Karen M.\nCc:\nDesel, Paula\nSubject:\nMerchandising Principles/new We Card materials\nWant you to know that Ive been talking with Bill ler about an effort that is on a very fast track.\nBill advises that, as part of PM's effort to make YAP a part of our business, we will begin affixing a\nlabel to all shipments containing POS and displays sent to retailers starting May. Enclosed is\ncopy for this label which apparently has been cleared by legal (assume that's Jacquie Gilbert and\nthat Paula hasn't seen).\nYou will note that the first bullet calls for not only 2 We Card items placed inside the store at or\nnear the transaction area but a 3rd piece outside the store. Further, Bill advises that with the\nintroduction of Marlboro Milds, they want to include an encouragement to retailers to use 3 visible\npieces of We Card signage/tools. (Apparently, after their presentation to the senior team about\nthe launch of Marlboro Milds, MES insisted that it include a youth access prevention component.)\nThis recommendation was presented to Ellen and approved by her yesterday.\nTo ensure that retailers have a choice of We Card elements from which to select 3, Bill has asked\nthat I work with the Coalition to identify 2 additional items that PM would pay to produce but\nCRTR would inventory and fulfill the orders.\nWe've identified a 2' x 3' canvas banner to hang outside the store. The visual would be the same\nas that which is on the We Card decal. The second item might be a laminated card to keep at the\nregister with samples of valid IDs for that state. This tool would help retailers learn what valid\niD's should look like.\nRead feels that he needs to let the other Coalition Board Members know that we've offerred to\nproduce additional items, that we intend to encourage retailers to use them, and tell retailers that\nwe've made it possible for them to have these items due to our support of the Coalition. Further,\nRead feels he needs to allow the others to help cover the costs of these items, if they want to.\n(highly unlikely)"
+}

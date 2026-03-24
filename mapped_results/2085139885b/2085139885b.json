@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085139885b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Shapiro, Michele H.",
+    "sender_email": "",
+    "recipient_name": [
+      "Bonomo. Tom J.; Marryshow",
+      "Karen S."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Audit atStarcom",
+    "date_sent": "",
+    "summary": "Michele Shapiro forwards information regarding an audit at Starcom to colleagues for awareness. The message is brief and informational.",
+    "body_preview": "FW: Audit atStarcom\nFYI.",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Michele Shapiro",
+        "Tom Bonomo",
+        "Karen Marryshow"
+      ],
+      "ORG": [
+        "Starcom"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Audit"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 04, 2001"
+    ]
+  },
+  "raw_text": "---Original Message\nFrom:\nShapiro, Michele H.\nSent:\nTuesday, September 04, 2001 5:18 PM\nTo: Bonomo. Tom J.; Marryshow, Karen S.\nSubject:\nFW: Audit atStarcom\nFYI."
+}

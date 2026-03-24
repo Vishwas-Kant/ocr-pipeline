@@ -1,0 +1,55 @@
+{
+  "file_path": "data/email/2085802369b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Copple, Carol B.",
+    "sender_email": "",
+    "recipient_name": [
+      "Sanna",
+      "Mark; McCormalck",
+      "Brenclan J."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Carboni",
+      "Judy A.; Grantham",
+      "Pat F.; Rudd",
+      "Alisia"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "DRAFT Talking pcints and guidance for your revlew",
+    "date_sent": "",
+    "summary": "Carol Copple shares draft talking points and guidance documents for review before forwarding them to Legal, referencing product-related concerns. The message is preparatory.",
+    "body_preview": "DRAFT Talking pcints and guidance for your revlew\n<< File: Suspected UP.doc bm.doc >> << File: Requesting Permission to Meet with an Investigator.doc bm.doc >>\n<< File: Scheduling a Meeting with Consumer.doc >> << File: Guidance for Escalated Alleged Tampering Cases.doc\n>>\nPlease review and edit the",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carol Copple",
+        "Mark Sanna",
+        "Brendan McCormack"
+      ],
+      "ORG": [
+        "Legal"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Talking points",
+        "Guidance documents"
+      ]
+    },
+    "action_items": [
+      "review and edit the attached talking points and guidance as yout feel appropriate",
+      "change this"
+    ],
+    "attachments": [
+      "talking points and guidance as yout feel appropriate"
+    ],
+    "mentioned_dates": [
+      "November 05, 2001"
+    ]
+  },
+  "raw_text": ".-Original Message-.\nFrom:\nCopple, Carol B.\nSent:\nMonday, November 05, 2001 1:44 Pr4\nTo:\nSanna, Mark; McCormalck, Brenclan J.\nCc\nCarboni, Judy A.; Grantham, Pat F.; Rudd, Alisia\nSubject:\nDRAFT Talking pcints and guidance for your revlew\n<< File: Suspected UP.doc bm.doc >> << File: Requesting Permission to Meet with an Investigator.doc bm.doc >>\n<< File: Scheduling a Meeting with Consumer.doc >> << File: Guidance for Escalated Alleged Tampering Cases.doc\n>>\nPlease review and edit the attached talking points and guidance as yout feel appropriate. After you review these, I wil\nfonward them to Legal for review. I do not know the specifics about our efforts to remove UP product from the merket;\ntherefore, I put \"we are working with state and federal authorities.\" If you think we can and should be more specific,\nplease change this."
+}

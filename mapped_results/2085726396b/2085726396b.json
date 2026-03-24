@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085726396b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Denise.A.Cohen@pmusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Mail could not be dellvered",
+    "date_sent": "",
+    "summary": "A system-generated email reports a failed delivery due to an invalid domain address. It references Philip Morris USA infrastructure.",
+    "body_preview": "Mail could not be dellvered\nThe following mail could not be delivered.\nReason: The Domain Name of the Recipient Address <bht19@colmbia.edu> is Invalid\nPylilp Mormis USA \u2013\nEnd of message\n*\nReceplicn",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise A. Cohen"
+      ],
+      "ORG": [
+        "Philip Morris USA"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 11, 2001"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\npostmaster2 [SMTP:postmaster2\nSont:\nThursday, October 11, 2001 10:49 AM\nTo:\nDenise.A.Cohen@pmusa.com\nSubject:\nMail could not be dellvered\nThe following mail could not be delivered.\nReason: The Domain Name of the Recipient Address <bht19@colmbia.edu> is Invalid\nPylilp Mormis USA \u2013\nEnd of message\n*\nReceplicn"
+}

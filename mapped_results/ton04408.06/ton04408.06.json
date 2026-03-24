@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/ton04408.06.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Florida High",
+    "product": "",
+    "tagline": "Callahan, above, and Vlctorla Mokinnon, 3, at len.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0058627"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Brevard, Macomb streets",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "mural",
+      "lfree",
+      "welcome",
+      "cancerville",
+      "lectures",
+      "haven",
+      "stopped",
+      "chlldren",
+      "taking",
+      "emoking"
+    ],
+    "summary": "Cancerville hosts a new art project featuring a colorful anti-smoking mural.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Rlcardo Morales",
+        "Maurice Washington"
+      ],
+      "ORG": [
+        "Florida High",
+        "Leon County Tobsaco-Free Coalifon"
+      ],
+      "GPE": [
+        "Brevard",
+        "Macomb streets"
+      ],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "LFREE\nWelcome to Cancerville\nLectures haven't stopped chlldren from taking up emoking. So\nartists from Florida High and the Leon County Tobscco-Free\nCoalifon are trying another tactle: colortul, anti-smoking\nmural at the comer of Brevard and Macomb streets. Working on\nthe mural Wednesday were kids of all ages: Rlcardo Morales,\nBEMOCRAT PBOTOS\n10, and Maurice Washington, 11, top photo: 18-year-old Matt\nCallahan, above, and Vlctorla Mokinnon, 3, at len.\nBY MARK WALLHEISER\nTIFL0058627"
+}

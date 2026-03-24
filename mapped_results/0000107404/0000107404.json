@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/0000107404.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "ACO RESEARCH SERVICES INCX",
+    "product": "multidimensional communication solutions",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "660104374"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "PRS Eye Movement Trackina 660104374",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "research",
+      "prs",
+      "eye",
+      "movement",
+      "trackina",
+      "aco",
+      "services",
+      "incx",
+      "englemocyes",
+      "multidimensional"
+    ],
+    "summary": "PRS Eye Movement Trackina 660104374 is a research services company that offers multidimensional communication solutions.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "PRS Eye Movement"
+      ],
+      "ORG": [
+        "ACO RESEARCH SERVICES INCX"
+      ],
+      "GPE": [
+        "PRS Eye Movement Trackina 660104374"
+      ],
+      "PRODUCT": [
+        "multidimensional communication solutions"
+      ]
+    }
+  },
+  "raw_text": "PRS Eye Movement\nTrackina\n660104374\nACO\nRESEARCH\nSERVICES,INCX\n560SYVAFAVENO\nENGLEMOCYES\nNEWJERSA07632\nMULTIDIMENSIONAL\nCOMMUNICATIONS\nRESEARCH"
+}

@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2084303162.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "James J McNasby/PhilipMorris/Bravo@ Bravo"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject:Re: Conwed"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Re: Conwed",
+    "date_sent": "",
+    "summary": "Jennifer Riat discusses a legal case listed as a Minnesota union case and clarifies its classification. The message includes confidentiality disclaimers. It reflects legal coordination.",
+    "body_preview": "It is listed on the agenda as a \"Minnesota union case\". It is an A&P case.\nMAY CONTAIN CONFIDENTIAL WORK PRODUCT, JOINT DEFENSE, OR PRIVILEGED",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jennifer Riat",
+        "James McNasby"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [
+        "Minnesota"
+      ],
+      "PRODUCT": [
+        "Legal Case"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "04/20/9903"
+    ]
+  },
+  "raw_text": "2084303162\nMAY CONTAIN CONFIDENTIAL WORK PRODUCT, JOINT DEFENSE, OR PRIVILEGED\nATTORNEY-CLIENT COMMUNICATIONS IN CONNECTION WITH ONGOING AND THREATENED LITIGATION\nJannifer Riat\n04/20/9903:54 PM\nTo:\nJames J McNasby/PhilipMorris/Bravo@ Bravo\nCC:\nSubject:Re: Conwed\nIt is listed on the agenda as a \"Minnesota union case\". It is an A&P case.\nMAY CONTAIN CONFIDENTIAL WORK PRODUCT, JOINT DEFENSE, OR PRIVILEGED"
+}

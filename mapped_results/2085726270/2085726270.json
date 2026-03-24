@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085726270.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cohen, Denise A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Prince",
+      "James"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:3/17/92",
+    "date_sent": "",
+    "summary": "Denise Cohen asks James Prince about billing structure for a lasering project, seeking clarification on cost separation within estimates.",
+    "body_preview": "RE:3/17/92\nJamie - when y&R bills us for the lasering project, do you know if that will need to be billed under a\nseparate estimate to the rest of the project? Right now, it's under one estimate that does not\ndifferentiate between the printing of the letterhead and envelopes, the lasering and stuffi",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise Cohen",
+        "James Prince"
+      ],
+      "ORG": [
+        "Y&R"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Lasering project"
+      ]
+    },
+    "action_items": [
+      "let me know"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "3/17/92",
+      "October 19, 2001"
+    ]
+  },
+  "raw_text": "2085726270\n--Original Message\nFrom:\nCohen, Denise A.\nSent:\nFriday, October 19, 2001 1:59 PM\nTo:\nPrince, James\nSubject:\nRE:3/17/92\nJamie - when y&R bills us for the lasering project, do you know if that will need to be billed under a\nseparate estimate to the rest of the project? Right now, it's under one estimate that does not\ndifferentiate between the printing of the letterhead and envelopes, the lasering and stuffing, and\nthe mailing costs. Please let me know. I'll be in a meeting from 2-3 in 12O/15C if you need to reach\nme. Thanks.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

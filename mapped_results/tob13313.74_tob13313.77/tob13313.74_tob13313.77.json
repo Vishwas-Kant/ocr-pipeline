@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/tob13313.74_tob13313.77.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "The National Association of State Boards of Education",
+    "product": "HELPING YOUTH DECIDE",
+    "tagline": "Tobacco Institute.",
+    "offer": "coupon today",
+    "discount": [
+      "coupon today",
+      "coupon and"
+    ],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Tobacco Institute",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "free",
+      "youth",
+      "state",
+      "national",
+      "talking",
+      "helping",
+      "decide",
+      "get",
+      "tobacco",
+      "institute"
+    ],
+    "summary": "Free book on how to talk to teenagers about money, quitting school, getting married.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "NAME"
+      ],
+      "ORG": [
+        "The National Association of State Boards of Education"
+      ],
+      "GPE": [
+        "Tobacco Institute"
+      ],
+      "PRODUCT": [
+        "HELPING YOUTH DECIDE"
+      ]
+    }
+  },
+  "raw_text": "TOw toGet your\nleenager Talking-to you.\nIf you believe your young teenager is worth\ntalking to, this free book is worth reading and using.\ndecisions too many teens are silently making alone\nDeveloped by professional educators, \"HELPING\n... whether or not to take a job, drink, smoke, borrow\nYOUTH DECiDE\"can help you help with the important\nmoney, quit school, get married.\nSingle copies of \"HELPING YOUTH DECIDE\" are\nfree to parents of teens, with funding from The\nTobacco Institute.\nGet your free copy and get your teenager talking\nto you. Fill out and send the coupon today.\nPlease send my free copy of\n\"HELPING YOUTH DECIDE.\"\nHelpigs\nNAME\nYouth\nADDRESS\nL(i1\nCITY\nSTATE\nZIP\nMail to: The National Association of State Boards\nof Education\nP.O. Box 1176, Alexandria, VA 22313\nA PUBLIC SERVICE OF THE NATIONAL ASSOCIATION OF STATE BOARDS OF EDUCATION\nAND THE TOBACCO INSTITUTE.\nThis message from the National Association of State Boards of Education and the Tobacco Institute\nTIMN 350610\nis appearing in six national magazines and Parade. If you have an adolescent and haven't gotten\nyour copy yet, fill out the coupon and mail it today. Both you and your youngster will be glad you did!"
+}

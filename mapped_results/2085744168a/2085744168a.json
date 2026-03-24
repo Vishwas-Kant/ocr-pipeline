@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085744168a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Koller, Debbie",
+    "sender_email": "",
+    "recipient_name": [
+      "J;Patskan",
+      "George J.: Podraza. KenF: remote Relninghaus",
+      "Wolt; remote Roemer",
+      "Ewald; Roethig. Hans: Solana",
+      "Rick P.:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Zino",
+    "date_sent": "",
+    "summary": "Debbie Koller discusses research into reducing PAHs in smoke using zinc and seeks input on potential toxicological concerns before proceeding further.",
+    "body_preview": "Zino\nNew Technologies is looking at ways to reduce PAHs in smoke. One approach that appears to hold some promise\ninvolves the use of Zn. Before they get to heavily involved in this research, they have asked if there are any tox issues\nwith Zn that would warrent stopping this type of research. Please",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Debbie Koller",
+        "Charles Gaworski",
+        "George Patskan",
+        "Hans Haussmann"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Zinc research"
+      ]
+    },
+    "action_items": [
+      "let me know your opinion",
+      "note I am not"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 24, 2001"
+    ]
+  },
+  "raw_text": "Original Message---\nFrom:\nKoller, Debbie\nSent:\nAndriot, MicheleD;Carmines, dwardL; Ees,Robert GGaworski,Charles L; remoteHaussmann, HansJ;McKinny, Wio\nTuesday, July 24, 2001 4:42 PM\nTo:\nJ;Patskan, George J.: Podraza. KenF: remote Relninghaus, Wolt; remote Roemer, Ewald; Roethig. Hans: Solana, Rick P.:\nremote Terpstra, Piter; Walk, Roger A.; Werley, Michael S.\nSubject:\nZino\nNew Technologies is looking at ways to reduce PAHs in smoke. One approach that appears to hold some promise\ninvolves the use of Zn. Before they get to heavily involved in this research, they have asked if there are any tox issues\nwith Zn that would warrent stopping this type of research. Please let me know your opinion. Please note I am not\nasking (at this point) your approval of Zn, but rather your opinion as to whether there are any significant toxicological\nconcems involving Zn. Thanks.\nDebbie"
+}

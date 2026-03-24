@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085781140.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Scruggs, John",
+    "date_sent": "",
+    "summary": "Mark Berlind asks John Scruggs if he is available for a call regarding reduced risk data from Vector. The message is brief and urgent.",
+    "body_preview": "Scruggs, John\nRE: FYI - Vector: Reduced Risk Data\nAre you somewhere I can call you?",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "John Scruggs"
+      ],
+      "ORG": [
+        "Vector"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Reduced risk data"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 11, 2001"
+    ]
+  },
+  "raw_text": "2085781140\nPabst, Joanne\nFrom:\nBerind, Mark\nSent:\nTuesday, December 11, 2001 5:01 PM\nTo:\nSubject:\nScruggs, John\nRE: FYI - Vector: Reduced Risk Data\nAre you somewhere I can call you?"
+}

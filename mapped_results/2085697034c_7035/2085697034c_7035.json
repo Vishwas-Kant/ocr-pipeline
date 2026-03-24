@@ -1,0 +1,37 @@
+{
+  "file_path": "data/email/2085697034c_7035.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Carolyn Levy communicates with Bill Neville regarding an introduction to Caliber. The message is brief and lacks additional context.",
+    "body_preview": ">\"Levy, Carolyn J.\"<Carolyn.J.Levy@pmusa.com> on 12/07/2000 09:54:59 AM\n>\n>\n>To:\"Bill.Neville@caliber.com\"<Bill.Neville@caliber.com>\n>CC:\n>\n>Subject:RE: Caliber introduction\n73",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Levy",
+        "Bill Neville"
+      ],
+      "ORG": [
+        "Caliber"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "12/07/2000"
+    ]
+  },
+  "raw_text": ">\"Levy, Carolyn J.\"<Carolyn.J.Levy@pmusa.com> on 12/07/2000 09:54:59 AM\n>\n>\n>To:\"Bill.Neville@caliber.com\"<Bill.Neville@caliber.com>\n>CC:\n>\n>Subject:RE: Caliber introduction\n73"
+}

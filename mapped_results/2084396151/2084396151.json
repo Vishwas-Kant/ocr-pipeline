@@ -1,0 +1,69 @@
+{
+  "file_path": "data/advertisement/2084396151.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Cerner of Sih Z Auh",
+    "product": "Brewing",
+    "tagline": "Injury. Premature Birth, And Low Birth Waight.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "602-253-9004\n602-946-6666",
+      "602-947-8188\n602-970-1112",
+      "602-966-5600",
+      "602-993-5035",
+      "602-892-8999",
+      "602-966-0068\n602-926-1395",
+      "1284\n6025",
+      "602-253-5200",
+      "602-488-4657",
+      "480-994-4168\n602-894-0533",
+      "602-595-0358\n602-894-0103",
+      "602-704-0881",
+      "602-350-9328",
+      "602-949-6506",
+      "602-966-4438\n602-252-2502",
+      "602-967-1000\n2084396151",
+      "602-945-9028",
+      "602-967-3060",
+      "602-894-2662",
+      "602-948-4422\n602-820-7117",
+      "602-874-2264"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Tempe",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "scottsdale",
+      "ave",
+      "creek",
+      "tempt",
+      "cove",
+      "scottsdole",
+      "tempe",
+      "birth",
+      "afeiee",
+      "srcits"
+    ],
+    "summary": "A new advertisement for a local brewery in Tempe.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Brewing"
+      ],
+      "ORG": [
+        "Cerner of Sih Z Auh"
+      ],
+      "GPE": [
+        "Tempe"
+      ],
+      "PRODUCT": [
+        "Brewing"
+      ]
+    }
+  },
+  "raw_text": "afeiee Srcits Gnll\nFlally Sete Ber erat\n24 N. 2nd St.\n1826 N. Scottsdelo Rd.\nphaarix\nTempt\n602-253-9004\n602-946-6666\nSle\nEa\n7318 E. Stetson Dr.\n7340 E. IndIos Plazo\nScottsdale\nSsoltsda\n602-947-8188\n602-970-1112\nElc Spos\ns\nCerner of Sih Z Auh\n3337 W, Peorfn Ave.\n602-966-5600\nPkaonix\n602-993-5035\nC\nSui Lecuge\n607 S.MI Ave.\n725 N. Gibei Rd.\n602-892-8999ec\nGllbert\n602-966-0068\n602-926-1395\nmecer\nTae Sude Shuft\n455N. 3rd S1284\n6025 E. Cove Creek Rd.\nRescc\npboenix\n602-253-5200\nCove Creek\n602-488-4657\n5s\nChb Rio\nThe Midewcy\nMenys rii\nHcencCveuy\n6820 5th Ave.\n3820 E. Roy Rd.\nC\n430 M. Scottsdole Rd.\n6746 E. Cave Creck Rd.\n1810 L.Apadho\nScoltsdole\nTempe\nCeve Creek\nTenpo\nAbwetukee\n480-994-4168\n602-894-0533\n602-595-0358\n602-894-0103\n602-704-0881\natSvew.\nDeocees\nhins ar Gl\nNYWes:\nYaubstene Brewing\n710 E, Glfbet Dr.\nC\n125 E. Sth S1\n455 N. 3rd St. (AZ Center)\n2433 E. UnNersity\n2155 E, Unlversfly Dr.\nTampe\nPhoenix\nTempt\n602-350-9328\nTcnpe\n602-949-6506\nTempe\n602-966-4438\n602-252-2502\n602-967-1000\n2084396151\n2rce's\nhotiywcodkey\nThe OvNest Saleen\nVimeOCcgus\n7125 E. 5th Ave.\n10443 N. Scottsdole Rd.\nNE cornar of Pelco'& Beselima\n501 S. MtAve Sta. 301\n801 E. Apocho\nScottsdale\n602-945-9028\nScentsdele\nMesn\n602-967-3060\nToende\n602-894-2662\nTernpe\n602-948-4422\n602-820-7117\nMev Tmts ssqet 28-Septunber 1,1519\na Oilanl Fuaher\nGiiqin's\n4251 N.Wielield Sco\n6eg\"tat\"11mg micatino a.per\nSE corner of Scottsdale &. Sheo\nSeottsdale\nScottsdale\n602-991-FUNN\n602-874-2264\nSURGEON GENERAL'S WARNING: Smoking\nBy Pregnant Women May Resul! in Feial\nInjury. Premature Birth, And Low Birth Waight.\nLee\nre\u5730"
+}

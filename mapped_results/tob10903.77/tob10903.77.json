@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob10903.77.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "TIMN260676",
+    "product": "Cigarette Smoke",
+    "tagline": "But how shall we as a society deal with this problem?",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Tobacco Company",
+    "cta": [
+      "claim"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "smokers",
+      "non",
+      "but",
+      "has",
+      "friction",
+      "more",
+      "can",
+      "help",
+      "smoking",
+      "been"
+    ],
+    "summary": "Cigarette smoke can be annoying to non-smokers.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "RJ.Reynolds Tobacco Company"
+      ],
+      "ORG": [
+        "TIMN260676"
+      ],
+      "GPE": [
+        "Tobacco Company"
+      ],
+      "PRODUCT": [
+        "Cigarette Smoke"
+      ]
+    }
+  },
+  "raw_text": "PINC\"\nYatet ad\nSmoking in public:\nwukq 315\nLets separate fact\nfrom friction.\n0\nThere has always been some friction between smokers and non-srthokers.But\nlately this friction has grown more heated.\nThe controversy has been fueled by questionable reports which claim that\n\"second-hand smoke\"isa cause ofseriousdiseasesamongnon-smokers.\nBut, in fact, there is little evidence-and certainly nothing tohich proves\nscientificall-thatcigarettesmoke causes disease in non-smokers.\nSkeptics might callthis the wishful thinkingofatobacco company But consider\nthe scientific judgment of some of the leading authorities in the field\u2014inchuding\noutspoken critics of smoking.\nFor example, in 1983 the organizer of an international conference on environmental tobacco smoke (ETS)summarized the evidence on lung cancer as follows:\n\"An overall evaluation based upon available scientific data leads to the conchusion\nthat an increased risk for non-smokers from ETS exposure has not been\nestablished\"\nEven the chief statistician of the American Cancer Society, Lawrence\nGarfinkel, has gone on record as saying\"passive smoking may be a political\nmatter, but it is not a main issue in terns ofhealth policy.\"\nWhich brings us back to our original point: cigarette smoke can be very\nannoying to non-smokers.\nBut how shall we as a society deal with this problem?\nConfrontation? Segregation? Legislation?\nNo. We think annoyance is neither a govermmental problem nor a medical\npioblem. Its a people problem.\nSmokers and non-smokers have to talk to one another. Not yell, preach,\nthreaten, badger or bully Tallk.\nSmokers can help by being more considerate and responsible. Non-smokers\ncan help by being more tolerant. And both groups can help by showing more\nrespect for each others rights and feelings.\nBut eliminating rumor and rhetoric will help most ofall.\nBecause when you stick to the facts, it's a lot easier to deal with the friction.\n.\nRJ.Reynolds Tobacco Company\nTIMN260676\nTNOLDS TOBACCO CO.\nVERTISENENT PREPAREDBY:\nTZPAE"
+}

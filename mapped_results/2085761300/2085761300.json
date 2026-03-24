@@ -1,0 +1,34 @@
+{
+  "file_path": "data/email/2085761300.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains fragmented and incomplete text with insufficient context for meaningful interpretation.",
+    "body_preview": "Jonn\nJohn\n/, May 18,2001 4:29 PM\n.Molly.Moore, Edna\ninaton.Shuanise;Turmer,Henr\n[a\ncaaa",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Molly Moore",
+        "Edna Moore"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Jonn\nJohn\n/, May 18,2001 4:29 PM\n.Molly.Moore, Edna\ninaton.Shuanise;Turmer,Henr\n[a\ncaaa"
+}

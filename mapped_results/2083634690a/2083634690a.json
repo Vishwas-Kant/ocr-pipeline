@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2083634690a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Jamie Drogin sends a presentation file in a compressed format and asks for confirmation of successful delivery. The email includes confidentiality disclaimers. It reflects communication.",
+    "body_preview": ">>>>>-Original Message-\n>>>>>From:Jamie_Drogin@nyc.bm.com [SMTP:Jamie_Drogin@nyc.bm.com]\n>>>>>Sent:Tuesday,February13, 2001 12:00 PM\nvvTo:\nCusato, Denise\n>>>>>Subject:RE: Presentation\n>>>\nV\n> > >> >I am going to try and send it as a win zip file. Let me know if\n>that\n> >>>>works.\n>>>>>Thanks.\nvv\n>\nv",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jamie Drogin",
+        "Denise Cusato"
+      ],
+      "ORG": [
+        "Burson-Marsteller"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Presentation File"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "s may"
+    ],
+    "mentioned_dates": []
+  },
+  "raw_text": ">>>>>-Original Message-\n>>>>>From:Jamie_Drogin@nyc.bm.com [SMTP:Jamie_Drogin@nyc.bm.com]\n>>>>>Sent:Tuesday,February13, 2001 12:00 PM\nvvTo:\nCusato, Denise\n>>>>>Subject:RE: Presentation\n>>>\nV\n> > >> >I am going to try and send it as a win zip file. Let me know if\n>that\n> >>>>works.\n>>>>>Thanks.\nvv\n>\nvvv\n>>>Jamie Robin Drogin\n>>>>>Burson-Marsteller, Public Affairs\n>>>>>Phone:(212)614-4561\n>>>>>Fax: (212)598-5562\n>>>>>Jamie_Drogin@nyc.bm.com\n>>>>>\n>>>\n>>>> >\"The information in this e-mail and in any attachments may\ncontain\n>> >> > confidential information and is intended solely for the attention\n> > and\n>use\n> > > > > of the named addressee(s). It must not be disclosed to any person\n>>>without\n>>>>>authorization. If you are not the intended recipient, you are\nnot\n>>>>> authorized to and must not disclose, copy, distribute, or retain\n> this\n>>>>>message or any part of it.\"\nvvvvv\nvvv\n>>>>>"
+}

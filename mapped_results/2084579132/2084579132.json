@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2084579132.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sanders, Edward",
+    "sender_email": "",
+    "recipient_name": [
+      "Kinser",
+      "Robin D."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Smokers Lose Antioxidants That Protect Against Heart Disease",
+    "date_sent": "",
+    "summary": "Edward Sanders forwards a study highlighting that smokers lose antioxidants that protect against heart disease. He emphasizes its importance. The email reflects information sharing.",
+    "body_preview": "FW: Smokers Lose Antioxidants That Protect Against Heart Disease\nRobin,\nI realize that you are on the distribution list, but this note simply underscores the very possible importance of this study.\nTake care.\nTed",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Edward Sanders",
+        "Robin Kinser"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Health Study"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 12, 2000"
+    ]
+  },
+  "raw_text": "2084579132\nKinser, Robin D.\nFrom:\nSanders, Edward\nSent:\nFriday, May 12, 2000 8:34 AM\nTo:\nKinser, Robin D.\nSubject:\nFW: Smokers Lose Antioxidants That Protect Against Heart Disease\nRobin,\nI realize that you are on the distribution list, but this note simply underscores the very possible importance of this study.\nTake care.\nTed"
+}

@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085270534b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Louis.A.Arbetter@pmusa.com"
+    ],
+    "cc_name": [
+      "Stelmach",
+      "Jeff"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: 2001 Billing",
+    "date_sent": "",
+    "summary": "Rachel Wilkinson provides a timeline update stating that billing work will be completed by the end of February. The message is short and confirmatory.",
+    "body_preview": "I will be done by the end of February. Is that okay?",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rachel Wilkinson",
+        "Louis Arbetter",
+        "Jeff Stelmach"
+      ],
+      "ORG": [
+        "Entertainment Marketing"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Billing work"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "---Oriqinal MessageFrom:Wikinson, Rachel [mailto:nwilkinson@entertainment-marketing.com]\nSent: Monday, Febnuary04,2002 12:08 PM\nTo:Louis.A.Arbetter@pmusa.com'\nCc: Stelmach, Jeff\nSubject: RE: 2001 Billing\nI will be done by the end of February. Is that okay?"
+}

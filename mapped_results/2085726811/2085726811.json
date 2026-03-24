@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085726811.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Sabatino",
+      "Patricia A."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: PM USA sales force map",
+    "date_sent": "",
+    "summary": "Karen Chaikin forwards a request regarding a PM USA sales force map and asks Patricia Sabatino for assistance. The email is short and task-oriented.",
+    "body_preview": "FW: PM USA sales force map\nPatCan you help me with this?\nKC\nYouth Smoking Prevention",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Patricia Sabatino"
+      ],
+      "ORG": [
+        "Philip Morris USA",
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Sales force map"
+      ]
+    },
+    "action_items": [
+      "help me with this"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 24, 1999"
+    ]
+  },
+  "raw_text": "Chaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nWednesday, November 24, 1999 9:51 AM\nTo:\nSabatino, Patricia A.\nSubject:\nFW: PM USA sales force map\nPatCan you help me with this?\nKC\nYouth Smoking Prevention"
+}

@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085240997.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Scruggs",
+      "John; Parrish",
+      "Steve"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "AMA Letter on Reduced Risk; FDA Regulation",
+    "date_sent": "",
+    "summary": "Mark Berlind shares an AMA letter criticizing reduced-risk cigarette claims and advocating for FDA regulation of tobacco products. The content highlights public health concerns.",
+    "body_preview": "AMA Letter on Reduced Risk; FDA Regulation\nIn USA Today:\nThere's no sueh thing as a healthy smoke\nThe American Medical Association applauds USA TODAY for strongly criticizing the specious claims made by\nVector Tobacco in its attempt to promote its new reduced-carcinogen cigarette (\"Tobacco industry",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Randolph Smoak",
+        "Bennett LeBow"
+      ],
+      "ORG": [
+        "American Medical Association",
+        "Vector Tobacco",
+        "USA Today"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Reduced-risk cigarettes"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 21, 2002"
+    ]
+  },
+  "raw_text": "2085240997\nParrish, Steve\nFrom:\nBerlind, Mark\nSent:\nMonday, January 21, 2002 8:33 AM\nTo:\nScruggs, John; Parrish, Steve\nSubject:\nAMA Letter on Reduced Risk; FDA Regulation\nIn USA Today:\nThere's no sueh thing as a healthy smoke\nThe American Medical Association applauds USA TODAY for strongly criticizing the specious claims made by\nVector Tobacco in its attempt to promote its new reduced-carcinogen cigarette (\"Tobacco industry unleashes\nnew generation of deceit,\" Our View, Smoking risks debate, Friday).\nWe also strongly support the call for the Food and Drug Administration to be given the authority to regulate\ntobacco. Regulation would protect Americans firom the dangerous insinuations the tobacco companies can\ncurrently make about their constantly evolving and completely unregulated products.\nTobacco companies can redesign filters, lengthen cigarettes or make them plumper. They can create dazzling ad\ncampaigns filled with sexy and vigorous people. But when you strip that away, all tobacco products are the\nsame: poison wrapped in a pretty package.\nVector CEO Bennett LeBow makes absurd comments defending his company's product: \"Our new Omni\ncigarette is a step in the right direction.\" Oh, really? For whom? Maybe for Vector Tobacco, which must lure\nnew smokers to replace those killed by its product (\"Smokers' health considered,\" Opposing View).\nThere is not a scintilla of scientific evidence that a smoker of reduced-carcinogcn cigarettes is less likely to\ndevelop a tobacco-related illness than someone who smokes conventional cigarettes.\n\"Complete abstinence by the current 50 million U.S. smokcrs will not happen in the foreseeable future, if ever,\"\nLeBow writes. Well, many smokers will become abstinent eventually, because cigarettes will kill them. That's\nwhy tobacco companies must continue to attract new smokers, otherwise theyll be out of business in a few\ndecades.\nIt is unconscionable that this industry of death has eluded regulation.\nRandolph D. Smoak Jr., M.D.\nImmediate past president, American Medical Association, Chicago, Ill.\n1"
+}

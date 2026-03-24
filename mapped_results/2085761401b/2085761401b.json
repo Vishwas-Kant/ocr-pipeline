@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085761401b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Carraro, Tara on Wed, Dec 24, 1997 10:37 AM",
+    "sender_email": "",
+    "recipient_name": [
+      "Carnovale",
+      "Mary;Daragan",
+      "Karen; Dawson",
+      "Nicole; McCormick",
+      "Brendan;"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Han",
+      "Vic; Nelson",
+      "Jack"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Newsday",
+    "date_sent": "",
+    "summary": "Tara Carraro discusses a Newsday story about a smoking product, clarifying that it is not a cessation device but a new smoking system with specific features. The message outlines media positioning.",
+    "body_preview": "This will not be a good story. She is writing along the lines that people\nwould want to use this product to help cut down on nicotine delivery or to\nhelp quit. She is equating it to the patch. I told her repeatedly that this\nis a new smoking system, not a smoking cessation or nicotine delivery devic",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Tara Carraro"
+      ],
+      "ORG": [
+        "Newsday"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Smoking system product"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Dec 24, 1997"
+    ]
+  },
+  "raw_text": "From: Carraro, Tara on Wed, Dec 24, 1997 10:37 AM\nSubject: RE: Newsday\nTo: Carnovale, Mary;Daragan, Karen; Dawson, Nicole; McCormick, Brendan;\nMerlo, Ellen; Quast, David; Storan, Susan; Szumera, Michael; Tapie, Monique\nCc: Han, Vic; Nelson, Jack\nThis will not be a good story. She is writing along the lines that people\nwould want to use this product to help cut down on nicotine delivery or to\nhelp quit. She is equating it to the patch. I told her repeatedly that this\nis a new smoking system, not a smoking cessation or nicotine delivery device.\nI told her that the key product attributes include no sidestream smoke, no\nlingering odor and no ashes. Let her know it was limited consumer testing\nthat has just begun and will go for 6-12 months. She wanted to know whaf the\nPage 264"
+}

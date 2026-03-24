@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085133785b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Hopkins Hadel",
+      "UInda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "documentary and vldeos by Sam Goldstein et al",
+    "date_sent": "",
+    "summary": "Carolyn Levy inquires about the status of documentary and video materials related to Sam Goldstein. The email is brief and seeks an update.",
+    "body_preview": "documentary and vldeos by Sam Goldstein et al\nwhat's the status of all of these?\nCarolyn Levy\nYouth Smoking Prevention\n917-663-2253\ncarolyn.j.levy@pmsa.com",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Levy",
+        "Linda Hopkins Hadel",
+        "Sam Goldstein"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Documentaries",
+        "Videos"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Novembor 09, 2001"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nLevy, Caroiyn J.\nSent:\nFriday. Novembor 09, 2001 9:50 AM\nTo:\nHopkins Hadel, UInda L.\nSubject:\ndocumentary and vldeos by Sam Goldstein et al\nwhat's the status of all of these?\nCarolyn Levy\nYouth Smoking Prevention\n917-663-2253\ncarolyn.j.levy@pmsa.com"
+}

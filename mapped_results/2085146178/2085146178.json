@@ -1,0 +1,43 @@
+{
+  "file_path": "data/advertisement/2085146178.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "",
+    "product": "",
+    "tagline": "Emphrysema, And May Complieate Pregnancy.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2085146178"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "surgeon",
+      "general",
+      "warning",
+      "smoking",
+      "auses",
+      "lung",
+      "cancer",
+      "heart",
+      "disease",
+      "emphrysema"
+    ],
+    "summary": "The Surgeon General warns about the dangers of smoking, including lung cancer, heart disease, emphysema, and pregnancy complications.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Marlhe"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "2085146178\nSURGEON GENERAL'S WARNING: Smoking\nauses Lung Cancer, Heart Disease,\nEmphrysema, And May Complieate Pregnancy.\nMarlhe"
+}

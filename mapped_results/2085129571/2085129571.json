@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085129571.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "swilliams@bsmg.com",
+    "recipient_name": [],
+    "recipient_email": [
+      "Shannon.Foley@us.pm.com",
+      "Ellen.Merlo@pmusa.com",
+      "Frank.Gomez@us.pm.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "More from AP/lladds to the first story...",
+    "date_sent": "",
+    "summary": "Scott Williams shares additional updates from an AP-related story with a large distribution list. The email appears to be informational and part of ongoing communication.",
+    "body_preview": "More from AP/lladds to the first story...",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Scott Williams",
+        "Liz Culley"
+      ],
+      "ORG": [
+        "BSMG"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "AP news update"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "April 11, 2001"
+    ]
+  },
+  "raw_text": "2085129571\nCulley, Liz\nFrom:\nWiliams, Scott (BSMG) [swilliams@bsmg.com]\nSent:\nWednesday. April 11, 2001 5:37 PM\nTo:\n\"Ellen.Merlo@pmusa.com;Shannon.Foley@us.pm.com; Frank.Gomez@us.pm.com;\nLaurie.Guzzinati@us.pm.com; Jay.Poole@us.pm.com; John.Sorrells@us.pm.com;\nDavid.Tovar@us.pm.com; Mike.York@US.PMMC; David.Nicoli@us.pm.com;\nHenry.Turner@us.pm.com; John.Scruggs@us.pm.com; laufer@forumstrategies.com;\nLiz.Culley@pmusa.com; Morgan, Lance (BSMG); Mark.Berlind@us.pm.com;\nMichael.E.Pfeil@pmusa.com; Steve.Parrish@us.pm.com;HarrisP@bp-gw.pmu.com;\nWilliams, Scott (BSMG): Shuanise.Washington@us.pm.com\nSubject:\nMore from AP/lladds to the first story..."
+}

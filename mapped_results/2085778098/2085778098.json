@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085778098.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Maher",
+      "Jayne"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Parrish",
+      "Steve"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: CONFIDENTIAL",
+    "date_sent": "",
+    "summary": "Mark Berlind informs Jayne Maher that Paula is coordinating to find a suitable time for a group meeting. The message is brief and administrative.",
+    "body_preview": "FW: CONFIDENTIAL\nI spoke to Paula and she has agreed to try to find a time when everyone can participate",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Jayne Maher",
+        "Paula",
+        "Steve Parrish"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting coordination"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 15, 2001"
+    ]
+  },
+  "raw_text": "2085778098\nPabst, Joanne\nFrom:\nBerlind, Mark\nSent:\nMonday, October 15, 2001 3:39 PM\nTo:\nMaher, Jayne\nCc:\nParrish, Steve\nSubject:\nFW: CONFIDENTIAL\nI spoke to Paula and she has agreed to try to find a time when everyone can participate"
+}

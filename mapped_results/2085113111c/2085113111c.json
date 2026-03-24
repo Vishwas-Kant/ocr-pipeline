@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085113111c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "Frank.Tanki@nick.com",
+    "recipient_name": [],
+    "recipient_email": [
+      "eric.d.ostem@omusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Meet and Groet",
+    "date_sent": "",
+    "summary": "Frank Tanki confirms a scheduled meeting time and requests confirmation from Eric Ostern. The email is brief and logistical. It reflects coordination.",
+    "body_preview": "Eric:\nJust confirming that July 9th at 3PM stil works for us to come up to your\noffice..\nPlease let me know.\nThanks.\nFRANK\n103",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Frank Tanki",
+        "Eric Ostern"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting Confirmation"
+      ]
+    },
+    "action_items": [
+      "let me know"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 12, 2001"
+    ]
+  },
+  "raw_text": "Orlginal Message\nFrom:\nTanki, Frank [SMTP:Frank.Tanki@nick.com]\nSont:\nTuesday. June 12, 2001 1:00 PM\nTo:\neric.d.ostem@omusa.com*\nSubject: Meet and Groet\nEric:\nJust confirming that July 9th at 3PM stil works for us to come up to your\noffice..\nPlease let me know.\nThanks.\nFRANK\n103"
+}

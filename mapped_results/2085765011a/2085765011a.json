@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085765011a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Betsy Gies CeDaniel JimLemperes: Joanne McCarthy: John Hoel; Marianne"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains fragmented information about scheduled meetings and participants with limited clarity.",
+    "body_preview": "Aehfoed Pam lomann:Paul Lucas;Scott FisherTedLattanzio;Tod Gin\nSbiaetMsGA\neaH\nThe follewvina meetinge have been tentaively scheduled according to the\nThe lonowng teeuings Tiave bec ghan ooedoree dsoarang o\n[a\n[Taa\n[\nLucasand Crawfard-Dec11 in Chicago",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Dan Smith",
+        "David Laufer",
+        "Derek Crawford",
+        "Betsy Giles"
+      ],
+      "ORG": [
+        "MSGA"
+      ],
+      "GPE": [
+        "Chicago"
+      ],
+      "PRODUCT": [
+        "Meeting schedule"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "OngmalMessagelohe\nemMeMme0ao123aM\nSent:Thursoay. Novennr Varpae Dan Smlth: David Laufer: Derek Crawford: Ed Beauch\nTo:Betsy Gies CeDaniel JimLemperes: Joanne McCarthy: John Hoel; Marianne\nAehfoed Pam lomann:Paul Lucas;Scott FisherTedLattanzio;Tod Gin\nSbiaetMsGA\neaH\nThe follewvina meetinge have been tentaively scheduled according to the\nThe lonowng teeuings Tiave bec ghan ooedoree dsoarang o\n[a\n[Taa\n[\nLucasand Crawfard-Dec11 in Chicago"
+}

@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2084392277b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "ahenry@cps.k12.l.us",
+    "recipient_name": [
+      "Mao. Yugian Y."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: LST proposal in Chicago",
+    "date_sent": "",
+    "summary": "Anya Henry provides an update on preparing a proposal budget and letter for submission to Philip Morris. She outlines next steps for review and approval. The email reflects coordination.",
+    "body_preview": "RE: LST proposal in Chicago\nDear Ms. Mao,\nI met with Dr. Vega regarding the budget and letter for the proposal to\nPhilp Morris and am in the process of writing those up to submit for her\napproval and then to pass on to you for consideration.\nThanks!\nAnya C. Henry\nAnya C. Henry\nGrants Specialist, Pup",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Anya Henry",
+        "Yuqian Mao"
+      ],
+      "ORG": [
+        "Chicago Public Schools",
+        "Philip Morris"
+      ],
+      "GPE": [
+        "Chicago"
+      ],
+      "PRODUCT": [
+        "LST Proposal"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 22, 2001"
+    ]
+  },
+  "raw_text": "Original Message\nFrom:\nHenry, Anya [SMTP:ahenry@cps.k12.l.us]\nSent:\nMonday, January 22, 2001 2:16 PM\nTo:\nMao. Yugian Y.\nSubject:\nRE: LST proposal in Chicago\nDear Ms. Mao,\nI met with Dr. Vega regarding the budget and letter for the proposal to\nPhilp Morris and am in the process of writing those up to submit for her\napproval and then to pass on to you for consideration.\nThanks!\nAnya C. Henry\nAnya C. Henry\nGrants Specialist, Pupil Support Services\nChicago Public Schools\nemail:ahenry@csc.cps.k12.il.us\n125 S. Ciark St., 8th Floor\nChicago, IL 60603"
+}

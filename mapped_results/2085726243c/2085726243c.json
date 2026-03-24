@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085726243c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Bonhomme",
+      "Jeanna V."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: admin ppp ralings",
+    "date_sent": "",
+    "summary": "Denise Cohen discusses performance ratings for an administrative PPP and suggests a positive evaluation. The message is brief.",
+    "body_preview": "FW: admin ppp ralings\nI'm thinking good performance. You?\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise Cohen",
+        "Jeanne Bonhomme"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "PPP ratings"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 19, 2001"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nCohen, Denise A.\nSent:\nFriday, October 19, 2001 4:30 PM\nTo:\nBonhomme, Jeanna V.\nSubject:\nFW: admin ppp ralings\nI'm thinking good performance. You?\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

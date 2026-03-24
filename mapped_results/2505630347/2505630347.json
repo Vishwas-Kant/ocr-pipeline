@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2505630347.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "14novembre 2000 08:17"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Gadani",
+      "Ferruocio"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Zuber, Jacques; VonMaerestetten, Cymthia: Claveloux, Denise",
+    "date_sent": "",
+    "summary": "Lee Ryan forwards an update regarding a situation in Argentina to colleagues. The message is informational.",
+    "body_preview": "Zuber, Jacques; VonMaerestetten, Cymthia: Claveloux, Denise\nFW: ARGENTINA - Corrientes Situation Up-Date -",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Lee Ryan",
+        "Jacques Zuber"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Argentina"
+      ],
+      "PRODUCT": [
+        "Situation update"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Zuber, Jacques\n2505630347\nFrom:\nSent:\nRyan, Lee\nTo:\n14novembre 2000 08:17\nCc:\nGadani, Ferruocio\nSubject:\nZuber, Jacques; VonMaerestetten, Cymthia: Claveloux, Denise\nFW: ARGENTINA - Corrientes Situation Up-Date -"
+}

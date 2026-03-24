@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085752528a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Griffin, Leanne",
+    "sender_email": "",
+    "recipient_name": [
+      "Carta",
+      "Jennifer"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Southern District Presentation",
+    "date_sent": "",
+    "summary": "Leanne Griffin coordinates adjustments to presentation maps and discusses whether transparencies are needed. The message is logistical.",
+    "body_preview": "Jennifer,\nHe asked if I could make all the state maps look the same (like the region 7 maps)\ncan you hold off just a few minutes and let me see if I can do that. I'm not sure if\nhe needed transparencies or not..He said was going to present from his computer.\nTll find out and let you know.\nThanks so",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Leanne Griffin",
+        "Jennifer Carta"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Southern District presentation"
+      ]
+    },
+    "action_items": [
+      "hold off just a few minutes and let me see if I can do that"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 31, 2001"
+    ]
+  },
+  "raw_text": "-----Original Message\nFrom: Griffin, Leanne\nSent: Tuesday, July 31, 2001 9:29 AM\nTo: Carta, Jennifer\nSubject: RE: Southern District Presentation\nJennifer,\nHe asked if I could make all the state maps look the same (like the region 7 maps)\ncan you hold off just a few minutes and let me see if I can do that. I'm not sure if\nhe needed transparencies or not..He said was going to present from his computer.\nTll find out and let you know.\nThanks so much for your assistance with this!"
+}

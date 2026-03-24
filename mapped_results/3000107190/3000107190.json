@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/3000107190.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "company",
+    "product": "product",
+    "tagline": "PUT IT TO THE TEST!",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "3000107190",
+      "00.02309"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "PM3000107190",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "yeu",
+      "why",
+      "like",
+      "know",
+      "out",
+      "what",
+      "favorite",
+      "don",
+      "help",
+      "yow"
+    ],
+    "summary": "PM3000107190 is a product advertisement from a company.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "PM3000107190"
+      ],
+      "ORG": [
+        "company"
+      ],
+      "GPE": [
+        "PM3000107190"
+      ],
+      "PRODUCT": [
+        "product"
+      ]
+    }
+  },
+  "raw_text": "PM3000107190\nPUT IT TO THE TEST!\nX\n9OEPU.OH\nsomethlng original end\nlookthat greut.\nwild.even iflt doesn't\nYou already know the\nThe latest tashloos.\nright.answers. Find out why smoking's\nSemething clessles le's\nbetter te be safe thonsorry\nnot for you, no matter who you are.\nfviends ore golng to w\nSemethine like what your\nWHAT'S YOUR\nFAUORITEMUSICT\nYOUR FAVORITE\nAlternative, rock, eleetronica.\nRop and hip-hop.\nKINDOF MOVIE 1S:\nDON'T\nPop, warid music.\nA\nRamonce\nSMOKE\nLove songs, ballads.\nComedy\nnction-adventure.\nWieBnes\nHorror.\nE\n625\nRES\nT\nPOFNTS\nthey cancelled schoof tor\nE\u9102O0COULD\nG\na day, whal ould you do?\nYou're sensitive and reupenaible, yeu know whet yev wane\nHAEYOUR\nced you hove drive. why blaw it with e cigeretteT smokimg's\nReed your favorite book\nmot gaing to help you get enywhere yeu wunt te go.\n\u5168\nA.\nPloy sports.\nRS J0ME\nd\u3002OBD.\nB.\nC.\nHelp oround the house.\nRUE V0U\n-12 Peixls\nYow're eutgolng, yet senaleve. Rnd you're totelly soclal.\nYow lkce people and peeple like you, Yaa eleeaty knew yen\nD.\nGo out with your friends.\ndee't need o cigarette to fit in.\n02..\u3002\nYoa're ployful. Yeu like to mix it up and yau don't go\n3\na. Be the world-hamgion of yoar fovoite sgor.\nP\nunnetieed. Yoe're a trend setter whe never felfows the\nB.DAo,2.8\n8.Be woted \"most pegulor\"inschosl.\ncronwd. Thot' why you'tt make the righe decision ebeut cigenoetes.\nYeu den'e nued te snoke becouse vone peogle de.\nL.Wukot o spcce center\n00.02309\n, C 6et a dute with the catest girl/goy In dlass."
+}

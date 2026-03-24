@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2083647666b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Tim_Bird@nyc.bm.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: GWUL - 5th Annual Parent Exoo",
+    "date_sent": "",
+    "summary": "Karen Chaikin discusses booth planning for a parent expo and suggests using posters and distributing YSP materials. She notes pending information about booth costs and availability. The email reflects event coordination.",
+    "body_preview": "RE: GWUL - 5th Annual Parent Exoo\nKD makes a good point and Windy is a great idea. Still haven't heard about the booth\navailability and cost but we could blow up 4 images onto oversized posters to serve as a\nbackdrop and distribute YSP brochure, etc.\nHenry?\nKC\nYouth Smoking Prevcntion",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Henry Fernandez",
+        "Karen Daragan"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Booth Materials"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 11, 2000"
+    ]
+  },
+  "raw_text": "OriginalMessage--\nFrom:\nChaikin, Karen\nSent:\nMonday, September 11, 2000 6:31 PM\nTo: Tim_Bird@nyc.bm.com'; Daragan, Karen M.; Femandez, Henry L.\nCe: Balgley, Annemarie\nSubject:\nRE: GWUL - 5th Annual Parent Exoo\nKD makes a good point and Windy is a great idea. Still haven't heard about the booth\navailability and cost but we could blow up 4 images onto oversized posters to serve as a\nbackdrop and distribute YSP brochure, etc.\nHenry?\nKC\nYouth Smoking Prevcntion"
+}

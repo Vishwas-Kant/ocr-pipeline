@@ -1,0 +1,53 @@
+{
+  "file_path": "data/advertisement/2084426157_6158.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Hawaiian Weddley",
+    "product": "Patriot's Heart",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2084426157",
+      "11707-3010"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Carolyn Heath",
+    "cta": [],
+    "valid_until": [
+      "7/24/00",
+      "JULY 24, 2000"
+    ],
+    "keywords": [
+      "july",
+      "marlboro",
+      "people",
+      "weekly",
+      "kristi",
+      "yamagu",
+      "skater",
+      "per",
+      "hawaiian",
+      "wedd"
+    ],
+    "summary": "Weekly skater news from Hawaii.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Kristi Yamaguchi"
+      ],
+      "ORG": [
+        "Hawaiian Weddley"
+      ],
+      "GPE": [
+        "Carolyn Heath"
+      ],
+      "PRODUCT": [
+        "Patriot's Heart"
+      ]
+    }
+  },
+  "raw_text": "JULY 24, 2000\nMARLBORO 2510\nPEOPLE 7/24/00\n-\nweekly\n2084426157\nKRISTI YAMAGU\nThe skater's per\nHawaiian wedd\nJEk Jr. & Carolyn\nHEATH LEDGE\nSCENES FROM\nPatriot'sothe\nheartthrob\nAMARRAGE\nT\nOneearafter the fatal crash, close friends\nBMB08So*CARR-RT-SORTWC032\ntalk for the first time\n11787SEETR08GL97E3 PS73SNY01 DEC00\nCRRATNESHEEHEN\n0028\nabout the passionate,\nAIS\n13522\n86TERRYRD\nPOO0Ge\nSNTTHTOLAN\n.Y11707-3010\ncomplex couple\nVENUS WILLIANI\nthey knew\nHer smashing\nWimbledon wit"
+}

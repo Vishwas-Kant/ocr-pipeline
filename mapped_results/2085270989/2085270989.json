@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085270989.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sampson, Steve F.",
+    "sender_email": "",
+    "recipient_name": [
+      "Mathew",
+      "Aleyanma; Arbetter",
+      "Louis A; Roque",
+      "Veruchka"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Merchandisor Talking Points",
+    "date_sent": "",
+    "summary": "Steve Sampson requests expedited progress on Montana-related training materials due to an upcoming training schedule. The message highlights urgency.",
+    "body_preview": "RE: Merchandisor Talking Points\nis there some way we can speed up Montana? We train the week of 1/21 and we need to finalize the training materials",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Steve Sampson",
+        "Aleyanma Mathew",
+        "Louis Arbetter",
+        "Veruchka Roque",
+        "Albert Bingenheimer"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Montana"
+      ],
+      "PRODUCT": [
+        "Training materials"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 03, 2002"
+    ]
+  },
+  "raw_text": "2085270989\nSampson, Steve F.\nFrom:\nSampson, Steve F.\nSent:\nThursday, January 03, 2002 10:01 AM\nTo:\nMathew, Aleyanma; Arbetter, Louis A; Roque, Veruchka\nBingenheimer, Albert T.\nCc:\nSubject:\nRE: Merchandisor Talking Points\nis there some way we can speed up Montana? We train the week of 1/21 and we need to finalize the training materials"
+}

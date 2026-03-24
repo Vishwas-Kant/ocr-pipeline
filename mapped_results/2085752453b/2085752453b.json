@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085752453b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Turner",
+      "Henry"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Corporate Fellows Luncheon with Chiefs of Staff, Policy",
+    "date_sent": "",
+    "summary": "John Hoel responds to Henry Turner regarding a luncheon invitation, indicating that Turner can respond independently. The message is brief.",
+    "body_preview": "Advisors, Governors Washington Directors\nFor me. You're a big boy and can respond for yourself",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Henry Turner"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Corporate Fellows Luncheon"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 24, 2001"
+    ]
+  },
+  "raw_text": "---Original Message----\nFrom: Hoel, John\nSent: Tuesday. July 24, 2001 4:46 PM\nTo: Turner, Henry\nSubject: RE: Corporate Fellows Luncheon with Chiefs of Staff, Policy\nAdvisors, Governors Washington Directors\nFor me. You're a big boy and can respond for yourself"
+}

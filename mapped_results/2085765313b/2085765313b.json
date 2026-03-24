@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085765313b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Goodale",
+      "Jennifer"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: FDA issue",
+    "date_sent": "",
+    "summary": "Dede Bartlett agrees to proceed with FDA-related coordination and suggests discussing details when contacted. The message is brief.",
+    "body_preview": "RE: FDA issue\nJen,\nSounds fine .. just let me know when theyll contact us and you and I can taik to them. Dede",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Dede Bartlett",
+        "Jennifer Goodale"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "FDA issue"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 02, 2001"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nBartlelt, Dede\nSent:\nTuesday, January 02, 2001 11:13 AM\nTo:\nGoodale, Jennifer\nSubject:\nRE: FDA issue\nJen,\nSounds fine .. just let me know when theyll contact us and you and I can taik to them. Dede"
+}

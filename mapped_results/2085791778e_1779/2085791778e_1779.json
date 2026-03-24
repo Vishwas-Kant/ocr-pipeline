@@ -1,0 +1,37 @@
+{
+  "file_path": "data/email/2085791778e_1779.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Holleran",
+      "Jack"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains minimal content referencing document collection in 2001 without sufficient detail.",
+    "body_preview": "",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jack Holleran"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Document collection"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085791778E\n3\nRE:Document Collection2001\nTo:Holleran, Jack\nSubject:"
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085120510.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Manning",
+      "Michelle P."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Lunch with Lopiano and Snyder",
+    "date_sent": "",
+    "summary": "Eric Ostern discusses scheduling a lunch meeting and suggests considering Jewish holidays to avoid conflicts. He proposes adjusting timing if needed.",
+    "body_preview": "RE: Lunch with Lopiano and Snyder\nIf it needs to be Sept. than fine but then let's do lunch.\nAlso, 'm not sure when the Jewish Holidays are and ITI be out then--KC may know so that you don't have to schedule 2xEric Osterm,\nManager, Youth Smoking Prevention Programs",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Michelle Manning",
+        "Karen Chaikin"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Lunch meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 30, 2001"
+    ]
+  },
+  "raw_text": "2085120510\nOstern, Eric\nFrom:\nOstem, Eric\nSent:\nMonday, July 30, 2001 1:26 PM\nTo:\nManning, Michelle P.\nSubject:\nRE: Lunch with Lopiano and Snyder\nIf it needs to be Sept. than fine but then let's do lunch.\nAlso, 'm not sure when the Jewish Holidays are and ITI be out then--KC may know so that you don't have to schedule 2xEric Osterm,\nManager, Youth Smoking Prevention Programs"
+}

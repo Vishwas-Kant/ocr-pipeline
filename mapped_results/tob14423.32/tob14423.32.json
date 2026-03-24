@@ -1,0 +1,45 @@
+{
+  "file_path": "data/advertisement/tob14423.32.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "",
+    "product": "",
+    "tagline": "There are a lot of others talking to them.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "1-800-555-5555"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "someone",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "thls",
+      "they",
+      "most",
+      "part",
+      "how",
+      "ive",
+      "got",
+      "baseethall",
+      "tonorrow",
+      "nlght"
+    ],
+    "summary": "Someone is planning to smoke marijuana.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "someone"
+      ],
+      "ORG": [],
+      "GPE": [
+        "someone"
+      ],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "\"Ive got baseethall tonorrow nlght.\norher.to.younaant son.B.ar9\n\"At1e\nArOr\neverybody wsilbe togather thls weak.\nThls Ss ona of the few ttmes\ny0u11be\nAd avery tsme thayleave the houne they'1\ndoclalons of ehasr Lives -- declslcnn 1ike\nbe facing scaa ot the most Lnportant\nugbtax:\"tdMaxyIdgooer\nt20\n*Dh\ndrseing responssbiy, whether to drink or\nGan:\nMoa.\noea,evenaboutsexualrnlationsnsps.\nHelping\nbacco\nYun\nSayNo\n3\nPart\nGrown\nForYaurFreeCopy af\n\"Tobacca:HelpingYouth SayNa'\"\n1-800-555-5555\nEvnn though Le' hard for then to tnlk\nSo uhant2ayrn homeitdon and be honent\nwith thea abcut how you feel.\nYoknguthay\nThere are a lot of others talking to them.\nBveryoody needs help talktng to thatr ksda\nsoaetlnes,\nthe peopln they\ntUStOStAE\nManttomaiatnetrowndeaLslons.\nG\nTheywanttohear the voiee thatcaresthe\nyoue free beokLet on how pnrenta can talk to\nponetimas.\nCati olfreemmerfor\ntnatr parents\nthe Lnformatson to make the rlght cholce,\nhalp your teenogers say\n*no*\nonolng\nand\nnoat.\nthelr teenagern about smeksng and otzer tough\nbelseves smaking shouldn't be a part of\n1ssun\u3002\nThe ransiy Course Condortiun\ngmOwingup.\nTIMN 37328\nCONFIDENTIAL:\n\"THE VOICE THAT CARES THE MOST\" #201\nMNNESOTATOBACCO LITIGATION"
+}

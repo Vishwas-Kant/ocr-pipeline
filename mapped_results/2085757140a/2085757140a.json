@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085757140a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "ktucker@bsfllp.com",
+    "recipient_name": [],
+    "recipient_email": [
+      "john.hoel@us.pm.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Connected with PM Late This Afternoon",
+    "date_sent": "",
+    "summary": "A sender forwards a message to John Hoel indicating they connected with PM earlier in the day. The message is brief and informational.",
+    "body_preview": "FYIk",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "K. Tucker"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 15, 2002"
+    ]
+  },
+  "raw_text": "---Original Message--.\nFrom: ktucker@bsfllp.com [mailto:ktucker@bsfllp.com]\nSent: Friday, February 15, 2002 8:08 PM\nTo:john.hoel@us.pm.com\nSubject: FW: Connected with PM Late This Afternoon\nFYIk"
+}

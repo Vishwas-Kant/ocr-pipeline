@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2505310934b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Jan Jones shares presentation slides and notes for a WSA New York presentation and offers to discuss further. The message is informational.",
+    "body_preview": "2505310934B\n.Original Message--\n>From: Jones, Jan (MDF)\n>Sent: Monday, July 12, 1999 6:44 PM\n>To: Gullotta, Frank P.; Takada, Kohji; Kinser, Robin D.; Walk, Roger\n>Subject:\nWSA NY Presentation\nV\n> <<comp.pres.doc>> <<FINAL Draft for Discussion Purposcs.doc>> Kohji\n>and Robin (for Don) -- enclosed ar",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jan Jones"
+      ],
+      "ORG": [
+        "WSA"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "Presentation slides"
+      ]
+    },
+    "action_items": [
+      "call if you want to discuss"
+    ],
+    "attachments": [
+      "the discussion slides and voice"
+    ],
+    "mentioned_dates": [
+      "July 12, 1999"
+    ]
+  },
+  "raw_text": "2505310934B\n.Original Message--\n>From: Jones, Jan (MDF)\n>Sent: Monday, July 12, 1999 6:44 PM\n>To: Gullotta, Frank P.; Takada, Kohji; Kinser, Robin D.; Walk, Roger\n>Subject:\nWSA NY Presentation\nV\n> <<comp.pres.doc>> <<FINAL Draft for Discussion Purposcs.doc>> Kohji\n>and Robin (for Don) -- enclosed are the discussion slides and voice\n>over (if I had stuck properly to what I wished I had remembered to\n>say..-) Please call if you want to discuss. --JJ\n.../read.asp?command=open&obj=0000000058D413F3EEF6D211BAC10008C7C9AA8 20-Jul-1999"
+}

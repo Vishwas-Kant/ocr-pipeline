@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085782380.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Hurwitz",
+      "Even; Desel",
+      "Paula; Whidden",
+      "Roger"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Davies",
+      "David; Firestone",
+      "Marc; Adkins",
+      "Carl"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Tobacco Business section",
+    "date_sent": "",
+    "summary": "Mark Berlind provides feedback on revisions to the Tobacco Business section, noting dependencies on new website implementation. The message is evaluative.",
+    "body_preview": "RE: Tobacco Business section\nAll of these changes are very helpful in my view.\nThe revisions on ETs assume implementation of the new web site, so there may be a timing issue.",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Even Hurwitz",
+        "Paula Desel"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Tobacco business section"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 25, 2002"
+    ]
+  },
+  "raw_text": "2085782380\nPabst, Joanne\nFrom:\nBerlind, Mark\nSent:\nFriday, January 25, 2002 9:09 AM\nTo:\nHurwitz, Even; Desel, Paula; Whidden, Roger\nCc:\nDavies, David; Firestone, Marc; Adkins, Carl\nSubject:\nRE: Tobacco Business section\nAll of these changes are very helpful in my view.\nThe revisions on ETs assume implementation of the new web site, so there may be a timing issue."
+}

@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2505136312.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Reif, Helmul",
+    "sender_email": "",
+    "recipient_name": [
+      "Seeman",
+      "Jeffrey 1"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Dec. 15 Meeting - Acetaldehydo",
+    "date_sent": "",
+    "summary": "Helmut Reif provides detailed feedback on a presentation about acetaldehyde, highlighting areas where clarification may be needed. The message is analytical.",
+    "body_preview": "RE: Dec. 15 Meeting - Acetaldehydo\nSent:\n11/30/993:10PM\nImportance:\nNomnal\nDearJeff\nI had the chance to share your presentation with Messrs. Reininghaus & Haussmann and we found some\nslides where we felt that inevitably, questions might arise:\nSlide 8: Do the 0.05% stem from (a) the total weight of",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Helmut Reif",
+        "Jeffrey Seeman"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Presentation review"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "11/30/993"
+    ]
+  },
+  "raw_text": "RE: Dcc. 15 Meeting - Acetaldehyde\n2505136312\nPage 1 of 2\n\u00d7?\nFrom:\nReif, Helmul\nTo:\nSeeman, Jeffrey 1\nCe:\nHaussmann, Hans J.; Rcininghaus, Wolf\nSubject:\nRE: Dec. 15 Meeting - Acetaldehydo\nSent:\n11/30/993:10PM\nImportance:\nNomnal\nDearJeff\nI had the chance to share your presentation with Messrs. Reininghaus & Haussmann and we found some\nslides where we felt that inevitably, questions might arise:\nSlide 8: Do the 0.05% stem from (a) the total weight of tobacoo bumt, or (b) the welght of labeled sugars\nadded?\nSlides 13 & 14: The \"correlation\" lines give the (wrong) impression that there is a comelation. Could one\nrather draw the 95% confidence limits on both sides as to show the lack of amy real corelation?\nSlide 16: Question might arise about the nature of the outliers.\nSlide 17: Vhat happens to substances inbetween the sugars and the substance classes you mentioned,\nl.e. the tri- and tetiasaccharides (i.e. the inverted sugars Irom starch)? ls there an ldea about the\nmechanism that leads to acetaldehyde from polymeric saccharides but not from monomeric and dimeric?\nCould it be the type of chemical bond of the sugar enbities?\nSlide 21: Was the ratio acetaldehyde / tar changing over the years?\nHope you are well. yous sincerely,\nHelmut"
+}

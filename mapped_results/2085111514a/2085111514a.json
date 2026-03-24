@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085111514a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Fernandez, Henry L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Hadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: B&GC of America strategy",
+    "date_sent": "",
+    "summary": "Henry Fernandez questions whether a conference call regarding B&GC strategy was declined intentionally. The email is brief and seeks clarification. It reflects coordination.",
+    "body_preview": "RE: B&GC of America strategy\nDid you mean to decline a conference call with Carolyn and Teri to discuss B&GC strategy?",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Linda Hopkins"
+      ],
+      "ORG": [
+        "Boys & Girls Club"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Strategy Discussion"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 11, 2001"
+    ]
+  },
+  "raw_text": "---Original Message-.\nFrom:\nFernandez, Henry L.\nSent:\nFriday, May 11, 2001 4:18 PM\nTo:\nHadel, Linda L.\nSubject:\nRE: B&GC of America strategy\nDid you mean to decline a conference call with Carolyn and Teri to discuss B&GC strategy?"
+}

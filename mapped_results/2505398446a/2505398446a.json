@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2505398446a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ambrosius, Thorsten",
+    "sender_email": "",
+    "recipient_name": [
+      "Rajnoha",
+      "Libor"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: TrendMicro Update (5)",
+    "date_sent": "",
+    "summary": "Thorsten Ambrosius confirms a software update is working and requests maintenance of the update site. The message is technical.",
+    "body_preview": "Hello Libor:\nUpdate works fine now from http://pmechees0879.edc.ch.pmiVActiveupdate.\nCan you, please, take care in future that this site will be kept up to date?\nThank you\nThorsten",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Thorsten Ambrosius",
+        "Libor Rajnoha"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Software update"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "April 26, 2000"
+    ]
+  },
+  "raw_text": "--Original Message----\nFrom: Ambrosius, Thorsten\nSent: Wednesday, April 26, 2000 4:07 PM\nTo: Rajnoha, Libor\nCe: Viol, Brigitte; Cotting, Claude; Terpstra, Piter\nSubject: FW: TrendMicro Update (5)\nHello Libor:\nUpdate works fine now from http://pmechees0879.edc.ch.pmiVActiveupdate.\nCan you, please, take care in future that this site will be kept up to date?\nThank you\nThorsten"
+}

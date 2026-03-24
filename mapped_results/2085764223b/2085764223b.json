@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085764223b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Inmann, Pam",
+    "sender_email": "",
+    "recipient_name": [
+      "Hool",
+      "John; Gimbel",
+      "Tod; Fisher",
+      "Soott"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Tuner",
+      "Henry; \"hough",
+      "melisss'"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: YSPAISA Chart",
+    "date_sent": "",
+    "summary": "Pam Inmann reminds team members to respond to Melissa regarding a YSPAISA chart and emphasizes the approaching deadline.",
+    "body_preview": "FW: YSPAISA Chart\nImportance:\nHigh\nif your folks have rot responded to melissa yet, would you pfease renvind ttem that tomorrow is her doadhne and she\nwould appreciate tinoir assistanco. thanks",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Pam Inmann",
+        "John Hoel",
+        "Tod Gimbel",
+        "Scott Fisher",
+        "Melissa Hough"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "YSPAISA chart"
+      ]
+    },
+    "action_items": [
+      "pfease renvind ttem that tomorrow is her doadhne and she"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Orlginal Message-m\nFrom:\nInmann, Pam\nSent:\nThursday, October 05, 20005:17 PM\nTo:\nHool, John; Gimbel, Tod; Fisher, Soott\nCc:\nTuner, Henry; \"hough, melisss'\nSubject:\nFW: YSPAISA Chart\nImportance:\nHigh\nif your folks have rot responded to melissa yet, would you pfease renvind ttem that tomorrow is her doadhne and she\nwould appreciate tinoir assistanco. thanks"
+}

@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2505274824a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Mawyer, Denise T.",
+    "sender_email": "Denise.T.Mawyer@pmusa.coms",
+    "recipient_name": [],
+    "recipient_email": [
+      "walnutgrove@dellnet.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: June meeting, RASS/DEE results",
+    "date_sent": "",
+    "summary": "Denise Mawyer forwards a message related to a June meeting and associated results. The message is minimal.",
+    "body_preview": "",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise Mawyer"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting results"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "April 04, 2000"
+    ]
+  },
+  "raw_text": "---Original Message_\nFrom: Mawyer, Denise T.<Denise.T.Mawyer@pmusa.coms\nTo:<walnutgrove@dellnet.com>\nSent: Tuesday, April 04, 2000 8:18 AM\nSubject: FW: June meeting, RASS/DEE results"
+}

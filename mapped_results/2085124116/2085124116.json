@@ -1,0 +1,55 @@
+{
+  "file_path": "data/email/2085124116.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hopkins Hadel, Linda L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Ostern",
+      "Eric"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Bird",
+      "Tim (BURSON); Fernandez",
+      "Henry L; Chaikin",
+      "Karen; Malikarjun",
+      "Raeka; Goodman"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Intem Media Training",
+    "date_sent": "",
+    "summary": "Linda Hopkins requests coordination of media training for interns attending NACS and assigns Eric Ostern to organize it with Tim Bird. She also mentions extending an intern\u2019s tenure.",
+    "body_preview": "Intem Media Training\nEric,\nSince both of the intems are attending NACS, they should both have a brief media training session in the immediate future\nwith Nelson Femandez.\nAlso, al of you should know that given the tenure of the interns, I wil ask Jamie to stay the entire time.\nEric, pfease coordinat",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins Hadel",
+        "Eric Ostern",
+        "Tim Bird",
+        "Henry Fernandez",
+        "Karen Chaikin",
+        "Raeka Mallikarjun",
+        "Taryn Goodman",
+        "Jamie Drogin"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention",
+        "Burson"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Media training"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 30, 2001"
+    ]
+  },
+  "raw_text": "2085124116\nHopkins Hadel, Linda L.\nFrom:\nHopkins Hadel, Linda L.\nSent:\nThursday, August 30, 2001 3:37 PM\nTo:\nOstern, Eric\nCc:\nBird, Tim (BURSON); Fernandez, Henry L; Chaikin, Karen; Malikarjun, Raeka; Goodman,\nTaryn H\nSubject:\nIntem Media Training\nEric,\nSince both of the intems are attending NACS, they should both have a brief media training session in the immediate future\nwith Nelson Femandez.\nAlso, al of you should know that given the tenure of the interns, I wil ask Jamie to stay the entire time.\nEric, pfease coordinate the training with Tim Bird.\nLinda Hadel Hopkins\nYouth Smoking Prevention\n274"
+}

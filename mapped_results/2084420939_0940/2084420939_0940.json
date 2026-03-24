@@ -1,0 +1,67 @@
+{
+  "file_path": "data/advertisement/2084420939_0940.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Texas Style!",
+    "product": "Acoustic Open Mic",
+    "tagline": "Texas Style!",
+    "offer": "10%OFF",
+    "discount": [
+      "10%OFF"
+    ],
+    "price": [
+      "$1",
+      "10%OFF",
+      "$1."
+    ],
+    "contact_phone": [
+      "(713) 683-5025",
+      "(713) 952-1999",
+      "1960\n(281)\n537-0691",
+      "713-528-3545",
+      "713-267-1589",
+      "2084420939"
+    ],
+    "contact_email": [],
+    "website": [
+      "www.stormyknlghts.com",
+      "www.sidecarpub.com"
+    ],
+    "address": "Woodlake",
+    "cta": [
+      "sign up"
+    ],
+    "valid_until": [
+      "2/26/00"
+    ],
+    "keywords": [
+      "feb",
+      "open",
+      "recording",
+      "mic",
+      "www",
+      "com",
+      "wed",
+      "source",
+      "surr",
+      "bsarda"
+    ],
+    "summary": "The source is a music venue that offers live performances, trivia contests, karaoke, and other entertainment activities on Fridays from 4 PM to 8 PM.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Woodake Looatlgn"
+      ],
+      "ORG": [
+        "Texas Style!"
+      ],
+      "GPE": [
+        "Woodlake"
+      ],
+      "PRODUCT": [
+        "Acoustic Open Mic"
+      ]
+    }
+  },
+  "raw_text": "THE\nSOURCE\nSurr Bsarda Skale Boerda. Cthirg\nSPOSISBARECAFE\nglobe\nMONDAYS\nBu\nS5.50 Domestie Pitchers\nLive Bolled Crawfish\n(S3 per plate/al Iocatlons)\nSoft Darts &Pool\nSPUTCO\nTournaments ~ 8pm\nNTN Trivia Contest~6pm\n(House Matches The Pot)\nKaraoke Mania 8pm\n(Get a recording of your sllliness)\n4\nAt Woodake Looatlgn\nFRIDAYS\n\"Acoustic Open Mic\"\n[*]\n\u4e2d\nTexas Style!\nFree Caesette Recording\nFOHY\nof your set\n(7pm sign up/8pm show)\nwww.stormyknlghts.com\n=AtWoodiake Locatlon\nSRO Locations\n11202HUFFE1STER (281]807-4040\nwww.sidecarpub.com\nOpen 11am\nFRIJEFF BOORTZ BAND\nDaily Lunch Specials\n2/25\nRED NO.7\nBRRXY\n:\n18Ys\nHappy Hour 11-7\n6Up\n(al three tocations)\nSAT\nLOS SKARNALES\nOT-2033 Mangum (713) 683-5025\n2/26\nJAPANIC\n18Yrs\nWoodlake -2517 S.Gessner\nU\n@ Westheiner (713) 952-1999\nBANESAAYNNGEST\nGtHa.\nChamplons - 6982 FM 1960\n(281)\n537-0691\nWINSS\nT.22\nUNSTANT\nWCArMaFe\nHappIlgair\nKARMUA\n1617 Rkim0ad - 713-528-3545\nCLUB INFO.LINE: 713-267-1589\nBeetric Mix of MaskgSpirits LOgors\nWed RESIN 8\u00b7LAURA PALMER\nFeb. 23\nTHE.CUSTODIANS\n$1 DON. LONGNtCKS/SOC DRAFTS\nPuft\nBQZ\nThur\nCOUSIN\nGROOVE JONES\nYour Happiness Specialists\nFeb.24\nCULTURCIDE\nALL NOVELTIES\n12\nTruth Decay\n10%OFF\nFeb. 25\nDenimn Demon\nWe hare the porfeot gift foe\nTHE\nDONINION\nBAHBOO\nCRISIS\nea4\nASMODEUSX\nDJ\nPORN\nSTAR\nSun\nBERRING OMEGA\nFeb. 27\nAIDS BENEFIT\n010\nSLIM /FACEPLANT/SPERLINGS\nBONI JAMBO\nPRICESSOLOW!\nHon\nFeb.28\nFREERADICALS\nFREEPOOL\n2084420939\nTue\nGROOVEJONES\nFeb. 29\nOPEN MIC\n$1.SHIMERS/S3 PIN\nCAMELLB/W2975\nHOUSTON PRESS\nWed\nERIC KORB BA\nTX.\nM\nMIKE\nROSENTH\n2/26/00\n1"
+}

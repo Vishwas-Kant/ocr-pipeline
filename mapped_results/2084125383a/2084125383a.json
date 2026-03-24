@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2084125383a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Levy. Carolyn J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Pfeil",
+      "Michael E."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "In the Loop Live",
+    "date_sent": "",
+    "summary": "Carolyn Levy asks whether a scheduled event date for 'In the Loop Live' has changed. She requests confirmation to update her calendar. The email reflects coordination.",
+    "body_preview": "In the Loop Live\nMike, I see that we're holding Oct 9th on my calendar-has the date now changed to Oct 27??\npls advise\nCarolyn Levy\nYouth Smoking Prevention\n917-663-2253",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Levy",
+        "Michael Pfeil"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "In the Loop Live"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 22, 2000"
+    ]
+  },
+  "raw_text": "Levy, Carolyn J.\nFrom:\nLevy. Carolyn J.\nSent:\nFriday, September 22, 2000 2:48 PM\nTo:\nPfeil, Michael E.\nSubject:\nIn the Loop Live\nMike, I see that we're holding Oct 9th on my calendar-has the date now changed to Oct 27??\npls advise\nCarolyn Levy\nYouth Smoking Prevention\n917-663-2253"
+}

@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085042523.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hopkins Hadel, Linda L.",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "dryf65322@aol.com"
+    ],
+    "cc_name": [
+      "Lovy. Carolyn J."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "November i2, 2001",
+    "date_sent": "",
+    "summary": "Linda Hopkins shares a document with Joy for review and requests feedback. The email is brief and transactional. It reflects communication.",
+    "body_preview": "November i2, 2001\nJoy.\nPlease see enclosed for your consideration. Please let us know your thoughts.\n<<File: CJL. letter-To Joy.doc >>\n1",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins",
+        "Carolyn Levy"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Letter Document"
+      ]
+    },
+    "action_items": [
+      "see enclosed for your consideration",
+      "let us know your thoughts"
+    ],
+    "attachments": [
+      "for your consideration"
+    ],
+    "mentioned_dates": [
+      "November 09, 2001"
+    ]
+  },
+  "raw_text": "-Orlglnal Message\nFrom:\nHopkins Hadel, Linda L.\nSent:\nFriday. November 09, 2001 12:48 PM\nTo:\ndryf65322@aol.com\nCc:\nLovy. Carolyn J.\n2085042523\nSubject:\nNovember i2, 2001\nJoy.\nPlease see enclosed for your consideration. Please let us know your thoughts.\n<<File: CJL. letter-To Joy.doc >>\n1"
+}

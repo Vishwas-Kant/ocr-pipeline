@@ -1,0 +1,54 @@
+{
+  "file_path": "data/advertisement/0000125386.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "SECOF",
+    "product": "i7",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "01234.52000",
+      "1\n660042536\n01234",
+      "22\n01234.52\n01234"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "NC",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "aren",
+      "gimme",
+      "cap",
+      "offer",
+      "koo",
+      "kolgimmecap",
+      "kool",
+      "eericeo",
+      "secof",
+      "inuse"
+    ],
+    "summary": "Offer for a new i7 laptop with a discount code.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "KOO"
+      ],
+      "ORG": [
+        "SECOF",
+        "INUSC",
+        "CCI"
+      ],
+      "GPE": [
+        "NC"
+      ],
+      "PRODUCT": [
+        "i7",
+        "laptop"
+      ]
+    }
+  },
+  "raw_text": "AREN\nGimme Cap Offer\ni7!\nKOO\n01234.52000\nkoLGimmeCap\nKOOL\n1\n660042536\n01234.S22\n01234.52\n01234.5\neericEo\nSecof\nNC\nRie2r\ninusE\nCCiR"
+}

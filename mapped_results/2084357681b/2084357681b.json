@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2084357681b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Melinda Gustafson",
+    "sender_email": "",
+    "recipient_name": [
+      "nkojoxh",
+      "conatma",
+      "brownjo",
+      "hutchre",
+      "seeleel"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "witteli",
+      "orourca"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "BEwARz (yea Rhoda, read it)",
+    "date_sent": "",
+    "summary": "Melinda Gustafson instructs recipients not to include certain internal lobbying documents in responses due to sensitivity. The message outlines compliance restrictions. It reflects governance.",
+    "body_preview": "Melinda Gustafson\nBy:gustame@ap5\nAttachment I",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Melinda Gustafson"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Internal Lobbying Documents"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "6/03/97"
+    ]
+  },
+  "raw_text": "6/03/97 3146 om Me1inda Guatafaon\nBswARE (yeB Rhoda read it)\nTo: nkojoxh, conatma, brownjo, hutchre, seeleel\n2084357681B\nCC:\nwitteli, orourca\nSubject:\nBEwARz (yea Rhoda, read it)\nMessage:\nThe toliowing aro not to be made responaive: i- internai 1obbyins\nNew [\u3011\nCodes:\n\u3010\n1\ngtzategies and 2- lobbying docg related to medicaid caaes.\nTheses shouid not have avan baen collected, however there ts a\nchance they may have been anyway. Thanks\nPriority:\nNormal\nDelivery Acknowledge []\nview Acknowledge {\nFrom:\nMelinda Gustafson\nBy:gustame@ap5\nAttachment I"
+}

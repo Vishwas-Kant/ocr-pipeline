@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085113871b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "MARINA ARAOZY&R INC@YRINC"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "YPS",
+    "date_sent": "",
+    "summary": "John Riddle sends a document related to YPS to Marina Araozy at Y&R Inc. The email includes an attachment reference. It reflects communication.",
+    "body_preview": "YPS\n(See attached file: Letter.pdf) << File: Letter.pdf >>\n32",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Riddle",
+        "Marina Araozy"
+      ],
+      "ORG": [
+        "Y&R Inc"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YPS Letter"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "file: Letter"
+    ],
+    "mentioned_dates": [
+      "06/01/01"
+    ]
+  },
+  "raw_text": "JOHN RIDDLE\n06/01/01\nTo:\nMARINA ARAOZY&R INC@YRINC\n05:14PM\nCC:\nSubject:\nYPS\n(See attached file: Letter.pdf) << File: Letter.pdf >>\n32"
+}

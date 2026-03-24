@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2505107580a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ailison, Jo",
+    "sender_email": "",
+    "recipient_name": [
+      "Allison",
+      "Jo; To",
+      "Debra; Dempsey",
+      "Ruth; Gibbs",
+      "Zano P.; Forster",
+      "Ken P; Tipton",
+      "Larry E.; Roemer",
+      "Ewald;"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Creating the Future",
+    "date_sent": "",
+    "summary": "Jo Allison proposes organizing a global conference call to reconnect team members and requests interest from participants. The message is collaborative.",
+    "body_preview": "Importance: High\nWe're trying to find a way to get everyone of the Funky Chickens back\ntogether \u2013 one suggestion is via conference call - 7:00 am US Eastern\nStandard Time. This is the best time to accommodate everyone worldwide.\nPlease let me know if you're interested and T'll make the necessary\narr",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jo Allison"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Conference call"
+      ]
+    },
+    "action_items": [
+      "let me know if you're interested and T'll make the necessary"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "2/1/00"
+    ]
+  },
+  "raw_text": "--Original Message-----\nFrom: Ailison, Jo\nTo: Allison, Jo; To, Debra; Dempsey, Ruth; Gibbs, Zano P.; Forster, Ken P; Tipton, Larry E.; Roemer, Ewald;\nReininghaus, Wolf; Haussmann, Hans J.; Graff-Muse, Virginia; Bridger, Deanie; Cooke, Matt; Cox, Richard H.;\nRasouli, Firooz (MDF); Li, San; Larson, Lynn E.\nSent: 2/1/00 8:26 PM\nSubject: RE: Creating the Future\nImportance: High\nWe're trying to find a way to get everyone of the Funky Chickens back\ntogether \u2013 one suggestion is via conference call - 7:00 am US Eastern\nStandard Time. This is the best time to accommodate everyone worldwide.\nPlease let me know if you're interested and T'll make the necessary\narrangements.\nThanks,\nJo Allison\n804-274-2400\n../read.asp?command=open&obj=00000000E3E328F94537D2119DD700805F8B9540 08-Feb-2000"
+}

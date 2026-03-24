@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085793080.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Allison, Jo",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Fenner, Robert",
+    "date_sent": "",
+    "summary": "Jo Allison forwards information about the 2001 Outstanding Scientist and Industrialist Awards Dinner. The message is brief.",
+    "body_preview": "Fenner, Robert\nFW: 2001 Outstanding Scientist and Industrialist Awards Dinner",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jo Allison",
+        "Robert Fenner"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Awards dinner"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 08, 2001"
+    ]
+  },
+  "raw_text": "Allison, Jo\n2085793080\nFrom:\nAllison, Jo\nSent:\nThursday, February 08, 2001 8:58 AM\nTo:\nSubject:\nFenner, Robert\nFW: 2001 Outstanding Scientist and Industrialist Awards Dinner"
+}

@@ -1,0 +1,57 @@
+{
+  "file_path": "data/email/2085765441c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Fisher",
+      "Soot Ashford",
+      "Mit; Beauchemin",
+      "Ed; Carpenter",
+      "Michael; Colegrove",
+      "Daniet; Corwin",
+      "Ginmy",
+      "Crawford",
+      "Derek; Diard",
+      "Jack:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: FDA",
+    "date_sent": "",
+    "summary": "John Hoel requests team members to compile a state-wise list of TAC contacts for FDA-related efforts, including those needing briefings and potential partners. He also asks to identify members who attended SGAC or GAC conferences.",
+    "body_preview": "RE: FDA\nAfter you have prepared your\"Fisher\" list, I need a\"Hoel\" list.\nPlease forward to me a list by state of TAC contacts who (1) need to be briefed on our FDA effort,\nand (2) could be a partner in enacting reasonable regulation of tobacco products, Be creative and\nexpansive. When compiling your",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Scott Fisher",
+        "Betsy Giles",
+        "Tod Gimbel"
+      ],
+      "ORG": [
+        "TAC",
+        "SGAC",
+        "GAC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "FDA coordination list"
+      ]
+    },
+    "action_items": [
+      "forward to me a list by state of TAC contacts who (1) need to be briefed on our FDA effort,",
+      "let me know which TACO members have been to a"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 22, 2000"
+    ]
+  },
+  "raw_text": "208576544\n-Original Message\nFrom:\nHoel, John\nSent:\nFriday, December 22, 2000 12:07 PM\nTo:\nFisher, Soot Ashford, Mit; Beauchemin, Ed; Carpenter, Michael; Colegrove, Daniet; Corwin, Ginmy,Crawford, Derek; Diard, Jack:\nGiles, Betsy,Gimbel, Tod; Hartzheim, Mary; Inann, Pam;Klely, Marianne: Lattanzio,Ted; Laufer, David: Lemperes, Jim;\nC\nLucas, Paul; McCarthy,Joanne; McDaniel, Janice; Mhas, Tracy:Paluszek, Matt; Reed, Tom;Schweitzer, Clare; Smith, Dan;\nTumer, Henry: Vargas, Cesar\nSubject:\nRE: FDA\nAfter you have prepared your\"Fisher\" list, I need a\"Hoel\" list.\nPlease forward to me a list by state of TAC contacts who (1) need to be briefed on our FDA effort,\nand (2) could be a partner in enacting reasonable regulation of tobacco products, Be creative and\nexpansive. When compiling your lists, please let me know which TACO members have been to a\nSGAC or GAC conference. Same deadline as Scott's, January 5th\nThanks and Happy Holidays."
+}

@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085111859a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Ostem",
+      "Eric; Chalkin",
+      "Karen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "media training in model commuanities",
+    "date_sent": "",
+    "summary": "Henry Fernandez proposes media training for team members involved in youth smoking prevention initiatives to improve communication with stakeholders. He asks for feedback on its usefulness. The email reflects planning.",
+    "body_preview": "media training in model commuanities\nIn San Antonio (as in the other model communities), I have a team of people helping with this initiative.\nSince some of them are in contact with youth group directors, community ieaders, etc., I would like to\nsuggest that a selected number of my team members atte",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Eric Ostern",
+        "Karen Chaikin"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [
+        "San Antonio"
+      ],
+      "PRODUCT": [
+        "Media Training"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "April 11, 2001"
+    ]
+  },
+  "raw_text": "Frorm:\nsem\nOriginal MessageFemandez, Henry L.\nSent:\nWednesday. April 11, 2001 3:57 PM\nTo:\nOstem, Eric; Chalkin, Karen\nCe:\nHadel, Unda L.\nSubject:\nmedia training in model commuanities\nIn San Antonio (as in the other model communities), I have a team of people helping with this initiative.\nSince some of them are in contact with youth group directors, community ieaders, etc., I would like to\nsuggest that a selected number of my team members attend media training to be able to speak about\nYSP (and our lssues) at meetings, one-on-one contacts, and the stereotypical \"cocktail parties.\" Do you\nthink ihat media training woufd be useful for members of your model community team?\nHenry L. Fernandez, Ed.D.\nYouth Smoking Prevention\nPhilip Morris USA\n120 Park Avenue; Suite 100\u20134\nNewYork,NY10017\nPh. (917) 663-3695\nFax(917)663-0449\n13"
+}

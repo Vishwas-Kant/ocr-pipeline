@@ -1,0 +1,51 @@
+{
+  "file_path": "data/email/2085787552a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Baldaino, Marlene M.",
+    "sender_email": "",
+    "recipient_name": [
+      "LeVan",
+      "Suzanne; Paoli",
+      "Peter P.; Suter",
+      "Norma; Weber",
+      "Michelle"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Donovan-Kenney. Kelly A.; Dumas",
+      "Joseph C; Galan",
+      "Nancy"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Organizational lssues",
+    "date_sent": "",
+    "summary": "Marlene Baldaino shares a detailed schedule for upcoming organizational issues meetings and requests recipients to update their calendars.",
+    "body_preview": "Organizational lssues\nGood Afternoon:\nPlease mark your calendar(s) on the following dates for the organizational issues meeting. All meetings wil be held in\n9E:\nTuesday, January 15\n2:00-4:00PM\nMonday, January 21\n2:00-3:00PM -FullStaff\n3:00 - 5:00PM - Marketing VP's and M. Weber only\nTuesday, January",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Marlene Baldaino",
+        "Suzanne LeVan",
+        "Michelle Weber"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting schedule"
+      ]
+    },
+    "action_items": [
+      "mark your calendar(s) on the following dates for the organizational issues meeting",
+      "call me if you have any questions"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 08, 2002"
+    ]
+  },
+  "raw_text": "Baldaino, Marlene M.\nFrom:\nBaldaino, Marlene M.\nSent:\nTuesday, January 08, 2002 4:49 PM\nTo:\nLeVan, Suzanne; Paoli, Peter P.; Suter, Norma; Weber, Michelle\nCc:\nDonovan-Kenney. Kelly A.; Dumas, Joseph C; Galan, Nancy\nSubject:\nOrganizational lssues\nGood Afternoon:\nPlease mark your calendar(s) on the following dates for the organizational issues meeting. All meetings wil be held in\n9E:\nTuesday, January 15\n2:00-4:00PM\nMonday, January 21\n2:00-3:00PM -FullStaff\n3:00 - 5:00PM - Marketing VP's and M. Weber only\nTuesday, January 29\n9:00-11:00AM\nPlease call me if you have any questions. Thank you.\nKelly\nMarlene Baldaino\nX3004\n75"
+}

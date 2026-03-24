@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/2084420609_0610.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "uonco",
+    "product": "Camel Turkis Gold B/W",
+    "tagline": "DETROIT,MI.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "156\n2084420609"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Detroit, MI",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "bill",
+      "detroit",
+      "camel",
+      "turkish",
+      "gold",
+      "uonco",
+      "benne",
+      "saturdays",
+      "bennett",
+      "thursdoys"
+    ],
+    "summary": "A Camel Turkis Gold B/W #156 is available for sale on uonco.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "dj bill benne"
+      ],
+      "ORG": [
+        "uonco"
+      ],
+      "GPE": [
+        "Detroit",
+        "MI"
+      ],
+      "PRODUCT": [
+        "Camel Turkis Gold B/W"
+      ]
+    }
+  },
+  "raw_text": "W W W\n00/L/9\nDETROIT,MI.\nCAMEL TURKISH GOLD B/W #156\n2084420609\nuonco\ndj bill benne\nsaturdays\ndj bill bennett\nthursdoys"
+}

@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2084289180.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Levy, Carolyn J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Cusato",
+      "Denise"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Daragan, Karen M.",
+    "date_sent": "",
+    "summary": "Carolyn Levy notes that Karen Daragan will follow up with a contact regarding a Wisconsin matter. The email is brief and logistical. It reflects coordination.",
+    "body_preview": "Daragan, Karen M.\nRE: Wisconsin - Oct 27\n'm assuming that KD wil speak to Paul Lucas and then get back to you\nCarolyn Levy\nSP\n17-663-2253",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Levy",
+        "Denise Cusato",
+        "Karen Daragan",
+        "Paul Lucas"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Wisconsin"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 25, 1999"
+    ]
+  },
+  "raw_text": "2084289180\nLevy, Carolyn J.\nFrom:\nLevy, Carolyn J.\nSent:\nMonday, October 25, 1999 8:54 AM\nTo:\nCusato, Denise\nCc:\nSubject:\nDaragan, Karen M.\nRE: Wisconsin - Oct 27\n'm assuming that KD wil speak to Paul Lucas and then get back to you\nCarolyn Levy\nSP\n17-663-2253"
+}

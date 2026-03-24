@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085136880c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Goodman",
+      "Taryn H"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "TABS",
+    "date_sent": "",
+    "summary": "Karen Chaikin instructs Taryn Goodman to gain research insights by observing interviews and gathering legislative data for specific states. The message emphasizes research preparation.",
+    "body_preview": "Taryn,\nSpeak with Nancy about your listening in on interviews with tweens so that you can better\nunderstanding what this research is all about.\nAlso, want to remind you that Melissa Hough presented information about a number of nifty\nsites including YSP legislation in place by state and Highlights o",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Taryn Goodman",
+        "Nancy",
+        "Melissa Hough"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [
+        "Ohio",
+        "Texas",
+        "Pennsylvania"
+      ],
+      "PRODUCT": [
+        "YSP research data"
+      ]
+    },
+    "action_items": [
+      "pull off info for OH, TX and PA"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "-Original Message\nFrom:\nChaikin, Karen\nSont:\nFriday, Juy 20, 20017:59 PM\nTo:\nGoodman, Taryn H\nSubject: TABS\nTaryn,\nSpeak with Nancy about your listening in on interviews with tweens so that you can better\nunderstanding what this research is all about.\nAlso, want to remind you that Melissa Hough presented information about a number of nifty\nsites including YSP legislation in place by state and Highlights of the 20oO Federal Substance\nAbuse Prevention & Treatment Application. Please pull off info for OH, TX and PA.\nThanks\nKC\nYouth Smoking Prevention\n16"
+}

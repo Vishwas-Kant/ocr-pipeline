@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2084390860b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Mao, YugianY.",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Federico_Sada@nyc.bm.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Atlanta and Detroit CBO Lists Attached.",
+    "date_sent": "",
+    "summary": "Yuqian Mao forwards communication regarding Atlanta and Detroit community-based organization lists. The email is brief and informational. It reflects coordination.",
+    "body_preview": "FW: Atlanta and Detroit CBO Lists Attached.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Yuqian Mao",
+        "Henry Fernandez"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Atlanta",
+        "Detroit"
+      ],
+      "PRODUCT": [
+        "CBO Lists"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 14, 2000"
+    ]
+  },
+  "raw_text": "Mao, Yuqian Y.\nFrom:\nMao, YugianY.\nSent:\nThursday. September 14, 2000 3:03 PM\nTo:\nFernandez, HenryL.;'Federico_Sada@nyc.bm.com\nSubject:\nFW: Atlanta and Detroit CBO Lists Attached."
+}

@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/2083719150.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "SUAGEON GENFRAI",
+    "product": "black suit",
+    "tagline": "Smoke Cnnlains Catban Munnzide.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2083719150"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "CiarMi",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "suageon",
+      "genfrai",
+      "warng",
+      "ciarmie",
+      "smoke",
+      "cnnlains",
+      "catban",
+      "munnzide",
+      "rain"
+    ],
+    "summary": "A video showing a man in a black suit, wearing a helmet, and holding a gun while standing on a beach.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "CiarMi"
+      ],
+      "ORG": [
+        "SUAGEON GENFRAI"
+      ],
+      "GPE": [
+        "CiarMi"
+      ],
+      "PRODUCT": [
+        "black suit",
+        "helmet",
+        "gun"
+      ]
+    }
+  },
+  "raw_text": "SUAGEON GENFRAI'S WARNG. CiarMIe\nSmoke Cnnlains Catban Munnzide.\n2\nRain\n2083719150"
+}

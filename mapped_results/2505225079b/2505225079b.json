@@ -1,0 +1,37 @@
+{
+  "file_path": "data/email/2505225079b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Rick Solana forwards updates to planning sheets for 2001 and highlights changes made by a colleague. The message is brief.",
+    "body_preview": ">..--Original Message----.\n>From:Solana, Rick P.\n>Sent: Thursday, January 04, 2001 9:42 AM\n>To: Carchman, Loreen; King, Valerie A.\n>Subject:\nFW: WSA Planning 2001\n>Wolf just sent changes to thc planning sheets. See his comments in\n>bold in the last column.\nV",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana",
+        "Wolf Reininghaus"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Planning sheets"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 04, 2001"
+    ]
+  },
+  "raw_text": ">..--Original Message----.\n>From:Solana, Rick P.\n>Sent: Thursday, January 04, 2001 9:42 AM\n>To: Carchman, Loreen; King, Valerie A.\n>Subject:\nFW: WSA Planning 2001\n>Wolf just sent changes to thc planning sheets. See his comments in\n>bold in the last column.\nV"
+}

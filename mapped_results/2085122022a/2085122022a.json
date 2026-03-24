@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085122022a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Pratarel, Joseph",
+    "sender_email": "",
+    "recipient_name": [
+      "Ostem",
+      "Eric"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: YSP brochures",
+    "date_sent": "",
+    "summary": "Joseph Pratarel requests maintaining stockroom inventory of YSP brochures to ensure availability for replacements. The message emphasizes logistical planning.",
+    "body_preview": "RE: YSP brochures\nImportanco:\nHlgh\nEric, if possible I like to have inventory staged in my stockroom, this will allow us to replace the brochures when necessary\nThank you\nJoe",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joseph Pratarel",
+        "Eric Ostern"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP brochures"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 24, 2001"
+    ]
+  },
+  "raw_text": "-OriginalMessago\nFrom:\nPratarel, Joseph\nSent:\nWednesday, October 24, 2001 9:09 AM\nTo:\nOstem, Eric\nSubject:\nRE: YSP brochures\nImportanco:\nHlgh\nEric, if possible I like to have inventory staged in my stockroom, this will allow us to replace the brochures when necessary\nThank you\nJoe"
+}

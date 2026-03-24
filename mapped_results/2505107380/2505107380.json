@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2505107380.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Viol, Brigitte",
+    "sender_email": "",
+    "recipient_name": [
+      "Nixon",
+      "Gerry M."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Regina Stabbert requests additional details for a cigarette project, including testing parameters and chemical analysis requirements. The message is technical.",
+    "body_preview": "Dear Gerry:\nFor the above cited project, I need a testing request including more information about the difference between the 2\nHYDRA cigarettes and about the F-lighter, and the name of the requester.\nThe determination ofo-anisidine, dibenz(a,h)acridine, dibenz(a,e)pyrene, dibenz(a,h)pyrene, dibenz(",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Regina Stabbert",
+        "Gerry Nixon"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Cigarette project"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "3/10/001"
+    ]
+  },
+  "raw_text": "Project with the cigarettes 9575-1 and 9575-2\n2505107380\nPage 1 of 1\n\u00d7?\nCopy\nFrom:\nViol, Brigitte\nTo:\nNixon, Gerry M.\nCe:\nSubjeet:\nProject with the cigarettes 9575-1 and 9575-2\nSent:\n3/10/001:29PM\nImportance:\nNormal\nFrom:Regina Stabbert\nDear Gerry:\nFor the above cited project, I need a testing request including more information about the difference between the 2\nHYDRA cigarettes and about the F-lighter, and the name of the requester.\nThe determination ofo-anisidine, dibenz(a,h)acridine, dibenz(a,e)pyrene, dibenz(a,h)pyrene, dibenz(a,i)pyrene,\nand dibenz(a,)pyrene are foreseen in this study. In addition, as Klaus Rustemeier told you, we are able to quantify\nthe individualisomers benzo(b)fluoranthene, benzo(i)fluoranthene, benzo(k)fluoranthene, and dibenz(a,h)\nanthracene with our new PAH method. This change should also be included in our current smoke chemistry list.\nThank you in advance.\nBest regards,\nRegina"
+}

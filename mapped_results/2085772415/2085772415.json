@@ -1,0 +1,54 @@
+{
+  "file_path": "data/email/2085772415.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "JMWintner@WLRK.com",
+    "recipient_name": [],
+    "recipient_email": [
+      "nick.allard@lw.com",
+      "dremes@cov.com",
+      "john.hoel@us.pm.com"
+    ],
+    "cc_name": [],
+    "cc_email": [
+      "jacquie.gilbert@us.pm.com",
+      "virginia.murphy@us.pm.com"
+    ],
+    "reply_to": "",
+    "subject": "blackline",
+    "date_sent": "",
+    "summary": "A legal communication shares a blackline document highlighting changes to an exhibit, including confidentiality and attorney-client privilege disclaimers.",
+    "body_preview": "<<Result of comparison 609593 ver 1.doc>>\nBlack-line against original Exhibit T to show changes.\nPlease be advised that this transmittal may be a confidential\nattorney-client communication or may otherwise be privileged or\nconfidential. If you are not the intended recipient, please do not read,\ncopy",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "David Remes",
+        "Nick Allard",
+        "Jennifer Gowetski"
+      ],
+      "ORG": [
+        "WLRK",
+        "RJR"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Blackline document"
+      ]
+    },
+    "action_items": [
+      "be advised that this transmittal may be a confidential",
+      "do not read,",
+      "notify us by e-mail (postmaster@wlrk",
+      "contact the sender and delete all copies"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 27, 2001"
+    ]
+  },
+  "raw_text": "2085772415\n----Original Message----\nFrom: JMWintner@WLRK.com [mailto:JMWintner@WLRK.com]\nSent: Tuesdav, November 27, 2001 6:17 PM\nTo: dremes@cov.com; john.hoel@us.pm.com; nick.allard@lw.com;\njennifer.gowetski@lw.com:mozingori@rjrt.com,;paynetl@rjrt.com\nCc: virginia.murphy@us.pm.com; jacquie.gilbert@us.pm.com\nSubject: blackline\n<<Result of comparison 609593 ver 1.doc>>\nBlack-line against original Exhibit T to show changes.\nPlease be advised that this transmittal may be a confidential\nattorney-client communication or may otherwise be privileged or\nconfidential. If you are not the intended recipient, please do not read,\ncopy or re-transmit this communication. If you have received this\ncommunication in error, please notify us by e-mail (postmaster@wlrk.com) or\nby telephone (call us collect at 212-403-4357) and delete this message and\nany attachments. Thank you in advance for your cooperation and assistance.\nThis email may contain material that is confidential, privileged and/or\nattorney work product for the sole use of the intended recipient. Any\nreview, reliance or distribution by others or forwarding without express\npermission is strictly prohibited. If you are not the intended recipient,\nplease contact the sender and delete all copies."
+}

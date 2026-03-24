@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085270162.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Teitelbaum. Shariz",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Hollis, Christina M",
+    "date_sent": "",
+    "summary": "Shari Teitelbaum asks Christina Hollis to prepare overhead slides based on a topline report for an upcoming CRWT meeting. She requests draft labeling unless approved.",
+    "body_preview": "Hollis, Christina M\nOverheads for Monday\nPls prepare overheads on the Topline report you showed me yesterday for my Monday morning CRWT meeting. Thanks.\nAnd put draft on it unless you already have approval.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Shari Teitelbaum",
+        "Christina Hollis"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Topline report",
+        "Presentation slides"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 22, 2002"
+    ]
+  },
+  "raw_text": "2085270162\nTeitelbaum, Shari Z.\nFrom:\nTeitelbaum. Shariz\nSent:\nFriday, March 22, 2002 9:46 AM\nTo:\nSubject:\nHollis, Christina M\nOverheads for Monday\nPls prepare overheads on the Topline report you showed me yesterday for my Monday morning CRWT meeting. Thanks.\nAnd put draft on it unless you already have approval."
+}

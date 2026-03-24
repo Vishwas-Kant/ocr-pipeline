@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2505229127.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Gregory, Carla L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Rodari",
+      "Harriette"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Visit",
+    "date_sent": "",
+    "summary": "Carla Gregory proposes scheduling a visit to reconnect with colleagues and review library services. The message is exploratory.",
+    "body_preview": "Visit\nSent:\n11/22/00 4:18 PM\nImportance:\nNormal\nHello Harriette, I hope that all is well with you. Dr. Cox has suggested that I visit you and Hedda in January\nof 2oo1. Please let me know if you would ike to have me come to visit your library and reacquaint myself\nwith your services. Perhaps, you can",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carla Gregory",
+        "Harriette Rodari"
+      ],
+      "ORG": [
+        "Philip Morris USA"
+      ],
+      "GPE": [
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Library visit"
+      ]
+    },
+    "action_items": [
+      "let me know if you would ike to have me come to visit your library and reacquaint myself"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "11/22/00"
+    ]
+  },
+  "raw_text": "Visit\n2505229127\nPage 1 of 1\n|\u00d7?\nFrom:\nGregory, Carla L.\nTo:\nRodari, Harriette\nCe:\nJachimsky, Hedda\nSubject:\nVisit\nSent:\n11/22/00 4:18 PM\nImportance:\nNormal\nHello Harriette, I hope that all is well with you. Dr. Cox has suggested that I visit you and Hedda in January\nof 2oo1. Please let me know if you would ike to have me come to visit your library and reacquaint myself\nwith your services. Perhaps, you can visit Hedda while I am at her library and then you and I'can return\ntogether and I visit your library next. I am just investigating the idea at this point. I was considering the\nweek of Jan. 22nd. Would that be a good time for you? What are your thoughts?\nWe are anxiously awaiting our Thanksgiving holiday here. I am very busy with end of year work. I look\nforward to hearing from you soon.\nCarla L Gregory\nPhilip Morris USA\nP.O. Box 26583\nRichmond, VA 23261\nPhone:804-274-2879\nFax: 804-274-2160\nPager: 1-888-512-5564"
+}

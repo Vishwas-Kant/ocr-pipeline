@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085532186.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Loreen Carchman clarifies that patents and licensing from a research agreement will belong to the researcher. The message is brief and informational.",
+    "body_preview": ">Original Message7\n>From: Loreen.L.Cerchman@pmusa.com[maillo:Loreen.L.Carchman@pmusa.com]\n>Sent: Tuesday, August 07, 2001 3:13 PM\n> To: SPARKSDN@UCMAIL.UC.EDU\n2085532186\n>Subject: RE: Philip Morris Agreement wilhUniv. of Cincinnati-Dr.\n>Puga\nV\nV\n>No...any patents/icensing wili belong to RESEARCHER.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Loreen Carchman"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Research agreement"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 07, 2001"
+    ]
+  },
+  "raw_text": ">Original Message7\n>From: Loreen.L.Cerchman@pmusa.com[maillo:Loreen.L.Carchman@pmusa.com]\n>Sent: Tuesday, August 07, 2001 3:13 PM\n> To: SPARKSDN@UCMAIL.UC.EDU\n2085532186\n>Subject: RE: Philip Morris Agreement wilhUniv. of Cincinnati-Dr.\n>Puga\nV\nV\n>No...any patents/icensing wili belong to RESEARCHER.\n>Loreen L. Carchman\n>Manager, Programs and Planning\n>(804)274-2090\n>(804)274-2891(fa\u00d7)\n>Loreen.L.Carchman@pmusa.oom\n>"
+}

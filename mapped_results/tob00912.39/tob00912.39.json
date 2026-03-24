@@ -1,0 +1,53 @@
+{
+  "file_path": "data/advertisement/tob00912.39.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tobacco Institute",
+    "product": "Sign",
+    "tagline": "Cigarettes are sold.",
+    "offer": "coupon today",
+    "discount": [
+      "coupon today"
+    ],
+    "price": [],
+    "contact_phone": [
+      "0028586"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Tobacco Institute",
+    "cta": [
+      "learn more"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "tobacco",
+      "state",
+      "not",
+      "products",
+      "industry",
+      "sign",
+      "displayed",
+      "wherever",
+      "help",
+      "store"
+    ],
+    "summary": "The Tobacco Institute signs a prominent sign at stores to remind employees of the law against selling tobacco products to minors.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Tobacco Institute"
+      ],
+      "ORG": [
+        "Tobacco Institute"
+      ],
+      "GPE": [
+        "Tobacco Institute"
+      ],
+      "PRODUCT": [
+        "Sign"
+      ]
+    }
+  },
+  "raw_text": "\"STH\nAV\n[]\nWE DO NOT SELL\nTOBACCO PRODUCTS\nTOPERSONS UNDER 18\n086\nThe tobacco industry is committed to seeing this sign\nprominently displayed throughout the nation wherever\nand tips to help store empioyees verify age and deal with\nCigarettes are sold.\ncustomers are also availabie tor your use\nWgrking witn natignal, state and Iocal retail groups, the\nWhy? Very simply. we do not want our products in the\nhands of young people. We never have. We never wiRl,\ntobacco industry's ooal is to have this signage displayed\nUsing storefront window and point-of-purchase\nwherever cigarettes are sold. To learn more about\"it's the\ndisplays, this sign will help you demonstrate that you observe\nLaw.\" return the coupon today. We'll send you the material\nstate laws prohibiting tobacco sales to minors. Lapel buttons\nyou need to get this prooram in your store\nThe Tobacco Institute\nP.O.Bcx41169\nWashington, DC 20018\nPLEASE SENO ME MORE INFORMATION\nON THE\"IT'S THE LAW\" PROGRAM\nTOBACCO iNSTITUTE\nPlease Print\nP.O. Box 41169. Washingon. DC 20018\nNAME\nADDRESS\nTIMN0028586\nCITY\nSTATE\nZIP\n01"
+}

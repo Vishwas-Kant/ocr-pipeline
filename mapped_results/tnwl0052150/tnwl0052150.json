@@ -1,0 +1,48 @@
+{
+  "file_path": "data/advertisement/tnwl0052150.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "1:Ctice To",
+    "product": "",
+    "tagline": "C:06 Carletor.",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$5"
+    ],
+    "contact_phone": [
+      "0052150"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Carleton Ave, Seattle Washington",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "ann",
+      "dear",
+      "dont",
+      "landers",
+      "one",
+      "yee",
+      "smoke",
+      "well",
+      "bave",
+      "cost"
+    ],
+    "summary": "A letter from Ann Landers requesting a response to a question about smoking laws.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Ann"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Carleton Ave",
+        "Seattle Washington"
+      ],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "1:CTICE TO\n\u5c71\nCET\nn\nRECO.D\nUFTSTUDESOGODSR\nExtra copies of thls\nof the sone,\nurtaole b. writine\nDONT DONT DONT BLON 3C L:OI OE\ncowntry Gosrel liusic\nC1C6 Carleton ave Bouth\nSend\n25 cents 1n stamps.\nSeattle nashington 98108\nTheConfessions O\nca, set the messece\nTHIC HECCRD DIHECTLY YROS: US\npostpaid. It will rake sn\nA Cigarette Slavey\nto one or nore of your\nsve South\nANN\nDKAR ANN:Peee\nprl\nppered in Toee Ta\nSeveat.Dey AdveUItvink\nTOGIELAUSIC\nLANDERS\nAU\nDEAR ABl: Se do L Bee N ia\n+\nC:06 Carletor.\nIAN YOUM SLAVE\nYee are elaoer to r t ay llvtag erentene\nNPee\nT\necle jut over yarl\nSmoke Away,\nIends. rr.e\nrd oive ur tke habit.\nyee lele y\nwh hantcMee\nCOU:TR!\nIn Private\nsent\nirt\nDEAR ANN LANDERS: My busbad and I re\n-\n1\nnnn smoken. Hs maler and ber buband Me beovy\nexcellent\ns:oxin:;fr\nsmokens Tis has ravaed a erious problem belwee\nULS\nU.CH.SE\nat v1.50\nWr are soxial friends as well as relatives and enMay the company olToa\" ad \"Alice.\" Bvt every 10\nininutes either oae or bo are lghting up eigaret.\nW uhin minutns the ar blue.\nTaesr ack of conssderalien s eewod coe\ntinusne philosophkal and ethiral debale. The theel\n5\nIe ee\n-\nIhs Do nonsmokrrs bave tbe right to insit thal smok.\njant ek e ed d ce garet whle yo\nrs rease and desist wble ihelt presence, thus\ndeprtving smokem of ooe of ther basc freedoma?\nhe le etr eed.I a yew shaee\nWe are aaking you to peint rewponse that\nDEAR ANN 1.ANDES: YoU id r\net Ibe mattet siralght. not ooly for ua, but for\nIavns of otbrn who are lmpaled on the borns ol\name dilemmu. - We Read You In Neoru\nDK.AR NEBS De.Ieae Alme,te e\u00b7Im\nLETS PACE THF FACTS\nret.ddrnwd\nYOUR SELPI:HI CIGARHPTK:SYNDROMR\nir\nthnliee\ndlerinl ler\nAe\nNees\nO\nbave ever\n1.\nIt\nmay cost you eternnl life.\n2.\nIt\nvlll cost you Christian fellowehip.\n3.\nIt\nyill oost - your bealth.\n4.\nIt does coet $5oo,oo per year.\n5\nIt ia filthy,uooleae, and stinke.\n6.\nSecond hand smoke le harmful to othere.\n7.\nIt aooounta for billiong thru fixe loasee.\n8.\nSaoking vill ooet.you loee of friende.\n9.\nCaueea csncer, ae well ae heart trouble.\n10.\nGivee you n addiction vhich le hard to\nbreak.\n11.\nOne LastVOrd-DON'T DONTDON'T\nblov your oke gn\n12.\nAnd I do meen MEl!\nDEAR ANN LANDERS.I beIr\nTNWL 0052150"
+}

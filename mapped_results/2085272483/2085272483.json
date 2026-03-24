@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085272483.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Monday",
+      "October 29",
+      "2001 10:11 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Ramirez, Angelina",
+    "date_sent": "",
+    "summary": "Steve Sampson advises Angelina Ramirez to follow up on a contact regarding Marlboro presentation needs and suggests escalation if no response is received.",
+    "body_preview": "Ramirez, Angelina\nFW: Upcoming Bible Board needs for Marlboro\nFYl..if you do not hear of tihe contact by end of the day pls see me and we will make a call to LBCo\nThx",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Steve Sampson",
+        "Angelina Ramirez"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Marlboro presentation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 29, 2001"
+    ]
+  },
+  "raw_text": "Sampson, Steve F.\n2085272483\nFrom:\nSent:\nSampson, Steve F.\nTo:\nMonday, October 29, 2001 10:11 AM\nSubject:\nRamirez, Angelina\nFW: Upcoming Bible Board needs for Marlboro\nFYl..if you do not hear of tihe contact by end of the day pls see me and we will make a call to LBCo\nThx"
+}

@@ -1,0 +1,36 @@
+{
+  "file_path": "data/advertisement/tob13618.70.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "",
+    "product": "",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "not",
+      "adult",
+      "please",
+      "use",
+      "machine"
+    ],
+    "summary": "Adults should not use this machine.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "you"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "-\n1\n2\n,\nCe\nIf you are not an adult,\nplease do not use this machine."
+}

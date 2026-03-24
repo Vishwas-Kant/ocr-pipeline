@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085607215.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Thursday",
+      "September 23",
+      "1999 12:36 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Murillo, Joe",
+    "date_sent": "",
+    "summary": "Joe Murillo provides a list of manufacturers participating in the MSA based on information from the National Association of Attorneys General website. The email is informational.",
+    "body_preview": "Murillo, Joe\nMSA Participating Manufacturers\nAccording to the National Assoclation of Attormeys General website, which I checked today, the following manufacturers\nare participating in the MSA:\nDriainal Participating Manufacturers\ntor Gennaro.\nR.J.Reynolds Tobacco Company\nBrown & Williamson Tobacco",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Joe Murillo",
+        "Louis Arbetter"
+      ],
+      "ORG": [
+        "National Association of Attorneys General",
+        "R.J. Reynolds Tobacco Company",
+        "Lorillard Tobacco Company"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "MSA participants list"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 23, 1999"
+    ]
+  },
+  "raw_text": "Murillo, Joe\n2085607215\nFrom:\nSent:\nArbetter, Louis\nTo:\nThursday, September 23, 1999 12:36 PM\nSubject:\nMurillo, Joe\nMSA Participating Manufacturers\nAccording to the National Assoclation of Attormeys General website, which I checked today, the following manufacturers\nare participating in the MSA:\nDriainal Participating Manufacturers\ntor Gennaro.\nR.J.Reynolds Tobacco Company\nBrown & Williamson Tobacco Corporation\nLorillard Tobacco Company\nubsequentParticipatina Manufacturers\nCommonwealth Brands, Inc.\nin 19\nImperial Tobacco Limited/ITL (USA) Limited\nJapan Tobacco International U.S.A., Inc.\nao\nLane Limited\nLignum-2, Inc.\nog\n[]\nPremier Marketing Incorporated\nP.T. Djanum\nSanta Fe Natural Tobacco Company, Inc.\nSherman 1400 Broadway N.Y.C., Inc.\nSociete Nationale d'Exploitation Industrielle des Tabacs et Alumettes (Seita)\nTobacco Exporters lnternational (USA) Ltd. (TEl)\n[]"
+}

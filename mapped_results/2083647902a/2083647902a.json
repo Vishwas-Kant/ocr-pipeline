@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2083647902a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Balqley, Annemarie",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "MIDURA@nyc.landor.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Junior booth & Booklets",
+    "date_sent": "",
+    "summary": "Annemarie Balgley requests updates on YSP booklet production and shipment timelines due to upcoming events. She also seeks confirmation on the status of a junior booth update. The email reflects planning.",
+    "body_preview": "Junior booth & Booklets\nHania, Please keep me posted on the status of the YsP booklets i.e. the date they go to production, when they are\nexpected to be shipped, etc. I have a few events lining up in Nov. and I cannot commit booklets since I don't know if they'll\nbe ready.\nAlso, please close the loo",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Annemarie Balgley",
+        "Hania Midura"
+      ],
+      "ORG": [
+        "Landor"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Booklets",
+        "Junior Booth"
+      ]
+    },
+    "action_items": [
+      "keep me posted on the status of the YsP booklets i",
+      "close the loop on the Junior booth update"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 18, 2000"
+    ]
+  },
+  "raw_text": "Balgley, Annemarie\nFrom:\nBalqley, Annemarie\nSent:\nWednesday, October 18, 2000 3:07 PM\nTo:\n'HANIA MIDURA@nyc.landor.com'\nSubject:\nJunior booth & Booklets\nHania, Please keep me posted on the status of the YsP booklets i.e. the date they go to production, when they are\nexpected to be shipped, etc. I have a few events lining up in Nov. and I cannot commit booklets since I don't know if they'll\nbe ready.\nAlso, please close the loop on the Junior booth update. I know Alan Kloor at CES is prepared to send us tihe invoice for the\njob so I assume it is complete. Did someone from Landor go down, how does it look, were there any problems, and most\nimportantly, is it ready to be shipped out for events?\nYou can call or email, whichever is easier. Thanks Hania,\nAnnemarie Balgley\nYouth Smoking Prevention"
+}

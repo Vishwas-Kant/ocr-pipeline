@@ -1,0 +1,53 @@
+{
+  "file_path": "data/advertisement/0000121283.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Viceroys Filter",
+    "product": "Nicotine",
+    "tagline": "YOUR TEETIH!",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$\n00680000"
+    ],
+    "contact_phone": [
+      "660028900\n600 0289",
+      "660028400",
+      "00680000"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Viceroys Filter",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "dentists",
+      "smoke",
+      "fiter",
+      "tars",
+      "say",
+      "irapped",
+      "gamol",
+      "reach",
+      "mouth",
+      "epnh"
+    ],
+    "summary": "660028900: Dentists say they can't get rid of smoking by the Viceroys filter.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Dentists"
+      ],
+      "ORG": [
+        "Viceroys Filter"
+      ],
+      "GPE": [
+        "Viceroys Filter"
+      ],
+      "PRODUCT": [
+        "Nicotine"
+      ]
+    }
+  },
+  "raw_text": "660028900\n600 02890B\n39,468 DENTISTS SAY\nIrapped'by the VICER0Y Fiter\nGamol reach your mouth\n1.Ia pd .epnh\nahsore rerper.B,cl\n2. Ihe ricoire and uars thus mapprd\n3.No uta pr or cu cn\n4.1hitoer ieeftas Vie\nThe Kicotine and Tars\nSMOKE\nes th smu h elotie\nAo\nda=\n1\nO8\nRMAR\nSLLOH\nSMOKE\nWIGEROY\nypni ne\n18\nDENTISTS\nCAN NEVER STAIN\n19.293\nADVISE\nVICEROYS!\nby The VICEROY Fiter\nY5dv 19.2det\nThr rar dene\nhv th Vatefus\nFudirr ren mnr aSasn yeur vih. N\nSnthe Vetos'Soathrai2obit\nYOUR TEETIH!\n660028400\nand Tars Trapped*\nsuu uhas eaetasir Vuerow Pitrr.\nSmoke\nThe Nicotine\nSeoleVares\npatvn uv p\n2\n\u2026-1*A*\n-\natursocs tuaec.Nootxr oste\n1 1\nADVISE6,520\n2 *1.\nn4 tunIrad bvVatav\nPtt Cot r o 1 N\ntnvnvnurlvh.ra m n\nis $\n00680000\nDENTISTS\nsu IhrnwieVaxtuy ri.\nOmoke\nSrV\n-0\n14A\n=\nSmVnNr\nr.t"
+}

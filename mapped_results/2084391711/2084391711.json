@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2084391711.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Mao, Yuqian Y.",
+    "sender_email": "",
+    "recipient_name": [
+      "Walsh",
+      "Molly"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Boys & Girlis Club grants",
+    "date_sent": "",
+    "summary": "Yuqian Mao responds briefly to Molly Walsh regarding Boys & Girls Club grants, expressing appreciation. The email is minimal and polite. It reflects communication.",
+    "body_preview": "RE: Boys & Girlis Club grants\nou are welcome!",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Yuqian Mao",
+        "Molly Walsh"
+      ],
+      "ORG": [
+        "Boys & Girls Club"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Grant Discussion"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 14, 2001"
+    ]
+  },
+  "raw_text": "2084391711\nMao, Yuqian Y.\nFrom:\nMao, Yuqian Y.\nSent:\nWednesday, March 14, 2001 11:58 AM\nTo:\nWalsh, Molly\nSubject:\nRE: Boys & Girlis Club grants\nou are welcome!"
+}

@@ -1,0 +1,53 @@
+{
+  "file_path": "data/advertisement/tob01820.47.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Surgeon General",
+    "product": "cigarettes",
+    "tagline": "NOW, :N 1985, THERE ARE FOUR NEW WARNINGS FROM THF.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0044064"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "surgeon general",
+    "cta": [],
+    "valid_until": [
+      "8/27/85"
+    ],
+    "keywords": [
+      "american",
+      "smoking",
+      "cigarette",
+      "association",
+      "warning",
+      "heart",
+      "lung",
+      "cancer",
+      "surgeon",
+      "general"
+    ],
+    "summary": "The Surgeon General's warnings about smoking and lung cancer have been updated over time.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "American Heart Association",
+        "American Lung Association",
+        "American Cancer Society"
+      ],
+      "ORG": [
+        "Surgeon General"
+      ],
+      "GPE": [
+        "surgeon general"
+      ],
+      "PRODUCT": [
+        "cigarettes"
+      ]
+    }
+  },
+  "raw_text": "AMERICAN HEART ASSOCIATION/\nAMERICAN LUNG ASSOCIATION/\nAMERICAN CANCER SOCIETY\n'Warning Labels\"\nRad1o :60\n8/27/85\nYOU KNOW, WAY BACK IN 1966, THE SURGEON GENERAL\nREQUIRED CIGARETTE COMPANIES TO PUT A LABEL ON THEIR\nCIGARETTE PACKAGES: \"CAUTION: CIGARETTE SMOKING MAY BE\nHAZARDOUS TO ZOUR HEALTH.\"\nTHEN, IN 1971, IT CHANGED TO: \"WARNING: THE\nSURGEON GENERAL HAS DETERMINED THAT CIGARETTE SMOKING IS\nDANGEROUS TO YOUR HEALTH.\"\nNOW, :N 1985, THERE ARE FOUR NEW WARNINGS FROM THF.\nSURGEON GENERAL: \"WARNING: SMOKING CAUSES LUNG CANCER,\nHEART DISEASE, EMPHYSEMA. AND MAY COMPLICATE PREGNANCY.\"\n..\n... \"IARNING: SMOKING BY PREGNANT WOMEN MAY RESULT\nIN FETAL INJUiIY, PREMATURE BIRTH AND LOW BIRTH WEIGHT.\"\n... \"WARNING: CIGARETTE SMOKE CONTAINS CARBON\nMONOXIDE.\"..\n... \"!ARNING: QUITTING SMOKING NOW GREATLY REDUCES\nSERIOUS RISKS TO YOUR IIEALTH.\"\nNOW, IF THIS ISN'T ENOUGH TO GET YOU TO QUIT SMOKING,\nDOES IT MEAN ANYTHING MORE TO YOU TO KNOW THAT THIS\nINFORMATION IE BROUGHT TO YOU BY THE AMERICAN HEART\nASSOCIATION, IHE AMERICAN LUNG ASSOCIATION, AND THE\nAMERICAN CANCER SOCIETY?\nHMM?\nTIMN0044064"
+}

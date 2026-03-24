@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085761863c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Colegrove, Daniel",
+    "sender_email": "",
+    "recipient_name": [
+      "Hoel",
+      "John"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: District Meeting",
+    "date_sent": "",
+    "summary": "Daniel Colegrove informs John Hoel that he is in New York and plans to meet the next day to discuss district meeting matters.",
+    "body_preview": "RE: District Meeting\nI'm in NY today. I'll swing by tomorrow to discuss.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Daniel Colegrove",
+        "John Hoel"
+      ],
+      "ORG": [],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "District meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 20, 2001"
+    ]
+  },
+  "raw_text": "-.Onginal essage\u2026\nFrom:\nColegrove, Daniel\nSent:\nWednesday, June 20, 2001 7:36 AM\nTo:Hoel, John\nSubject:\nRE: District Meeting\nI'm in NY today. I'll swing by tomorrow to discuss."
+}

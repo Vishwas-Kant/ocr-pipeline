@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2084033405a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "'Halle",
+      "Jon L.'; Kelly",
+      "Richard D"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Miller",
+      "Doug"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Accidental Disposal of Records Under Suspension",
+    "date_sent": "",
+    "summary": "Lewis Cummings reports an accidental disposal of records that were under suspension due to a system oversight. He explains the sequence of events and outlines corrective measures to prevent recurrence. The email reflects compliance and accountability.",
+    "body_preview": "Accidental Disposal of Records Under Suspension\nIt was recently brought to my altention that one (1) box of records under disposal suspension for the Production Planning\n& Control Department has been disposed. The permanent box number was 27595 which consisted of 1994 Planning\nInformation/Five Year",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Lewis Cummings",
+        "Jon Halle",
+        "Richard Kelly"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Records Management System"
+      ]
+    },
+    "action_items": [
+      "call me at extension"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 15, 2000",
+      "Aprl 19, 2000"
+    ]
+  },
+  "raw_text": "Original Mess8geFrom:\nCummings, Lewis M.\nSent:\nWednesday, Aprl 19, 2000 11:35 AM\nTo:\n'Halle, Jon L.'; Kelly, Richard D\nCc:\nMiller, Doug\nSubject:\nAccidental Disposal of Records Under Suspension\nIt was recently brought to my altention that one (1) box of records under disposal suspension for the Production Planning\n& Control Department has been disposed. The permanent box number was 27595 which consisted of 1994 Planning\nInformation/Five Year Plans/Zoet (Category Po206). There is nothing to indicate that the records had been Bates\nstamped.\nAn investigation of this incident has revealed the following:\n1. The records were transferred to Records Manageiment in August 1999 on a Transfer Inventory Form which indicated\nthat the Records were under disposal suspension.\n2. The records were entered and verified in the Versatile Records Management system in September 1999 but were not\nflagged as being under disposal suspension.\n3. In February 2000 a Records Disposal Notice was issued requesting authorization to dispose of this box.\n4. In March 200o the box was authorized for disposal by'the Departmental Records Coordinator & departmental\nmanagement.\n5.. On March 15, 2000 the box was physically Disposed by Records Management staff.\nThis incident was revealed when the Records Management staff member disposing of the records noticed that the next\nsequential box number (#27596) was Bates stamped. Subsequentiy, the Bates stamped box was saved but box 27595\nhad already been destroyed. Upon review of the Transfer Inventory Form, it was confirmed that both boxes should have\nbeen suspended.\nI sincerely apologize and deeply regret that thls aocidental disposal of records occurred. To prevent future occurrences,\nwe have initiated a process to check all future boxes which are authorized for disposal against the Transfer\nInventory Forms before disposing of the records. In the interim, we will also conduct an inventory of boxes in\nstorage (which are not under suspension) and begin checking them against the Transfer Forms to verify that they\nshould not have been suspended.\nAgain, I apologize for this occurrence. If you have questions or need clarification of the above, please call me at extension\n5949."
+}

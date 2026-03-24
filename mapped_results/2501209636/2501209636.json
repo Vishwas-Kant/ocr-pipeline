@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/2501209636.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Philip Morris USA",
+    "product": "Cigarette",
+    "tagline": "We wil vigarously pursie then as well.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2501209636"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Minors",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "access",
+      "morris",
+      "keep",
+      "kids",
+      "minors",
+      "way",
+      "away",
+      "cigarettes",
+      "prevent",
+      "have"
+    ],
+    "summary": "Philip Morris announces a program to prevent minors from smoking.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Philip Morris"
+      ],
+      "ORG": [
+        "Philip Morris USA"
+      ],
+      "GPE": [
+        "Minors"
+      ],
+      "PRODUCT": [
+        "Cigarette"
+      ]
+    }
+  },
+  "raw_text": "Philip Morris. announces\na program created to prevent cigarette\nsales to minors.\nAI Phllp Morris we have always\nAction Apalnst Access, a comprehensive\ncomrnkted to aking a leadership role\nACTION\nbelleved that minors should nox smoke,\nvoluntary prograin to combet the Issue of\nAnd yet oher acions wiat reguire\nnor should rhey have acocss 1o\nyouih access.\ncollsburaiive and widespread suppon lo\ndipareutes.Perkod. Smoking hand aust\nPhuilp Morris wal ualke ection kn several\npassage of elfective state legislallon.\nremaln-sriclly an adult cholce.\nways to prevent minoes irom having acxess.\nWe wil vigarously pursie then as well.\nagainst\nMudh has been donc over Ihe years\nOur goal Is to enuve that the only way to\nAcllon Aealnst Access puts a non\nto lmk youth access to digareltes,\nkegally purdhase ctgareies wil be when prool\ninegraed peogram squarcly where our\nACCESS\ninduding our support for ihe passage ol\nofage caun be dhiedked in person.\nconmiupent Is prevenring mlnors Iron\nkegislation which mede I llegal in alt 50\nThere are things we can direclly conirol,\nhaving access to digareiles.\nstales lo sell dgarelles to minors.\nand cn do oo our own. And we are.\nThe bollonn Ulne Is simpke: the best\nNow, we are dolng cven more.\nO Soxe lnllvives musa be undertaken ln\nway to keep kids away from cigarettes I\nPhiip Morris USAhas just laundhied\ncoopctation wih outers. On these, we are\nso keep cigaretles away frorn kids.\n\u4e2d\nAGE\nThe best way to keep kids aiway from cigarettes\n2501209636\n\u2026\nis to keep cigarettes away from kids.\nPHLIP MORRIS US"
+}

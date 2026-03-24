@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2505953435.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Phillips, Robin",
+    "sender_email": "",
+    "recipient_name": [
+      "Weber",
+      "Susanne"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "WSA September Project Review",
+    "date_sent": "",
+    "summary": "Robin Phillips requests updates to project data sheets and presentation materials to ensure consistency in upcoming project reviews. The message is administrative.",
+    "body_preview": "WSA September Project Review\nImportance:\nHigh\nDear Project Leader,\nIn an effort to achieve the consistency that Rick is looking for in our Project Reviews, we are going to try something\nnew. Attached are your Project Data Sheet/Sheets as they currently exist in the WSA Database. These ane_lhe\nsheets",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Robin Phillips"
+      ],
+      "ORG": [
+        "WSA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Project data sheets"
+      ]
+    },
+    "action_items": [
+      "update the milestone dates on this sheet",
+      "highlight the edits",
+      "take a look at it",
+      "feel free to contact me via e-mail or phone at"
+    ],
+    "attachments": [
+      "your Project Data Sheet/Sheets as they currently exist in the WSA Database"
+    ],
+    "mentioned_dates": [
+      "28 August 2002"
+    ]
+  },
+  "raw_text": "Weber, Susanne\n2505953435\nFrom:\nPhillips, Robin\nSont:\nWednesday, 28 August 2002 16:16\nTo:\nWeber, Susanne\nSubject:\nWSA September Project Review\nImportance:\nHigh\nDear Project Leader,\nIn an effort to achieve the consistency that Rick is looking for in our Project Reviews, we are going to try something\nnew. Attached are your Project Data Sheet/Sheets as they currently exist in the WSA Database. These ane_lhe\nsheets thgt Rick follows during the Proiect Reviews. Please update the milestone dates on this sheet. Feel free to\nadd additional milestones, if necessary. Should you need to edit and/or add milestones, please highlight the edits\nand return the Project Data Sheet to me. I will then insert the milestone section into your presentation.\nI have also included your PowerPoint presentation from the last review. Please take a look at it. It will only be\nnecessary for you to update the Outlook section of the Original Milestones Slide, the\nPublication/Communication Plan Slide and the Conclusion(s)/Deliverable(s). The first slide should not change\nand I will be inserting the Milestone Status section from your Project Data Sheet.\n\u4e2d\nNO1373 00\nMO1373.,p\nSince I will be updating the presentations and there are 28 of them, I will need them as soon as possible, certainly\nno later than the 1o\" of September. If you have any questions, please feel free to contact me via e-mail or phone at\nextension 4-3487.\nThanks so much and I hope this helps you as well as making the presentations more consistent.\nRobin"
+}

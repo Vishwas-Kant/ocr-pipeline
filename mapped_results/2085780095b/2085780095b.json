@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085780095b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Caroich, Claire",
+    "sender_email": "",
+    "recipient_name": [
+      "Whidden",
+      "Roger"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Desel",
+      "Paula; Keane",
+      "Denise; Murply",
+      "Virginia"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Support of Public Health Message -- Proposed Policy Statement, SEC and Web Site Revisions",
+    "date_sent": "",
+    "summary": "Claire Carcich provides an update on coordinating a public health message with Corporate Affairs for web publication. The message is operational.",
+    "body_preview": "RE: Support of Public Health Message -- Proposed Policy Statement, SEC and Web Site Revisions\nImportance: High\nFYI - I am working with Corporate Affairs to get this on the web by tomorrow.",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Claire Carcich",
+        "Roger Whidden"
+      ],
+      "ORG": [
+        "Corporate Affairs"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Public health message"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 20, 2001"
+    ]
+  },
+  "raw_text": "--OriginalMessage-.\nFrom:\nCaroich, Claire\nSent:\nTuesday, November 20, 2001 2:18 PM\nTo:\nWhidden, Roger\nCc:\nDesel, Paula; Keane, Denise; Murply, Virginia\nSubject:\nRE: Support of Public Health Message -- Proposed Policy Statement, SEC and Web Site Revisions\nImportance: High\nFYI - I am working with Corporate Affairs to get this on the web by tomorrow."
+}

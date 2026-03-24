@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2505104513e.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Patknn",
+      "GeorgeJ."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Raw deta, projodd SUAM",
+    "date_sent": "",
+    "summary": "Gerry Nixon shares raw project data information, noting its availability in ASCII format for use in Excel. The message is technical.",
+    "body_preview": "Subject\nFW: Raw deta, projodd SUAM\nAocording to Frau Viol, the data is in ASCll format, can be opened in Excel.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Gerry Nixon"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Project data"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 28, 1999"
+    ]
+  },
+  "raw_text": "Oxiginal Messogo\nFromn:Noxcn, Gerry M.\n2505104513E\n8ent:Fiday, March 28, 1999 8:34AM\nTo: Patknn, GeorgeJ.\nSubject\nFW: Raw deta, projodd SUAM\nAocording to Frau Viol, the data is in ASCll format, can be opened in Excel."
+}

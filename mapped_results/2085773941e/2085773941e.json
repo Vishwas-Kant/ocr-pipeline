@@ -1,0 +1,54 @@
+{
+  "file_path": "data/email/2085773941e.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Reese",
+      "Robert; Murillo",
+      "Joe; Krausse",
+      "Charlle; Berlind",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Hoel",
+      "John; Femandez",
+      "David"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: ATF",
+    "date_sent": "",
+    "summary": "Timothy Scully coordinates scheduling for a meeting with Bowerman regarding ATF matters and requests availability for the week of June 18.",
+    "body_preview": "RE: ATF\nTalked with Bowerman. He's tied up until after June 11th. I know we have a\ngovernment affairs meeting the following week that wil take most of us out of\nthe loop that week.\nWhat are the best dates the week of June 18th to set up a meeting with\nBowerman. I'm open all that week, please advise.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Timothy Scully",
+        "Robert Reese",
+        "Joe Murillo",
+        "Mark Berlind",
+        "John Hoel"
+      ],
+      "ORG": [
+        "ATF"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "ATF meeting"
+      ]
+    },
+    "action_items": [
+      "advise"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 22, 2001"
+    ]
+  },
+  "raw_text": "----Original MessageFrom:\nScully, Timothy\nSent:\nTuesday, May 22, 2001 1:18 PM\nTo:\nReese, Robert; Murillo, Joe; Krausse, Charlle; Berlind, Mark\nCc:\nHoel, John; Femandez, David\nSubject:\nRE: ATF\nTalked with Bowerman. He's tied up until after June 11th. I know we have a\ngovernment affairs meeting the following week that wil take most of us out of\nthe loop that week.\nWhat are the best dates the week of June 18th to set up a meeting with\nBowerman. I'm open all that week, please advise.\nThanks"
+}

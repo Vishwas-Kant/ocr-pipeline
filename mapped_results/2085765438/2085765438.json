@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085765438.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "McCarthy. Joanne"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Fisher/Hoel request -FDA regulation",
+    "date_sent": "",
+    "summary": "John Hoel thanks Joanne McCarthy regarding an FDA regulation request. The message is minimal.",
+    "body_preview": "RE: Fisher/Hoel request -FDA regulation\nThanks.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Joanne McCarthy"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "FDA regulation request"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 07, 2001"
+    ]
+  },
+  "raw_text": "2085765438\nHoel, John\nFrom:\nHoel, John\nSent:\nSunday, January 07, 2001 12:38 PM\nTo:\nMcCarthy. Joanne\nSubject:\nRE: Fisher/Hoel request -FDA regulation\nThanks."
+}

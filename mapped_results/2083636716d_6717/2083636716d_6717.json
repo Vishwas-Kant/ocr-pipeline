@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2083636716d_6717.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cnaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Femandez",
+      "Henry L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW:Staffmeeting tomorrow",
+    "date_sent": "",
+    "summary": "Karen Chaikin asks whether a payment related to Boys & Girls Club funding was coded correctly and seeks clarification. The email reflects financial coordination.",
+    "body_preview": "FW:Staffmeeting tomorrow\nHenry,\nWhen you met with John last week, did you advise him that the $515,500 payment to B&GC was\ncoded to YS 37 instead of YS36? Don't' know which B&G Club it is as it's cut off from the spread\nsheet but figure you do.\n15",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Henry Fernandez"
+      ],
+      "ORG": [
+        "B&GC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Payment Record"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 17, 2001"
+    ]
+  },
+  "raw_text": "Original Message\nFrom:\nCnaikin, Karen\nSent:\nThursday, May 17, 2001 12:41 PM\nTo:\nFemandez, Henry L.\nSubject:\nFW:Staffmeeting tomorrow\nHenry,\nWhen you met with John last week, did you advise him that the $515,500 payment to B&GC was\ncoded to YS 37 instead of YS36? Don't' know which B&G Club it is as it's cut off from the spread\nsheet but figure you do.\n15"
+}

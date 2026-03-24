@@ -1,0 +1,54 @@
+{
+  "file_path": "data/email/2505955923_5924.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Walk",
+      "Roger A.; Gear",
+      "James C.; Haussmann",
+      "Hans J.; Nelson",
+      "Bettie L; Tricker"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Viol",
+      "Brigitte; Oey",
+      "Jan; Roethig. Hans-Juergen; Kinser",
+      "Robin D."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "TES abstract for review",
+    "date_sent": "",
+    "summary": "Robin Kinser shares a draft abstract for a Total Exposure Study and requests feedback before submission to a scientific conference. The message is collaborative.",
+    "body_preview": "TES abstract for review\nDear Colleague:\nI have prepared an abstract for a poster describing our study design for the\nTotal Exposure Study. The goal is to present this work at the 9th International\nCongress of Toxicology in Brisbane, Australia in July of this year. This draft is brief,\nbut the instru",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Robin Kinser"
+      ],
+      "ORG": [
+        "International Congress of Toxicology"
+      ],
+      "GPE": [
+        "Brisbane"
+      ],
+      "PRODUCT": [
+        "Research abstract"
+      ]
+    },
+    "action_items": [
+      "review the draft and provide me your comments by the end of business on",
+      "see me about Chris Jennings"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "18 janvier 2001"
+    ]
+  },
+  "raw_text": "---Original MessageFrom: Kinser, Robin D.\n2505955923\nSent: 18 janvier 2001 23:42\nTo:\nWalk, Roger A.; Gear, James C.; Haussmann, Hans J.; Nelson, Bettie L; Tricker,\nAnthony; von Holt, Klaus; Richard Carchman (E-mail): Don Leyden (E-rmail): Gomm, Willy\nCc: Viol, Brigitte; Oey, Jan; Roethig. Hans-Juergen; Kinser, Robin D.\nSubject:\nTES abstract for review\nDear Colleague:\nI have prepared an abstract for a poster describing our study design for the\nTotal Exposure Study. The goal is to present this work at the 9th International\nCongress of Toxicology in Brisbane, Australia in July of this year. This draft is brief,\nbut the instructions to authors require that the abstracts be in Times New Roman 8\nand no more than 77mm wide by 102mm long.\nPlease review the draft and provide me your comments by the end of business on\n22-January-O1. The submission deadline is February 5. Thanks in advance for your\nfeedback.\nI'm suggesting Roger as the presenter. If you want more information on the\nmeetina,check out http://www.uq.edu.au/ICT9/.\nI look forward to your comments.\n<< File: aus expdes draft ver2.doc >x\n--Robin\nBettie--Please see me about Chris Jennings. Thanksl\nRobin Kinser\n804-274-5905\n../read.asp?command=open&obj=00000000D7BFCB5DF043D2119DD700805F8B954019-Jan-2001"
+}

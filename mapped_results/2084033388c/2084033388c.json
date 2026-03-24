@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2084033388c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Carol B.; Haynes",
+      "Carot; Lewis",
+      "Carolyn A.; Miler",
+      "Charonn A; Burke",
+      "Chris S.;Miton",
+      "Chris W.; Boland",
+      "Christina H.;"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Q&A Sesslons for Records Plilot Partlclpants",
+    "date_sent": "",
+    "summary": "Michael Moore forwards information about Q&A sessions for records pilot participants to a large distribution list. The email is informational and marked for awareness. It reflects coordination.",
+    "body_preview": "Thomson, Wiliam D.: Fenner, Rcbert\nfyi",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Michael Moore"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Records Pilot Sessions"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 15, 2000"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nMooro, Michael A.\nI\nSent:\nRudd, Alsla;Cook, Amy B.;Smlth, ArthurN. (Neal);King, Barbara AL; Whitlow, Barry Lee;Watson, B.J.: Keen, Bily J:Copple,\nThursday, June 15, 2000 9:44 AM\nTo:\nCarol B.; Haynes, Carot; Lewis, Carolyn A.; Miler, Charonn A; Burke, Chris S.;Miton, Chris W.; Boland, Christina H.;\nBoswel, CindyT:Cobb, CourtneyC:Adams, Curtis E.; Ganoe, Dan C.;Connor, DanielA:Barfield, David;Curle, David\nW.; Evers, David J.; Comway, Deboran; Jenkins, Doborah L; Wolenberg, Deborah J.; Lockhart, Debra T.: Chandler,\nDonna L; Nelson, Dcnna A: Watts, E.L: Womack, Elaine F: Bellamy, Emie M.: Newbey, Estee; Jones, Frank Johnson,\nFrankie P.;Travis,Gary C; Wetle, Gary;Kvasnicka, George P;Gray, G. Bobby; McDonald, Grover C.;Overstreet, W.\nGuy; Johnson, Howard M.; White, J. Tom; Powell, James R.; Hoflor, Jennifer L; Morris, Jay D.; Williams, Jesse;\nRebman, John; Coles, Johnette; Carboni, Judy AL; Casella, Judy, Bugg. Kathy: Cortes, Larry; Murphy, Larry B.:\nLattimore, Lisa Glymph; Bishop, Loratta V; Schreck, Merry Susan; Moore, Michael A.; Stine, Michelle; Happel, Mike;\nTller,MkeS; Leberman, PamelaD.; Jeter, Pat; Elchstadt,Patti A.;Bowers,RickT. Wray,Ricky L:Pugh,RobbleF.\nReily, Robin G.; Krausse, Charle; Capocelli, Sergio; Martin, Sherri AL; Butler, Susan S.; Young. Susan C.: Weston,\nTamara C.; Bullock, Thomas J.; Crincoll, Tony; Agnew, Valerie J.; Clark, Valerie D; Joyner, Valerie; Jones, Vicki;\nSubject: FW: Q&A Sesslons for Records Plilot Partlclpants\nThomson, Wiliam D.: Fenner, Rcbert\nfyi"
+}

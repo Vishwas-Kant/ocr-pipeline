@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob00603.85.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "LeM's",
+    "product": "Filter Filters",
+    "tagline": "THISIS IT!",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0019881"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "LeM's",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "right",
+      "filters",
+      "lem",
+      "filter",
+      "light",
+      "much",
+      "more",
+      "cife",
+      "thisis",
+      "arejust"
+    ],
+    "summary": "This is it! Filter Filters are just great!",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "LeM's"
+      ],
+      "ORG": [
+        "LeM's"
+      ],
+      "GPE": [
+        "LeM's"
+      ],
+      "PRODUCT": [
+        "Filter Filters"
+      ]
+    }
+  },
+  "raw_text": "CIFE 4-S-54\nTHISIS IT!\nM FILTERS AREJUST\nWHAEHE DOCTOR ORDERED\nod h eigarete for yor before I trid\nThoy\nfobeler flevor than any other\nbrand of filters I have ever smoked. Read the focts below\nand try LeM's yourself. You'll like them too.\nTHIS YOU GET...\n1. EMectve Rlretlen, fremn the MIrode\nProdue-Aphe Cellulene-the purest\nmatarial far flterinr cigarett amole\nnd exchuaivetoCt\u00b7Filtera.\n2. Soloctivo Fhreten -the LeM\nFilter selacts and remove the\nheavy pertclen, leaving yoa a light\nnd mild smolce.\n3.Mud Lon Nlcotinethe LaM\nFatarremoves one-third of the anolce\nleaves you all the satiafactioc.\n4. Much More Revr and Arome-the\nright length- the right flter -the right\nblend df premniurn quality tobaccoa to\ngive you plenty of good taste\nU. S. Paceoe Pending\na1 sS\u221a\nLight\nand MLild\nMUCH MORE FLAYOR\nMUCN LESS\nNICOTINE\nFILTER TIP\nS)\nFILTR\nUGGETT MMENS TOBACCO CO\nCIGARETTES\nTIMN0019881"
+}

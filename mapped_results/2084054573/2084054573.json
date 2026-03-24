@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2084054573.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Femandez, Henry L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Daragan",
+      "Karen M."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Thank you!",
+    "date_sent": "",
+    "summary": "Henry Fernandez confirms a six-month timeframe in response to a previous discussion. The email is brief and direct. It reflects communication.",
+    "body_preview": "RE: Thank you!\nyes, six months\nHenry L. Fernandez\nYouth Smoking Prevention Programs\nPhitip Morris U.S.A.\n120 Park Avcnue; 100/4\nNew York, NY 10017\n(917) 663-3695; (917) 663-0449--fax; Henry.L.Fernandez@PMUSA.COM",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Karen Daragan"
+      ],
+      "ORG": [
+        "Philip Morris USA"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 27, 2000"
+    ]
+  },
+  "raw_text": "2084054573\nFernandez, Henry L.\nFrom:\nFemandez, Henry L.\nSent:\nTuesday, June 27, 2000 3:44 PM\nTo:\nDaragan, Karen M.\nSubject:\nRE: Thank you!\nyes, six months\nHenry L. Fernandez\nYouth Smoking Prevention Programs\nPhitip Morris U.S.A.\n120 Park Avcnue; 100/4\nNew York, NY 10017\n(917) 663-3695; (917) 663-0449--fax; Henry.L.Fernandez@PMUSA.COM"
+}

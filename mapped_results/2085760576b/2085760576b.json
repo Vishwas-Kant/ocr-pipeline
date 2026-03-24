@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085760576b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Purcell",
+      "Clare; Rogers",
+      "Ralph; Washington",
+      "Shuanise; Culley",
+      "LUz; Pfell",
+      "Michael E.; Goodale",
+      "Jennifer; Nekola",
+      "Kathleen;"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Chicago",
+    "date_sent": "",
+    "summary": "John Hoel invites colleagues to join a group dinner during a Chicago trip and offers to arrange reservations. The message is logistical.",
+    "body_preview": "Importance:\nHigh\nFor those of you who will be in Chicago on Sunday evening, April 8, I'd be glad to arrange\na reservation for a group dinner. Please let me know if you would like to join in.\nTracking:\nReciplent\nRead\nRogers, Ralph\nRead: 4/2/2001 8:38 AM",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Clare Purcell",
+        "Ralph Rogers",
+        "Shuanise Washington"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Chicago"
+      ],
+      "PRODUCT": [
+        "Group dinner"
+      ]
+    },
+    "action_items": [
+      "let me know if you would like to join in"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "4/2/2001"
+    ]
+  },
+  "raw_text": "-OriginalMessage--\nFrom:\nHoel, John\nSent:\nBertram,David; Hennick, Mike;Johnson, Richard; Wihelmus, Jules;Knuth,KathySMaier,Sally;May,Robert; Murray,Sean;\nFriday, March1 30, 2001 3:46 PM\nTo:\nPurcell, Clare; Rogers, Ralph; Washington, Shuanise; Culley, LUz; Pfell, Michael E.; Goodale, Jennifer; Nekola, Kathleen;\nRaines, Mel\nSubject: RE: Chicago\nImportance:\nHigh\nFor those of you who will be in Chicago on Sunday evening, April 8, I'd be glad to arrange\na reservation for a group dinner. Please let me know if you would like to join in.\nTracking:\nReciplent\nRead\nRogers, Ralph\nRead: 4/2/2001 8:38 AM"
+}

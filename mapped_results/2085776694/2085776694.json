@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085776694.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Sunday. September 09",
+      "2001 10:57 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Mark Berlind inquires about progress on resolving a conflict issue related to Dellinger\u2019s efforts. The message is brief.",
+    "body_preview": "Sunday. September 09, 2001 10:57 AM\nKrigbaum, Stephen\nAny word lately on Dellinger's efforts to get comfort on the confict issue?\nTracking:\nReciplent\nRead\nKrigbaum, Stephen\nRead: 9/9/2001 5:29 PM\n215",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Stephen Krigbaum",
+        "Dellinger"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Conflict issue"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "9/9/2001",
+      "September 09, 2001"
+    ]
+  },
+  "raw_text": "2085776694\nPabst, Joanne\nFrom:\nBerlind, Mark\nSent:\nTo:\nSunday. September 09, 2001 10:57 AM\nKrigbaum, Stephen\nAny word lately on Dellinger's efforts to get comfort on the confict issue?\nTracking:\nReciplent\nRead\nKrigbaum, Stephen\nRead: 9/9/2001 5:29 PM\n215"
+}

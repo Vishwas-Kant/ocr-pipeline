@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085136303b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Hayes",
+      "Kim"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: YSP INVOICES",
+    "date_sent": "",
+    "summary": "Karen Chaikin forwards notes regarding YSP invoices to Kim Hayes for awareness. The email is short and informational.",
+    "body_preview": "FW: YSP INVOICES\nImportance:\nHigh\nKim,\nFYI on notes below.\nKC\nYouth Smoking Prevention",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Kim Hayes"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP invoices"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 25, 2001"
+    ]
+  },
+  "raw_text": "Chaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nMonday, June 25, 2001 10:10 AM\nTo:\nHayes, Kim\nSubject:\nFW: YSP INVOICES\nImportance:\nHigh\nKim,\nFYI on notes below.\nKC\nYouth Smoking Prevention"
+}

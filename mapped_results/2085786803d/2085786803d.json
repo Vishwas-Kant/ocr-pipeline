@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085786803d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Laly",
+      "A. Cliff"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Intro sllde @53-01",
+    "date_sent": "",
+    "summary": "Kathy Mitchell shares a finalized manuscript on tobacco particle modeling for presentation at a Tobacco Science Research Conference and requests approval.",
+    "body_preview": "FW: Intro sllde @53-01\nCliffHere is the final of \"Product Distribution from the Pyrolysis Modeling of Tobacco Particles\" by Sung Yi and M.R.\nHajaligol for presentation at the 20o1 Tobacco Science Research Conference to be held in Greensboro, NC\nSeptember 9-12,2001.\nThe preliminary manuscript receive",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kathy Mitchell",
+        "Cliff Laly",
+        "Sung Yi",
+        "Mohammad Hajaligol"
+      ],
+      "ORG": [
+        "Tobacco Science Research Conference"
+      ],
+      "GPE": [
+        "Greensboro"
+      ],
+      "PRODUCT": [
+        "Research manuscript"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 21, 2001"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nMitchell, Kathy A. (Research Conter)\nSent:\nTuesday. August 21, 2001 3:40 PM\nTo:\nLaly, A. Cliff\nSubject:\nFW: Intro sllde @53-01\nCliffHere is the final of \"Product Distribution from the Pyrolysis Modeling of Tobacco Particles\" by Sung Yi and M.R.\nHajaligol for presentation at the 20o1 Tobacco Science Research Conference to be held in Greensboro, NC\nSeptember 9-12,2001.\nThe preliminary manuscript received review by Mohammad Hajaligol, Bob Fenner and you. Jan Wooten served as\nMRB coordinator and reviewers included Kevin Osborme, Jane Lewis, Ali Rostami, and Peter Lipowicz.\nDo you approve this for presentation?\nKathy\nPhone\n804-274-2429\nFax804-274-2160\n20"
+}

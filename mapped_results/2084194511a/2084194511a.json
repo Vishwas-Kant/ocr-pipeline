@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2084194511a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Smith, Dee L",
+    "sender_email": "",
+    "recipient_name": [
+      "Ages",
+      "Ken L.; Lee",
+      "Doris M; Manrique",
+      "Mela"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Recine",
+      "Nick J"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Rev. AFF - Marl. Men. B2GS1 Off Pack Promotion -7/g9",
+    "date_sent": "",
+    "summary": "Dee Smith shares materials for a Marlboro Menthol promotion and requests review and approval. The email includes attachments and emphasizes urgency. It reflects coordination.",
+    "body_preview": "Rev. AFF - Marl. Men. B2GS1 Off Pack Promotion -7/g9\nHi, People,\nEnclosed is the AFF packet for the July Marlboro Menthol B2G$1 Off Pack Promotion. Please\nreview and approve ASAP. Thanks.\nDee\n<<File: Rev AFF Marl Men B2G$1-7/99.xls>><<File: Rev Marl Men B2G$1 Off-7/99.DOC>>",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Dee Smith",
+        "Ken Ages",
+        "Doris Lee",
+        "Mela Manrique"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Marlboro Menthol Promotion"
+      ]
+    },
+    "action_items": [
+      "review and approve ASAP"
+    ],
+    "attachments": [
+      "the AFF packet for the July Marlboro Menthol B2G$1 Off Pack Promotion"
+    ],
+    "mentioned_dates": [
+      "Febnuary 1, 1999",
+      "1-7/99"
+    ]
+  },
+  "raw_text": "From:\nSmith, Dee L\nSent:\nMonday, Febnuary 1, 1999 11:05 AM\nTo:\nAges, Ken L.; Lee, Doris M; Manrique, Mela\nCc:\nRecine, Nick J\nSubject:\nRev. AFF - Marl. Men. B2GS1 Off Pack Promotion -7/g9\nHi, People,\nEnclosed is the AFF packet for the July Marlboro Menthol B2G$1 Off Pack Promotion. Please\nreview and approve ASAP. Thanks.\nDee\n<<File: Rev AFF Marl Men B2G$1-7/99.xls>><<File: Rev Marl Men B2G$1 Off-7/99.DOC>>"
+}

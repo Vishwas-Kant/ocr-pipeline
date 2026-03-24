@@ -1,0 +1,53 @@
+{
+  "file_path": "data/advertisement/tob02508.46.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tobacco Industry",
+    "product": "advertising",
+    "tagline": "FTC in the Commission's tar and nicotine testing.",
+    "offer": "code prohibiting",
+    "discount": [
+      "code prohibiting"
+    ],
+    "price": [],
+    "contact_phone": [
+      "0061515"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "industry",
+    "cta": [
+      "claim"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "advertising",
+      "industry",
+      "ftc",
+      "began",
+      "tar",
+      "nicotine",
+      "cigarette",
+      "all",
+      "companies",
+      "voluntary"
+    ],
+    "summary": "Voluntary Initiatives of a Responsible Industry in Advertising: The Industry's Response to Tar and Nicotine Advertisements",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Tobacco Institute"
+      ],
+      "ORG": [
+        "Tobacco Industry"
+      ],
+      "GPE": [
+        "industry"
+      ],
+      "PRODUCT": [
+        "advertising"
+      ]
+    }
+  },
+  "raw_text": "Voluntary Initiatives of\na Responsible Industry\nIn Advertising\n\u2022In 1954, to meet public demand, the industry\nbegan to advertise low tar and nicotine cigarettes.\nIn 1960. when the Federal Trade Commission\nsaid such advertising could be construed as a heaith\nclaim, the industry agreed to eliminate references\nto tar and nicotine from advertising. (The FTC reversed this position in 1966.)\nin 1966, the ingustry began a continuing program of scientific and technical cooperation with the\nFTC in the Commission's tar and nicotine testing.\n\u2022 In 1971, under an agreement reached with the\nFTC, the industry began to include in all brand advertising FTC tar and nicotine measurements.\nIn 1971, the companies began voluntarily to depict the cigarette package in brand advertising so\nas to show legibly the warning label.\n\u2022In 1972, they agreed with the FTC on uniform\nterms of displaying the warning label in advertising.\n.In 1981, the industry reached agreement with\nthe FTC to increase the size of the warnings.\nOnYouth Smoking\nAdditional voluntary initiatives of the industry reinforce its position that smoking is an adult custom\nto be considered oniy by those mature enough to\nmake an informed decision.\n\u2022In 1963, cigarette companies stopped all advertising and promotional activities in school and college publications and on campuses.\nin 1964, the industry adopted a cigarette advertising code prohibiting advertising, marketing and\nsampling directed at young people and the use of\ncelebrities and sports figures in ads. All companies\ncontinue to observe the principles of this code.\n\u2022In 1969, the industry offered to end radio and\ntelevision advertising because of its substantial audience of young people. As a result, in 1971, pursuant to federal legislation, cigarette advertising left\nthe airwaves.\nO\nThe Tobacco Institute\n1875 I Street, Northwest\nWashington. DC 2O006\n1290.0\nTIMN0061515"
+}

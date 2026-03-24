@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2505204620a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "DL PMUSA RD&E - Richmond"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Maruscript Review Board",
+    "date_sent": "",
+    "summary": "Richard Cox shares a revised Manuscript Review Board policy and emphasizes adherence to submission timelines for reviews. The message is procedural.",
+    "body_preview": "Maruscript Review Board\nAttached, please find a revised Manuscript Review Board Policy.\nThe Manuscript Review Board was set up to review all abstracts, outside presentations, technical\npublications and posters authored by PM R,D&E employees. The purpose of the review is to assure the\nmaterial is sci",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Richard Cox"
+      ],
+      "ORG": [
+        "PMUSA RD&E"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Manuscript Review Board policy"
+      ]
+    },
+    "action_items": [
+      "find a revised Manuscript Review Board Policy"
+    ],
+    "attachments": [
+      ", please find a revised Manuscript Review Board Policy"
+    ],
+    "mentioned_dates": [
+      "August 23, 2000"
+    ]
+  },
+  "raw_text": ".--Original MessageFronn:Cox,Richard H,\nSent:Wednesday, August 23, 2000 5:22 PM\nTo:\nDL PMUSA RD&E - Richmond\nSubject:\nMaruscript Review Board\nAttached, please find a revised Manuscript Review Board Policy.\nThe Manuscript Review Board was set up to review all abstracts, outside presentations, technical\npublications and posters authored by PM R,D&E employees. The purpose of the review is to assure the\nmaterial is scientifically accurate, written in an acceptable style, and in compliance with the Master\nSettlement Agreement. Another important purpose of the review is to protect the Intellectual property of\nthe Company (patent potential).\nTypically, the Manuscript Review Board process requires at least one month for abstracts and two\nmonths for full papers to perform the review. Recently, there have been a number of instances where\none week or less is requested by the authors to meet a submission deadline. While we have tried to\nhonor these requests, we cannot continue this practice in the futuire because the required people may\nnot be available to perform the reviews, or if patent potential is a possibility, more time is required to file\nthe necessary paperwork. Therefore, we are requesting that you adhere to the tirme requirements with\nfuture submissions.\nThank you for your support.\n2o00 0509revised mrb policies.doc\nThanks,\nDick\no ../read.asp?command=open&obj=000000000D305B1CB13DD2119DD700805F8B95427-Aug-20"
+}

@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2083648146.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Balgley, Annemarie",
+    "sender_email": "",
+    "recipient_name": [
+      "Hayes",
+      "Kim"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Accounting Codes for 2001",
+    "date_sent": "",
+    "summary": "Annemarie Balgley urgently requests printing of accounting codes before a scheduled meeting. She notes missing information and emphasizes urgency. The email reflects coordination.",
+    "body_preview": "RE: Accounting Codes for 2001\nImportance:\nHigh\nPlease print before 9:30am Thursday. I don't have all the codes and need to take to 10:30 mtg. THANKS!!\nAnnemarie Balgley\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Annemarie Balgley",
+        "Kim Hayes"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Accounting Codes"
+      ]
+    },
+    "action_items": [
+      "print before 9:30am Thursday"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2083648146\nBalgley, Annemarie\nFrom:\nBalgley, Annemarie\nSent:\nWednesday, November 29. 2000 6:12 PM\nTo:\nHayes, Kim\nSubject:\nRE: Accounting Codes for 2001\nImportance:\nHigh\nPlease print before 9:30am Thursday. I don't have all the codes and need to take to 10:30 mtg. THANKS!!\nAnnemarie Balgley\nYouth Smoking Prevention"
+}

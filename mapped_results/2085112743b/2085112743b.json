@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085112743b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "Karen.Chaikin@pmusa.com",
+    "recipient_name": [],
+    "recipient_email": [
+      "Eric.D.Osterm@pmusa.com",
+      "ccavicchio@changingourworid.com"
+    ],
+    "cc_name": [],
+    "cc_email": [
+      "Eric.D.Ostem@pmusa.com",
+      "tim_bird@nyc.bm.com"
+    ],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Karen Chaikin discusses a potential workshop sponsorship opportunity related to advocacy plans and mentions collaboration with Work in America. The email reflects strategic planning.",
+    "body_preview": "PORSCHA_WILLIAMS@nyc.bm.com; Ituregano@changingourworld.com\nSubjectRE: Advocacy Plan\nthanks Carolyn. At the NUL, I thought we may want to sponsor a workshop\nfor\nWork in America (WAl) to promote The Parent Connection. I haven't\ndiscussed\nthis with WAl yet pending word from you\nEric - fyi on BB/BS\nKC",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Carolyn Cavicchio",
+        "Eric Ostern"
+      ],
+      "ORG": [
+        "Work in America"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Advocacy Plan"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 22, 2001"
+    ]
+  },
+  "raw_text": "-Original Message\nFrom:Karen.Chaikin@pmusa.com [SMTP:Karen.Chaikin@pmusa.com]\nSent: Friday, June 22, 2001 2:18 PM\nTo:ccavicchio@changingourworid.com; Eric.D.Osterm@pmusa.com\nCc:tim_bird@nyc.bm.com; Eric.D.Ostem@pmusa.com;\nPORSCHA_WILLIAMS@nyc.bm.com; Ituregano@changingourworld.com\nSubjectRE: Advocacy Plan\nthanks Carolyn. At the NUL, I thought we may want to sponsor a workshop\nfor\nWork in America (WAl) to promote The Parent Connection. I haven't\ndiscussed\nthis with WAl yet pending word from you\nEric - fyi on BB/BS\nKC\nYoutth Smoking Prevention"
+}

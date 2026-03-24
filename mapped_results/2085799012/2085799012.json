@@ -1,0 +1,36 @@
+{
+  "file_path": "data/email/2085799012.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Solana, Rick P.",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Rick Solana forwards information related to a recognition budget to colleagues. The message is brief.",
+    "body_preview": "Solana, Rick P.\nSent:\nSunday, July 22, 2001 11:10 AM\no:\nBruce Davies (E-mail): George Patskan (E-mail): Ken Podraza (E-mail): Loreen Carchman (Eubject:\nmail): Roger Walk (E-mail): Ted Sanders (E-mail): Wolf Reininghaus (E-mail)\nFW: RECOGNITION BUDGET",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Recognition budget"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 22, 2001"
+    ]
+  },
+  "raw_text": "2085799012\nBugg, Joy J.\nFrom:\nSolana, Rick P.\nSent:\nSunday, July 22, 2001 11:10 AM\no:\nBruce Davies (E-mail): George Patskan (E-mail): Ken Podraza (E-mail): Loreen Carchman (Eubject:\nmail): Roger Walk (E-mail): Ted Sanders (E-mail): Wolf Reininghaus (E-mail)\nFW: RECOGNITION BUDGET"
+}

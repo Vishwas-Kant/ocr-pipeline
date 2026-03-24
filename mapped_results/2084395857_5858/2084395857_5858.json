@@ -1,0 +1,60 @@
+{
+  "file_path": "data/advertisement/2084395857_5858.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Red Delicious",
+    "product": "apples",
+    "tagline": "Saveup to 60e Per Lb.",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$\n3"
+    ],
+    "contact_phone": [
+      "2084395857",
+      "99\n6000899386"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Red Delicious, OREO, Lucky Stores",
+    "cta": [],
+    "valid_until": [
+      "9/28/99",
+      "9/27/99"
+    ],
+    "keywords": [
+      "save",
+      "september",
+      "per",
+      "lucky",
+      "expires",
+      "los",
+      "angeles",
+      "hearthfarms",
+      "bread",
+      "selected"
+    ],
+    "summary": "Save up to 100 per lb Red Delicious apples for limited time. Save up to 699 on Oreo cans, no sales to dealers.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Lucky Stores"
+      ],
+      "ORG": [
+        "Red Delicious",
+        "OREO",
+        "Lucky Stores"
+      ],
+      "GPE": [
+        "Red Delicious",
+        "OREO",
+        "Lucky Stores"
+      ],
+      "PRODUCT": [
+        "apples",
+        "oreos"
+      ]
+    }
+  },
+  "raw_text": "Save up to 100\nHearthFarms\nBread\nSelected Varieties,\n24Oz.\n08\nSaveup to 60e Per Lb.\nRed Delicious\nApples\nOREO\nSP\n$$\n3BAY\nSEPTEMBER\nTSUNIMONITUE\n262728\nlmit6\nThese prices effective from 8 a.m. Sunday, September 26\nthrough midnight Tuesday, September 28,1999,\nSave up to 699 on3\nCoggright @ w99 by Lucky Stores, lne.Allrighis reseried.\nNo sales to dealers.\n2084395857\nEXPIRES 9/28/99ECR# 99386\nEXPIRES 9/28/99\n8\newarasCoupon\n12 Pack\nRewai\n7Up\nsoupon\nFREE\nJ\nA&W\nRootBeer,\nRCCola,\nm\nLimG13+CRV\nSunkist or Hawalian\nSave up to 1.32\nPunch, 12 Oz. Cans\nSave.upto3.00\nREOUIRESS0MINIMUMREW\n(exdladingliguor, uld dairy products,pn\nMARLBORO4C#2139\nsapssalestaxCVmoneyordes,gint\nLOS ANGELES TIMES\nproductpricel.Limit one goupon'per cat\nLOS ANGELES, CA.\nOlfer valid atalf Lucky spres in\n9/27/99\n6000899386\nSouhem Calfornia"
+}

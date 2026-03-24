@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085764164b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Kim Tucker/OAG@OAG"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Mark"
+    ],
+    "cc_email": [
+      "MGREENWOLD@NAIG.ORGi"
+    ],
+    "reply_to": "",
+    "subject": "Sture of Plar-tobucco graymarket",
+    "date_sent": "",
+    "summary": "Lynne Ross provides an update on gray market tobacco legislation progress, noting political developments and expected outcomes. The message is informational.",
+    "body_preview": "After a day of faxcs, phone calls and more,Conrad staff confirms the\nfollowing at this point: (updute from previons email)\nRepubs have cleared bill-no obicction\nDem sidc stilli ticking-several offices have called to Cloakroom to indicate\nthey\"l look curefill at bill; no, we don't know who they ure).",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Lynne Ross",
+        "Kim Tucker",
+        "Mark Greenwold"
+      ],
+      "ORG": [
+        "NAAG"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Gray market legislation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "10/03/2000"
+    ]
+  },
+  "raw_text": "\"Ross, Lynne\" <Lnross@NAAG.ORG> on 10/03/2000 06:55:38 PA1\nTo: Kim Tucker/OAG@OAG\ncc: \"Greenwold, Mark\" <MGREENWOLD@NAIG.ORGi>, Richari Doran/OAG@OAG\nSubject: Sture of Plar-tobucco graymarket\nAfter a day of faxcs, phone calls and more,Conrad staff confirms the\nfollowing at this point: (updute from previons email)\nRepubs have cleared bill-no obicction\nDem sidc stilli ticking-several offices have called to Cloakroom to indicate\nthey\"l look curefill at bill; no, we don't know who they ure).\nProbably by tomorro, we'll know whether those Senators have isstes that\nneed to be resolved or whether ihey are OK. lf OK, bill passes. If not.\nleadership will work with them. Stuy tuned. W'e'll know the oucome soon.\nhopefull).\n5"
+}

@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085116772a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Ostem",
+      "Eric"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Ali Curi responds to Eric Ostern regarding RSA invoices, indicating willingness to assist but noting a possible delay. The message is short and logistical.",
+    "body_preview": "Ostem, Eric\nSubjoct:\nRE: RSA Invoices\nSure, but let me know if you need it to take with you because this may not happen today.\nAli T. Curi\nYouth Smoking Prevention\n917-663-2072",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Ali Curi",
+        "Eric Ostern"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "RSA invoices"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 29, 2000"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nCuri, Al T.\nSent:\nFriday, September 29, 2000 2:58 PM\nTo:\nOstem, Eric\nSubjoct:\nRE: RSA Invoices\nSure, but let me know if you need it to take with you because this may not happen today.\nAli T. Curi\nYouth Smoking Prevention\n917-663-2072"
+}

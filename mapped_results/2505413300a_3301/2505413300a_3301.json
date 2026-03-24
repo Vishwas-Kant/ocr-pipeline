@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2505413300a_3301.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Viol, Brigitte",
+    "sender_email": "",
+    "recipient_name": [
+      "Outook-Clienl for MS Exchange (NOS Ticket # 39852)"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "To:7540",
+    "date_sent": "",
+    "summary": "Thorsten Ambrosius requests technical guidance from the helpdesk regarding network connectivity and Outlook client configuration. The message is technical.",
+    "body_preview": "Thorsten Ambrosius\nSubject Outiook-Client for MS Exchange (NOS Ticket # 39852)\nDear Helpdesk\nAs mentioned in my PROFS note of 20.Aug.98 we already have the IP.\nconnection to PM Lausanne set up on a Windows NT 4.O Workstation and\nit works fine.\nWhat we need is the information on how to proceed from t",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Thorsten Ambrosius"
+      ],
+      "ORG": [
+        "PMI",
+        "EDC Service Desk"
+      ],
+      "GPE": [
+        "Lausanne"
+      ],
+      "PRODUCT": [
+        "Outlook client"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "--Original Message\nFrom:\nViol, Brigitte\nSent:\nmercredi, 16. septembre 1998 09:23\nTo:\nOutook-Clienl for MS Exchange (NOS Ticket # 39852)\nEDC, Service Desk\nSubject:\nTo:7540\n-PMI\nEDC.Service Desk\nFrom:\nThorsten Ambrosius\nSubject Outiook-Client for MS Exchange (NOS Ticket # 39852)\nDear Helpdesk\nAs mentioned in my PROFS note of 20.Aug.98 we already have the IP.\nconnection to PM Lausanne set up on a Windows NT 4.O Workstation and\nit works fine.\nWhat we need is the information on how to proceed from there\n1. Using dial-up networking, the usemame and password are given and\nverified (message: authenticated!), but in network neighborhood I can"
+}

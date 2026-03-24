@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2505155620.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Paola Pettenati",
+    "sender_email": "",
+    "recipient_name": [
+      "BVIOL"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Paola Pettenati follows up regarding equipment usage and asks for confirmation on whether it is still needed. The message is brief.",
+    "body_preview": "TAaRosr didn't use his profs machine since o8.08.96. Could you please\nlet me know if he stll1 needs it.\nMany thanke,\nBest Regards",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Paola Pettenati"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Equipment"
+      ]
+    },
+    "action_items": [
+      "please"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "03.03.9717",
+      "03.03.97"
+    ]
+  },
+  "raw_text": "MSG PROM:PPBTTENA--VCHOO2LA TO:BVIOL\n--VCH10021A\nTO:BVIOL\n--VCH0021A\n03.03.9717:40:23\n2505155620\nI\n+ Reoending note o\u00a3 03.03.97 16:07\nCoPy\nFrom:\nPaola Pettenati\nTo: PPETTENA--VCHoo2LA Paola Pettenati\nTAaRosr didn't use his profs machine since o8.08.96. Could you please\nlet me know if he stll1 needs it.\nMany thanke,\nBest Regards"
+}

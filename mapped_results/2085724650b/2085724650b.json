@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085724650b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Cohen",
+      "Denise A."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Draft Y&R report",
+    "date_sent": "",
+    "summary": "Amy Caine shares a draft Y&R report with Denise Cohen and asks for feedback, noting compatibility with Word 97 format.",
+    "body_preview": "Draft Y&R report\nTry this. I saved in Word 97. Let me know if you cant open.\nThanks,\nAmy\nYRDraft report daled\n112001 to...",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Amy Caine",
+        "Denise Cohen"
+      ],
+      "ORG": [
+        "Y&R"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Draft report"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 21, 2001"
+    ]
+  },
+  "raw_text": "OriginalMessageFrom:\nCaine, Amy\nSent:\nWednesday. November 21, 2001 3:19 PM\nTo:\nCohen, Denise A.\nSubject:\nDraft Y&R report\nTry this. I saved in Word 97. Let me know if you cant open.\nThanks,\nAmy\nYRDraft report daled\n112001 to..."
+}

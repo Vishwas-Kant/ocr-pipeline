@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085053293.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "We Card Meeting in DC",
+    "date_sent": "",
+    "summary": "Michelle Manning schedules a We Card meeting in Washington, DC, providing location and timing details. The event is set at the Ritz-Carlton Pentagon City. The email reflects scheduling.",
+    "body_preview": "We Card Meeting in DC\nStart:\nTue 7/24/2001 12:00 AM\nEnd:\nWed 7/25/2001 12:00 AM\nShow Time As:\nOut of Office\nRecurrence:\n(none)\n9:00-3:00\nThe Ritz-Carton Pentagon City\n1250 Hayes Street\nArflington, VA 22202\n703-415-5000",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Michelle Manning"
+      ],
+      "ORG": [
+        "We Card"
+      ],
+      "GPE": [
+        "Washington DC",
+        "Arlington"
+      ],
+      "PRODUCT": [
+        "We Card Meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "7/24/2001",
+      "7/25/2001"
+    ]
+  },
+  "raw_text": "2085053293\nManning, Michelle P.\nSubject:\nWe Card Meeting in DC\nStart:\nTue 7/24/2001 12:00 AM\nEnd:\nWed 7/25/2001 12:00 AM\nShow Time As:\nOut of Office\nRecurrence:\n(none)\n9:00-3:00\nThe Ritz-Carton Pentagon City\n1250 Hayes Street\nArflington, VA 22202\n703-415-5000"
+}

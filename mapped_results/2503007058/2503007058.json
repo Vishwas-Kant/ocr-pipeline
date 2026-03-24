@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/2503007058.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "company",
+    "product": "magazine",
+    "tagline": "FUMAR ES UNA DECISION DE ADULTOS.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "laindustria deltabaco buyurs",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "first",
+      "hable",
+      "jsushdgs",
+      "aar",
+      "just",
+      "when",
+      "luff",
+      "market",
+      "surprising",
+      "fact"
+    ],
+    "summary": "The article discusses the launch of a new magazine called 'Aretrleek', which is the first issue published by the company in 2000.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "aretrleek"
+      ],
+      "ORG": [
+        "company"
+      ],
+      "GPE": [
+        "laindustria deltabaco buyurs"
+      ],
+      "PRODUCT": [
+        "magazine"
+      ]
+    }
+  },
+  "raw_text": "HABLE\nJSUSHDGS\n\u4e00\nThe1991 Aar Sucre1eals\nJust when the luff market was\nsurprising fact abxanroeek: a high\nsettling into a nice, pneclictalbke pxitern,\n2ana2\nT Taaecz star\npencnagccrnxkrs anuxhu\nanwJD.Rerexxtaxsakg\nrCC2001\nIRLEASSTNOMENYFREE CCPY CE\ncatcxl, and tlxy are unxkenibly inyr.\nt)tumn yxr wxkupxsie ckn.\nDOACCHCLPMSTOETNSAFA\ntant t)anx ane in thccar busiess. xl\nThisAwerepxtplaccd\nF\nsMf..\nw'gx\nAretrleek magazine noxonly first with\n2000S\ntlxcprxxin\ntixknvest cos-per-thxisuxl fxrall\ncxrlrudks\nncv car Ihuyers, bun als> finsa with the\nN\nkwustCPMforallcknxstiewcur\nLAINDUSTRIA DELTABACO\nbuyurs. PhusdretoAeekfiniNxcd first\nFUMAR ES UNA DECISION DE ADULTOS."
+}

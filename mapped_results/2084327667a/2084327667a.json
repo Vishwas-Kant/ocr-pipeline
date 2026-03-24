@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2084327667a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "John Mulderig/PhitipMorris/Bravo@Bravo"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject: Re: Maine AG Litigation"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Re: Maine AG Litigation",
+    "date_sent": "",
+    "summary": "Kenneth Parsigian provides updates on deposition scheduling and legal constraints in the Maine AG litigation. He notes ongoing discussions with the judge. The email reflects legal coordination.",
+    "body_preview": "The Homburger depo is now scheduled for 10/20-21. The AG is still trying to limit us to 4 hours, and there\nmay be a telephone conference with the judge this week.",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kenneth Parsigian",
+        "John Mulderig"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Maine"
+      ],
+      "PRODUCT": [
+        "Deposition Schedule"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "09/30/98",
+      "10/20-21"
+    ]
+  },
+  "raw_text": "Forwarded by John Mulderig/PhilipMorris/Bravo on 09/30/98 07:55 AM\nCONFIDENTIAL ATTORNEY-CLIENT COMMUNICATIONS CONTAINING OPINION WORK\nPRODUCT OF RETAINED OUTSIDE COUNSEL\nKenneth J Parsigian\n09/30/98 07:22 AM\nTo:\nJohn Mulderig/PhitipMorris/Bravo@Bravo\nCC:\nSubject: Re: Maine AG Litigation\nThe Homburger depo is now scheduled for 10/20-21. The AG is still trying to limit us to 4 hours, and there\nmay be a telephone conference with the judge this week."
+}

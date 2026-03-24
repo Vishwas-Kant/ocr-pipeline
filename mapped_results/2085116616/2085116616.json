@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085116616.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Abshaw",
+      "Billy H."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Eric Ostern informs Billy Abshaw that he is busy with meetings and cannot meet for lunch on Friday. He promises to call later to reschedule and catch up.",
+    "body_preview": "Abshaw, Billy H.\nGot your message--l'm jamming to get my plans done for a 2:00-5:30 meeting today so please forgive me for not calingI have a staff meeting on Friday and thus, Friday no can do lunch.\nIWl call you tomorrow and well catch -up and pick a date.\nPromise.\nEric Osterm\nManager, Youth Smokin",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Billy Abshaw"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [
+      "forgive me for not calingI have a staff meeting on Friday and thus, Friday no can do lunch"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 16, 2000"
+    ]
+  },
+  "raw_text": "2085116616\nOstermn, Eric\nFrom:\nOstem, Eric\nSent:\nMonday. October 16, 2000 12:58 PM\nTo:\nAbshaw, Billy H.\nGot your message--l'm jamming to get my plans done for a 2:00-5:30 meeting today so please forgive me for not calingI have a staff meeting on Friday and thus, Friday no can do lunch.\nIWl call you tomorrow and well catch -up and pick a date.\nPromise.\nEric Osterm\nManager, Youth Smoking Prevention Programs\nPhone: (917) 663-2043\nFax:(917) 663-0449\n537"
+}

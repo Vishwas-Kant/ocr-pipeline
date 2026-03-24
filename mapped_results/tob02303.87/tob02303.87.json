@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob02303.87.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "EPA",
+    "product": "passive smoke",
+    "tagline": "POLITICAL CAUSE.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "tobacco companies",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "epa",
+      "smoke",
+      "facts",
+      "trust",
+      "secondhand",
+      "fonally",
+      "emerge",
+      "how",
+      "manipulated",
+      "science"
+    ],
+    "summary": "The EPA manipulated science to justify smoking bans, citing passive smoke as a cause of lung cancer.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "OUISE",
+        "TDA",
+        "TOPA"
+      ],
+      "ORG": [
+        "EPA"
+      ],
+      "GPE": [
+        "tobacco companies"
+      ],
+      "PRODUCT": [
+        "passive smoke"
+      ]
+    }
+  },
+  "raw_text": "SECONDHAND SMOKE: FACTS FONALLY EMERGE\nHOW THE EPA\nMANIPULATED SCIENCE\nTO SERVE A\nPOLITICAL CAUSE.\nOIUS\nTDA\nTOPA\nReporters don'r\nThe EPA finessed\ntrust the tobacco\nsome key points\ncompanies.\nto conclude thar\nBur they do trust\npassive smoke\nthe EPA.\ncauses lung cancer\nFrom\noai lemeiy\ndy\nOn\nRmrth\nEPA\n19\noo secoadhaad smoke. But\nyC\nthis aricle in\nC\noelePeve\nwieveis\nhilipMonsisbnngiog\n\u5c71L,\nrocen\nheirgwnmd.Afer\nsmoinr restrcoons, we\n1C\nouonght bans.\nIN ANY CONTROVERSY, FACTS MUST MATTER."
+}

@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/tob00117.89.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Industry Youth Initiatives",
+    "product": "advertising",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Advertising, Campaigns",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "launch",
+      "advertising",
+      "industry",
+      "youth",
+      "initiatives",
+      "september",
+      "october",
+      "week",
+      "commencing",
+      "monday"
+    ],
+    "summary": "The article discusses the launch of advertising campaigns for industry youth initiatives in September, October, and November.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "USA Today",
+        "Newsweek",
+        "Time"
+      ],
+      "ORG": [
+        "Industry Youth Initiatives"
+      ],
+      "GPE": [
+        "Advertising",
+        "Campaigns"
+      ],
+      "PRODUCT": [
+        "advertising",
+        "campaigns"
+      ]
+    }
+  },
+  "raw_text": "Launch Advertising for Industry Youth Initiatives\n1990\nSeptember\nOctober\nWeek Commencing\n3\n10\n17\n24\n8\n15\n22\n29\nMonday\nUSA Today\nNewsweek\nTime\nPeoplc\nRoll Call\nGoverning\nState Legislator"
+}

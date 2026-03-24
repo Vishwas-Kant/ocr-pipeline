@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085062282a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Femandez",
+      "Henry L.:; Curi",
+      "Ali T."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: FAA visit to discuss proposal",
+    "date_sent": "",
+    "summary": "Karen Daragan declines support for a proposed program due to budget constraints but suggests future consideration. She recommends standardizing proposal evaluation materials. The email reflects planning.",
+    "body_preview": "RE: FAA visit to discuss proposal\nI will not be attending this lunch. We will not be able to support this program this year. Please tell them we are\novercommiteed on our budget. It could be doable in 2001/2002, but we would need to see a few things from them first.\nLet's also make this a SOP for all",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Daragan",
+        "Henry Fernandez",
+        "Ali Curi"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Proposal Evaluation"
+      ]
+    },
+    "action_items": [
+      "tell them we are",
+      "put together a fact sheet to serve as cover page (just like we"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 09, 2000"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nDaragan, Karen M.\nSent:\nTuesday, May 09, 2000 4:55 PM\nTo:\nFemandez, Henry L.:; Curi, Ali T.\nSubject:\nRE: FAA visit to discuss proposal\nI will not be attending this lunch. We will not be able to support this program this year. Please tell them we are\novercommiteed on our budget. It could be doable in 2001/2002, but we would need to see a few things from them first.\nLet's also make this a SOP for all future proposals. Can you put together a fact sheet to serve as cover page (just like we\ndiscussed with District 6 proposal) that outlines target # of kids reached, target # of schools/clubs, cost per kid, basic\nelements. Maybe Carrie can create a standard coverpage (one page) that we can place on these things. It would have\nalso been helpful for 4-H, Penn, B&GC, IYD - even though we have cut those checks already. Let's do for all future. Bring\nto Friday staff meeting. THanks.\nKD\nY'outh Smoking Prevention"
+}

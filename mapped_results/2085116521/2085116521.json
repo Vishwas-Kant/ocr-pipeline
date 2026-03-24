@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085116521.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostern, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Riggle",
+      "Robert A."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: November 3rd YSP Meeting:Model Comrmunity Initiative",
+    "date_sent": "",
+    "summary": "Eric Ostern shares materials related to an upcoming YSP meeting and mentions sending additional presentations and articles separately. He apologizes for delays and provides updates on pending items.",
+    "body_preview": "RE: November 3rd YSP Meeting:Model Comrmunity Initiative\nHey by the way, I know I owe you some stuff--my apologies---Below is the Community Action presentation---the adult\ninfluencer one is coming under separate cover due to the size of the files.\nAlso. some articles will come to you inter-officeEri",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Robert Riggle"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Community Action presentation",
+        "Adult Influencer presentation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 20, 2000"
+    ]
+  },
+  "raw_text": "2085116521\nOstern,Eric\nFrom:\nOstern, Eric\nSent:\nFriday. October 20, 2000 9:24 AM\nTo:\nRiggle, Robert A.\nSubject:\nRE: November 3rd YSP Meeting:Model Comrmunity Initiative\nHey by the way, I know I owe you some stuff--my apologies---Below is the Community Action presentation---the adult\ninfluencer one is coming under separate cover due to the size of the files.\nAlso. some articles will come to you inter-officeEric Ostern\nManager, Youth Smoking Prevention Programs\nPhone: (917) 663-2043\nFax:(917)663-0449\na\u00d7)\nLet\n*T\u25a1 C\u25b2\u25b2\u25b3\n="
+}

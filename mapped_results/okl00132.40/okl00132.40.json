@@ -1,0 +1,52 @@
+{
+  "file_path": "data/advertisement/okl00132.40.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "tohacco institute",
+    "product": "free coupon",
+    "tagline": "",
+    "offer": "coupon\ntlheir",
+    "discount": [
+      "coupon\ntlheir"
+    ],
+    "price": [],
+    "contact_phone": [
+      "00-342-9099",
+      "0003340"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "parent",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "free",
+      "industry",
+      "has",
+      "peer",
+      "help",
+      "smoking",
+      "not",
+      "tohacco",
+      "kidls",
+      "their"
+    ],
+    "summary": "Smoking should not be a part of growing up; parents should encourage kids to quit smoking.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "parent"
+      ],
+      "ORG": [
+        "tohacco institute"
+      ],
+      "GPE": [
+        "parent"
+      ],
+      "PRODUCT": [
+        "free coupon"
+      ]
+    }
+  },
+  "raw_text": "Smoking Should Not Be\nA PartOf Growing Up\nA Free Guide For Parents\nParentsknenw that Ncnetines it's hard to ralk to\nof wdle-ranging tohacco industry prpgrams to\nkidsabut texugh issues. Thectwices kidls make are\ncliscuruge youth smnking. The indusry has\noftcn influenccel hy peer pressure. Panents can give\nstrengthened its marketing coxle and suppors new\ntheir chiidren ihe uidlance tisey need er nechce that\nsale laws to reduce access to cigureltes hy youns\npeer pnusvure.\npeple. And. the industry has a pr>gram to provicle\nThe whacco industry Ixlieves that smesking\nretailers with materials tr help chem cnmply with\nsheuld not le a part ofgrwing up. So, for adviceon\nstate luws pnohihiting the ales of cigarettes to these\nprograms teo Iclp parentx talk te their kidls alxut\nwhe are unclerage. Lexik far\nFS\ndisplayed\ntrsugh iesues Iike smoking. ir has Ierargh together\nwherever cigarettes are sold\na group of cducators to fom the Family COLRsE\nForyour free crpy f\nConswrtim. W'erking witin tle Consortium. the\n\"Tohacco: Helping Youah\nincuustry is coffering a free Ixxokler to help parentx help\nSay No,\"renurn the coupon\ntlheir children cepe witl peer pnesure.\ntcxday. Orcal1 1-H00-342-9099.\nTohucco:HelpingYouth SayNoisonly ne pun\nCO.URSE.\nTQBACCO INSTITUTE\nnnWei\nEECOTO\nAIN NNOA\nath\nCT.\nTIMN 388120\nTIOK0003340"
+}

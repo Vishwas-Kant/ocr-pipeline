@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085761212a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Inmann, Pam",
+    "sender_email": "",
+    "recipient_name": [
+      "Hoel",
+      "John; Gimbel",
+      "Tod; Fisher",
+      "Scott; Camey",
+      "Affonso; Berlind",
+      "Mark; Cooper",
+      "David; Wison",
+      "Gregory B. (PMusA); Goldiman"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Rochelle"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Berflind NCSL presentation",
+    "date_sent": "",
+    "summary": "Pam Inmann praises Mark Berlind\u2019s presentation on FDA regulation, highlighting its effectiveness and impact on legislators. The message is detailed and evaluative.",
+    "body_preview": "Berflind NCSL presentation\nWOWI Berlind did a fantastic job at the NCSL. Health Committee panel on FDA regulation!\nI wish it was taped! What a great training tool it would be for us and our consultants. It was wonderful constructive\nengagement and cleariy. the legislators in the room if forced to vo",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Pam Inmann",
+        "Mark Berlind",
+        "Karen Lightfoot",
+        "John Hoel"
+      ],
+      "ORG": [
+        "NCSL"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "FDA regulation presentation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 14, 2001"
+    ]
+  },
+  "raw_text": "-Original Message--\nFrom:\nInmann, Pam\nSent:\nMonday, May 14, 2001 S:32 PM\nTo:\nHoel, John; Gimbel, Tod; Fisher, Scott; Camey, Affonso; Berlind, Mark; Cooper, David; Wison, Gregory B. (PMusA); Goldiman\nSouggs, John; Turmer, Henry\nCc:\nRochelle\nSubject:\nBerflind NCSL presentation\nWOWI Berlind did a fantastic job at the NCSL. Health Committee panel on FDA regulation!\nI wish it was taped! What a great training tool it would be for us and our consultants. It was wonderful constructive\nengagement and cleariy. the legislators in the room if forced to vote that day, wouid probably have been unanimous with\nMark.\nBerlind was the first presenter foliowed by Karen Lightfoot of Waxman's office. Mark was very clear, addressing many of\nthe concerns that a state legislator would care about. (Once I get Berlind's comments In forward them to you) And Berlind\nwas very clear why PM supports reasonable FDA regulation. Ms Lightfoot was the second presenter stating that Waxman\nhad 2 bills. one to regulate nicotine as a drug and the cigarette as a drug delivery device. The second bil was to require\ncertain perfomance standards.\nAfter the presentations, it was opened up to questions from the floor (Melissa put together her notes and once Mark\nreviews il get that out to you as well). Clearty, Mark had 90% of all of the questions. Some legislators tried to trap Berlind.\nAnd Berlind was a master at constructive engagement. Addressed the question straight on and went on to deliver our\nmessage. For example, there was one question fhat inferred that we need to target children to smoke so that we can keep\nour market share. Berlind's response was that underage smokers has hurt our company, our stock price and our\nemployees and we do not want children smoking. Then, my notes get a little fuzzy, but he got into Y'sP. Clearty the\nanswer resonated with the audience.\nIt was a presentation extremely well done. Thanks John for suggesting Berlind.\nAgain, once we get berlind's presentation and our notes of the meeting, I! forward them. I think some of the questions\nmight be very helpful for our June 15th meeting.\nTracking:\nReciplent\nRead\nBerlind, Mark\nRe0d:5/14/20019:16PM\n13"
+}

@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/2084395521_5522.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Nissan",
+    "product": "Mild Canadian Mist",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Canadian Mist",
+    "cta": [],
+    "valid_until": [
+      "12/3/99"
+    ],
+    "keywords": [
+      "dreamng",
+      "light",
+      "christmas",
+      "aste",
+      "forthelihrsiofie",
+      "smooth",
+      "mellow",
+      "canadian",
+      "mist",
+      "nissanxte"
+    ],
+    "summary": "A promotional email from NISSAN XTE featuring a smooth, mellow Canadian Mist.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Nissan XTE"
+      ],
+      "ORG": [
+        "Nissan"
+      ],
+      "GPE": [
+        "Canadian Mist"
+      ],
+      "PRODUCT": [
+        "Mild Canadian Mist"
+      ]
+    }
+  },
+  "raw_text": "Dreamng of a Light Christmas\naste forthelihrsiofie\nSmooth, mellow Canadian Mist\nNISSANXTE\na1odo1t.\njou do,rherevpxyou\nbuiit for vhatever\nerglne, Ztexin\nsnd a tongiu-rhoh 76\nMARLBORO MENTHIOL MILDS #100\nENTERTAINMENT WEEKLY\n12/3/99"
+}

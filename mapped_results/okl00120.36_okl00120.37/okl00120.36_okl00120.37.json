@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/okl00120.36_okl00120.37.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tobacco Institute",
+    "product": "Tobacco",
+    "tagline": "Youth Say No,\"renum the coupon today.",
+    "offer": "coupon today",
+    "discount": [
+      "coupon today"
+    ],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Minnesotans",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "tobacco",
+      "smoking",
+      "youth",
+      "young",
+      "helping",
+      "people",
+      "say",
+      "growing",
+      "one",
+      "make"
+    ],
+    "summary": "The article promotes smoking as a way to help youth communicate about tobacco issues.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Toisacoo"
+      ],
+      "ORG": [
+        "Tobacco Institute"
+      ],
+      "GPE": [
+        "Minnesotans"
+      ],
+      "PRODUCT": [
+        "Tobacco"
+      ]
+    }
+  },
+  "raw_text": "SMOKING SHOULD NOT BE\nA PART OF GROWING UP\nOne of the inost trying aspects of being a parentthe third in a series designed to keep parenus and\nisencouragingour child to make the rght\nchildren communicating about important tssues lilkce\nchoices-nox jux to follow along.In todays\nsmoking\ncompkex\nTo continue its\nsocicry.\nTobacco:\nlongsanding\ngrowing up\nYouth\nHelping\ncommimenx that\ninvoives more\nSayNo\nsmoking is nox for\npressures and\nyoung people, the\nchoices than\ntobacco Industry also\never before.\nhas srengtbeoed is\nStudies show\nmaurketing code ad\nthat young\nis actvely\npoople do thing:\nsupporting sate\nbecause their\nlegialation to make\nfrieads do.\nik tougber for\nSmoking is one cf\nyoung people to\nthose things.\nbury cigarees\nWe doat wa\nwe are also\nyoung people 1o\nworking with recailers on\nsmoke.\naric compliance with scace laws prohibiing sales of\nThat's wby w: are ofering a bookdet aimcd at\ncigaretes to minors. Look for\ndisplayed\nhelping parencs meet the challenge of providing\nwherever cigaretes are sold.\ntheir children wiis the tools to resist peer pressure.\nAnd, foryour free copy ofTobecco:Heiping\nThe bookler, Toisacoo:Helping Youth Say No,\"is\nYouth Say No,\"renum the coupon today.\nP.0.Bcm41130\nTe Tobaoco Ineti\nWeahngton, Dc 20018\nTOBACCO INSTITUTE\nMEASE SEND ME MY FREE COPY OF\nTOBACCO: HRLPING YOUTH SAY NO.\"\nP.O.Box 43150, Washington, DC 20018\nPrd\nADORESS\nMINNESOTA TOBACcO LiTIGATION 'IMN 186966\nCONFIDENTLAL:\namY\nSTATE"
+}

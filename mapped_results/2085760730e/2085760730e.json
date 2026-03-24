@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085760730e.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Walsh",
+      "Molly"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Mao",
+      "Yuqlan Y.; Ashford",
+      "Milt"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Atl Check Deilvery",
+    "date_sent": "",
+    "summary": "Leanne Griffin coordinates scheduling and logistics for an April check delivery event, confirming availability and responsibilities. The message is detailed and logistical.",
+    "body_preview": "RE: Atl Check Deilvery\nImportance:\nHigh\nMolly,\nApril 17th is a very good day for myself, Mit and the training room here in\nthe office. I hope that this day is still good for you. Hopefully, if contacted\nsoon, the organizations will have plenty of notice.\nAs far as the check packets and who is going",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Leanne Griffin",
+        "Molly Walsh",
+        "Yuqian Mao",
+        "Milt Ashford"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Check delivery event"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "April 04, 2001"
+    ]
+  },
+  "raw_text": "--Original MessageGriffin, Leanne\n1\nFrom:\nSent:\nWednesday, April 04, 2001 4:49 PM\nTo:\nWalsh, Molly\nCc:\nMao, Yuqlan Y.; Ashford, Milt\nSubject:\nRE: Atl Check Deilvery\nImportance:\nHigh\nMolly,\nApril 17th is a very good day for myself, Mit and the training room here in\nthe office. I hope that this day is still good for you. Hopefully, if contacted\nsoon, the organizations will have plenty of notice.\nAs far as the check packets and who is going to contact these\norganizations, rIl leave that up to you and Yuqian to decide. After we\nconfirm the date, feel free to call me to discuss the specific details.\nThanks and look forward to speaking with you."
+}

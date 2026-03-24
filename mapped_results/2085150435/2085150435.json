@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/2085150435.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Mam",
+    "product": "Bite",
+    "tagline": "Stop by. Grab a Bite. And Kick Back.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2085150435"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Cigarettes",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "mam",
+      "stop",
+      "grab",
+      "bite",
+      "kick",
+      "back",
+      "tar",
+      "nicotine",
+      "per",
+      "cigarete"
+    ],
+    "summary": "Promises to stop smoking and get a bite and kick back.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Mam"
+      ],
+      "ORG": [
+        "Mam"
+      ],
+      "GPE": [
+        "Cigarettes"
+      ],
+      "PRODUCT": [
+        "Bite"
+      ]
+    }
+  },
+  "raw_text": "Mam\nN\nStop by. Grab a Bite. And Kick Back.\n16 ng\"tar, L1 mg nicotine ev. per cigarete by FTC methed\nSURGEON GENERAL'SWARNING:SmokinO\nCeuses Lung Cancer, Heart Disease.\nEmphysema, And May Complicate Pregnancy.\n2085150435"
+}

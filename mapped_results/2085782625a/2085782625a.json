@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085782625a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hunwitz, Even",
+    "sender_email": "",
+    "recipient_name": [
+      "Berfind",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: WHO scanned documents",
+    "date_sent": "",
+    "summary": "Even Hurwitz forwards WHO scanned documents to Mark Berlind for review. The message is brief.",
+    "body_preview": "FW: WHO scanned documents",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Even Hurwitz",
+        "Mark Berlind"
+      ],
+      "ORG": [
+        "WHO"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Scanned documents"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 18, 2002"
+    ]
+  },
+  "raw_text": ".--Original Message-.\nFrom:\nHunwitz, Even\nSent:\nFriday, January 18, 2002 8:50 AM\nTo:\nBerfind, Mark\nSubject:\nFW: WHO scanned documents"
+}

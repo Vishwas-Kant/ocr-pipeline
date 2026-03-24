@@ -1,0 +1,34 @@
+{
+  "file_path": "data/email/2085124670d_4671.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "ua",
+    "date_sent": "",
+    "summary": "The document contains incomplete and fragmented text with insufficient information for meaningful interpretation.",
+    "body_preview": "ua",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [
+      "Chailkin"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085124670D\n2\nWednesday, August 29, 200T Tr:2s AM\nRE: Conf Room Please\nChailkin. Karen\nSubject:\nua"
+}

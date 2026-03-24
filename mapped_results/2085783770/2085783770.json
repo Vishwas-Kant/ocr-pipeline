@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085783770.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "BOilman@BSMG.COM",
+    "recipient_name": [
+      "Thursday",
+      "July 05",
+      "2001 11:23 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Shuanise.Washington@us.pm.com; Gregory.B.Wilson@pmusa.com",
+    "date_sent": "",
+    "summary": "Betsy Oilman shares a column and editorial from the San Jose Mercury News related to FDA regulation following a meeting with the editorial board.",
+    "body_preview": "Shuanise.Washington@us.pm.com; Gregory.B.Wilson@pmusa.com\nSan Jose Mercury News column and editorial\nAttached is a column on FDA regulation that appeared as a result of Mike Pfeir's meeting with the editorial\nboard of the San Jose Mercury News, along with the paper's editorial.",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Betsy Oilman",
+        "Mark Berlind",
+        "Michael Pfeil"
+      ],
+      "ORG": [
+        "San Jose Mercury News"
+      ],
+      "GPE": [
+        "San Jose"
+      ],
+      "PRODUCT": [
+        "FDA regulation article"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "a column on FDA regulation that appeared as a result of Mike Pfeir's meeting wit"
+    ],
+    "mentioned_dates": [
+      "July 05, 2001"
+    ]
+  },
+  "raw_text": "2085783770\nBerlind.Mark\nFrom:\nOilman, Betsy (BSMG) [BOilman@BSMG.COM]\nSent:\nTo:\nThursday, July 05, 2001 11:23 AM\nLinda.Atkinson@pmusa.com; Mark.Berlind@us.pm.com; Oilman, Betsy (BSMG):\nThomas.Borelli@us.pm.com; David.Cooper@us.pm.com; Liz.Culley@pmusa.com;\nStephanie.E.DAngelo@pmusa.com; DuchesnE@bp-gw.pmu.com;\nDenise.M.Ferry@pmusa.com;Scott.Fisher@us.pm.com; Rochelle.Goldman@us.pm.com;\nDeane.Gross@pmusa.com;HarrisP@bp-gw.pmu.com;John.Hoel@us.pm.com;\nRene.Johnson@us.pm.com;Robert.Kaplan@us.pm.com; David.Laufer@us.pm.com;\nlaufer@forumstrategies.com; Roy.Marden@us.pm.com; Maria.Martin@us.pm.com;\nBrendan.J.McCormick@pmusa.com;Vanessa.R.McFadden@pmusa.com;\nJohn.Ostronic@us.pm.com; Joanne.Pabst@us.pm.com;Matt.Paluszek@us.pm.com;\nMichael.E.Pfeil@pmusa.com; Jay.Poole@us.pm.com;Greg.Prager@us.pm.com;\nPeggy.Roberts@us.pm.com;Thomas.M.Ryan@pmusa.com;Wiliams,Scott (BSMG):\nJohn.Sorrells@us.pm.com;smcmahon@issueandimage.com; David.Sylvia@us.pm.com;\nSubject:\nShuanise.Washington@us.pm.com; Gregory.B.Wilson@pmusa.com\nSan Jose Mercury News column and editorial\nAttached is a column on FDA regulation that appeared as a result of Mike Pfeir's meeting with the editorial\nboard of the San Jose Mercury News, along with the paper's editorial."
+}

@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085724476a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "denise.a.cohen@pmusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Tufts Connection",
+    "date_sent": "",
+    "summary": "Jan Brown reconnects with Denise Cohen, sharing personal updates and expressing concern following recent events in New York and Washington, DC. The email is personal and reflective.",
+    "body_preview": "Tufts Connection\nDeniseI know it's been years since weve last spoke, however, the recent events in\nNY and DC have made me think about the many people that I know and have lost\ncontact with. I hope this email finds you and that everything is okay with\nyour family. Much has happened since our time at",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jan Brown",
+        "Denise Cohen"
+      ],
+      "ORG": [
+        "NCAA"
+      ],
+      "GPE": [
+        "New York",
+        "Washington DC",
+        "Indianapolis"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 17, 2001"
+    ]
+  },
+  "raw_text": "\u2014Original MessageFrom:\nBrowm, Jan [SMTP:brown@ncaa.org]\nSent:\nMonday, September 17, 2001 7:52 PM\nTo:\n'denise.a.cohen@pmusa.com\nSubject:\nTufts Connection\nDeniseI know it's been years since weve last spoke, however, the recent events in\nNY and DC have made me think about the many people that I know and have lost\ncontact with. I hope this email finds you and that everything is okay with\nyour family. Much has happened since our time at Tufts- I went on and got\nmy masters and law degree- and now Im living in Indianapolis (not my ideal\nplace to live) and working for the NCAA.Im not married (l'm still\niooking for my prince charming) and my 2 cats and puppy are considered my\nkids (pathetic, I know).\nWell, I won't ramble except to say that I hope to make it to NY this fall\nand if I do, I hope you don't mind if I give you a call.\nTake CareJan\nJan A, Brown\nAssistant Chief of Staff for Division Il\njbrown@ncaa.org\n17"
+}

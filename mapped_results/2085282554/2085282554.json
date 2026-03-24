@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085282554.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Murillo, Joe",
+    "sender_email": "",
+    "recipient_name": [
+      "Keim",
+      "fom R."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Angelo",
+      "Patty"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Advertising Code",
+    "date_sent": "",
+    "summary": "Joe Murillo confirms sending a copy of the advertising code to Tom Keim as requested by Patty Angelo. The message is brief and procedural.",
+    "body_preview": "RE: Advertising Code\n2085282554\nLamen\nsure. Patty. please send Tom a copy.",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joe Murillo",
+        "Patty Angelo",
+        "Tom Keim"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Advertising code"
+      ]
+    },
+    "action_items": [
+      "send Tom a copy"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "April 30, 2001"
+    ]
+  },
+  "raw_text": "Ale: AiverthsingCode safol\nAngelo, Patty\nFrom:\nMurillo, Joe\nMonday, April 30, 2001 3:48 PM\n-py to shuly\nSent:\nTo:\nKeim, fom R.\nCc:\nAngelo, Patty\nSubject:\nRE: Advertising Code\n2085282554\nLamen\nsure. Patty. please send Tom a copy."
+}

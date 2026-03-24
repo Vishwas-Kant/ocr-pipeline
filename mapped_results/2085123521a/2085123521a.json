@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085123521a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Hopkins Hadel",
+      "Linde L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Henry Fernandez shares estimates of youth served by Boys & Girls Clubs supported by YSP and raises the idea of extending disaster relief support to additional grantees.",
+    "body_preview": "Hopkins Hadel, Linde L.\nSubjoct:\nRE:B&GC planning\nImportanca:\nHigh\nAccording to Raeka and Taryn's research thus far, the B&G Clubs YSP supports have 162,500 members + those in North\nCarolina. Those numbers were not available by noon today. Estimating 12,500 members in NC, the clubs YSP supports\nserv",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Linda Hopkins Hadel",
+        "Raeka Mallikarjun",
+        "Taryn Goodman"
+      ],
+      "ORG": [
+        "PMUSA",
+        "Boys & Girls Clubs"
+      ],
+      "GPE": [
+        "North Carolina"
+      ],
+      "PRODUCT": [
+        "YSP support programs"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Septembor 26, 2001"
+    ]
+  },
+  "raw_text": "-Original MassageFrom:\nFemandez, Henry L.\nSent:\nWednesday. Septembor 26, 2001 12:00 PM\nTo:\nHopkins Hadel, Linde L.\nSubjoct:\nRE:B&GC planning\nImportanca:\nHigh\nAccording to Raeka and Taryn's research thus far, the B&G Clubs YSP supports have 162,500 members + those in North\nCarolina. Those numbers were not available by noon today. Estimating 12,500 members in NC, the clubs YSP supports\nserve almost 175,000youth.\nOne thought, should PMuSA also offer disaster relief support to the other 20 grantees receiving funds from PMUSA\nCommunity relations?"
+}

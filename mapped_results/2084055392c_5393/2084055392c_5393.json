@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2084055392c_5393.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Femandez",
+      "Henry L; Mejia",
+      "Armando"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Agenda for 1/4",
+    "date_sent": "",
+    "summary": "Frank Gomez shares a draft agenda for an upcoming meeting and invites feedback from participants. He references prior discussions and coordination efforts. The email reflects planning.",
+    "body_preview": "Agenda for 1/4\nThanks for joining me for lunch and for helping serve as a host to Miguel Diaz. Here's the draft agenda for Thursday\naof next week (yes, Thursday). Your edits welcome. << File: HispAgenda 1.4.00.doc >>\n634",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Frank Gomez",
+        "Henry Fernandez",
+        "Armando Mejia",
+        "Rafael Garcia"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting Agenda"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "1.4.00",
+      "December 26, 2000"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nGomez, Frank\nSent:\nTuesday, December 26, 2000 4:36 PM\nTo:\nFemandez, Henry L; Mejia, Armando\nCe:\nGarcla, Rafael (NYO); Drucker, Mario\nSubject:\nAgenda for 1/4\nThanks for joining me for lunch and for helping serve as a host to Miguel Diaz. Here's the draft agenda for Thursday\naof next week (yes, Thursday). Your edits welcome. << File: HispAgenda 1.4.00.doc >>\n634"
+}

@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085770406b_0407.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "Peter.J.Lipowicz@pmusa.com",
+    "recipient_name": [],
+    "recipient_email": [
+      "clsmith@bu.edu"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "I enjoyed your talk at Phillip Morris",
+    "date_sent": "Wed, 30 May 2001 17:11:51-0400",
+    "summary": "Peter Lipowicz compliments a genomics talk and requests recommendations for introductory material on human genomics. The email reflects academic curiosity and appreciation.",
+    "body_preview": "Content-Type:text/plain\nI enjoyed the talk you gave recently at Phillp Morris. My background is\nchemical engineering. I have read articles on genomics and seen\npresentations. For me, they are typically either too geared for\nspecialists, or simple, but with lots of hype. I am often left with either\nt",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Peter Lipowicz"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Human genomics research"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "30 May 2001"
+    ]
+  },
+  "raw_text": "----Start offorwarded message.--\nFrom: Peter.J.Lipowicz@pmusa.com\nTo:clsmith@bu.edu\nSubject: I enjoyed your talk at Phillip Morris\nDate: Wed, 30 May 2001 17:11:51-0400\nContent-Type:text/plain\nI enjoyed the talk you gave recently at Phillp Morris. My background is\nchemical engineering. I have read articles on genomics and seen\npresentations. For me, they are typically either too geared for\nspecialists, or simple, but with lots of hype. I am often left with either\nthe impression that genomics is much too complex, or that everything is in\norder and if I sit back, great things will happen.\nYour talk, by contrast, led me to think, and to want to know more about\nhuman genomics. Thank you for cutting through the hype and presented a\nfascinating tale of scientific discovery.\nIf you could suggest a primer on the subject of human genomics, I would\nappreciate it.\nThanks,\nPete\nPeter Lipowicz, Ph. D.\nSenior Principal Scientist\nPhillip Momis\nPO Box 26583\nRlchmond VA 23261 USA\nPhone: 804-274-4126\nFax:\n804-274-2891"
+}

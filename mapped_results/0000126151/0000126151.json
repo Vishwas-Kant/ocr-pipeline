@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/0000126151.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Raleigh",
+    "product": "RALEIGH",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "RALEIGH",
+    "cta": [
+      "free sample"
+    ],
+    "valid_until": [
+      "4-16.82"
+    ],
+    "keywords": [
+      "raleigh",
+      "free",
+      "sample",
+      "mgres",
+      "waig",
+      "sugeen",
+      "bauel",
+      "tha",
+      "cama",
+      "ndingi"
+    ],
+    "summary": "Free sample for RALEIGH, NC. Free shipping on all items.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Tha Cama ndingi Bags T"
+      ],
+      "ORG": [
+        "Raleigh"
+      ],
+      "GPE": [
+        "RALEIGH"
+      ],
+      "PRODUCT": [
+        "RALEIGH"
+      ]
+    }
+  },
+  "raw_text": "FREE SAMPLE\nRALEIGH\nRALEIGH\nMGrES,\nRALEIGH\nWaig Th Sugeen Bauel Ha De\nTha Cama ndingi Bags T e\nso.804\n3orDgam,FTC\nI\n.S-8.2S\nLALEICN\n4-16.82\nALdwBM\nWEEE\n0984/201n"
+}

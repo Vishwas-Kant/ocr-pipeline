@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2083724987a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Savedge,H. Kent",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Cambridgo Buyback -Ugnters",
+    "date_sent": "",
+    "summary": "Kent Savedge forwards information regarding a Cambridge buyback program involving lighters and suggests sharing provided details with finance. The email reflects coordination.",
+    "body_preview": "FW: Cambridgo Buyback -Ugnters\nBob,\nThe following should answer your question. I recommend you ere copled an everything provided to Finance from Zippo.\nKent.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kent Savedge",
+        "Robert Pascal"
+      ],
+      "ORG": [
+        "Zippo"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Cambridge Lighters"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Auguat 03, 2000"
+    ]
+  },
+  "raw_text": "-OrlginalMessogan\nFrom:\nSavedge,H. Kent\nSent:\nThursday, Auguat 03, 2000 2:31 PM\nTa:\nPascal.RobertJ.\nSubject:\nFW: Cambridgo Buyback -Ugnters\nBob,\nThe following should answer your question. I recommend you ere copled an everything provided to Finance from Zippo.\nKent."
+}

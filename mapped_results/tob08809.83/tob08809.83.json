@@ -1,0 +1,53 @@
+{
+  "file_path": "data/advertisement/tob08809.83.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Minnesota Tobacco Commission",
+    "product": "It's the Law",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$2"
+    ],
+    "contact_phone": [
+      "24\n78\n205700"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "State",
+    "cta": [
+      "learn more"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "law",
+      "more",
+      "material",
+      "program",
+      "tobacco",
+      "state",
+      "products",
+      "not",
+      "sign",
+      "remember"
+    ],
+    "summary": "The company is promoting its 'It's the Law' sign to remind customers of their legal obligations.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Adoress"
+      ],
+      "ORG": [
+        "Minnesota Tobacco Commission"
+      ],
+      "GPE": [
+        "State"
+      ],
+      "PRODUCT": [
+        "It's the Law"
+      ]
+    }
+  },
+  "raw_text": "Remember,\n-\nthe\naw\n$2\ncacs =i'ciers nd\nMore than ymillionpieces-ef material\nbearing this message have been distributed to bus'sses\nITSTHE\nthrough a voluntary nationat program\nnuh'onu'de\nunderwritten by the tobacco industry.\nMerchants across the country are displaying\nLAW\n\"It's the Law\" signs to demonstrate that they\nobserve state laws prohibiting the sale of\ntobacco products to minors.\nWe do not want our products in the hands\nOONOS\nof young people. This sign on your window,on pr\nandpoint-of-purchase materials serves as a\nT03ACG0P800C\nreminder to customers of your obligation to\nverify age and obey the law.\nIs this sign on display in vour store? If\nnot, write todav to learn more about \"Its the\nLaw.\" We'll send you the material you need\nto get this program in your establishment.\nTQBACCOINSTITUTE\nP.O. Box 41169, Washington, DC 20018\nCONFIDENTIAL:\nMINNESOTA TOBACCOLITIGATION\nPlease Print\nNAME\nADORESS\nCmY\nSTATE\n24\n78\n205700"
+}

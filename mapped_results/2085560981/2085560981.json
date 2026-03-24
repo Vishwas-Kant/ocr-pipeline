@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085560981.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Christopher Casarona",
+    "sender_email": "ccasarona@creativecounsel.com",
+    "recipient_name": [
+      "917 6630449"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Photodisc Images",
+    "date_sent": "Thu, 04 Oct 2001 20:09:50-0400",
+    "summary": "Christopher Casarona provides details about photodisc images and shares related metadata with Andrew Friedman. The message includes image descriptions.",
+    "body_preview": "Hi Andrew:\nI got your message. Here are thc images and related info. on the disc's\nI own.\nPHOTODISC\nvolume Serics 10\n?5\nIn-line Skater with Dog\nImage # 10212\nVolume Series 24 Education\nTeenage Girl Rcading\n1.11\nImage 24245.Tif\nThanks, T hope this is helpful.\nsinccroly,\nChris\n2085560981",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Christopher Casarona",
+        "Andrew Friedman"
+      ],
+      "ORG": [
+        "Creative Counsel"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Photodisc images"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "04 Oct 2001"
+    ]
+  },
+  "raw_text": "OCT-05-200121:23FR0M:\nYholoxdusc Images\nTO:917 6630449\nP.034/005\nSubject: Photodisc Images\nDate: Thu, 04 Oct 2001 20:09:50-0400\nFrom: Christopher Casarona<ccasarona@creativecounsel.com>\nTo: afriedman@ilipublishing.com\nHi Andrew:\nI got your message. Here are thc images and related info. on the disc's\nI own.\nPHOTODISC\nvolume Serics 10\n?5\nIn-line Skater with Dog\nImage # 10212\nVolume Series 24 Education\nTeenage Girl Rcading\n1.11\nImage 24245.Tif\nThanks, T hope this is helpful.\nsinccroly,\nChris\n2085560981"
+}

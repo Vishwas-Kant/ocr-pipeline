@@ -1,0 +1,55 @@
+{
+  "file_path": "data/advertisement/2084513054_3055.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Texas Chili Parlor",
+    "product": "chili parlor",
+    "tagline": "Barden (6:00). Sloegwalkers.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2084513054"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Austin, Texas",
+    "cta": [],
+    "valid_until": [
+      "10/29/99"
+    ],
+    "keywords": [
+      "donn",
+      "saloon",
+      "band",
+      "bob",
+      "dan",
+      "mcklusky",
+      "texas",
+      "club",
+      "depot",
+      "driskill"
+    ],
+    "summary": "The event is a chili parlor in Austin, Texas.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Bob Moyor",
+        "David Frenkel Duo",
+        "Donn O'Thompson"
+      ],
+      "ORG": [
+        "Texas Chili Parlor",
+        "Driskill Hotel"
+      ],
+      "GPE": [
+        "Austin",
+        "Texas"
+      ],
+      "PRODUCT": [
+        "chili parlor"
+      ]
+    }
+  },
+  "raw_text": "Cnates Alberty[11:00l, the\n(5:30), Bob Moyor 0 Spenoer\nHcmbres Shgwcase (8:00)\nOnlys(12mid)\nSarnes (8:30)\nDavid Frenkel Duo\nDAN MCKLUSKY\"S Ephraim\nTEXAS CHILI PARLOR Julieanne\nCHEZ ZEE Bob Meyer\nOwens Ouortet (7:00)\nBanles\nCLUB 71 Stephenie the Ai\nDONN'S DEPOT Murphy's Inlawg\nTEXAS MUSIC SALOON RICk\nAmerkcan Girl\nDRISKILL HOTEL BiI Forest\nBarden (6:00). Sloegwalkers.\nCONTINENTAL CLUB BIUe\n16:000, BiB Foerest&Lesle\nGnappy\nSpecialists i6:30) Chaparrz\nBonnoll(9:00)\nTHE SALOON Open Mike with\n[10:00).Blazees(12mid)\nEGOS Michsel Bellew (8:00).\nOtis Jehnaon Band (9:00)\nCYPRESS CREEK CAFE JO\nBobby Doyle (10:00)\nTHREADGILL'S SALOON DON\nTree\nELEPHANT ROOM Reddy Bornes\nWalser 6 Pure TX Band (7:30)\nDAN MCKLUSKY\"S Tamosh\n(6:00). Poul White's Coltrane\nTOP OF THE MARC Denice\nAtricana (8:00)\nOuartet Tribute (9:30)\nBro0ks(9:00)\nDONN'S DEPOT Donn O tho\nEMO'S Cnulse: Weight, Aahtay\nTREEHOUSE ITALIAN GRILL. Bo\nStation Masters\nBabyhead, Gen Up Kids\nReynolds (8:00)\nDRISKILL. HOTEL Bi FoTes!\nFAT TUESDAYS Burke Ingralia,\nTRIPLE CROWN Paul Logan\nL\n16:OOg, BalForrestU Leslie\nCrealkeers, Roy Prim, Chris\n(6:Ool, Harmany Theory to:00)\nBonnell (9:00)\nSomumerlatte, Austin Rios\nTROPICAL HEAT James Collins\nEGo's Beturies(8:Ool. Bobb\nFLAMINGO CANTINA\n(6:00)\nEL SOL Y LA LUNA Csdoqu\nDoyle Corlis Ca)vin (10:00\nDelrockers (a:30l, Buttehlly 8\nWATER TANK Steve South Band\nO.R.\nZ'TEJAS Thomas Hughes 6\nELEPHANT ROOM Roddv Be\n(7:30)\nFLIPNOTICS COFFEESPACE\nRussell Remington (6:00)\nGay Crece (B:30). Screppy Jud\n(6:OOo, Ricn Harney. Msrtin\nNewcomb (10:00)\nBsnks, John Mills, AD Manr\nGABY a MO'S Kery Polk\nRoscoe Beck 9:301\nELMO*S Outa da Blue\n2084513054\nTO ADVERTISE\nG\nYOURBAND\nMOR\nOR GIG\ndebut\nin s\nnow\nppingwihh\nCALLBRIAN\nCAMELLB/W#2666\nAT454.5766\nAUSTINCHRONICLE\nAUSTIN.TX\n10/29/99"
+}

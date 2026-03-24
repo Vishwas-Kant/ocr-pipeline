@@ -1,0 +1,58 @@
+{
+  "file_path": "data/advertisement/ton04514.98.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Southwestern Legislature",
+    "product": "SLC registration fee",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$2,499",
+      "$10,000",
+      "$4,999",
+      "$9.999",
+      "$1,000"
+    ],
+    "contact_phone": [
+      "0061797"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Miami Beach, Florida",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "august",
+      "levels",
+      "contributions",
+      "southernlegislattveconferencemiami",
+      "beach",
+      "onecomplimentary",
+      "slcregistration",
+      "fot",
+      "every",
+      "iooo"
+    ],
+    "summary": "A Southwestern Legislative Conference held in Miami Beach on August 8, 1992.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "S5.000 to $9.999",
+        "$1,000 to $2,499"
+      ],
+      "ORG": [
+        "Southwestern Legislature",
+        "Council of State Government"
+      ],
+      "GPE": [
+        "Miami Beach",
+        "Florida"
+      ],
+      "PRODUCT": [
+        "SLC registration fee"
+      ]
+    }
+  },
+  "raw_text": "LEVELS OF CONTRIBUTIONS\nSOUTHERNLEGISLATTVECONFERENCEMIAMI BEACH\nAugust 811,1992\n*Onecomplimentary SLCregistration fot every $Iooo\ncontributed\non Monday afternoon,August lo\n$10,000&above\nPATRON\nS5.000to.$9.999\nSPONSOR\nS2.500 to $4,999\nCONTRIBUTOR\n$1,000 to $2,499\nDONOR\nAn invitahon is for a contmibutor plus a\nspouse/guest.\nThe Southetn Legislacive Conference Is affliated\nwith the Council of State Oovernment (CSO). CSG is\na rax-exempt entiry as described in section 50l(c)3\nof the Internal Revenue CodeFederal LD.#36.60o0818.\nAll contmibutions to the Southern Legislarive onferet\nare tax deductible.\nContribudions should be made our to SLC Miami 92\nTIFL0061797"
+}

@@ -1,0 +1,45 @@
+{
+  "file_path": "data/advertisement/tob16825.52.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Family Course Consortium",
+    "product": "",
+    "tagline": "It's tough growing up.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Minnesota Tobacco Litigation",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "parents",
+      "growing",
+      "tobacco",
+      "say",
+      "voice",
+      "need",
+      "they",
+      "don",
+      "want",
+      "what"
+    ],
+    "summary": "How parents can help their children understand the dangers of smoking and other issues.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Parent"
+      ],
+      "ORG": [
+        "Family Course Consortium"
+      ],
+      "GPE": [
+        "Minnesota Tobacco Litigation"
+      ],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "Tobacco:\nHelping Youth Say No\n\"Growing Up\" 402\n:30\nvisual:\nvoice:\nYoung teenag:\u2265 boy in\nTeenager to camera:\nschoolyari\nIt's tough growing up.\nAnd, we need our parents more\nthan they realize.\nYou don't want to be told what\nto do, but you do want to know\nwhat they think.\nParents need to know something\ntoo.\nNo one's going to come\nhome and say:\n\"Hey Mom, do you\nthink I should drink or smoke?\"\nSo parents have to be the ones\nwho speak up first.\nA lot of us will listen, even\nif we don't like to admit it.\nNarrator (voice-over):\nEverybody needs help talking to\ntheir kids sometimes. Call for\nyour\nfree\nbooklet\non\nhow\nparents can talk\nto\ntheir\nteenagers\nabout\nsmoking and\nother\nissues.\nThe\nFamily\nCOURSE\nConsortium\nbelieves\nsmoking should not be a part of\ngrowing up.\nCONFIDENTIAL:\nTIMN445525\nMINNESOTA TOBACCO LITIGATION"
+}

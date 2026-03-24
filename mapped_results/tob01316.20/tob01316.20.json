@@ -1,0 +1,53 @@
+{
+  "file_path": "data/advertisement/tob01316.20.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tohacco Institute",
+    "product": "educational programs",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0031572"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "industry organizations",
+    "cta": [],
+    "valid_until": [
+      "12/26/90",
+      "12/14/90"
+    ],
+    "keywords": [
+      "tobacco",
+      "industry",
+      "institute",
+      "not",
+      "honorable",
+      "tohacco",
+      "should",
+      "smoking",
+      "program",
+      "their"
+    ],
+    "summary": "Critics of the Tohacco Institute's youth initiatives argue that they should be applauded for serving the public interest.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Paul Simon",
+        "Terry Bruce"
+      ],
+      "ORG": [
+        "Tohacco Institute"
+      ],
+      "GPE": [
+        "industry organizations"
+      ],
+      "PRODUCT": [
+        "educational programs"
+      ]
+    }
+  },
+  "raw_text": "WHATOTHERS ARE SAYING ABOUT\nTHE TOBACCO INSTITUTE'S YOUTH INITIATIVES\n\" ..The critics should let the tobacco industry off the hook on this one. Any campaign to keep\nkids from smoking, no matter who conducts it, should be applauded. What the anti-smoking\nforces don't seem to realize is that it's possible to serve the public's interests as well as those or\nthe tobacco industry.\"\nUSA Today (12/14/90)\n\" I have not hesitated to disagree with The Tobacco Institute on many issues, but your program of\ndiscouraging teenagers from smoking is to be applauded.\"\nThe Honorable Paul Simon\nU.S. Senator from Illinois\n\" ...Now [tobacco companies] tind themselves criticized for volunteering proposals that would\nrestrict their own freedom to do husiness, at some cost to profits. In this case, the industry is\nbehaving in a way that warrants praise, not condemnation.\"\nChicago Tribune (12/26/90)\n\"I am pleased with The Tohacco Instinute's efforts to be responsible corporate citizens.\"\nThe Honorable Gwen Margolis\nPresident, Florida State Senate\n\" As the parent of three, I commend your efforts in this regard.\"\nThe Honorable T.K Werherell\nSpeaker, Florida House of Representatives\n\" What is needed is not more laws, but more education. The tobacco industry's booklet is one\nstep on a forced march in that direction.\n.. It does offer some sensible advice for parents who dare to y talking to their kids.\"\nCleveland Plain Dealer (12/l6/90)\n\"Industry organizations should consider [their] own standards for accomplishing intormational\nre-ronsihilities in an acceptable manner. Examples of successtul programs include ... the recently\nimplemented Tohacco Institute program aimed at encouraging minors not to smoke.\"\nThe Honorable Terry Bruce\nU.S. Congressman from illinois\n'..It's certainly good to see the industry starting to do something about deterring [youths from\nsmokingl, whatever che motive.\"\nGannert Westchester Newspapers (12/1 7/90)\n\" We applaud The Tohacco Institute's program as a valuable first step towards the education of\nour youth to the issues invoived in tohacco use.\"\nAmusement & Music Operators Association\n(vending machines)\n(over)\nTIMN0031572"
+}

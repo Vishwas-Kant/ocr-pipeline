@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085119360a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chang. Yen",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy. Carolyn J; Desel",
+      "Paula"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Employee suggestion reply letliers",
+    "date_sent": "",
+    "summary": "Yen Chang shares revised letters for responding to employee suggestions and asks for feedback. She also asks Paula if additional information regarding the MSA should be included.",
+    "body_preview": "Employee suggestion reply letliers\nAttached are the revised lctters for responding to cmployee suggestions. Please review and provide your\n1\ncomments. Thanks.\nPaula - did you want to add something about the MSA?\n0\nA\nConsideration.doc\nExisting Idea.doe\nYen Chang\nYSP\n(917)663-3554",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Yen Chang",
+        "Carolyn Levy",
+        "Paula Desel"
+      ],
+      "ORG": [
+        "YSP"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Employee suggestion letters"
+      ]
+    },
+    "action_items": [
+      "review and provide your"
+    ],
+    "attachments": [
+      "the revised lctters for responding to cmployee suggestions"
+    ],
+    "mentioned_dates": [
+      "August 23, 1999"
+    ]
+  },
+  "raw_text": "Chang, Yen\nFrom:\nChang. Yen\nSent:\nMonday, August 23, 1999 6:18 PM\nTo:\nLevy. Carolyn J; Desel, Paula\nSubject:\nEmployee suggestion reply letliers\nAttached are the revised lctters for responding to cmployee suggestions. Please review and provide your\n1\ncomments. Thanks.\nPaula - did you want to add something about the MSA?\n0\nA\nConsideration.doc\nExisting Idea.doe\nYen Chang\nYSP\n(917)663-3554"
+}

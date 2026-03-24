@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085779781a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Surgner, Brandt",
+    "sender_email": "",
+    "recipient_name": [
+      "Berlind",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Keane",
+      "Denise"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Grower Lawsult",
+    "date_sent": "",
+    "summary": "Brandt Surgner outlines meeting plans to discuss a grower lawsuit, including review of employee interviews and settlement outline. The message is detailed and procedural.",
+    "body_preview": "Grower Lawsult\nThe meeting is set 11-1 on the 6th. Much of the meeting will be spent discussing our summary and analysis of the\nrecently completed employee interviews, and I envision that happening first on the agenda. Discussion of the\nsettlement outline wil be second. It's entirely up to you wheth",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Brandt Surgner",
+        "Mark Berlind",
+        "Denise Keane"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Grower lawsuit"
+      ]
+    },
+    "action_items": [
+      "handle"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "11/30/2001",
+      "November 30, 2001"
+    ]
+  },
+  "raw_text": "-----Original Message---\nFrom:\nSurgner, Brandt\nSent:\nFriday, November 30, 2001 8:59 AM\nTo:\nBerlind, Mark\nCc:\nKeane, Denise\nSubject:\nGrower Lawsult\nThe meeting is set 11-1 on the 6th. Much of the meeting will be spent discussing our summary and analysis of the\nrecently completed employee interviews, and I envision that happening first on the agenda. Discussion of the\nsettlement outline wil be second. It's entirely up to you whether you want to attend the whole meeting or just be\navailable for the settlement discussion. If the latter, Ill call you when we move to that topic.\nDENiSE -- assuming you think Chuck may want to see it before the meeting, do you want me to send to him the\nsettlement package outline or will you handle?\nTracking:\nRecipient\nRead\nSurgner, Brandt\nRead: 11/30/2001 9:23 AM\nKeane, Denlse\nRead: 11/30/20019:37 AM\n22"
+}

@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085108386a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hough, Melissa",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy",
+      "Carolyn J.; Hopkins Hadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Fundraising - NCSL Annual Health Conference",
+    "date_sent": "",
+    "summary": "Melissa Hough discusses participation in a fundraising event for the NCSL Annual Health Conference and asks for feedback on involvement. She highlights prior participation and potential opportunities. The email reflects planning.",
+    "body_preview": "FW: Fundraising - NCSL Annual Health Conference\nThis is the meeting YSP exhibited at last fall and contributed (YSP or GA???) S5.Ooo. Please let me know If you are\ninterested in participating this year. I think they had around 2oo participants - legislators, staff and others particularly\ninterested",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Melissa Hough",
+        "Carolyn Levy",
+        "Linda Hopkins"
+      ],
+      "ORG": [
+        "NCSL"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Health Conference"
+      ]
+    },
+    "action_items": [
+      "let me know If you are"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 25, 2001"
+    ]
+  },
+  "raw_text": "Original Message\nFrom:\nHough, Melissa\nSent:\nWednosday, July 25, 2001 12:57 PM\nTo:\nLevy, Carolyn J.; Hopkins Hadel, Linda L.\nCe:\nInmann, Pam; Colegrove, Daniel\nSubject:\nFW: Fundraising - NCSL Annual Health Conference\nThis is the meeting YSP exhibited at last fall and contributed (YSP or GA???) S5.Ooo. Please let me know If you are\ninterested in participating this year. I think they had around 2oo participants - legislators, staff and others particularly\ninterested in heaith policy. Perhaps this might be an opportunity for Miller's \"Safe Highways\" (I think that is the new\nname?)? She needs to hear something by the end of August or so. Thanks."
+}

@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085121294a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "enic.d.cstem@pmusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Resurne - Todd Deck",
+    "date_sent": "",
+    "summary": "Joyce Hoggard shares a resume link for candidate Todd Deck via a hiring system email. The message includes references to attached documents and candidate details.",
+    "body_preview": "Resurne - Todd Deck\njoyce.s.hoggard@pmusa.com has sent you a Hiresystems Elink.\nAttached please find an HTML document with hyperlinks to following candidates' resumes:\nTodd Deck (Host, Round Table Pizza),\n+\u25b3+\u25a1\u25b30\u25b3\u25a1\nAADA\u25b3\u25b3\n90",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joyce Hoggard",
+        "Todd Deck"
+      ],
+      "ORG": [
+        "Philip Morris USA",
+        "Round Table Pizza"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Resume"
+      ]
+    },
+    "action_items": [
+      "find an HTML document with hyperlinks to following candidates' resumes:"
+    ],
+    "attachments": [
+      "please find an HTML document with hyperlinks to following candidates' resumes:"
+    ],
+    "mentioned_dates": []
+  },
+  "raw_text": "Original MessageFrom:\njoyce.s.hoggard@pmusa.com [SMTP:joyoe.s.hoggard@pmusa.com]\nSent:\nFriday,July 27,200110:06 AM\nTo:\nenic.d.cstem@pmusa.com\nSubject:\nResurne - Todd Deck\njoyce.s.hoggard@pmusa.com has sent you a Hiresystems Elink.\nAttached please find an HTML document with hyperlinks to following candidates' resumes:\nTodd Deck (Host, Round Table Pizza),\n+\u25b3+\u25a1\u25b30\u25b3\u25a1\nAADA\u25b3\u25b3\n90"
+}

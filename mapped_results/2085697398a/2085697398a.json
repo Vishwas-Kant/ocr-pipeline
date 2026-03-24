@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085697398a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Daragan, Karen M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Fermandez",
+      "Henry L.; Chaikin",
+      "Karen; Ostern",
+      "Eric"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Advertise for intemn positions",
+    "date_sent": "",
+    "summary": "Karen M. Daragan responds briefly confirming agreement on advertising for intern positions. The email includes communication with multiple colleagues.",
+    "body_preview": "RE: Advertise for intemn positions\nkay,soundgood",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen M. Daragan",
+        "Henry L. Fernandez",
+        "Karen Chaikin",
+        "Eric Ostern"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 20, 2001"
+    ]
+  },
+  "raw_text": "Daragan, Karen M.\nFrom:\nDaragan, Karen M.\nSent:\nTuesday, February 20, 2001 3:11 PM\nTo:\nFermandez, Henry L.; Chaikin, Karen; Ostern, Eric\nSubject:\nRE: Advertise for intemn positions\nkay,soundgood"
+}

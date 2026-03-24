@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2505293779b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Haussmann, Hans-Juergen",
+    "sender_email": "",
+    "recipient_name": [
+      "Carchman",
+      "Richard; Lipowicz",
+      "Peter; Seeman",
+      "Jeff"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Papex",
+    "date_sent": "",
+    "summary": "Hans-Juergen Haussmann suggests scheduling a meeting earlier and requests distribution of presentation materials beforehand. The message is logistical.",
+    "body_preview": "RE: Papex\nPor the convenience of our colleagues at INBiPo, I would like to suggest to\nalready meet at 9 a.m., Fxiday, June 26th. I wil1 txy to reserve A2\nconference xoom.\nJeff: when I was asked about the context of our discussion, I mentioned your\npresentation in chantilly. Is it posgible to have th",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Hans-Juergen Haussmann",
+        "Jeff Seeman"
+      ],
+      "ORG": [
+        "INBIFO"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Presentation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 23, 1998"
+    ]
+  },
+  "raw_text": "From:\nHaussmann, Hans-Juergen\nSent:\nTueadny, June 23, 1998 12:45 PM\n2505293779B\nTo:\nCarchman, Richard; Lipowicz, Peter; Seeman, Jeff\nCe:\n311is, Cathy\nsubject:\nRE: Papex\nPor the convenience of our colleagues at INBiPo, I would like to suggest to\nalready meet at 9 a.m., Fxiday, June 26th. I wil1 txy to reserve A2\nconference xoom.\nJeff: when I was asked about the context of our discussion, I mentioned your\npresentation in chantilly. Is it posgible to have that distributed before the\nmeeting?\nHans-Juergen"
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2505950673.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Nixon. Gerry M."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "1lydra Bidging study",
+    "date_sent": "",
+    "summary": "Ewald Roemer references a bridging study without additional details. The message is minimal.",
+    "body_preview": "1lydra Bidging study\nSent:\n9/21/00 3:40 PM\nImportance:\nNormal",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Ewald Roemer",
+        "Gerry Nixon"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Bridging study"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "9/21/00"
+    ]
+  },
+  "raw_text": "Ilydra Bridging study\nPage I of I\n|\u00d7|;\nFE)\nERU\nASA\nCLOSCA\nFren:\nRoemer, Ewald\n2505950673\n<Ru\nTo:\nNixon. Gerry M.\nTME\nCc:\nSubject:\n1lydra Bidging study\nSent:\n9/21/00 3:40 PM\nImportance:\nNormal"
+}

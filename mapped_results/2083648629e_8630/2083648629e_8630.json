@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2083648629e_8630.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Thomas Ryan asks Jeane White to verify whether a bill for a Work In America journal advertisement has been processed. The email is brief and focuses on payment tracking. It reflects coordination.",
+    "body_preview": ">>OriginalMessage\n>>From: Ryan, Thomas M\n> > Sent: Wednesday, November 22. 2000 9:07 AM\n>>To:White, Jeane F.\n> >Subject: Work In America - Ad\n>\n>> Jeane - Would you check to see if we have processed a bill submitted by\n> > Tracy Ford for an ad in a Work In America journal? WlA contacted YSP to\n269",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Thomas Ryan",
+        "Jeane White",
+        "Tracy Ford"
+      ],
+      "ORG": [
+        "Work In America"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Journal Advertisement"
+      ]
+    },
+    "action_items": [
+      "check to see if we have processed a bill submitted by"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": ">>OriginalMessage\n>>From: Ryan, Thomas M\n> > Sent: Wednesday, November 22. 2000 9:07 AM\n>>To:White, Jeane F.\n> >Subject: Work In America - Ad\n>\n>> Jeane - Would you check to see if we have processed a bill submitted by\n> > Tracy Ford for an ad in a Work In America journal? WlA contacted YSP to\n269"
+}

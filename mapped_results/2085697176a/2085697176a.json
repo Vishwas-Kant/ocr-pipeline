@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085697176a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Daragan",
+      "Karen M."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: fax",
+    "date_sent": "",
+    "summary": "Eric Ostern informs Karen Daragan that he will not be able to join a meeting due to a team commitment. The message is brief and explanatory.",
+    "body_preview": "FW: fax\nSince it's our team meeting, I'm be here on the ranch--I mentioned to CJL that we had a team meeting and I didn't\nthink I'd be joining herEric Osterm,\nManager, Youth Smoking Prevention Programs",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Karen Daragan"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 31, 2001"
+    ]
+  },
+  "raw_text": "Original Message--\nFrom:\nOstem, Eric\nSent:\nWednesday, January 31, 2001 4:28 PM\nTo:\nDaragan, Karen M.\nSubject:\nFW: fax\nSince it's our team meeting, I'm be here on the ranch--I mentioned to CJL that we had a team meeting and I didn't\nthink I'd be joining herEric Osterm,\nManager, Youth Smoking Prevention Programs"
+}

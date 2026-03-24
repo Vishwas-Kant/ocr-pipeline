@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085119255a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chang. Yen",
+    "sender_email": "",
+    "recipient_name": [
+      "Kirschbaum",
+      "Marti N; Brostermnan",
+      "Nancy A."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subjoct:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Yen Chang informs colleagues that she has not yet received a response regarding a YSP conference invitation. She mentions that the invitation was recently extended and promises to keep them updated.",
+    "body_preview": "Subjoct:\nRE: YSP Conference\nI haven't heard back yet. They just extended an invitation this morning. Ill keep\nyou posted.\n5\nYen Chang\nYouth Smoking Prevention\n(917) 063-3554",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Yen Chang",
+        "Marti Kirschbaum",
+        "Nancy Brosterman",
+        "Shari Barman"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Conference"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Aprl 24, 2001"
+    ]
+  },
+  "raw_text": "Chang, Yen\nFrom:\nChang. Yen\nSent:\nTuesday. Aprl 24, 2001 5:34 PM\nTo:\nKirschbaum, Marti N; Brostermnan, Nancy A.\nBarman, Shari L.\nCc:\nSubjoct:\nRE: YSP Conference\nI haven't heard back yet. They just extended an invitation this morning. Ill keep\nyou posted.\n5\nYen Chang\nYouth Smoking Prevention\n(917) 063-3554"
+}

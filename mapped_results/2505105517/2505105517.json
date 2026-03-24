@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2505105517.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Rcininghaus. Wolf"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Additional Forms for SRRC Discussion",
+    "date_sent": "",
+    "summary": "Valerie King shares additional forms and an updated agenda for an SRRC meeting and offers assistance if documents cannot be accessed. The message is logistical.",
+    "body_preview": "Additional Forms for SRRC Discussion\nSent:\n6/15/00 1:24 PM\nDear Wolf.\nImportance:\nHigh\nAltached please find additional documents that will be discussed during today's SRRC meeting. Also attached is an updated\nagenda.\nIf you have dificulty accessing any of the documents, please ask Joy Bugg to fax yo",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Valerie King",
+        "Wolf Reininghaus"
+      ],
+      "ORG": [
+        "SRRC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting documents"
+      ]
+    },
+    "action_items": [
+      "find additional documents that will be discussed during today's SRRC meeting",
+      "ask Joy Bugg to fax you a set"
+    ],
+    "attachments": [
+      "an updated"
+    ],
+    "mentioned_dates": [
+      "6/15/00"
+    ]
+  },
+  "raw_text": "Additional Forms for SRRC Discussion\nPage 1 of 1\n\u00d7\n:\n?\n2505105517\nC16se\nFrem:\nKing. Valerie A.\nTo:\nRcininghaus. Wolf\nCe:\nViol. Brigitte; Bugg, Joy J.\nSubject:\nAdditional Forms for SRRC Discussion\nSent:\n6/15/00 1:24 PM\nDear Wolf.\nImportance:\nHigh\nAltached please find additional documents that will be discussed during today's SRRC meeting. Also attached is an updated\nagenda.\nIf you have dificulty accessing any of the documents, please ask Joy Bugg to fax you a set.\nTalk to you shortly.\nRegards.\nValerie\nRevised 0615 SRRC Agenda Draft.doc draff dist.docSAB Summary_Reviews.doco6-14Revised Form.doc IsRRC\nDecision Form.doc"
+}

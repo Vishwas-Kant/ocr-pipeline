@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2083648056b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Balgley",
+      "Annemarie"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "David Bone sends a PDF file related to YSP duratrans materials to Annemarie Balgley. The email is brief and confirms delivery. It reflects communication.",
+    "body_preview": "Balgley, Annemarie\nSublect:\nRE:ysp duratrans\n(See attached file:YSP_dtrn.pdf)\nHere's your PDF. Hope all\"s well\nDavid",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "David Bone",
+        "Annemarie Balgley"
+      ],
+      "ORG": [
+        "Landor"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Duratrans PDF"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "file:YSP_dtrn"
+    ],
+    "mentioned_dates": [
+      "October 06, 2000"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nDAVID_BONE@nyc.landor.com[SMTP:DAVID_BONE@nyc.landor.com]\nSent:\nFriday.October 06, 2000 11:45 AM\nTo:\nBalgley, Annemarie\nSublect:\nRE:ysp duratrans\n(See attached file:YSP_dtrn.pdf)\nHere's your PDF. Hope all\"s well\nDavid"
+}

@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085778365a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Schoelkopf, Constantin",
+    "sender_email": "",
+    "recipient_name": [
+      "Berlind",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "We the People",
+    "date_sent": "",
+    "summary": "Constantin Schoelkopf follows up with Mark Berlind regarding progress on a topic referred to as 'We the People'. The message is brief.",
+    "body_preview": "Mark,\nJust wondoring whether this has been given some thought.\nC.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Constantin Schoelkopf",
+        "Mark Berlind"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "We the People topic"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 04, 2001"
+    ]
+  },
+  "raw_text": "-----Oriqinal Messaqe---\nFrom: Schoelkopf, Constantin\nSent: Thursday, October 04, 2001 1:47 PM\nTo: Berlind, Mark\nSubject: We the People\nMark,\nJust wondoring whether this has been given some thought.\nC."
+}

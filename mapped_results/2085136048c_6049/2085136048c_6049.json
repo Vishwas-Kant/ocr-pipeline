@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085136048c_6049.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "PORSCHA_WILLIAMS@nyc.bm.cOm",
+    "recipient_name": [],
+    "recipient_email": [
+      "Karen.Chalkin@penusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FMI Show Report and NACS FYI",
+    "date_sent": "",
+    "summary": "Porscha Williams shares an FMI show report and mentions attending an upcoming NACS planning meeting. She plans to provide recommendations after gathering more details.",
+    "body_preview": "FMI Show Report and NACS FYI\n(See attached file: conferencereport.dot)\nHello, Karen:\nHope the trip to San Antonio went well. Attached is the show report for\nFMI. Additionally, I wanted to give you a heads up that I wil be attending\nthe planning meeting for the NACS show on June 13. I will prepare a",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Porscha Williams",
+        "Karen Chaikin"
+      ],
+      "ORG": [
+        "Burson-Marsteller"
+      ],
+      "GPE": [
+        "San Antonio"
+      ],
+      "PRODUCT": [
+        "FMI show report",
+        "NACS planning"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "file: conferencereport",
+      "the show report for"
+    ],
+    "mentioned_dates": [
+      "June 12, 2001"
+    ]
+  },
+  "raw_text": "Original Mossago\nFrom:\nPORSCHA_WILLIAMS@nyc.bm.cOm [SMTP:PORSCHA_WILLIAMS@nyc.bm.cOm]\nSent:\nTuesday, June 12, 2001 10:28 AM\nTo:\nKaren.Chalkin@penusa.com\nSubject:\nFMI Show Report and NACS FYI\n(See attached file: conferencereport.dot)\nHello, Karen:\nHope the trip to San Antonio went well. Attached is the show report for\nFMI. Additionally, I wanted to give you a heads up that I wil be attending\nthe planning meeting for the NACS show on June 13. I will prepare a\nrecommendation for you once I have the details of that show.\n28"
+}

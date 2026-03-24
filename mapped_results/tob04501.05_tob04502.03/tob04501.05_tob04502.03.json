@@ -1,0 +1,44 @@
+{
+  "file_path": "data/advertisement/tob04501.05_tob04502.03.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "CIGRE",
+    "product": "Cigarette Control",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0104869"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "MONTANA",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "timn",
+      "confidential",
+      "mnneoao",
+      "cigarette",
+      "controversy"
+    ],
+    "summary": "The controversy surrounding the cigarette control debate.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "TOM"
+      ],
+      "ORG": [
+        "CIGRE"
+      ],
+      "GPE": [
+        "MONTANA"
+      ],
+      "PRODUCT": [
+        "Cigarette Control"
+      ]
+    }
+  },
+  "raw_text": "TIMN 0104869\nCONFIDENTIAL:\nMNNeOAO\nT080106\nTHE CIGARETTE CONTROVERSY"
+}

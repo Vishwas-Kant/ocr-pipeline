@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085760916.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel. John",
+    "sender_email": "",
+    "recipient_name": [
+      "Reed",
+      "Tom; Gimbel",
+      "Tod; Fisher",
+      "Scott; Inmann",
+      "Pam"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Tumer",
+      "Henry; Lattanzio",
+      "Ted"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: District Director Presentations",
+    "date_sent": "",
+    "summary": "John Hoel reminds colleagues of previous discussions related to district director presentations. The message is brief and directive.",
+    "body_preview": "RE: District Director Presentations\nImportance:\nHigh\nRemember back to the DD conference calls when this was discussed.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Tom Reed",
+        "Tod Gimbel",
+        "Scott Fisher"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "District presentations"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "April 20, 2001"
+    ]
+  },
+  "raw_text": "2085760916\nHoel, John\nFrom:\nHoel. John\nSent:\nFriday. April 20, 2001 11:00 AM\nTo:\nReed, Tom; Gimbel, Tod; Fisher, Scott; Inmann, Pam\nCc:\nTumer, Henry; Lattanzio, Ted\nSubject:\nRE: District Director Presentations\nImportance:\nHigh\nRemember back to the DD conference calls when this was discussed."
+}

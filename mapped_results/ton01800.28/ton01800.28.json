@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/ton01800.28.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Philippa Morris Media",
+    "product": "sports",
+    "tagline": "American sports in play.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0536906"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "American Smoker",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "smokers",
+      "million",
+      "america",
+      "one",
+      "year",
+      "have",
+      "least",
+      "pro",
+      "game",
+      "american"
+    ],
+    "summary": "America's smokers attend enough sporting events annually to fill the Astrodome 3200 times.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Philip Morris",
+        "Timn319388"
+      ],
+      "ORG": [
+        "Philippa Morris Media"
+      ],
+      "GPE": [
+        "American Smoker"
+      ],
+      "PRODUCT": [
+        "sports"
+      ]
+    }
+  },
+  "raw_text": "America's smokers\nattend enough sporting\nevents each year to fill\nthe Astrodome\n3200 times.\nSmokers are some of America's\nM\nmost avid soorts fans!lr\nthe past year, 3 million\nhave gone to at least one\npro basketbail game.\n5 million have counted\ntouchdowns at one or more pro football games.\nand 5.5 million attended at least one oro\nbaseball game. Smokers keep the business of\nAmerican sports in play.\nThe American Smoker\nan economic force.\nPHILIP MORRIS\nTIMN319388\nPresented by Philip Morris Magazine in the interest of America's 55.8 million smokers.\nS3uceranzaon\nTIFL0536906"
+}

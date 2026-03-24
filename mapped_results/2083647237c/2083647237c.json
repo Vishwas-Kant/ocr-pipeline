@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2083647237c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Schnelder, Eleen S.",
+    "sender_email": "",
+    "recipient_name": [
+      "Balgley",
+      "Annemarle"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Hannah",
+      "Robin"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Expense reports for full-year Intern status",
+    "date_sent": "",
+    "summary": "Eileen Schneider advises completing a standard expense report for intern-related costs and suggests consulting team members for guidance. The email reflects administrative support.",
+    "body_preview": "RE: Expense reports for full-year Intern status\nWelcome back!!!\nMy best bet would be just to complete a regular expense report that employees complete and just make sure the\nappropriate cost center is on it. Someone is the YSP group should be able to get you an on-line version and walk you\nthrough i",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eileen Schneider",
+        "Robin Hannah"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Expense Report"
+      ]
+    },
+    "action_items": [
+      "let us know if this is correct"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 06, 2000"
+    ]
+  },
+  "raw_text": "-Oginal Message\nFrom:\nSchnelder, Eleen S.\nSent:\nThursday, July 06, 2000 11:11 AM\nTo:\nBalgley, Annemarle\nCc:\nHannah, Robin\nSubject:\nRE: Expense reports for full-year Intern status\nWelcome back!!!\nMy best bet would be just to complete a regular expense report that employees complete and just make sure the\nappropriate cost center is on it. Someone is the YSP group should be able to get you an on-line version and walk you\nthrough it.\nRobin- Can you let us know if this is correct?\nEileen"
+}

@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2083647143c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "cnardi@workinamerica.org",
+    "recipient_name": [],
+    "recipient_email": [
+      "Annemarie.Balgley@pmusa.oom"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "TPC Blnders",
+    "date_sent": "",
+    "summary": "Carol Nardi provides an update on delayed shipment of TPC binders for youth programs and shares expected delivery timelines. The email reflects logistics coordination.",
+    "body_preview": "TPC Blnders\nAnnemarie:\nJust an update on the TPC binders for 10-15 year olds. There has been a\ndelay with the printer but we should be receiving the binders on Friday,\nJuly 21. We plan on sending them to you probably by the end of next week.\nCarol\n106",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carol Nardi"
+      ],
+      "ORG": [
+        "Work in America"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "TPC Binders"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 19, 2006"
+    ]
+  },
+  "raw_text": "Original Message-.\nFrom:\nCarol Nardi [SMTP:cnardi@workinamerica.org]\nSent:\nWednesday, July 19, 2006 1:54 PM\nTo:\nAnnemarie.Balgley@pmusa.oom\nSubject:\nTPC Blnders\nAnnemarie:\nJust an update on the TPC binders for 10-15 year olds. There has been a\ndelay with the printer but we should be receiving the binders on Friday,\nJuly 21. We plan on sending them to you probably by the end of next week.\nCarol\n106"
+}

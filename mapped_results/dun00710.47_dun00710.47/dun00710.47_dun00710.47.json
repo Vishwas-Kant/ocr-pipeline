@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/dun00710.47_dun00710.47.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Institute",
+    "product": "typography",
+    "tagline": "Bencfts popular corporations.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0014732"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "top bullding special",
+    "cta": [
+      "subscribe"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "considerate",
+      "provide",
+      "section",
+      "top",
+      "special",
+      "typography",
+      "customers",
+      "says",
+      "closed",
+      "pronunclatlon"
+    ],
+    "summary": "The company offers promotional materials such as letters, newsletters, and posters.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "employees"
+      ],
+      "ORG": [
+        "Institute"
+      ],
+      "GPE": [
+        "top bullding special"
+      ],
+      "PRODUCT": [
+        "typography"
+      ]
+    }
+  },
+  "raw_text": "To 20% of\nyour customers,\nit says, \"closed\n66\nPronunclatlon diviston frequently for\nAnswers reader charges soliciting, A\ndistinguish. Secretaries upon gradual.\npresidents colurmns goals future are\nhaphazard in acceptabke estabished.\nquestions fit the necessary\nConsiderate afim provide section\nSincerely to respond employees a\ntypographer you top Bullding special\ndesigned to recharge Fowerbecause\npewsletters and cvents subscribe give\nroom equal drme aftention. Custom\nEagle. with functional asphalt is often\nphotographs moments shower\nanniversarles. as were results.\nCorering attention typography all\nPleasing typography nevsletter\ncranes shouing signals in element.\ncharm a carpet change times\nTOBACCO\nConsiderate airm provide\nmonths ifpromotions section.\nINSTITUTE\nfor sections typographers you\nBencfts popular corporations.\ntop bulldings a special ncws.\nTIDN0014732"
+}

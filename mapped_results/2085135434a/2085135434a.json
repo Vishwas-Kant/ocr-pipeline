@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085135434a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Oygan",
+      "Tom; Austin",
+      "Tim L; Chaikin",
+      "Karen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Kimberly Estrada informs recipients that a scheduled meeting has been postponed due to unforeseen circumstances and will follow up individually.",
+    "body_preview": "Oygan, Tom; Austin, Tim L; Chaikin, Karen\nSubjoct:\nno call\nImportance:\nHigh\nSomething came up. Have to postpone our meeting. Wil get with each of you one on one.\nKimberly Estrada\nSales Merchandising - Retail Leaders\n(917)663-3294",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kimberly Estrada",
+        "Tom Oygan",
+        "Tim Austin",
+        "Karen Chaikin"
+      ],
+      "ORG": [
+        "Sales Merchandising"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 15, 2001"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nEstrada, Kimberly C.\nSent:\nMonday, October 15, 2001 4:10 PM\nTo:\nOygan, Tom; Austin, Tim L; Chaikin, Karen\nSubjoct:\nno call\nImportance:\nHigh\nSomething came up. Have to postpone our meeting. Wil get with each of you one on one.\nKimberly Estrada\nSales Merchandising - Retail Leaders\n(917)663-3294"
+}

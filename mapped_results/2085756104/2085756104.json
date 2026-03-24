@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085756104.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Thursday",
+      "January 10",
+      "2002 10:45 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Davis",
+      "Brandie; Berlind",
+      "Mark"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Pabst, Joanne",
+    "date_sent": "",
+    "summary": "John Hoel shares details for an SGA meeting, specifying the time as 4:00 PM and including relevant participants. The message is brief and logistical.",
+    "body_preview": "Pabst, Joanne\nRE: SGA Meeting\n4:00pm",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Joanne Pabst",
+        "Brandie Davis",
+        "Mark Berlind"
+      ],
+      "ORG": [
+        "SGA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "SGA meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 10, 2002"
+    ]
+  },
+  "raw_text": "2085756104\nHoel, John\nFrom:\nSent:\nHoei, John\nTo:\nThursday, January 10, 2002 10:45 AM\nCc:\nDavis, Brandie; Berlind, Mark\nSubject:\nPabst, Joanne\nRE: SGA Meeting\n4:00pm"
+}

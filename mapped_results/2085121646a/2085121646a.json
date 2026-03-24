@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085121646a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Tuesday",
+      "October 30",
+      "2001 9:22 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "4-H",
+    "date_sent": "",
+    "summary": "Henry Fernandez informs Eric Ostern that Susan is unavailable and provides her contact number. He mentions leaving a message requesting her to call back.",
+    "body_preview": "4-H\nSusan is out today.\nHer direct line is 301-961-2908\nI left a message asking her to call you.\nHenry L. Fernandez, Ed.D.\nYouth Smolcing Prevention\nPhilip Morris USA\n120 Park Avenue; Suite 100-4\nNewYork, NY 10017\nPh. (917) 663-3695\nFax (917) 663-0449\n46",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Eric Ostern",
+        "Susan"
+      ],
+      "ORG": [
+        "Philip Morris USA"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 30, 2001"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nFernandez, Henry L.\nSent:\nTo:\nTuesday, October 30, 2001 9:22 AM\nOstern, Eric\nSubject:\n4-H\nSusan is out today.\nHer direct line is 301-961-2908\nI left a message asking her to call you.\nHenry L. Fernandez, Ed.D.\nYouth Smolcing Prevention\nPhilip Morris USA\n120 Park Avenue; Suite 100-4\nNewYork, NY 10017\nPh. (917) 663-3695\nFax (917) 663-0449\n46"
+}

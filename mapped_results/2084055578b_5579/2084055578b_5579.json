@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2084055578b_5579.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Femandez",
+      "Henry L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Re: Greetings",
+    "date_sent": "",
+    "summary": "Caroline Wong informs Henry Fernandez that materials are nearly complete and will be shared soon. She also references a prior meeting in New Orleans. The email reflects coordination.",
+    "body_preview": "Re: Greetings\nGood Moming Henry.\nWe are putting the finishing touches to both as we speak. We should be\nprepared to send it to you later this week.\nDid your colleague tell you that we met in New Orleans?\nHope all is well with you, and your holiday preparation isn't too hectic.\nCarolineAt 08:34 PM 12",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Caroline Wong",
+        "Henry Fernandez"
+      ],
+      "ORG": [
+        "University of Pennsylvania"
+      ],
+      "GPE": [
+        "New Orleans"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 12, 2000",
+      "12/11/00"
+    ]
+  },
+  "raw_text": "Original MessageFrom:\nCaroline Wong [SMTP:cwong@ssw.upenn.edu]\nSent:\nTuesday, December 12, 2000 5:44 AM\nTo:\nFemandez, Henry L.\nSubject:\nRe: Greetings\nGood Moming Henry.\nWe are putting the finishing touches to both as we speak. We should be\nprepared to send it to you later this week.\nDid your colleague tell you that we met in New Orleans?\nHope all is well with you, and your holiday preparation isn't too hectic.\nCarolineAt 08:34 PM 12/11/00-0500, you wrote:\n820"
+}

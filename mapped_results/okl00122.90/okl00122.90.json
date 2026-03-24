@@ -1,0 +1,55 @@
+{
+  "file_path": "data/advertisement/okl00122.90.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tobacco Company",
+    "product": "Underage Smoking",
+    "tagline": "Why? Very simply, we do not want our products.",
+    "offer": "coupon today",
+    "discount": [
+      "coupon today"
+    ],
+    "price": [],
+    "contact_phone": [
+      "0002390"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Tobacco Industry",
+    "cta": [
+      "sign up"
+    ],
+    "valid_until": [
+      "86/12/92"
+    ],
+    "keywords": [
+      "law",
+      "not",
+      "products",
+      "sold",
+      "more",
+      "send",
+      "help",
+      "state",
+      "please",
+      "sth"
+    ],
+    "summary": "Prominent tobacco company warns about underage smoking.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "employee"
+      ],
+      "ORG": [
+        "Tobacco Company"
+      ],
+      "GPE": [
+        "Tobacco Industry"
+      ],
+      "PRODUCT": [
+        "Underage Smoking"
+      ]
+    }
+  },
+  "raw_text": "86/12/92\n13:38\n6a2\nIT'STH\nLAW\nWE DO NOT SELL\nTOBACCO PRODUCTS\nTO PERSONS UNDER 18\nThe totacco lndusuy Is oommltted to soelng thls\nWorking with natlonal, stale and local proups, the\nslpn promlnenthy displayed tlhiroughout tiie nalon\nlobacco industry's goal is to havo tnis signape\nwherever cigareltes are sold.\ndispiayed wnerover clgarettes are sold. To laarn more\nWhy? Very simply, we do not want our products.\nabout't's tne Law,\"return the coupon today. We'n\nIntne hands of young peopis. We never have. We\nsend you ths matorial you nced to get this program in\nnover wE.\nyouresiablshnant.\nUsing storefronl, window and point-of-purchaso\ndlsplays, inis slgn wil help yuu cdemonstrate thal you\nobsanve state aws proilblting tobaoco sales to\nTae Tooacco Inetltuto\nSIGN UP NOW\nmlnors.\nTips to help employoes vertty ape snd deal\nP.0.B0x41169\nwfth cuslpmers are zlso available for your use.\nWaahinpton, DC 20018\n1\nPLEASE SEND ME MORE INFORNATION\nON THE\"IT'S THE LAW\"PAOORAM\nPlease Print\nNAME\nADDAESS\nCITY.\nTQBACCOINSTITUTE\nSTATE\nNE\nZP\n..Bx11169,Wasling1on.DC2001A\nTIMN 206374\nTIOK 0002390"
+}

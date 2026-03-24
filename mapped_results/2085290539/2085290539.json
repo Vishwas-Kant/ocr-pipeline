@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085290539.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Kriabaum. Stephen",
+    "sender_email": "",
+    "recipient_name": [
+      "Berlind",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: MSA Renegade Positions",
+    "date_sent": "",
+    "summary": "Stephen Krigbaum forwards concerns to Mark Berlind regarding MSA-related positions and potential legal challenges. He expresses frustration with the process and suggests discussing the matter further.",
+    "body_preview": "FW: MSA Renegade Positions\nMark:\nI assume you had access to a pieoe I had written on this at Jim's request in creating the attached - which wil be shoved\nup our butts in ongoing antitrust challenges to the MSA and in constitutional challenges to the model statute. Call me to\ndiscuss. This not a ques",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Stephen Krigbaum",
+        "Mark Berlind",
+        "Jim",
+        "Lindheim"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "MSA positions"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "- which wil be shoved"
+    ],
+    "mentioned_dates": [
+      "May 22, 2000"
+    ]
+  },
+  "raw_text": "2085290539\nBerlind, Mark\nFrom:\nKriabaum. Stephen\nSent:\nMonday. May 22, 2000 6:05 PM\nTo:\nBerlind, Mark\nSubject:\nFW: MSA Renegade Positions\nMark:\nI assume you had access to a pieoe I had written on this at Jim's request in creating the attached - which wil be shoved\nup our butts in ongoing antitrust challenges to the MSA and in constitutional challenges to the model statute. Call me to\ndiscuss. This not a question of Krigbaum \"not geting'what Lindheim wants and rm a litile disappointed in the process\nhere. ls there some lawyer shopping going on here? sjk."
+}

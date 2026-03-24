@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085798022a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Mitchell, Kathy A. (Research Center)",
+    "sender_email": "",
+    "recipient_name": [
+      "Solana",
+      "Ridk P."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: RE: Publlcation on AMP #8-02",
+    "date_sent": "",
+    "summary": "Kathy Mitchell asks Rick Solana to confirm whether a forwarded abstract can be considered final for publication. The message is brief.",
+    "body_preview": "FW: RE: Publlcation on AMP #8-02\nRickKevin has forwarded this abstract to me. Can we consider this to be the final\nversion?\nKathy\nPhone\n804-274-2429\nFax804-274-2160",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kathy Mitchell",
+        "Rick Solana"
+      ],
+      "ORG": [
+        "Research Center"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Publication abstract"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "-Original Message\nFrom:\nMitchell, Kathy A. (Research Center)\nSent:\nTuesday, Jarvuary 29, 2002 10:36 AM\nTo:\nSolana, Ridk P.\nSubject:\nFW: RE: Publlcation on AMP #8-02\nRickKevin has forwarded this abstract to me. Can we consider this to be the final\nversion?\nKathy\nPhone\n804-274-2429\nFax804-274-2160"
+}

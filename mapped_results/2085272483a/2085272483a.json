@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085272483a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Conrad, Nancy W.",
+    "sender_email": "",
+    "recipient_name": [
+      "Monday. Octcbor 29",
+      "2001 9:44 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Sampson, Siove F.",
+    "date_sent": "",
+    "summary": "Nancy Conrad requests assignment of an agency contact to coordinate Marlboro presentation materials for an upcoming meeting. The message focuses on coordination.",
+    "body_preview": "Sampson, Siove F.\nUpcorming Bible Board needs for Mariboro\nHi Denny - as you probably know, we have an upcoming Blble presentation that Suzanne will be giving on 11/14. Steve\nSampson has assigned a point person in hls team to coordinate the Marfboro requests to the agency for the boards.\nCould you a",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Nancy Conrad",
+        "Denny Grant",
+        "Steve Sampson"
+      ],
+      "ORG": [
+        "Leo Burnett"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Presentation boards"
+      ]
+    },
+    "action_items": [
+      "assign a point person at the agency and let Steve know"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "Octcbor 29, 2001"
+    ]
+  },
+  "raw_text": "-Original MessagoSent:\nFrom:\nConrad, Nancy W.\nTo:\nMonday. Octcbor 29, 2001 9:44 AM\nGrant, Denny (Leo Burnett)\nCc:\nSubject:\nSampson, Siove F.\nUpcorming Bible Board needs for Mariboro\nHi Denny - as you probably know, we have an upcoming Blble presentation that Suzanne will be giving on 11/14. Steve\nSampson has assigned a point person in hls team to coordinate the Marfboro requests to the agency for the boards.\nCould you assign a point person at the agency and let Steve know? Much thanks, talk to you soon.\nNancy\nSent from my BlackBerry Wireless Handheld.\n26"
+}

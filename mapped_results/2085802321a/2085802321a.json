@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085802321a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Solana",
+      "Rick P."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Beran",
+      "Dave R; Madures",
+      "Linda D. Mero",
+      "Elen: Kilculen",
+      "Karen A. (PU)"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Enza Lobosco confirms participation changes for a legislative conference call and notes a substitution for a colleague. The message is brief.",
+    "body_preview": "Beran, Dave R; Madures, Linda D. Mero, Elen: Kilculen,Karen A. (PU)\nSubjoct:\nRE: legislafive conf. call\nThanks Rick,\nfyi - Rick wil be sitting in for Dave for the Legislative conf. cal this Wed.",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Enza Lobosco",
+        "Rick Solana"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Conference call"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "..-Onigina! Mlessage--\nFron:\nLoboeco, Enza\nSent:\nMonday, Nowember 12, 2001 9r27 AM\nTo:\nSolana, Rick P.\nCc:\nBeran, Dave R; Madures, Linda D. Mero, Elen: Kilculen,Karen A. (PU)\nSubjoct:\nRE: legislafive conf. call\nThanks Rick,\nfyi - Rick wil be sitting in for Dave for the Legislative conf. cal this Wed."
+}

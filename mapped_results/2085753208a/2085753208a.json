@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085753208a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ryan, Thomas M",
+    "sender_email": "",
+    "recipient_name": [
+      "Hoel",
+      "John"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Soruggs",
+      "John; Tumer",
+      "Henry; McCormick",
+      "Brendan J."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:FDAOutreach",
+    "date_sent": "",
+    "summary": "Thomas Ryan acknowledges issues with an FDA outreach event and commits to improving future engagement strategies. The message is reflective.",
+    "body_preview": "RE:FDAOutreach\nJohn - Sorry that this was such a bad event. From all the information we had about this group, we thought it would be\na good opportunity. We will talk to Robb and our other consultants to make sure that we are using our time at similar\nevents in the most effective way possible. Thank",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Thomas Ryan",
+        "John Hoel",
+        "Gregory Wilson"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "FDA outreach event"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 28, 2001"
+    ]
+  },
+  "raw_text": "---Original Message---\nFrom:\nRyan, Thomas M\nSent:\nFriday, September 28, 2001 10:51 AM\nTo:\nHoel, John\nCc:\nSoruggs, John; Tumer, Henry; McCormick, Brendan J.\nSubject:\nRE:FDAOutreach\nJohn - Sorry that this was such a bad event. From all the information we had about this group, we thought it would be\na good opportunity. We will talk to Robb and our other consultants to make sure that we are using our time at similar\nevents in the most effective way possible. Thank you for your continued wilingness to participate in these meetings."
+}

@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085052788.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "-Original Message",
+    "sender_email": "",
+    "recipient_name": [
+      "Thursday",
+      "October 25",
+      "2001 2:25 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Hopkins Hadel",
+      "Linda L."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Youth Smoking Cessation possibiity Iin CT",
+    "date_sent": "",
+    "summary": "Henry Fernandez discusses a proposal for a youth smoking cessation program in Connecticut and evaluates the potential benefits of supporting it. He suggests setting parameters for consideration. The email reflects strategic planning.",
+    "body_preview": "Youth Smoking Cessation possibiity Iin CT\nHeaith way. a consortium of community-based organizations that provide health services and prevention programs in\nBridgeport, CT, approached YSP to explore how PM might award the group a grant. Among the members of the\norganization is the B&.GC of Bridgeport",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Carolyn Levy"
+      ],
+      "ORG": [
+        "Philip Morris",
+        "Health Way"
+      ],
+      "GPE": [
+        "Connecticut",
+        "Bridgeport"
+      ],
+      "PRODUCT": [
+        "Smoking Cessation Program"
+      ]
+    },
+    "action_items": [
+      "like to meet with the representatives of the group"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 25, 2001"
+    ]
+  },
+  "raw_text": "From:\n-Original Message\nSent:\nFemandez. Henry L.\nTo:\nThursday, October 25, 2001 2:25 PM\nLevy, Carolyn J.\n2085052788\nCc:\nHopkins Hadel, Linda L.\nSubject:\nYouth Smoking Cessation possibiity Iin CT\nHeaith way. a consortium of community-based organizations that provide health services and prevention programs in\nBridgeport, CT, approached YSP to explore how PM might award the group a grant. Among the members of the\norganization is the B&.GC of Bridgeport.\nWhat interests me most about this possibiity is that it is a group of health service providers that approached PM, and\nare wiling to take a grant. The member organizations provide myriad services, such as mental health counseling.\npregnancy prevention, etc. However, I was asked if PM would help them run a youth smoking cessation initiative.\nWould we consider a proposal from Health Way to run a youth smoking cessation program?\nIf we gave them some parameters--such as using a research-based program that has proven cessation for over 30%\nof treatment group six months after intervention ends--I think we should entertain a proposal. Thoughts? Would you\nlike to meet with the representatives of the group?\nHenry\nEenry L. Fernandez, Ed.D\nYouth Smoking Prevention\nPhilip Momis USA\n120 Park Avenue; Suite 100-4\nNewYork, NY 10017\nPh.(917)663-3695\nFax (917) 663-0449\n1"
+}

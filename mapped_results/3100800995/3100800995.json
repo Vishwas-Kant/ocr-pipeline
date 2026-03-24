@@ -1,0 +1,30 @@
+{
+  "file_path": "data/email/3100800995.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains corrupted text and cannot be interpreted meaningfully.",
+    "body_preview": "PLNEeI1\nVan.Exkxe00-C>u\nFC\n2\nPeilu AneIsL\n1aTeD\nVAIeLzCEbnZ5\nUd7.2cmx2000-eCu\nO\nFaeoiTeD\nFDP\nSelx1\nYALos, LzP; Ck, Zra: 2\nFEAP\ner, attacnctcr your revewiicu picpcsacrcwt1h toDsEstory>Jchn\n3 edkael. Th versis ra'ects exdensewcr w:\" Zsre Giooe, asha \"es hdoe:.s\nB edel. Thivensi2rects exdens vewcr w:Ze",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "PLNEeI1\nVan.Exkxe00-C>u\nFC\n2\nPeilu AneIsL\n1aTeD\nVAIeLzCEbnZ5\nUd7.2cmx2000-eCu\nO\nFaeoiTeD\nFDP\nSelx1\nYALos, LzP; Ck, Zra: 2\nFEAP\ner, attacnctcr your revewiicu picpcsacrcwt1h toDsEstory>Jchn\n3 edkael. Th versis ra'ects exdensewcr w:\" Zsre Giooe, asha \"es hdoe:.s\nB edel. Thivensi2rects exdens vewcr w:Zere Giooe. ashaaa hdo:.a\nTer, attao1sc fcr your nev ewis cur picpcsa 'cr cw to 3 sdh the D5E story Jctn\nsaner r.2e osespops\nT-srks, Zanb/l)\nrarcw ou:us and oser er.oulse ro e to the tae oooeed spo+esposovs\n(T-srks,Zanaf)\neasel:eknow wha:ou thi1Na=l step aaou aneco-cr2:e,is x meet\nPeasels: -ekanoxvs:ou lhinNa-1 sep. =cu aneco-crake,isc meet\n: Jene Lawis:er do : s for broadyrov cw\nw:Jno Laais:erdv:slo broadsrov cw\n2ATEM\nLnF, r \u2212W.\n2d\nCe:+.V.\nHern\nKi: Furin\naliomm,Kchmon\n480427+\u00b7621\nan\neatRvh non\n04274-6623\nP30:0\n3"
+}

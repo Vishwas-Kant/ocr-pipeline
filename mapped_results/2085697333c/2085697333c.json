@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085697333c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Daragan, Karen M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Chaikin",
+      "Karen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: NYU proposal-Admin charge",
+    "date_sent": "",
+    "summary": "Karen M. Daragan replies to Karen Chaikin regarding an NYU proposal. She indicates agreement if others approve and advises not to wait for her input.",
+    "body_preview": "RE: NYU proposal-Admin charge\nno don't wait for me if good with cjl, good with me.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen M. Daragan",
+        "Karen Chaikin"
+      ],
+      "ORG": [
+        "NYU"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 21, 2001"
+    ]
+  },
+  "raw_text": "Daragan, Karen M.\nFrom:\nDaragan, Karen M.\nSent:\nWednesday, February 21, 2001 3:12 PM\nTo:\nChaikin, Karen\nSubject:\nRE: NYU proposal-Admin charge\nno don't wait for me if good with cjl, good with me."
+}

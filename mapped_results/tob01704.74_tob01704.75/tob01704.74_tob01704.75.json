@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob01704.74_tob01704.75.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "family psychologist",
+    "product": "strategies",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0040716"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "teenagers",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "say",
+      "can",
+      "saying",
+      "parents",
+      "teenagers",
+      "friends",
+      "psychologist",
+      "doctor",
+      "desk",
+      "why"
+    ],
+    "summary": "A family psychologist discusses strategies for helping teenagers say 'no' to peer pressure.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "parents"
+      ],
+      "ORG": [
+        "family psychologist"
+      ],
+      "GPE": [
+        "teenagers"
+      ],
+      "PRODUCT": [
+        "strategies"
+      ]
+    }
+  },
+  "raw_text": "Capital Communication\nStrategies\nCONFIDENTIAL:\nCllent:\n\"Helping Youth Say No\"\nMINNESOTATOBACCO LITIGATICN\nTitle:\n\"Saying No\" 303\nLength:\n:60\nVlsual:\nVolce:\nPsychologist:\nDoctor at desk\nAs a family psychologist, parents\nask me why teenagers have trouble\nsaying no to their peers.\nSometimes teens want to say \"no\" to\nthings like smoking or drinking or\npremarital sex, but they aren't\nsure how'to do it and keep their\nfriends.\nHere\nare some ideas that can help:\nCutaway to shots of:\nTalk with your teens about how peer\nParents with teenagei:s\npressure really works. Friends may\neven be relieved if someone has the\ncourage to say \"no\" and explain\nwhy.\nTeenagers together, i.n small groups\nTalk about qualities that make a\nand 2 person gxoups\nleader.\nYou can become a bigger\nperson by making your own decision\n\u4e00\nand sticking to it.\nFinally, discuss ways of saying\n\"no.\"\nUse humor to shift the\nCutback to Doctor at desk\nspotlight.\nSuggest alternatives to\nlet friends know you still want to\nbe with them.\nParents can't force teenagers to\nsay no.\nBut you can help them make\nthe right decision for themselves.\nTIMN0040716"
+}

@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085793667.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "TKOBAYAS",
+    "sender_email": "",
+    "recipient_name": [
+      "EESCALER--VUS0212A Andreas Gembler"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "DDANGOOR-VUS0212A David Dangoor"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "JAPAN WEEKLY HIGHILIGHTS - W/E MAY 7, 1997",
+    "date_sent": "",
+    "summary": "A forwarded message shares weekly highlights related to Japan operations among multiple recipients. The message is informational.",
+    "body_preview": "",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Thomas Kobayashi"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Japan"
+      ],
+      "PRODUCT": [
+        "Weekly highlights"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "MAY 7, 1997",
+      "05/09/97"
+    ]
+  },
+  "raw_text": "*** Forwarding note from TKOBAYAS--VAU0002A 05/09/97 18:19 ***\nTo: EESCALER--VUS0212A Andreas Gembler\ncc: DDANGOOR-VUS0212A David Dangoor\nDDAVIES -VCH0021A David Davies\nEISCOMM --VUS0212A EIS\nGBIBLE --VUS0212A Bible,Geoffrey\nHGOLDBER--VAU0002A HENRY GOLDBERG JKUNZ -VCH0021A jean-Claude Kunz\nLCAMILLE--VUS0212A Camilleri,Louis\nPEUCKERL--PMCUSNYPeuckert,Lauro\nPHENDRYS--VCH0O21A Hendrys,Paul\nMCVICKER--PMCUSNY McVicker, Robert\nDCRAFT --VUS0212A RAYSNOW\nTKEARNS--VUSO212A Thomas Kearns\nTLINDON--VUS0212A Lindon.Tim\nWTHOMA -VCHOO21A Walter Thoma\nDSTARK -VUS0212A William H. Webb\nDCUMMING--VUS0212A Don Cummings\nDDEVTTRE--VUS0212A Devitre,Dinyar\nJKRAMER --VUS0212A John Kramer\nJMUNRO2--VUS0212A JuanMunro\nMGOLDBER-VUS0212A Goldberg,Marc\nPBARNES VAU0002A PeterBarmes\nPSCHREER--VUS0212A Peter Schreer\nSPARRISH--VUS0212A Parrish,Steven\nFrom: TKOBAYAS\nSubject: JAPAN WEEKLY HIGHILIGHTS - W/E MAY 7, 1997"
+}

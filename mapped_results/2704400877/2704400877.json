@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2704400877.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hilary Cooke [Hilary_Cooke@cni,leobumett.com]",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Loren.L.Kelley@omusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Fwd: 1-800-MARLBORO Letter-Keylines",
+    "date_sent": "",
+    "summary": "Hilary Cooke forwards communication regarding a Marlboro campaign letter and notes follow-up actions. The message is brief.",
+    "body_preview": "Fwd: 1-800-MARLBORO Letter-Keylines\nFwd:\n)-MARLBORD Letter\nHi,\n1 will check with Sejal on this end. Hilary",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Hilary Cooke"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Campaign letter"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 16, 2001"
+    ]
+  },
+  "raw_text": "From:\nHilary Cooke [Hilary_Cooke@cni,leobumett.com]\nSent:\nFriday. March 16, 2001 11:58 AM\nTo:\nLoren.L.Kelley@omusa.com\nSubject:\nFwd: 1-800-MARLBORO Letter-Keylines\nFwd:\n)-MARLBORD Letter\nHi,\n1 will check with Sejal on this end. Hilary"
+}

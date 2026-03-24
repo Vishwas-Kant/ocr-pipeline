@@ -1,0 +1,38 @@
+{
+  "file_path": "data/advertisement/2084511767_1768.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "NewYork",
+    "product": "new model",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "99\n2084511767"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "car dealership",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [],
+    "summary": "New York car dealership offers a special offer on a new model.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Carlton100"
+      ],
+      "ORG": [
+        "NewYork"
+      ],
+      "GPE": [
+        "car dealership"
+      ],
+      "PRODUCT": [
+        "new model"
+      ]
+    }
+  },
+  "raw_text": "CARLTON100#136\nNEWYORK6/14/99\n2084511767"
+}

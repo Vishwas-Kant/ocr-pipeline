@@ -1,0 +1,55 @@
+{
+  "file_path": "data/email/2085761195b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Mero",
+      "Ellen; Hanson",
+      "Terry D.; Sykes",
+      "Larry M.; Farriss",
+      "Mike A.: Holleran",
+      "Jack; Surgner",
+      "Brandt; Berlind",
+      "Mark; Beauchemin",
+      "Ed:"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Grant",
+      "Ellen; Desel",
+      "Paula; Keane",
+      "Denise"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Hill bilimessages \u2013 DRAFT #1",
+    "date_sent": "",
+    "summary": "Michael Pfeil suggests keeping a legislative issue focused on North Carolina while drafting messaging. The message is strategic.",
+    "body_preview": "RE: Hill bilimessages \u2013 DRAFT #1\nI have spoken to Steve and he suggests keeping the issue as specific to NC as we can.",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Michael Pfeil",
+        "Mark Berlind",
+        "Ed Beauchemin"
+      ],
+      "ORG": [],
+      "GPE": [
+        "North Carolina"
+      ],
+      "PRODUCT": [
+        "Legislative messaging"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 11, 2001"
+    ]
+  },
+  "raw_text": "20O\n-OriginalMessageFrom:\nPfeil, Michael E.\nSent:\nFriday, May 11, 2001 2:06 PM\nTo:\nMero, Ellen; Hanson, Terry D.; Sykes, Larry M.; Farriss, Mike A.: Holleran, Jack; Surgner, Brandt; Berlind, Mark; Beauchemin, Ed:\nHoel, John; Whidden, Roger; Farlow, Kimbertie J.\nCc:\nGrant, Ellen; Desel, Paula; Keane, Denise\nSubject:\nRE: Hill bilimessages \u2013 DRAFT #1\nI have spoken to Steve and he suggests keeping the issue as specific to NC as we can."
+}

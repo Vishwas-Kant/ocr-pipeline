@@ -1,0 +1,45 @@
+{
+  "file_path": "data/advertisement/2084512550_2551.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Camel LB/W#2814",
+    "product": "Weekly Alibi",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2814\n2084512550"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Albuquerque",
+    "cta": [],
+    "valid_until": [
+      "11/4/99"
+    ],
+    "keywords": [
+      "albuouerque",
+      "weekly",
+      "alibi",
+      "camel"
+    ],
+    "summary": "Weekly Alibi for Camel LB/W#2814",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Albuquerque"
+      ],
+      "ORG": [
+        "Camel LB/W#2814"
+      ],
+      "GPE": [
+        "Albuquerque"
+      ],
+      "PRODUCT": [
+        "Weekly Alibi"
+      ]
+    }
+  },
+  "raw_text": "11/4/99\nALBUOUERQUE, N.M\nWEEKLY ALIBI\nCAMEL LB/W#2814\n2084512550"
+}

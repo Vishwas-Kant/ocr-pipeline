@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085109545a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Hadel. Uinda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Hawai Trip",
+    "date_sent": "",
+    "summary": "Michael Carpenter discusses the possibility of arranging a meeting with the American Lung Association during a Hawaii trip. He asks if this would enable participation. The email reflects coordination.",
+    "body_preview": "RE: Hawai Trip\nWhat if I am able to set something up with ALA on this trip? Could you then make it out?",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Michael Carpenter",
+        "Linda Hopkins"
+      ],
+      "ORG": [
+        "American Lung Association"
+      ],
+      "GPE": [
+        "Hawaii"
+      ],
+      "PRODUCT": [
+        "Trip Meeting"
+      ]
+    },
+    "action_items": [
+      "then make it out"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 13, 2001"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nCarpenter, Michael\nSent:\nFriday, July 13, 2001 1:36 PM\nTo:\nHadel. Uinda L.\nSubject:\nRE: Hawai Trip\nWhat if I am able to set something up with ALA on this trip? Could you then make it out?"
+}

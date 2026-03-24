@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2084030316b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Cummings",
+      "Lewis M."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Kroos",
+      "James; Dorer",
+      "Hester L; Day",
+      "Jemy; Rozamus",
+      "Susan J.: Thomas",
+      "Les H.: Young. Bob (Cabamus): Lilly. Michael J.; Hayes."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Surveys",
+    "date_sent": "",
+    "summary": "Michelle Thomas forwards survey-related information to Lewis Cummings as requested. The email is brief and transactional. It reflects coordination.",
+    "body_preview": "FW: Surveys\nPer your request",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Michelle Thomas",
+        "Lewis Cummings"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Survey Data"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 03, 2000"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nThomas, Michelle\nSent:\nThursday, August 03, 2000 7:54 AM\nTo:\nCummings, Lewis M.\nCc:\nKroos, James; Dorer, Hester L; Day, Jemy; Rozamus, Susan J.: Thomas, Les H.: Young. Bob (Cabamus): Lilly. Michael J.; Hayes.\nKart E; Chaump, Joe; Herald, Earf N.: Forsmark, Frederick W.; Matthews, Ctay T.: Mitten, Bob; Mullins, Robert; Jones, Dick\nE; Green, Diano F.: Tobey, Becky A.\nSubject:\nFW: Surveys\nPer your request"
+}

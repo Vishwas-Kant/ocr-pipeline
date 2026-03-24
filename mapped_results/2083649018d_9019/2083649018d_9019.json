@@ -1,0 +1,32 @@
+{
+  "file_path": "data/email/2083649018d_9019.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains minimal information with only a sender name visible. No context or meaningful content is available. It appears incomplete.",
+    "body_preview": "2083649018D\nMerlo, Ellen\nFrorm:",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Ellen Merlo"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2083649018D\nMerlo, Ellen\nFrorm:"
+}

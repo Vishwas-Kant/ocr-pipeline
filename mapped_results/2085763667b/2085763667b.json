@@ -1,0 +1,54 @@
+{
+  "file_path": "data/email/2085763667b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Lattanzio, Ted",
+    "sender_email": "",
+    "recipient_name": [
+      "Laufer",
+      "David; FIsher",
+      "Soott; Gimbel",
+      "Tod; Inmann",
+      "Pam; Reed",
+      "Torn; Tumer",
+      "Henry"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Hoel",
+      "John"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Ted Lattanzio updates colleagues that SGA is organizing events for DLCC and DGA and will share a list soon. The message is operational.",
+    "body_preview": "Hoel, John\nSubjoct: RE: SCP and Dem. Convention\nSGA is doing events for DLCC and DGA. IIl put the list together on Friday and send to you and John Hoel",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Ted Lattanzio",
+        "David Laufer",
+        "Scott Fisher",
+        "Tod Gimbel"
+      ],
+      "ORG": [
+        "SGA",
+        "DLCC",
+        "DGA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Event planning"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 27, 2000"
+    ]
+  },
+  "raw_text": "Original Message\nFrom:\nLattanzio, Ted\nSent:\nThursday, July 27, 2000 5:54 PM\nTo:\nLaufer, David; FIsher, Soott; Gimbel, Tod; Inmann, Pam; Reed, Torn; Tumer, Henry\nCc:\nHoel, John\nSubjoct: RE: SCP and Dem. Convention\nSGA is doing events for DLCC and DGA. IIl put the list together on Friday and send to you and John Hoel"
+}

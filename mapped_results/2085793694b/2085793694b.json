@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085793694b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Bumley, Harold G.",
+    "sender_email": "",
+    "recipient_name": [
+      "Husser",
+      "Cart"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:CPO",
+    "date_sent": "",
+    "summary": "Harold Burnley asks whether he can forward a message regarding a CPO matter to another colleague. The message is brief.",
+    "body_preview": "RE:CPO\nCan I fonward this to Gary Ruth?\nHarold",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Harold Burnley",
+        "Cart Husser",
+        "Gary Ruth"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "CPO message"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 09, 2001"
+    ]
+  },
+  "raw_text": "Orilginal Message-.\nFrom:\nBumley, Harold G.\nSent:\nTuesday, October 09, 2001 5:01 PM\nTo:\nHusser, Cart\nSubject:\nRE:CPO\nCan I fonward this to Gary Ruth?\nHarold"
+}

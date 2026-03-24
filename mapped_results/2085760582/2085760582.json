@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085760582.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Monday",
+      "April 02",
+      "2001 12:48 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Parrish, Steve",
+    "date_sent": "",
+    "summary": "John Hoel suggests rotating annual shareholder meetings across different company headquarters to strengthen organizational unity. The message is strategic.",
+    "body_preview": "Parrish, Steve\nA thought\nSteve,\nI'm sure someone thought of this years ago, but why don't we have the annual shareholders'\nmeeting at a different operating company headquarters each year? It would emphasize the\nfamily of companies concept. Hope you're doing well.\nJohn\nTracking:\nReciplent\nRead\nParris",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Steve Parrish"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Shareholder meeting strategy"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "4/2/2001",
+      "April 02, 2001"
+    ]
+  },
+  "raw_text": "2085760582\nHoel, John\nFrom:\nSent:\nHoel, John\nTo:\nMonday, April 02, 2001 12:48 PM\nSubject:\nParrish, Steve\nA thought\nSteve,\nI'm sure someone thought of this years ago, but why don't we have the annual shareholders'\nmeeting at a different operating company headquarters each year? It would emphasize the\nfamily of companies concept. Hope you're doing well.\nJohn\nTracking:\nReciplent\nRead\nParrish, Steve\nRe3d: 4/2/2001 12:54 PM"
+}

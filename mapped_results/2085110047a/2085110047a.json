@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085110047a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "-Original Message--",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy",
+      "Carolyn J.; Hadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Denise Cohen provides an update on revisions to the YSP information kit and outlines next steps for review and group discussion. She coordinates timelines for completion. The email reflects planning.",
+    "body_preview": "Levy, Carolyn J.; Hadel, Linda L.\nSubjoct:\nInfo KGit\nI met with Veronica this morning to update the Communications section. I walked her through the strategy\nportion of the presentation I gave to the Sr. Team. Veronica has enough information to update the section\nwith al the new information, includi",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Denise Cohen",
+        "Carolyn Levy",
+        "Linda Hopkins"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Info Kit"
+      ]
+    },
+    "action_items": [
+      "let me know if you"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 23, 2001"
+    ]
+  },
+  "raw_text": "From:\n-Original Message--\nCohen, Denise A,\nSent:\nWednesday. May 23, 2001 10:39 AM\nTo:\nLevy, Carolyn J.; Hadel, Linda L.\nSubjoct:\nInfo KGit\nI met with Veronica this morning to update the Communications section. I walked her through the strategy\nportion of the presentation I gave to the Sr. Team. Veronica has enough information to update the section\nwith al the new information, including Carolyn's comments. I should have a revised section by the end of\nnext week, and rll review it immediately. I will send you two and legal copies simultaneously to save time.\nThe step after that is to meet as a group to discuss how to evolve the info kit. Please let me know if you\nhave any comments.Thanks.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085136174a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Hadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Triad Template",
+    "date_sent": "",
+    "summary": "Karen Chaikin forwards an email related to Triad\u2019s RFP to Linda Hopkins, referencing previous communication with Ginny. The message is brief and contextual.",
+    "body_preview": "FW: Triad Template\nLinda,\nHere's the second of 2 emails I sent to Ginny regarding Triad's RFP.\nKC\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Linda Hopkins Hadel",
+        "Virginia Murphy"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention",
+        "Triad"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Triad RFP"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 20, 2001"
+    ]
+  },
+  "raw_text": "Chaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nWednesday, June 20, 2001 5:52 PM\nTo:\nHadel, Linda L.\nSubject:\nFW: Triad Template\nLinda,\nHere's the second of 2 emails I sent to Ginny regarding Triad's RFP.\nKC\nYouth Smoking Prevention"
+}

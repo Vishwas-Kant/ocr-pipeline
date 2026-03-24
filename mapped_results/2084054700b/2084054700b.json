@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2084054700b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Fernandez, Henry L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Garcia",
+      "Rafael (NYO)"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Riggle",
+      "Robert A."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: IMPORTANT: San Antonio",
+    "date_sent": "",
+    "summary": "Henry Fernandez asks a colleague to include additional names as potential allies for an initiative related to San Antonio. The email reflects coordination.",
+    "body_preview": "RE: IMPORTANT: San Antonio\nRafael\nThrough this note, I am asking Rob to add these names to his list of possible allies. Below, I added the full name of the\norganization.\nhanks",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Rafael Garcia",
+        "Robert Riggle"
+      ],
+      "ORG": [],
+      "GPE": [
+        "San Antonio"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 30, 2000"
+    ]
+  },
+  "raw_text": "Fernandez, Henry L.\nFrom:\nFernandez, Henry L.\nSent:\nThursday, November 30, 2000 10:39 AM\nTo:\nGarcia, Rafael (NYO)\nCc:\nRiggle, Robert A.\nSubject:\nRE: IMPORTANT: San Antonio\nRafael\nThrough this note, I am asking Rob to add these names to his list of possible allies. Below, I added the full name of the\norganization.\nhanks"
+}

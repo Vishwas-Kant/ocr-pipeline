@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085764666c_4667.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "Dan@GUTHRIEMAYES.COM",
+    "recipient_name": [],
+    "recipient_email": [
+      "ed.beauchemin@pmmc.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "SGAC meeting",
+    "date_sent": "",
+    "summary": "Dan Hartlage follows up on attending SGAC meetings to stay informed on state government affairs and seeks confirmation on participation.",
+    "body_preview": "I wanted to follow-up on our conversation of about iwo weeks ago regarding GM/PR keeping up to speed on\nstate government affairs issues in general and on your priority issues in particular. During that discussion, we\ntalked about the SGAC meetings in November.\nDo you have any further thoughts/input",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Dan Hartlage",
+        "Ed Beauchemin"
+      ],
+      "ORG": [
+        "SGAC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "SGAC meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 13, 2000"
+    ]
+  },
+  "raw_text": "-Original Messagc---\nFrom: Dan Hartlage [mailto:Dan@GUTHRIEMAYES.COM]\nSent: Friday, October 13, 2000 5:35 PM\nTo: ed.beauchemin@pmmc.com\nSubject: SGAC meeting\nI wanted to follow-up on our conversation of about iwo weeks ago regarding GM/PR keeping up to speed on\nstate government affairs issues in general and on your priority issues in particular. During that discussion, we\ntalked about the SGAC meetings in November.\nDo you have any further thoughts/input on me altending those meetings? Just let me know if I should hold the\ndates.\n14"
+}

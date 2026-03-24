@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085136661a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Riggle",
+      "Robert A."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Parent Brochure Plan",
+    "date_sent": "",
+    "summary": "Karen Chaikin discusses handling media calls related to a Parent Brochure campaign and seeks guidance on routing such calls to media affairs. The message focuses on communication protocol.",
+    "body_preview": "Parent Brochure Plan\nRob,\nFurther to our plans to promote an 8oo# so that parents can call for a copy of the Parent Brochure,\nwe want to be sure that should the call agents receive a call from the media, that they transfer those\ncalls to PM media affairs. What number should we give the call agents?",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Robert Riggle"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention",
+        "PM Media Affairs"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Parent Brochure campaign"
+      ]
+    },
+    "action_items": [
+      "let me know"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 17, 2001"
+    ]
+  },
+  "raw_text": "Chaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nTuesday, July 17, 2001 5:29 PM\nTo:\nRiggle, Robert A.\nSubject:\nParent Brochure Plan\nRob,\nFurther to our plans to promote an 8oo# so that parents can call for a copy of the Parent Brochure,\nwe want to be sure that should the call agents receive a call from the media, that they transfer those\ncalls to PM media affairs. What number should we give the call agents? And, do you care whether\nthose calls are first announced by the call agent (they stay on the line and tell whomever at PM who\nanswers the phone that they have someone from the media on the line and that they are transferring\nthat person now to PM)?\nPlease let me know. thanks.\nKC\nYouth Smoking Prevention"
+}

@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2714900026.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Lipowicz, Peter J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Washington",
+      "Pamela"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Presentation etc.",
+    "date_sent": "",
+    "summary": "Peter Lipowicz shares presentation materials related to addiction consensus and discusses legal coordination for exposure studies. The message is technical and collaborative.",
+    "body_preview": "Presentation etc.\nDear Pamela,\nPlease forward the email below to Kevin. Sorry for the delay but my PC just got messed up\nBest regards,\nKohji Takada. WSA\nDear Kevin,\nRD&E Staff Meeting. July 27, 2001 on \"Addiction Consensus\":\nAttached for your information please find the currently existing slides on",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Peter Lipowicz",
+        "Kohji Takada"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Japan",
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Presentation"
+      ]
+    },
+    "action_items": [
+      "forward the email below to Kevin",
+      "find the currently existing slides on the above, as requested"
+    ],
+    "attachments": [
+      "for your information please find the currently existing slides on the above, as",
+      "near-final"
+    ],
+    "mentioned_dates": [
+      "July 27, 2001",
+      "July 24, 2001"
+    ]
+  },
+  "raw_text": "From:\nLipowicz, Peter J.\nSent:\nTuesday, July 24, 2001 4:43 PM\nTo:\nWashington, Pamela\nSubject:\nPresentation etc.\nDear Pamela,\nPlease forward the email below to Kevin. Sorry for the delay but my PC just got messed up\nBest regards,\nKohji Takada. WSA\nDear Kevin,\nRD&E Staff Meeting. July 27, 2001 on \"Addiction Consensus\":\nAttached for your information please find the currently existing slides on the above, as requested.\nThe \"team' on this consensus is planning to have a final meeting for the refinement of presentation on July 26, and the\nslides will be finalized by noon on July 26. The slides attached are near-final. but there might be some modifications.\ne.g. separating a slide into two, change in order for the presentation, and some wording.\nI carne to Richmond for this and was just informed that these require legal review.\nI apologize for the haste, but I really appreciate your understanding on the situation.\nExposure studies in Japan:\n\"Oasis exposure studies in Japan\" is being planned, with the protocol planned to be completed by the end of this year. I\nwould like to consult you on some legal matters on this. e.g.:\nI would like to ask you to develop confidentiality agreement to CROs for protocol developrment in a couple of weeks, if\npossible.\ni would also like to have your advice on what needs to be done to prepare contracts with CROs, e.g. who to contact in\nJapan etc.\nI would appreciate it if you could give me 30 min or so of your time in the afternoon of July 27 for this (I am flying back to\nJapan on July 28).\nWvith my apologies,\nBest regards,\nKohji\nAddictKevinJuly01.\nppt"
+}

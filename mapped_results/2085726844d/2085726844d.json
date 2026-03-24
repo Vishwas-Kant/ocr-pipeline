@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085726844d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Cohen",
+      "Denise A."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "YSP Ad Plan",
+    "date_sent": "",
+    "summary": "Michael Pfeil requests an update from Denise Cohen on the YSP advertising plan for Puerto Rico. The message is brief and informational.",
+    "body_preview": "YSP Ad Plan\nDenise, can you give me the latest update on the YSP advertising plan for Puerto Rico?\n194",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Michael Pfeil",
+        "Denise Cohen",
+        "Sandy Gutierrez"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [
+        "Puerto Rico"
+      ],
+      "PRODUCT": [
+        "YSP advertising plan"
+      ]
+    },
+    "action_items": [
+      "give me the latest update on the YSP advertising plan for Puerto Rico"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 24, 2001"
+    ]
+  },
+  "raw_text": "-Original MtessagoFrom:\nPfell, Michael E.\nSent:\nFricay. August 24, 2001 3:58 PM\nTo:\nCohen, Denise A.\nCe:\nGutilerrez, Sandy\nSubject:\nYSP Ad Plan\nDenise, can you give me the latest update on the YSP advertising plan for Puerto Rico?\n194"
+}

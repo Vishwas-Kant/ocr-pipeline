@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085113264b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "PMUSA Webmaster",
+    "sender_email": "",
+    "recipient_name": [
+      "PMUSA Intranet Development Center"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Ostem",
+      "Eric"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: YSP Award Move",
+    "date_sent": "",
+    "summary": "The PMUSA Webmaster confirms completion of a YSP award-related update. The email is minimal and confirms task completion. It reflects coordination.",
+    "body_preview": "RE: YSP Award Move\ncomplete",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [
+        "PMUSA Webmaster"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Award"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 05, 2001"
+    ]
+  },
+  "raw_text": "-Original Message-..\nFrom:\nPMUSA Webmaster\nSent:\nTuesday, June 05, 2001 11:41 AM\nTo:\nPMUSA Intranet Development Center\nCc:\nOstem, Eric\nSubject:\nRE: YSP Award Move\ncomplete"
+}

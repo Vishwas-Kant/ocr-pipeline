@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2083648630a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Balgley, Annemarie",
+    "sender_email": "",
+    "recipient_name": [
+      "Daragan",
+      "Karen M."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:Info Kitapproved",
+    "date_sent": "",
+    "summary": "Annemarie Balgley acknowledges that an information kit may have been revised and notes a known grammatical error. The email is brief and informal. It reflects communication.",
+    "body_preview": "RE:Info Kitapproved\nYep. She may have made changes but didn't mention them. I know there was one grammatical error.\nAnnemarie Balgiey\nYouth Smoking Prevention",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Annemarie Balgley",
+        "Karen Daragan"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Info Kit"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Balgley, Annemarie\nFrom:\nBalgley, Annemarie\nSent:\nFriday, December01, 2000 5:48 PM\nTo:\nDaragan, Karen M.\nSubject:\nRE:Info Kitapproved\nYep. She may have made changes but didn't mention them. I know there was one grammatical error.\nAnnemarie Balgiey\nYouth Smoking Prevention"
+}

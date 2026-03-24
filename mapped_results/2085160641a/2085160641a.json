@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085160641a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "kcarannante@fieldMarketinginc.com",
+      "awalker@fieldMarketinginc.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Problem At Store",
+    "date_sent": "",
+    "summary": "Dan Regalia reports an incident involving a health department official investigating cigarette distribution practices at a store. He explains the compliance process and confirms no legal violations occurred.",
+    "body_preview": "Dear All;\nHere is my account of what happen today (4/17/01) at around 13:35 hours. At around this\ntime today a lady approached me, and introduce herself to me as the \" Dutchess County\nDepartment of Fealth.\" And that her name was Deborah L. Dilks. She then explained to me\nthat she received a call fro",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Dan Regalia",
+        "Deborah Dilks",
+        "Michael Coldwell",
+        "Ozzie Edib",
+        "Ed Perez"
+      ],
+      "ORG": [
+        "Dutchess County Department of Health"
+      ],
+      "GPE": [
+        "Poughkeepsie, New York"
+      ],
+      "PRODUCT": [
+        "Cigarette distribution process"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "4/18/01",
+      "4/17/01",
+      "April 17, 2001"
+    ]
+  },
+  "raw_text": "----Oriqinal MessageFrom: Dan Regalia [mailto:services@dlscountsbiz.com]\nSent: Tuesday, April 17, 2001 7:06 PM\nTo: Sandy Burdick; kcarannante@fieldMarketinginc.com; awalker@fieldMarketinginc.com\nSubject: Problem At Store\nDear All;\nHere is my account of what happen today (4/17/01) at around 13:35 hours. At around this\ntime today a lady approached me, and introduce herself to me as the \" Dutchess County\nDepartment of Fealth.\" And that her name was Deborah L. Dilks. She then explained to me\nthat she received a call from the Commissioner of the County of Dutchess (Dr. Michael\nColdwell (which I later founded out from the owner of the store (Ozzie Edib (A&M Mart, Inc.\n(Mobil) 55 Washington Street, Poughkeepsie, New York 12601, (845) 473-9388))) that he is\ntotally against cigarettes) that there was a complain that I was giving out FREE\nCIGARETTES, and the Commissioner wanted her to check it out. Then she asked me the\nprocess in which someone is able to get a FREE Cigarette from me. I explained to her that\nthey must be 21 years of age (proofed by a state ID), take a survey and then I'll give them a\ncoupon. Once they are given the coupon, they can take it to the clerk at the store and receive a\nFREE pack of cigarettes. She then smiled and said \"yes because I have been watching you\".\nShe then asked me for my name and the company that I worked for, in which I gave her. She\nalso admitted to me that I hadn't broken any laws according to the County, State or Federal\nlaw. After she left, I then called this in to Ed Perez in which I told him that once I got home\nthat I would cmail, all people\ncomcd!\nEND OF STATEMENT/IIIIII/III\n4/18/01"
+}

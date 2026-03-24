@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085121188.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Aqee",
+      "Charlie"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Youth Event Plans for Richmond",
+    "date_sent": "",
+    "summary": "Eric Ostern discusses his experience driving an Audi A4 and shares personal opinions about the car. The email is informal and conversational in tone.",
+    "body_preview": "RE: Youth Event Plans for Richmond\nI wholeheartedly agree--my dealer lent me his A4 which was a turbo and it was outrageous. However, the A4 felt\nclaustrophobic.\nAnd as for it being a German car..I don't think II ever drive anything elseHave a good weekend and happy driving.\nEric Ostern,\nManager, Yo",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Charlie Aqee"
+      ],
+      "ORG": [
+        "Audi"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Audi A4"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 20, 2001"
+    ]
+  },
+  "raw_text": "2085121188\nOstern, Eric\nFrom:\nOstem, Eric\nSent:\nFriday, July 20, 2001 4:39 PM\nTo:\nAqee, Charlie\nSubject:\nRE: Youth Event Plans for Richmond\nI wholeheartedly agree--my dealer lent me his A4 which was a turbo and it was outrageous. However, the A4 felt\nclaustrophobic.\nAnd as for it being a German car..I don't think II ever drive anything elseHave a good weekend and happy driving.\nEric Ostern,\nManager, Youth Smoking Prevention Programs"
+}

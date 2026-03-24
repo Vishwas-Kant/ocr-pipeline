@@ -1,0 +1,69 @@
+{
+  "file_path": "data/advertisement/0000125675.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "ARVIGEN",
+    "product": "KODL",
+    "tagline": "Doerie ge Ft Rnan Vay78.Sge t.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "660042855"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "KODL, KOL, IMImsical",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "kodl",
+      "keo",
+      "kcdl",
+      "kol",
+      "kool",
+      "imimsical",
+      "msls",
+      "varag",
+      "sngi",
+      "eesl"
+    ],
+    "summary": "The advertisement features a digital product (KODL) that is described as a mobile app, which is marketed to improve communication efficiency.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "DOE",
+        "DOOR"
+      ],
+      "ORG": [
+        "ARVIGEN",
+        "WATERMARKS"
+      ],
+      "GPE": [
+        "KODL",
+        "KOL",
+        "IMImsical",
+        "VARAG THE SGNI ESLE HEG DRGMNEF",
+        "RANGE",
+        "CITY",
+        "WORLD",
+        "WTR",
+        "ARTISITY",
+        "ZIRMCELOLEVRS",
+        "KDOL",
+        "AVRONLS",
+        "GHSNATURE",
+        "BAONET WTN/UA NERIR",
+        "WERDISGRERT",
+        "90",
+        "N20-3",
+        "ONUAPEDE1",
+        "D"
+      ],
+      "PRODUCT": [
+        "KODL"
+      ]
+    }
+  },
+  "raw_text": "KODL\nT\nKeO!\n[KCDL\nKOL\nKOOL\nIMImsical\n2\nmsls\n\u798f\nVarag The Sngi Eesl He Drgmnef\nWHg.69miD14me\nWrK mvA agUOag\nDoerie ge Ft Rnan Vay78.Sge t.\nOCmF\nARTISSizE\nZirMCelolevrs\nKDOL\n(a-20-7\nAVRONLS\nGHSNATURE\nBAONET WTN/UA NERIR\nM\nwerdissgrert\n90\nN20-3\nONuaPde1\nD\nK-SP->9-Go\n660042855"
+}

@@ -1,0 +1,42 @@
+{
+  "file_path": "data/advertisement/2084512163_2164.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Denver Westword",
+    "product": "Camel L",
+    "tagline": "DENVER, CO.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2564\n2084512163"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Denver Westword",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "denver",
+      "westword",
+      "camel"
+    ],
+    "summary": "Denver Westword issues a special edition of Camel L.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Denver Westword"
+      ],
+      "ORG": [
+        "Denver Westword"
+      ],
+      "GPE": [
+        "Denver Westword"
+      ],
+      "PRODUCT": [
+        "Camel L"
+      ]
+    }
+  },
+  "raw_text": "66/26\nDENVER, CO.\nDENVER WESTWORD\nCAMEL L B/W #2564\n2084512163"
+}

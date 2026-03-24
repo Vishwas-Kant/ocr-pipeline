@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2084289542b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Karen Daragan proposes a meeting to review strategies for model communities and seek feedback before proceeding further. She outlines objectives and requests scheduling availability. The email reflects planning.",
+    "body_preview": ">---Original Message--\n>From:Daragan, Karen M.\n>Sent: Thursday, January 13, 2000 8:07 PM\nv\n>To:\nLevy, Carolyn J.; Lindheim, James (JL); Fernandez\n>Nelson\n>\n>(BURSON)\n>\n>Subject:\nModel communities/beachheads\nV\nv\nV\n>lf possible, Id like to meet, just the four of us, for about\n>an hour\n>\n>next week to",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Daragan",
+        "Carolyn Levy",
+        "Henry Fernandez"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Model Communities Plan"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 13, 2000"
+    ]
+  },
+  "raw_text": ">---Original Message--\n>From:Daragan, Karen M.\n>Sent: Thursday, January 13, 2000 8:07 PM\nv\n>To:\nLevy, Carolyn J.; Lindheim, James (JL); Fernandez\n>Nelson\n>\n>(BURSON)\n>\n>Subject:\nModel communities/beachheads\nV\nv\nV\n>lf possible, Id like to meet, just the four of us, for about\n>an hour\n>\n>next week to talk about the above. Before Nelson and I (and\n>team) go\nV\n>any further, I just want to do a check-in with the two of you\n>(for both\nV\n>vision and guidance and an objective check.) We can share with\n>you our\nV\n>maps and the data/rating system we have used to rank\n>states/communities\n>\n>and discuss our thinking to date. Id like to do so before\n>getting\n>\n>back to team (henry, karen, marlyne, veronica, cheryl comes.)\nV\nV\nV\n>Do you have an hour the afternoon of the 18th, 19th, 20th or\n>21st?\n>\n>Thanks!\nV\nv\nK\n>KD\nR\n>Youth Smoking Prevention\nV\n30"
+}

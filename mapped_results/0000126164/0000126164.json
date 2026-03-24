@@ -1,0 +1,62 @@
+{
+  "file_path": "data/advertisement/0000126164.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "King's RAEIG",
+    "product": "lights",
+    "tagline": "Group Producte Mgr.",
+    "offer": "COUPON\nOFE",
+    "discount": [
+      "COUPON\nOFE",
+      "COUPON\nOFF",
+      "$1.00\nOFF",
+      "coupon tar",
+      "coupon rewoid",
+      "Coupon vold",
+      "coupon per",
+      "Coupon\nAccount"
+    ],
+    "price": [
+      "$1.00",
+      "$100"
+    ],
+    "contact_phone": [
+      "13863118295",
+      "670117498"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "King's RAEIG",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "coupon",
+      "off",
+      "buy",
+      "one",
+      "kings",
+      "bsw",
+      "brand",
+      "store",
+      "ofe",
+      "roo"
+    ],
+    "summary": "Offer for $100 off on King's RAEIG lights.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "King's RAEIG"
+      ],
+      "ORG": [
+        "King's RAEIG"
+      ],
+      "GPE": [
+        "King's RAEIG"
+      ],
+      "PRODUCT": [
+        "lights"
+      ]
+    }
+  },
+  "raw_text": "$100\nSTORE COUPON\nOFE\n$100OFF\nROo\nwhen you buy one cartcn af Ralcigh]\nKings\nRAEIG\n\u25a1 100's\nLighis Kings\nLights 100's\nFo\n206\n$1.00\nSTOHE COUPON\nOFF\nS1.00\nSTORECOURON\n$1.00\nOFF\nOFF\nCoNsUMER Coneumer muat buy the peoduet\nhonor thls coupon tar oordumer who bays tzhe\ndescrlbedon inis ccupenand te2foroidar andpay\ndescaibed grodvel aneerityfromyou.Yougant\nvoid,appllcable coapon shipmenta. it, wtn asked,\nBSW the eieht lg wihihgid oannnentcn, anddeclare\neoples of thiscoupon rewoid.Coupon vold whera\nLmit one coupon per purchase. Fncsimines and\n.\nprohlibied. taxed cr restricted. Good oray ia can.\ngO pCcO O Gd jED N\nofisccvponoriftnecouconlabransfanedeacept\nnerta United Srales, Aasia ant lenni\nM\n200:RoekyMgumtNaehCaredna27801.Cashvalue\nRETAlLER: BSW wl reimburso you the face\nao odcnecent. Al promotional epenaes pald\namoent of Ihis coupor plua 7e handling. iF you\n-\nVinming: The Sagacn Gaoeral Has Orteumined\nSing.15nur.100g.ctst0014m\n0\nThen Cgareno Snoliag Is Dangerous t Your Hedth\ndgFIC RectesW\nett\n1.0\nSTGRE COUPQN\nG\nANN-ERICKSON\nRL-SP-82-1\nRALEIGH\n318-82\nAPPROVALS\nSIGNATURE\nDATE\ndOf Coupon\nAccount Supervisor\nBrand Managemont\nH1386\n\"BiW12-459\nGroup Producte Mgr.\n33.68.\nTN\n8\nLaw Department\nGres\nV.P. Brand Management\nB8WH13863118295\n4A\nmrm\ndupatHi21\n2.17-824Amrm\n670117498\nA."
+}

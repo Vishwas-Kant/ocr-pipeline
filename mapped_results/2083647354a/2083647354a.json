@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2083647354a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Maggio, Jim F.",
+    "sender_email": "",
+    "recipient_name": [
+      "Culley. Liz; Gross",
+      "Deano"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Phone call that came into Mike Mahan - forwarding to YSp",
+    "date_sent": "",
+    "summary": "Jim Maggio evaluates a potential opportunity related to a non-smoking area sponsorship and suggests it may not be suitable. He recommends considering alternative YSP initiatives. The email reflects strategic thinking.",
+    "body_preview": "RE: Phone call that came into Mike Mahan - forwarding to YSp\nIn reading the e-mail below This does not seem to be an opportunity for us -\"The non smoking\narea sponsored by PM ?? -, but if anything an opportunity for YSP to develop an initiative.\nWanted to check with you guys before I made a phone ca",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jim Maggio"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Initiative"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 07, 2000"
+    ]
+  },
+  "raw_text": "--Original Message---\nFrom:\nMaggio, Jim F.\nSent:\nMonday. August 07, 2000 10:13 AM\nTo:\nCulley. Liz; Gross, Deano\nSubject:\nRE: Phone call that came into Mike Mahan - forwarding to YSp\nIn reading the e-mail below This does not seem to be an opportunity for us -\"The non smoking\narea sponsored by PM ?? -, but if anything an opportunity for YSP to develop an initiative.\nWanted to check with you guys before I made a phone call.\nThanks"
+}

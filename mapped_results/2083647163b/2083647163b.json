@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2083647163b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Balgley, Annemarie",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "HANIAMIDURA@nyc.landor.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Update YSP booth",
+    "date_sent": "",
+    "summary": "Annemarie Balgley acknowledges receipt of an update regarding YSP booth modifications. The email is brief and confirms communication. It reflects coordination.",
+    "body_preview": "RE: Update YSP booth\nGreat, thanks.\nAnnemarie Balgley\nYouth Smoking Prevention",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Annemarie Balgley"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Booth Update"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 17, 2000"
+    ]
+  },
+  "raw_text": "Balgley, Annemarie\nFrom:\nBalgley, Annemarie\nSent:\nMonday, July 17, 2000 12:17 PM\nTo:\n\"HANIAMIDURA@nyc.landor.com\"\nSubject:\nRE: Update YSP booth\nGreat, thanks.\nAnnemarie Balgley\nYouth Smoking Prevention"
+}

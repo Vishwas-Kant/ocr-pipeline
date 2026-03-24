@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085272077a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Roque, Veruchka",
+    "sender_email": "",
+    "recipient_name": [
+      "RE: Bar Program Loyally Program"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Should we partner with continuity on this?",
+    "date_sent": "",
+    "summary": "Veruchka Roque suggests considering a partnership with continuity for a bar program loyalty initiative. The message is brief and exploratory.",
+    "body_preview": "Should we partner with continuity on this?\nveruchka\nMarlboro Brand/Philip Morris U.S.A.\n120 Park Ave, 8th FI.\nNewYork,NY10017\nDirect: 917-663-2848\nFax:917-663-5463",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Veruchka Roque",
+        "Steve Sampson"
+      ],
+      "ORG": [
+        "Philip Morris USA"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "Bar loyalty program"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 13, 2001"
+    ]
+  },
+  "raw_text": "-Origlnal Message\nFrom:\nRoque, Veruchka\nSent:\nTuesday, November 13, 2001 6:02 PM\nTo:\nRE: Bar Program Loyally Program\nSampson,Steve F.\nSubject:\nShould we partner with continuity on this?\nveruchka\nMarlboro Brand/Philip Morris U.S.A.\n120 Park Ave, 8th FI.\nNewYork,NY10017\nDirect: 917-663-2848\nFax:917-663-5463"
+}

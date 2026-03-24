@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085726821d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Kirschbaum, Marti N",
+    "sender_email": "",
+    "recipient_name": [
+      "Klaus",
+      "Jim R."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Aneja",
+      "Ankur"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: September Big Apple Program",
+    "date_sent": "",
+    "summary": "Marti Kirschbaum informs Jim Klaus that she will be unavailable for a meeting and that Ankur Aneja will attend in her place. She also asks about equipment requirements.",
+    "body_preview": "RE: September Big Apple Program\nHi Jim,\nIt looks like f be out of the office that day, so Ankur Aneja has kindly agreed to fill in for me. She's also in the\nCommunications department of YSP. Should she get back to you with any equipment we need? Thanks so much.\nMarti",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Marti Kirschbaum",
+        "Jim Klaus",
+        "Ankur Aneja"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Big Apple Program meeting"
+      ]
+    },
+    "action_items": [
+      "agreed to fill in for me"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 04, 2001"
+    ]
+  },
+  "raw_text": "Original Message\nFrom:\nKirschbaum, Marti N\nSent:\nTuesday, September 04, 2001 5:41 PM\nTo:\nKlaus, Jim R.\nCc:\nAneja, Ankur\nSubject:\nRE: September Big Apple Program\nHi Jim,\nIt looks like f be out of the office that day, so Ankur Aneja has kindly agreed to fill in for me. She's also in the\nCommunications department of YSP. Should she get back to you with any equipment we need? Thanks so much.\nMarti"
+}

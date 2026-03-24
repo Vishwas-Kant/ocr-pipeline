@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085757114.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Pabst. Joanne:Sutton",
+      "Joann(SGA)"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Mark would like to know the address where the meeting is going to be held on Tuesday.",
+    "date_sent": "",
+    "summary": "John Hoel requests the address of the Attorney General\u2019s office in Georgia for an upcoming meeting. The message is logistical.",
+    "body_preview": "RE: Mark would like to know the address where the meeting is going to be held on Tuesday.\nThanks - Jo\nJoann,\nPlease provide Joanne (not Pam) the address of the Attorney General's office in Georgia.\nThanks.",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Joanne Pabst",
+        "Joann Sutton"
+      ],
+      "ORG": [
+        "Attorney General Office"
+      ],
+      "GPE": [
+        "Georgia"
+      ],
+      "PRODUCT": [
+        "Meeting location"
+      ]
+    },
+    "action_items": [
+      "provide Joanne (not Pam) the address of the Attorney General's office in Georgia"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 15, 2002"
+    ]
+  },
+  "raw_text": "2085757114\nHoel, John\nFrom:\nHoel, John\nSent:\nFriday, February 15, 2002 8:55 AM\nTo:\nPabst. Joanne:Sutton, Joann(SGA)\nSubject:\nRE: Mark would like to know the address where the meeting is going to be held on Tuesday.\nThanks - Jo\nJoann,\nPlease provide Joanne (not Pam) the address of the Attorney General's office in Georgia.\nThanks."
+}

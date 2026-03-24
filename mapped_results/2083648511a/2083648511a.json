@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2083648511a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Balgley",
+      "Annemarie"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: YSP Literature Database Update",
+    "date_sent": "",
+    "summary": "David Pagan clarifies that updates to the YSP literature database correspond to November articles and offers to improve clarity in future updates. The email reflects coordination.",
+    "body_preview": "RE: YSP Literature Database Update\nAnnmemarie,\nI apologize if the message that I sent was ambiguous. I meant to say that Weinberg has provided an update for all of\nthe YSP articles that it has for the month of November.\nIf you like, I can have Bob and Victor indicate on future email updates, the spe",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "David Pagan"
+      ],
+      "ORG": [
+        "Weinberg"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP Literature Database"
+      ]
+    },
+    "action_items": [
+      "let me know if that would help"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 12, 2000"
+    ]
+  },
+  "raw_text": "-Original Messege-.\nFrom:\nSent:\nPagan, David\nTuesday, December 12, 2000 3:05 PM\nTo:\nBalgley, Annemarie\nSubject:\nRE: YSP Literature Database Update\nAnnmemarie,\nI apologize if the message that I sent was ambiguous. I meant to say that Weinberg has provided an update for all of\nthe YSP articles that it has for the month of November.\nIf you like, I can have Bob and Victor indicate on future email updates, the specific month that has been updated within\nthe database. Please let me know if that would help.\nDave"
+}

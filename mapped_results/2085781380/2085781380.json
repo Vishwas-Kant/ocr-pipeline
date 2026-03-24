@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085781380.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Reese",
+      "Robert; Scruggs",
+      "John"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Suggested PM/PM USA Forum on Product Integrity",
+    "date_sent": "",
+    "summary": "Mark Berlind responds that no updates are available yet regarding a proposed PM/PM USA forum on product integrity. The message is brief.",
+    "body_preview": "RE: Suggested PM/PM USA Forum on Product Integrity\nNot yet.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Robert Reese",
+        "John Scruggs"
+      ],
+      "ORG": [
+        "PM USA"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Product integrity forum"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 03, 2001"
+    ]
+  },
+  "raw_text": "2085781380\nPabst, Joanne\nFrom:\nBerlind, Mark\nSent:\nMonday. December 03, 2001 9:52 AM\nTo:\nReese, Robert; Scruggs, John\nSubject:\nRE: Suggested PM/PM USA Forum on Product Integrity\nNot yet."
+}

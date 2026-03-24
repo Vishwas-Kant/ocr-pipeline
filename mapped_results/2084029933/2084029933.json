@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2084029933.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Bowman",
+      "Terrill W. (Terry)"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Old Tobacco Reoelpts in Storage",
+    "date_sent": "",
+    "summary": "Chris Hardin suggests reviewing disposal suspension notices before proceeding with handling old tobacco receipts. The email reflects compliance and caution.",
+    "body_preview": "Before you do, let me take a look at the disposal suspension notices in a couple of leaf-related cases. II get back\nto you. Thanks.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Chris Hardin",
+        "Terrill Bowman"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Tobacco Receipts"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2084029933\n-Origlnal Message.\nFrom:\nSent:\nHardin, Chris\nFrniday,Oclober 27, 2000 4:34 PM\nTo:\nBowman, Terrill W. (Terry)\nSubject: RE: Old Tobacco Reoelpts in Storage\nBefore you do, let me take a look at the disposal suspension notices in a couple of leaf-related cases. II get back\nto you. Thanks."
+}

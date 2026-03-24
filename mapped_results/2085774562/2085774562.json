@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085774562.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "McGlone, Eileen",
+    "sender_email": "",
+    "recipient_name": [
+      "Cohen",
+      "Denise"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: POS numbers",
+    "date_sent": "Mon, Sep 26, 1994 4:02 PM",
+    "summary": "Eileen McGlone provides POS numbers for a brochure and envelope to Denise Cohen. The message is brief and informational.",
+    "body_preview": "Cohen, Denise\nGina-Outer Envelope: 65757\nBrochure: 65758\nIf you have any other questions or requests, you know where to find me!!-Eileen",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Eileen McGlone",
+        "Denise Cohen"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "POS materials"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Sep 26, 1994"
+    ]
+  },
+  "raw_text": "2072682529\nPage 1\nNote for Cohen, Denise\nFrom:\nMcGlone, Eileen\nDate:\nMon, Sep 26, 1994 4:02 PM\nSubject:\nRE: POS numbers\nTo:\nCohen, Denise\nGina-Outer Envelope: 65757\nBrochure: 65758\nIf you have any other questions or requests, you know where to find me!!-Eileen"
+}

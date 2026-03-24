@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/2084419500_9501.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Metal Shop",
+    "product": "metal shop",
+    "tagline": "Now Greatly Reduces Serious Risks to Your Health.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2084419500"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Chicago",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "chicago",
+      "metal",
+      "shop",
+      "men",
+      "deias",
+      "lincoln",
+      "forintocall",
+      "deilahs",
+      "tuesday",
+      "january"
+    ],
+    "summary": "A call for metal shops in Chicago to quit smoking.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Metal Shop DIs Scot & Kenny"
+      ],
+      "ORG": [
+        "Metal Shop"
+      ],
+      "GPE": [
+        "Chicago"
+      ],
+      "PRODUCT": [
+        "metal shop"
+      ]
+    }
+  },
+  "raw_text": "Men\nDeias\n277N.Lincoln\nForintocall:773.472.27\nDEilAHs\nChicAGO\nMETAL SHOP\nTUESDAY JANUARY 2\nMetal Shop DIs Scot & Kenny + ??2\nFeaturine the best Metalof the Last Millennium\nlolrtusfordrinkspectals!\n2084419500\nE21\nDEo\nLDER\nSURGEON GENERAL'S WARNING: Quitting Smoking\nNow Greatly Reduces Serious Risks to Your Health.\nCAMELTURKISHGOLD562\nCHICAGO READER\nCHICAGO, IL.\n1229.00"
+}

@@ -1,0 +1,54 @@
+{
+  "file_path": "data/advertisement/2084419635_9636.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Forest Theater",
+    "product": "rental information",
+    "tagline": "DALLAS,TX.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "214-428-7448",
+      "214.428.7448",
+      "888.597.7827",
+      "2084419635"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "non-profit organization",
+    "cta": [],
+    "valid_until": [
+      "12/14/00"
+    ],
+    "keywords": [
+      "tickets",
+      "dallas",
+      "friday",
+      "december",
+      "forest",
+      "tbeater",
+      "hed",
+      "entertainmentcompiex",
+      "rental",
+      "info"
+    ],
+    "summary": "Rental information for a non-profit organization called Forest Theater, located at 214.428.7448.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Marvin Sease"
+      ],
+      "ORG": [
+        "Forest Theater"
+      ],
+      "GPE": [
+        "non-profit organization"
+      ],
+      "PRODUCT": [
+        "rental information"
+      ]
+    }
+  },
+  "raw_text": "FRIDAY DECEMBER 15TH\nForest Tbeater\nHED (PE)\nENTERTAINMENTCOMPIEX\nFor rental info call 214-428-7448\nMarvin\nSease\nDROWNING POOL\nNONPONT\nNewYear's Eve\nCANYN\n1920MIARTINLUTHER KING BLVD.\ninside Bronco Bowl Entertainment\n214.428.7448\nTICKETS AVAILABLE AT STAR TICKETS 888.597.7827\nORATALL\nALBERTSONS LOCATIONS\n2084419635\nOpen\nChristmas\nNieht At\nYO\n7pml\nCAMELTURKISHGOLD #498\nDALLAS OBSERVER\nDALLAS,TX.\n12/14/00"
+}

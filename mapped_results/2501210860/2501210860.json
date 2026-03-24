@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/2501210860.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Acrion Against Access",
+    "product": "Cigarette",
+    "tagline": "Our position, word by word.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2501210860"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "United States",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "minors",
+      "access",
+      "adults",
+      "make",
+      "cigarettes",
+      "choose",
+      "right",
+      "not",
+      "smoke",
+      "but"
+    ],
+    "summary": "Philip Morris announces voluntary cessation of free samples in US.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Philip Morris"
+      ],
+      "ORG": [
+        "Acrion Against Access"
+      ],
+      "GPE": [
+        "United States"
+      ],
+      "PRODUCT": [
+        "Cigarette"
+      ]
+    }
+  },
+  "raw_text": "Our position, word by word.\nADULTS'\nMINORS\nRIGHTTO\nSHOULDNOT\nCHOOSE\n1SMOKE\n42\nAt Philip Morris, we believe that aduits have a right\nto choose whether or not to smoke.\nBut we also believe that minors should not smoke.\nThese two issues \u2014 preserving the right of adults to make\npersonal choices and preventing minors from having\naccess to cigarettes are equally important. But they\nshould be addressed separatelv. It'simportant to maintain\na balanced view so both issues get the attention they deserve.\nFor instance, our recentlv launched initiative,\nAction Agairst Access, is one of the most comprehensive\nprograms ever introduced to prevent minors from having\naccess to cigarettes. We are confident that this program will\nmake a difference.\nOn the other hand, we will continue to vigorously\nsupport the right of adults to make personal choices.\nOur position is that the issue of vouth and cigarettes\nshould not be used to curtail the freedom of those adults\nwho choose to smoke.\nIt's important to prevent minors from having access to\ncigarettes. But it's just as important to respect the rights of\nadult smokers and nonsmokers to make individual choices.\nPHUPMORRISUS\nWe want you to know\nwhere we stand.\n1a\nFacts Matter\nIn June of this year. Philip Morris voluntarily stopped distributing free samples of all its cigarette\nbrands in the United States as part of its Acrion Against Access program.\n2501210860"
+}

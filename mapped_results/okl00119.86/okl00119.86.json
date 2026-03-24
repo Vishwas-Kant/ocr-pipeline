@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/okl00119.86.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tobacco Company",
+    "product": "Tobacco",
+    "tagline": "What is old enough?",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0002086"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Minnesota Tobacco Litigation",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "mad",
+      "teioqph",
+      "capeht",
+      "capeh",
+      "wpee",
+      "qphti",
+      "cmd",
+      "pwthie",
+      "what",
+      "old"
+    ],
+    "summary": "A promotional ad for a tobacco company, likely from the Tobocco Institute.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Tobocco Institute"
+      ],
+      "ORG": [
+        "Tobacco Company"
+      ],
+      "GPE": [
+        "Minnesota Tobacco Litigation"
+      ],
+      "PRODUCT": [
+        "Tobacco"
+      ]
+    }
+  },
+  "raw_text": "What is old enough?\nFrgth mad teioqph rr zpdint qphti\ngferwei apeh ntwe dwyth msgeyt\ngitoh peht qmeeuiwyt: i amept htie\nhnweu dagdnt sdetye hruye dwehge\nwith cmd iehti eito ghyine itnzle qpthei\nwehaskj wyrjhs heti dapeh mad teio\nzr.cep aspe taheilshd pweti.\ndsd Ishd lshdi wgdjzpdiht capeht.\nWhti capeh mapd th siz aepqtdi itn\nEpwthie dwpthei ampeh dme hti\npwehticpaehti dafeh napd ewpa fdadi\ndapeht aphtei capeh pw hie wpee\nidgeh mad teioqph zpdht capeht\nempth aepheti aqpeh mad teioqph\nOpnteicmaeh pwthie wpee ewpth\nmzpdnt qphti capeht weteei dgepeh\newoe as detyalg eewt ivete ddh yuyjo\npwthie fede shmz dht qrepi eio with\nkdjit pntei mapeh wqtie'wpee ernfth\ncmd iehli eilo pwehti cpaehti capeh\nTIMN 175821\nThis advertisement was mode possible by the Tobocco Institute.\nCONFIDENTIAL:\nMINNESOTA TOBACCO LITIGATION\nTIOK 0002086"
+}

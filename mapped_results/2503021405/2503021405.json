@@ -1,0 +1,42 @@
+{
+  "file_path": "data/advertisement/2503021405.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Marlhoro",
+    "product": "Marlboro Light Bulb",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2503021405"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Lightbulb",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "lights",
+      "marlboro",
+      "marlhoro"
+    ],
+    "summary": "A Marlboro lightbulb advertisement for $25,030. 21405.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Marlboro"
+      ],
+      "ORG": [
+        "Marlhoro"
+      ],
+      "GPE": [
+        "Lightbulb"
+      ],
+      "PRODUCT": [
+        "Marlboro Light Bulb"
+      ]
+    }
+  },
+  "raw_text": "1\u4e0a1\nMarlboro\n03\nMarlhoro\n2503021405\nLIGHTS\nLIGHTS\n+ *=\n+ +"
+}

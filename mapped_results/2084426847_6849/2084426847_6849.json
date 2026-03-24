@@ -1,0 +1,52 @@
+{
+  "file_path": "data/advertisement/2084426847_6849.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Salem Medical Center",
+    "product": "events",
+    "tagline": "Injury. Premature Birth, And Low Birth Weight.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "1.800-433-4000",
+      "2084426847"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Salem",
+    "cta": [],
+    "valid_until": [
+      "2/16/00"
+    ],
+    "keywords": [
+      "salem",
+      "birth",
+      "find",
+      "out",
+      "about",
+      "events",
+      "callirmited",
+      "smobers",
+      "yrars",
+      "agr"
+    ],
+    "summary": "Find out about Salem events at 1.800-433-4000",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Salem"
+      ],
+      "ORG": [
+        "Salem Medical Center"
+      ],
+      "GPE": [
+        "Salem"
+      ],
+      "PRODUCT": [
+        "events"
+      ]
+    }
+  },
+  "raw_text": "Find out about Salem events at 1.800-433-4000\n[CallIrmited to smobers Z1 yrars of agr es obder. Sante Bos awadathlvty Irmste-dt.)\n2084426847\nNEW YORK PRESS\nSALEM 4C # 396\nSURGEON GENERAL'S WARNING: Smoking\nBy Pregnant Women May Result in Fetal\n2/16/00\nN.Y.\nInjury. Premature Birth, And Low Birth Weight.\n200R.V001084CC0Co"
+}

@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2505287423.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Nixon, Gerry M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Reininghaus",
+      "Wolf; Viol",
+      "Brigitte"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Filter Efficiencies",
+    "date_sent": "",
+    "summary": "Gerry Nixon forwards information related to filter efficiencies without additional details. The message is minimal.",
+    "body_preview": "Sent:\n2/28/00 3:52 PM\nImportance:\nNomal",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Gerry Nixon"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Filter efficiencies"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "2/28/00"
+    ]
+  },
+  "raw_text": "FW: Filter Efficiencies\n2505287423\nPage 1 of1\n\u00d7|?\nFrom:\nNixon, Gerry M.\nTo:\nReininghaus, Wolf; Viol, Brigitte\nCe:\n\u2192ku\nSubject:FW: Filter Efficiencies\nSent:\n2/28/00 3:52 PM\nImportance:\nNomal"
+}

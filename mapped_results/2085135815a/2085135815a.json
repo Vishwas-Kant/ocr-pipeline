@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085135815a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Guerra, Valerie A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Chaikin",
+      "Karen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW:TPC in San Anlonio",
+    "date_sent": "",
+    "summary": "Valerie Guerra coordinates logistics for a TPC event in San Antonio, including mailing labels and RSVP confirmation for an attendee. She also offers assistance during the event.",
+    "body_preview": "FW:TPC in San Anlonio\nKaren,\nI have the mailing labels, please advise where to send them. Also, I am gathering a Mr. Nichols will be in\nattendance, please confirm so I can RsVP for him. Also, if I can assist him with anything, I would be happy to, I\nwill be in attendance that evening.\nValerie Guerra",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Valerie Guerra",
+        "Karen Chaikin",
+        "Mr. Nichols"
+      ],
+      "ORG": [],
+      "GPE": [
+        "San Antonio"
+      ],
+      "PRODUCT": [
+        "TPC event"
+      ]
+    },
+    "action_items": [
+      "advise where to send them",
+      "confirm so I can RsVP for him"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": ".Original Messago\nFrom:\nGuerra, Valerie A.\nSent:\nMonday. June 04, 200110:26 AM\nTo:\nChaikin, Karen\nSubject:\nFW:TPC in San Anlonio\nKaren,\nI have the mailing labels, please advise where to send them. Also, I am gathering a Mr. Nichols will be in\nattendance, please confirm so I can RsVP for him. Also, if I can assist him with anything, I would be happy to, I\nwill be in attendance that evening.\nValerie Guerra\nSan Antonio"
+}

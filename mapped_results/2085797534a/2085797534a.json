@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085797534a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Phillips, Robin",
+    "sender_email": "",
+    "recipient_name": [
+      "RE: Feb.27 Whereabouts"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Richard is testifying In Portiand, OR the whole week of the 4. We\"N just wait until Monday to finalize the meeting.",
+    "date_sent": "",
+    "summary": "Robin Phillips informs Joy Bugg that a colleague is unavailable due to testimony commitments and suggests finalizing the meeting later. The message is brief.",
+    "body_preview": "Richard is testifying In Portiand, OR the whole week of the 4. We\"N just wait until Monday to finalize the meeting.\nThanks, Robin",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Robin Phillips",
+        "Joy Bugg",
+        "Richard"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Portland"
+      ],
+      "PRODUCT": [
+        "Meeting scheduling"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 26, 2002"
+    ]
+  },
+  "raw_text": "OriginalMessage---\nFrom:\nPhillips, Robin\nSent:\nTuesday, February 26, 2002 4:45 PM\nTo:\nRE: Feb.27 Whereabouts\nBugg, Joy 1.\nSubject:\nRichard is testifying In Portiand, OR the whole week of the 4. We\"N just wait until Monday to finalize the meeting.\nThanks, Robin"
+}

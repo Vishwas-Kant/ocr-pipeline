@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2084055596a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "Henry.LFernandez@pmusa.oom",
+    "recipient_name": [
+      "Blantyre",
+      "Malawi:Malawi;"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Mao",
+      "Yuqlan Y."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Boston",
+    "date_sent": "",
+    "summary": "Henry Fernandez confirms approval of a Boston proposal and requests a cover letter from the Archdiocese of Boston to process a grant. The email reflects administrative coordination.",
+    "body_preview": "Boston\nWe had the conference call and approved the Boston proposal. I need the\ncover letter (addressed to Carolyn Levy) from the Archdiocese of Boston in\norder to process the grant check. Please fax it to me. thanks\nHenry L. Fernandez, Ed.D.\nYouth Smoking Prevention\nTobacco Companies\n120 Park Avenue",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Carolyn Levy"
+      ],
+      "ORG": [
+        "Archdiocese of Boston"
+      ],
+      "GPE": [
+        "Boston",
+        "Malawi"
+      ],
+      "PRODUCT": [
+        "Grant Proposal"
+      ]
+    },
+    "action_items": [
+      "fax it to me"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Africa: Africa-At-Large\nFrom:Femandez, Henry L. [SMTP:Henry.LFernandez@pmusa.oom]\nSent:Friday, December 08,2000 3:55 PM\nTo:\nBlantyre, Malawi:Malawi;\nCc:\nMao, Yuqlan Y.\nSubject:\nBoston\nWe had the conference call and approved the Boston proposal. I need the\ncover letter (addressed to Carolyn Levy) from the Archdiocese of Boston in\norder to process the grant check. Please fax it to me. thanks\nHenry L. Fernandez, Ed.D.\nYouth Smoking Prevention\nTobacco Companies\n120 Park Avenue; Suite 100-4\nHave Therapeutic Qualities\nTobacco Experimentation\nPreakness Stakes 2000"
+}

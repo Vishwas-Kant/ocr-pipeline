@@ -1,0 +1,43 @@
+{
+  "file_path": "data/advertisement/2500156815.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "SuperIights",
+    "product": "GOUIDRONS",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "6\n2500156815"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Philip Morris, SuperIights",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "philipm",
+      "orris",
+      "superiights"
+    ],
+    "summary": "A new product, GOUIDRONS, is available for purchase at SuperIights.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Philip Morris"
+      ],
+      "ORG": [
+        "SuperIights"
+      ],
+      "GPE": [
+        "Philip Morris",
+        "SuperIights"
+      ],
+      "PRODUCT": [
+        "GOUIDRONS"
+      ]
+    }
+  },
+  "raw_text": "PHILIPM ORRIS\nSUPERIIGHTS\nSO\n1.6\n2500156815\n4MGGOUIDRONS"
+}

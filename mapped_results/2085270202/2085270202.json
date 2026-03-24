@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085270202.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "MacNeil",
+      "Lesley"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Subject:"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Favale, Cheryl'J.",
+    "date_sent": "",
+    "summary": "Shari Teitelbaum asks Lesley MacNeil to forward an internal consulting survey to Cheryl Favale. The message is brief and directive.",
+    "body_preview": "Favale, Cheryl'J.\nFW: Custorner Metrics\nLesley. Pls send this survey to Cheryl. It's the internal consulting survey you worked on last year. Thanks.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Shari Teitelbaum",
+        "Lesley MacNeil",
+        "Cheryl Favale"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Customer metrics survey"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 01, 2002"
+    ]
+  },
+  "raw_text": "2085270202\nTeitelbaum, Shari Z.\nFrom:\nSent:\nFriday. February 01, 2002 6:54 PM\nTeltelbaum, Shari Z\nTo:\nMacNeil, Lesley\nCc:\nSubject:\nFavale, Cheryl'J.\nFW: Custorner Metrics\nLesley. Pls send this survey to Cheryl. It's the internal consulting survey you worked on last year. Thanks."
+}

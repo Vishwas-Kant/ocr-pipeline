@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2085802303d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Merto, Ellen",
+    "sender_email": "",
+    "recipient_name": [
+      "Broskus",
+      "Karen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "may i hsve about 1oo copies of the gcb stakeholder letter re newco and the pamphlet or brochure that wil",
+    "date_sent": "",
+    "summary": "Ellen Merlo requests printed copies of stakeholder communication materials for an upcoming trade council meeting. The message is logistical.",
+    "body_preview": "may i hsve about 1oo copies of the gcb stakeholder letter re newco and the pamphlet or brochure that wil\naccompany by c.o.b on thursday. i am going directly to the trade council meeting on friday morning, and\nalthough i won't present until around 10:30 or 11, i have to have the materials with me. th",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Ellen Merlo",
+        "Karen Broskus"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Stakeholder materials"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "-Original Message---\nFrom:\nMerto, Ellen\nSent:\nTuesday, Noveniber 13, 200i 8:15 AM\nTo:\nBroskus, Karen\nCa\nPfell, Michael E.\nSubject:\nmay i hsve about 1oo copies of the gcb stakeholder letter re newco and the pamphlet or brochure that wil\naccompany by c.o.b on thursday. i am going directly to the trade council meeting on friday morning, and\nalthough i won't present until around 10:30 or 11, i have to have the materials with me. thanks. mike\npfeil is handling mes' letter to employees that wil follow geoffs desk crop."
+}

@@ -1,0 +1,54 @@
+{
+  "file_path": "data/advertisement/tob08814.21.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tobacco Institute",
+    "product": "helping youth say no",
+    "tagline": "",
+    "offer": "coupon today",
+    "discount": [
+      "coupon today",
+      "COUPON\nIINNESOTA"
+    ],
+    "price": [],
+    "contact_phone": [
+      "1-800-342-9099"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "child",
+    "cta": [],
+    "valid_until": [
+      "1-31-91"
+    ],
+    "keywords": [
+      "tobacco",
+      "smoking",
+      "not",
+      "growing",
+      "provide",
+      "children",
+      "helping",
+      "say",
+      "people",
+      "coupon"
+    ],
+    "summary": "Smoking should not be part of growing up.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "educator"
+      ],
+      "ORG": [
+        "Tobacco Institute"
+      ],
+      "GPE": [
+        "child"
+      ],
+      "PRODUCT": [
+        "helping youth say no"
+      ]
+    }
+  },
+  "raw_text": "1\u4e0a\nSMOKING SHOULD NOT BE\nA PART OF GROWING UP\nBducators surive to provide children ah\nnegativepeer pressre.Thebooklet,Tobacco:\nthe todls to maketherighr choices.In todiys\nHelping xcuth Say No,\"Is deslgned to sthoulate\ncomplcx soclety, growing up Involves factirg\ncocmnunkcatlon abcut lnportant issues lkc\nmore pressures and cholces than ever befoke.\nDne\nsmoking\nStudlcs show lal young people dgthkgs\nAsan educato,you have the opportunityto\nlecause their fricnds do. Smoking is one df\nprovikde your studegts with information to assist\nthose things.\nherh in snaking wlse declslons. Joln us In our\nwe don't warx youag people lo sraoke.\nconinitmient tiat snioking shotuld not bc a pan\nThal's wby The Tobacco Instilute brought\ncfgiowing up. Retiri the coupon today for\n:ogether a group of educators to form the\n:amilyCOURSE Consontlum.Together\nyour free copyof\"Tobacco:\nthe industry and the\nHelplngYouth Say No,\"o\nConsortlum are\ncaltollfree,1-800-342-9099.\noffering malerials\naimed ar helping\nmv\nadults provide children\n2\nBonuie:\nwith the tools to resist\nlvsteas,ple\nCOPYAPPROVED\niusut:\nMade Possbk By\n15\nGrant fron /re\nToyucdi\noier\nlus7t\n1-31-91\n2\nTOBACCOJNSTITCT\niuePeln\nCONFIDENTIAL:\nENLARGE\u00b7COUPON\nIINNESOTA TOBACCO LITIGATION\nTIMN206137"
+}

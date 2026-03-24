@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2505630174.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "10 novembre 2000 17:39"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Schulz, Manfred; Zuber, Jacques; Gadani, Ferruccio",
+    "date_sent": "",
+    "summary": "Allen Kassman discusses naming consistency for a tobacco program in draft documents and requests clarification. The message is administrative.",
+    "body_preview": "Schulz, Manfred; Zuber, Jacques; Gadani, Ferruccio\nRE: here are copies of 4 draft documents I circulated yesterday tor comment and the\nreport sent to White.\nSensitivity:\nConfidential\ncategories:\nUSA- Rickard\nhe documents refer to TiPP as \"Tobacco Identification and Preservation Program\". Has this be",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Allen Kassman",
+        "Jacques Zuber"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Draft documents"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "10 novembre 2000"
+    ]
+  },
+  "raw_text": "Zuber, Jacques\n2505630174\nFrom:\nSent:\nKassman, Allen\nTo:\n10 novembre 2000 17:39\nSubject:\nSchulz, Manfred; Zuber, Jacques; Gadani, Ferruccio\nRE: here are copies of 4 draft documents I circulated yesterday tor comment and the\nreport sent to White.\nSensitivity:\nConfidential\ncategories:\nUSA- Rickard\nhe documents refer to TiPP as \"Tobacco Identification and Preservation Program\". Has this been corrected to\nTobacco Identity Preservation Program\"?\nllen"
+}

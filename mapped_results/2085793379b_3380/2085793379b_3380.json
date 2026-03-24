@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085793379b_3380.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Snyder,Tony",
+    "sender_email": "",
+    "recipient_name": [
+      "Rivera",
+      "Salvador"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Kelly",
+      "Rlchard D; Smith",
+      "Vincent A.: Cnuise",
+      "Mark R."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Bundle Wrap Japan",
+    "date_sent": "",
+    "summary": "Tony Snyder provides an update on a bundle wrap packaging project in Japan, outlining findings, challenges, and recommendations for future actions.",
+    "body_preview": "Bundle Wrap Japan\nSalvador.\nI am sure you are very aware of the bundle wrap project for Japan from your time in Richmond. The foiks there have dono\nan excellent job of designing a quality bundle wrap that appears to meet all the original requirements. The only outstanding\nissue is that they observed",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Tony Snyder"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [
+        "Japan"
+      ],
+      "PRODUCT": [
+        "Bundle wrap project"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 30, 2002"
+    ]
+  },
+  "raw_text": "-.--Original Message---\nFrom:\nSnyder,Tony\nSent:\nWednesday, January 30, 2002 11:42 PM\nTo:\nRivera, Salvador\nCc:\nKelly, Rlchard D; Smith, Vincent A.: Cnuise, Mark R.\nSubject:\nBundle Wrap Japan\nSalvador.\nI am sure you are very aware of the bundle wrap project for Japan from your time in Richmond. The foiks there have dono\nan excellent job of designing a quality bundle wrap that appears to meet all the original requirements. The only outstanding\nissue is that they observed some moisture loss over time, though they intend to address this using a high barrier film on\nthe packs.\nThe original envisaged benefits of this project included a reduction in the volume of packaging material the retailers need\nto handle in a predominantiy pack sale markot and a cost saving on materials to PM.\nThe project team has determined that in addition to the significant capital investment required to install bundle wrapping\ncapability, reduced efficiency would effectively off-set the materials savings. In addition, there is not a clear consensus tihat\nretailers prefer the bundles to cartons, indeed some retailers prefer to use cartons as they offer an easy way to store the\nleft-over packs once vending machines have been filled.\nI made a presentation to Jim Scully's SBT which I adapted from one prepared by Duane Wilder in Richmond. I included a\nrecommendation, which was accepted, to close out the bundle wrap project once it has been ensured that the high barrier\nfilm addresses the moisture loss concems. In this way, should there be any future changes in the requirements of\nmanufacturers regarding packaging materials, we will at least have a ready option \"on the shelf\".\nIn addition we would fike to investigate the option of using the high barrier fim in cartons without film overwrap. This may\nbe a more effective way to address the increased handling necessary to open the carton, and wouid eliminate the\ndisposal/recycling requirements for the film. In other words, it may offer the majority of the benefits originally envisaged\nwithout the requirement for sianificant capital outiay, whilst maintaining the premium feel of a carton.\nBefore they start to investigate the feasibiity of this last option in Richmond, I would like to get your reaction, as we do not\nwant to start down a new path if it is inconsistent\nwith any planned operations strateqies eisewhere.\nBundle Wrap\n1-02.ppt\nThanks for your input,\nBestregards,\nTony Snyder\nDirector, Operations\nPhilip Morris K.K., Japan\nTel: (03)35097200"
+}

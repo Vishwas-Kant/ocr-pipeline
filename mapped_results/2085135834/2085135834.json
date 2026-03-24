@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085135834.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "danderson@wkac.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Order Cards",
+    "date_sent": "",
+    "summary": "Karen Chaikin requests additional inventory of We Card order cards due to low stock levels. She suggests quantities needed to replenish supply.",
+    "body_preview": "Order Cards\nAs you may know, we keep in inventory We Card order cards so our sales guys can order them\nwhenever they need to refresh their stash which they hand out to their accounts.\nWe're running real low and wonder if we can get another 120,000 pieces. If this is too high, 60,000\nwill keep us for",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "We Card order cards"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 04, 2001"
+    ]
+  },
+  "raw_text": "2085135834\nChaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nMonday, June 04, 2001 4:41 PM\nTo:\n'read debutts';'danderson@wkac.com'\nSubject:\nOrder Cards\nAs you may know, we keep in inventory We Card order cards so our sales guys can order them\nwhenever they need to refresh their stash which they hand out to their accounts.\nWe're running real low and wonder if we can get another 120,000 pieces. If this is too high, 60,000\nwill keep us for awhile.\nKC\nYouth Smoking Prevention"
+}

@@ -1,0 +1,38 @@
+{
+  "file_path": "data/email/2708505816.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Clark, Jennie (Leo Burmett)",
+    "sender_email": "",
+    "recipient_name": [
+      "Kelley.Loren L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Fwd: RE: Help?",
+    "date_sent": "",
+    "summary": "Jennie Clark forwards a help-related email for awareness. The message is minimal.",
+    "body_preview": "Fwd: RE: Help?\n\u56fd\nRE: Help?\nFYI\n1\n2708505816",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jennie Clark"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Help request"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 18, 2001"
+    ]
+  },
+  "raw_text": "From:\nClark, Jennie (Leo Burmett)\nSent:\nTuesday, December 18, 2001 10:00 AM\nTo:\nKelley.Loren L.\nSubject:\nFwd: RE: Help?\n\u56fd\nRE: Help?\nFYI\n1\n2708505816"
+}

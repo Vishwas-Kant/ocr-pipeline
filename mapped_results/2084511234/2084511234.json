@@ -1,0 +1,56 @@
+{
+  "file_path": "data/advertisement/2084511234.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Philodelphla",
+    "product": "Watusi Pub",
+    "tagline": "LAFF HOUSE ENT.",
+    "offer": "3-for1",
+    "discount": [
+      "3-for1"
+    ],
+    "price": [],
+    "contact_phone": [
+      "610-588-8182",
+      "2084511234"
+    ],
+    "contact_email": [],
+    "website": [
+      "www.hiiad=Ihiweoiy.m"
+    ],
+    "address": "New World",
+    "cta": [
+      "dont miss"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "drinks",
+      "watusi",
+      "pub",
+      "speclals",
+      "ave",
+      "sat",
+      "phlladelphla",
+      "drink",
+      "game",
+      "musio"
+    ],
+    "summary": "Musio DJs, food, drinks at Watusi Pub in Harbor Lights area.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Danoing"
+      ],
+      "ORG": [
+        "Philodelphla"
+      ],
+      "GPE": [
+        "New World"
+      ],
+      "PRODUCT": [
+        "Watusi Pub"
+      ]
+    }
+  },
+  "raw_text": "UN\n\u3002\nMusio,DJs, Danoing,Food,Drinks.KO\nMITE SPOTS\nF2\n5\nWATUSI PUB 2\n+\n232 S.45th St.\nHARBOR LIGHTS\nPhilodelphla\nL.:\n1\n110oo Roosevelt Blvd\n..49thS&\nNEW 3RD WORLD\nPhiladelphla\nMORGANSJAZZCLUE\n\"Seafood Speclals,\n15\n\"Penny drinks\ne Baltimore Ave.\nGermantown\n17 East Prlce St.\nTues. -Sat.\"\nn:..Wednesdaysl\"\n-iui Phlladelphle\n\"Jnmmin'Reggoe\nA\n\"Dance, Sing &\nJOHNNYACE'S\nisaBin Kepuns\nJazz eil dawnl'\nPLACE, WEST\nBAJA BEACHCLUB\n5400 Spruce St.\n939 N. Delaware Ave.\nLAFF HOUSE ENT.\nWATUSI PUB 1\nPhiladelphia\nPhlladelphia\nCENTER\u00b7\ns.Phlladelphla\n4600 Walnut St.\n\"3-for1 Shots\n\u03bcP= ,\nDrink\n'speclals/reduced\non Thursday!\"\njz21 South Street\nPhlladelphla\n.\"R&Band Jazxall\ncoveg Sat.\"\n:.\"Nationafcomedians,\nweeklong!\"\nFn.Sun,\nDONT MISS TWIS ONE\nCOMINGSOON\nKCODLRacing Chalege\nPatyoap foot ta the\nbedal and racet\nSAV\neuasus\nCatch game\nte1.BrittonRoad\nferPb\nnights on our\n610-588-8182\nConoordvlle\nWild\n20TVsI\nweekends\u00b7at\nDrink specials\nPegasus!\nnightly!\nPSG\nMON:Pro.tootballgamespeclals1\nWED:QulzzoNight-wtDprizesl\nkey game nlghtsdiihkspecials\names &funinWGsFieldsPool\nParlor,dowistairst\n2084511234\nSURGEON GENERAL'S WARNING:Smoking\nCauses Lung Cancer.Hoart.Disease.\nEmphysema, And May ComplicatePregnancy.\n0\nwww.hiiad=Ihiweoiy.m\nPHILADELPIIAEEKLV NOVEMAEA2.IP\n1\nA"
+}

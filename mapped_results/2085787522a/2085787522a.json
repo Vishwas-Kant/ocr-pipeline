@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2085787522a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Baldaino. Marlene M.",
+    "sender_email": "",
+    "recipient_name": [
+      "LeVan",
+      "Suzanne:Paoli",
+      "Peter P.: Suter",
+      "Norma: Weber. Michelle"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Donovan-Kenney",
+      "Kelly A.; Dumas",
+      "Joseph C; Galan",
+      "Nancy"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Organizational Issues",
+    "date_sent": "",
+    "summary": "Marlene Baldaino shares updates to an organizational issues meeting schedule, including rescheduling details. The message is logistical.",
+    "body_preview": "FW: Organizational Issues\nGood Moming:\nrhe below schedule remains the same with the exception of\n*Tuesday, January 29th cancelled and rescheduled for Monday, February 4th from 2:00 - 4:00PM in 9E.\nPlease mark your calendar(s). Thanks.\nKelly\nMarlene Baldaino\nX3004",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Marlene Baldaino",
+        "Suzanne LeVan",
+        "Peter Paoli"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting schedule"
+      ]
+    },
+    "action_items": [
+      "mark your calendar(s)"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 11, 2002"
+    ]
+  },
+  "raw_text": "Baldaino, Marlene M.\nFrom:\nBaldaino. Marlene M.\nSent:\nFriday, January 11, 2002 12:12 PM\nTo:\nLeVan, Suzanne:Paoli, Peter P.: Suter, Norma: Weber. Michelle\nCc:\nDonovan-Kenney, Kelly A.; Dumas, Joseph C; Galan, Nancy\nSubject:\nFW: Organizational Issues\nGood Moming:\nrhe below schedule remains the same with the exception of\n*Tuesday, January 29th cancelled and rescheduled for Monday, February 4th from 2:00 - 4:00PM in 9E.\nPlease mark your calendar(s). Thanks.\nKelly\nMarlene Baldaino\nX3004"
+}

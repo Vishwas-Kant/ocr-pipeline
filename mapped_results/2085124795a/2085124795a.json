@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085124795a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cochran, Margot",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy. Caroiyn J."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Motivational Speaker for Businoss, School & Parents - Dr. Rcbert Brocks",
+    "date_sent": "",
+    "summary": "Margot Cochran discusses sharing information about a motivational speaker and suggests distributing Youth Smoking Prevention materials at a family event in Central Park. She seeks approval and coordination.",
+    "body_preview": "RE: Motivational Speaker for Businoss, School & Parents - Dr. Rcbert Brocks\nHi Carolyn,\nI just returned from a meeting with Tanya Snyder of the PMMC HR department where I passed along the\ninformation and bio on Dr. Brooks. Tanya is now responsible for the Ceridian (our CARE) contract and the\nTife-st",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Margot Cochran",
+        "Carolyn Levy",
+        "Tanya Snyder",
+        "Dede Bartlett"
+      ],
+      "ORG": [
+        "PMMC",
+        "NYPD",
+        "Miller",
+        "Kraft"
+      ],
+      "GPE": [
+        "Central Park",
+        "New York"
+      ],
+      "PRODUCT": [
+        "Youth Smoking Prevention pamphlets"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 23, 2001"
+    ]
+  },
+  "raw_text": "Original Message\nFrom:\nCochran, Margot\nSent:\nThursday, August 23, 2001 12:59 PM\nTo: Levy. Caroiyn J.\nSubject:\nRE: Motivational Speaker for Businoss, School & Parents - Dr. Rcbert Brocks\nHi Carolyn,\nI just returned from a meeting with Tanya Snyder of the PMMC HR department where I passed along the\ninformation and bio on Dr. Brooks. Tanya is now responsible for the Ceridian (our CARE) contract and the\nTife-styie' lunch and leams. Tanya said she would give you a call to discuss.\nOn another subject, Dede Bartlett's area is supporting an event the NYPD is holding for domestic violence\nsurvivors. It wili be a 'Family Day' in Central Park. There will be activities (games, rides) for the kids and\nsome geared toward the parents (mothers). For the mothers, along with lessons on self-defense, we thought\nit might be a good place for pamphlets you might have on Youth Smoking Prevention. I will also be asking\nMiller for pamphlets they have on underage drinking, and asking Kraft if they have nutritional information as\nwell as recipe books.\nDo you agree that this is an appropriate venue for your pamphlets? If so, who do I speak to regarding\nattaining a supply?\nHope you're enjoying your summer.\nThanks,\nMargot"
+}

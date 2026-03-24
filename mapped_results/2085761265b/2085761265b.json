@@ -1,0 +1,59 @@
+{
+  "file_path": "data/email/2085761265b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Green, Rita ( PMMC )",
+    "sender_email": "",
+    "recipient_name": [
+      "Washington",
+      "Shuanise; Manfredonia",
+      "Nancy; Berlind",
+      "Mark; Carey",
+      "Alfonso; Turner",
+      "Henry; Scruggs",
+      "John; Broadus",
+      "Elizabeth;"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Eliano",
+      "Richard; Daugherty",
+      "Cheryl; Collamore",
+      "Tom"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Coalition of Bar Assodiations of Color Lunch",
+    "date_sent": "",
+    "summary": "Rita Green follows up on a Coalition of Bar Associations of Color luncheon, providing event details and noting that Edna Moore and Mark Berlind will speak. The message is logistical and informational.",
+    "body_preview": "RE: Coalition of Bar Assodiations of Color Lunch\nHello Evenyone,\nJust want to follow up on the luncheon tomorrow. Many of you have replied, THANKS and see you there. Please make\nnote of the information below. The meeting is listed under the city club member's name, John Crump.\nEdna Moore will make r",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rita Green",
+        "Edna Moore",
+        "Mark Berlind",
+        "John Crump"
+      ],
+      "ORG": [
+        "PMMC"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "Coalition luncheon"
+      ]
+    },
+    "action_items": [
+      "let me know if you need further information"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 17, 2001"
+    ]
+  },
+  "raw_text": "--Original Message--\nFrom:\nGreen, Rita ( PMMC )\nSent:\nMoore, Edna; Garcla, Rafael (NYO); Barett,_ Dede; Carpenter, Michael; Laird, Russell; Marden, Roy; Walsh, Molly; Smith, Dan (KF);\nThursday, May 17, 2001 12:18 PM\nTo:\nWashington, Shuanise; Manfredonia, Nancy; Berlind, Mark; Carey, Alfonso; Turner, Henry; Scruggs, John; Broadus, Elizabeth;\nCamey, Alfonso; Callahan, Kevin; Lombard, Tanya\nCc:\nEliano, Richard; Daugherty, Cheryl; Collamore, Tom\nSubject:\nRE: Coalition of Bar Assodiations of Color Lunch\nHello Evenyone,\nJust want to follow up on the luncheon tomorrow. Many of you have replied, THANKS and see you there. Please make\nnote of the information below. The meeting is listed under the city club member's name, John Crump.\nEdna Moore will make remarks and Mark Berlind will speak at the luncheon.\nPlease let me know if you need further information.\nThanks,\nRita Bay Green\nManager- Externnl Affairs\n120 Park Ave\nNY, NY 10017\nFxt. 3314"
+}

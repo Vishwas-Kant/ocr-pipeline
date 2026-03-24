@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085134139b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Chaikin",
+      "Karon; Hopkins Hadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Ostem",
+      "Enic; Cusato",
+      "Denlse"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Carolyn Levy suggests discussing parenting feature news releases further, expressing concerns about maintaining editorial independence. She proposes a follow-up conversation.",
+    "body_preview": "Ostem, Enic; Cusato, Denlse\nSubjoct:\nRE: Parenting Featuro News Releases\nlet's chat about this--rm not sure who all the players are; I also don't want it to look like we had editorial control of the\ncontent--since we should not\nI'm around tomorrow and next week to discuss\nCarolyn Levy\nYouth Smoking",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Levy",
+        "Karen Chaikin",
+        "Linda Hopkins Hadel",
+        "Eric Ostern",
+        "Denise Cusato"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Parenting feature news releases"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Original MessageFrom:\nLevy. Carolyn J.\nSent:\nThursday. Docember 06, 2001 5:17 PM\nTo:\nChaikin, Karon; Hopkins Hadel, Linda L.\nCc:\nOstem, Enic; Cusato, Denlse\nSubjoct:\nRE: Parenting Featuro News Releases\nlet's chat about this--rm not sure who all the players are; I also don't want it to look like we had editorial control of the\ncontent--since we should not\nI'm around tomorrow and next week to discuss\nCarolyn Levy\nYouth Smoking Prevention\n917-663-2253\ncarolym.j.levy@pmusa.com"
+}

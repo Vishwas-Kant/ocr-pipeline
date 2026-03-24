@@ -1,0 +1,57 @@
+{
+  "file_path": "data/email/2505019195.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Bertram, David",
+    "sender_email": "",
+    "recipient_name": [
+      "Irnre",
+      "Peter; Janku",
+      "Ales; Clesla",
+      "Ewa; Czauderna-Kuder",
+      "Patrycja; Matysova",
+      "Iveta;"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Slvakova",
+      "Danica; Houminer",
+      "Akiva; Paquier",
+      "Louis; Tuzecan",
+      "Temucin; Kowalczyk"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "HORECA/workplace options seminar, Neuchatel, 16 Jan",
+    "date_sent": "",
+    "summary": "David Bertram summarizes a seminar on workplace and hospitality strategies, including ashtray design and implementation planning. The message is detailed and strategic.",
+    "body_preview": "HORECA/workplace options seminar, Neuchatel, 16 Jan\nThank you for the time and effort you put into attending today's seminar. I hope you found it useful to see the design\nand functionality of the ashtray and the table, to hear about the ideas for further source management options and to\nthink about",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "David Bertram"
+      ],
+      "ORG": [
+        "CEMA"
+      ],
+      "GPE": [
+        "Neuchatel"
+      ],
+      "PRODUCT": [
+        "Seminar presentation"
+      ]
+    },
+    "action_items": [
+      "let me know",
+      "please let me have as soon as feasible in 2ooo a page of thoughts on",
+      "also indicate whethter you would be in a positon to pay for'all or some of the ashtrays (@s2ousO)"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "16 decembre 1999"
+    ]
+  },
+  "raw_text": "A52+rs\nSanders, Edward\nFrom:\nBertram, David\nSent:\n16 decembre 1999 16:31\nTo:\nIrnre, Peter; Janku, Ales; Clesla, Ewa; Czauderna-Kuder, Patrycja; Matysova, Iveta;\nLaor, Ido; Crettaz, Ulrich; Moulln, Josiane; Mooser, Muriel\nCc:\nSlvakova, Danica; Houminer, Akiva; Paquier, Louis; Tuzecan, Temucin; Kowalczyk,\nMargaret; David, Peter; Ritter, Mitcheli; Sanders, Edward\nSubject:\nHORECA/workplace options seminar, Neuchatel, 16 Jan\nThank you for the time and effort you put into attending today's seminar. I hope you found it useful to see the design\nand functionality of the ashtray and the table, to hear about the ideas for further source management options and to\nthink about these as a part of the overall \"toolbox\" of accommodation options (alongside ventilation and nonventilation programmes and smoker \"education'). If you would fike a copy of the presentation i opened the meeting\nwith, please let me know.\nIn temms of nexd steps; as I said, we(HQ) should be in a position to share the leamings from the Slovak \"second tier\"\ncampaign mid 20oo (though Poland might usefully have a pre-brier on the process and approach, and Hungary, in\nview of their short law-implementation timescale might pick up a few tips from such a brief). Also the \"practicaf\"\nworkplace guide will be ready In draft early in 2ooo for identification, by markets, of pilot sites for incorporation in the\nfinal version. Tlght CE Iaws make this more of an ME + Romanla-orlented product.\nWe shall also introduce CEMA HQ Marketing to the options to see if they can identify uses and/or avenues for\nproduction.\nFrom yourselves, as discussed, would you please let me have as soon as feasible in 2ooo a page of thoughts on\nhow you might use the ashtrays when they become avallable in April 2ooo. This mlght involve using them as a\ncomplement to an existing ventilation or zone-based campaign; as a \"real\" clement of a courtesy campalgn; as the\nkick-start for a PM-workplace initiatilve or as an attention-grabber for press to highlight any initiative/our position.\nPlease also indicate whethter you would be in a positon to pay for'all or some of the ashtrays (@s2ousO). We can\nthen check out your ideas with Legal just to see if there are any unforeseen issues.\nIn due course, your thoughts on the table and design options would also be very helpful.You might like also to talk fo\nyour local marketing team about what you saw and see ir they can see applicability and options for the equlpments'\nusC.\nI know WSA found your real-worid views on their work very useful and wil take them into account as they move\nforward.\nIf, following this meeting, any of you would fike to discuss your HORECA/workplace plans for 20oo (meybe alongside\nyour YsP plans?), I would be more than pleased to spend a half-or whole day with you on either or both of these.\nihanks once again and best wishes,\nDB\n2505019195\n1"
+}

@@ -1,0 +1,56 @@
+{
+  "file_path": "data/email/2085782966c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cash, Rose B",
+    "sender_email": "",
+    "recipient_name": [
+      "Patskan",
+      "George J."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW:Austria, Belgium, Denmark, Finland, France, Germany, Greece, Ireland, Italy.",
+    "date_sent": "",
+    "summary": "Rose Cash forwards information referencing multiple European countries, likely related to regional matters or coordination. The message is brief.",
+    "body_preview": "FW:Austria, Belgium, Denmark, Finland, France, Germany, Greece, Ireland, Italy.\nLuxembourg, Netherlands, Portugal, Spain, Sweden, United Kingdom",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rose Cash",
+        "George Patskan"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Austria",
+        "Belgium",
+        "Denmark",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Ireland",
+        "Italy",
+        "Luxembourg",
+        "Netherlands",
+        "Portugal",
+        "Spain",
+        "Sweden",
+        "United Kingdom"
+      ],
+      "PRODUCT": [
+        "Regional information"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 10, 2000"
+    ]
+  },
+  "raw_text": "2073495305\nCash, Rose B.\nFrom:\nCash, Rose B\nSent:\nFriday, March 10, 2000 10:47 AM\nTo:\nPatskan, George J.\nSubject:\nFW:Austria, Belgium, Denmark, Finland, France, Germany, Greece, Ireland, Italy.\nLuxembourg, Netherlands, Portugal, Spain, Sweden, United Kingdom"
+}

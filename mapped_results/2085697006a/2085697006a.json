@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085697006a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Daragan, Karen M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Stansei",
+      "Robin; Chaikin",
+      "Karen; Femandez",
+      "Henry L; Ostem",
+      "Eric; Comes",
+      "CheryI M"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: 2001 PYD RFP - Distribution",
+    "date_sent": "",
+    "summary": "Karen Daragan confirms availability and expresses interest in attending a meeting regarding PYD RFP distribution. The message is brief.",
+    "body_preview": "RE: 2001 PYD RFP - Distribution\nMuch needed meeting and I am available and look forward to it.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Daragan",
+        "Robin Stansei",
+        "Karen Chaikin",
+        "Henry Fernandez",
+        "Eric Ostern"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "PYD RFP"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 15, 2001"
+    ]
+  },
+  "raw_text": "-Original Message--\nFrom:\nDaragan, Karen M.\nSent:\nMonday. January 15, 2001 3:32 PM\nTo:\nStansei, Robin; Chaikin, Karen; Femandez, Henry L; Ostem, Eric; Comes, CheryI M\nSubject:\nRE: 2001 PYD RFP - Distribution\nMuch needed meeting and I am available and look forward to it."
+}

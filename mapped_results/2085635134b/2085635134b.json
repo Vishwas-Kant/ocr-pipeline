@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085635134b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ramcheran, Koreen",
+    "sender_email": "",
+    "recipient_name": [
+      "Wednesday",
+      "April 25",
+      "2001 12:29 PM"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Nicolli, David",
+    "date_sent": "",
+    "summary": "Koreen Ramcheran shares materials related to a CMC presentation focusing on child labor and corporate responsibility. The email references presentation documents and handouts.",
+    "body_preview": "Nicolli, David\nSCP's CMC Deck & Handouts\n\u56fd\n\u56fd\nCMCPresentaion\nI\nTHE CHLD LABOR\nEXAMPLES OF\nReviaed4-17-0.\nISSU1badkgroun.\nGLOBAL CORPORATE L.\nKoreen Ramcheran\nX3-2803\n1",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Koreen Ramcheran",
+        "David Nicoli"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "CMC presentation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "April 25, 2001"
+    ]
+  },
+  "raw_text": "-Original Message\u2026\nFrom:\nRamcheran, Koreen\nSent:\nTo:\nWednesday, April 25, 2001 12:29 PM\nSubject:\nNicolli, David\nSCP's CMC Deck & Handouts\n\u56fd\n\u56fd\nCMCPresentaion\nI\nTHE CHLD LABOR\nEXAMPLES OF\nReviaed4-17-0.\nISSU1badkgroun.\nGLOBAL CORPORATE L.\nKoreen Ramcheran\nX3-2803\n1"
+}

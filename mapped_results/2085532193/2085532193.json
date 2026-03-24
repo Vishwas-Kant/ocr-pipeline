@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085532193.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Loreen.L.Carchman@pmusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Diane Sparks requests a status update on a research agreement with the University of Cincinnati and Dr. Puga. The message is formal and informational.",
+    "body_preview": "Co:Puga,Avaro (PUGAA);Housh,Tana(HOUSHTM); McDonald,Sandy\n>>>>\n(MCDONASR);Michnowicz, John (MICHNOJ):Eidn. Charlotte (EiDLINC)\n>>>>Subject: RE: Phillip Mortis Agreement with Univ. of\n>Cinclnnatl - Dr.\n>>>Puga\n>>\n>>>> Loreon: could you provide the status of this agroement? Thank you\n2085532193\n>for\n>",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Diane Sparks",
+        "Loreen Carchman",
+        "Alvaro Puga"
+      ],
+      "ORG": [
+        "University of Cincinnati"
+      ],
+      "GPE": [
+        "Cincinnati"
+      ],
+      "PRODUCT": [
+        "Research agreement"
+      ]
+    },
+    "action_items": [
+      "provide the status of this agroement"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 06, 2001"
+    ]
+  },
+  "raw_text": ">>>>\n>>>>From:\nOinaMess90Sparks, Diane (SPARKSDN) [SMTP:SPARKSDN@UCMAIL.UC.EDU]\n>>\nSont.\nMonday. August 06, 2001 9:37 PM\nTo:\"Loreen.L.Carchman@pmusa.com\nCo:Puga,Avaro (PUGAA);Housh,Tana(HOUSHTM); McDonald,Sandy\n>>>>\n(MCDONASR);Michnowicz, John (MICHNOJ):Eidn. Charlotte (EiDLINC)\n>>>>Subject: RE: Phillip Mortis Agreement with Univ. of\n>Cinclnnatl - Dr.\n>>>Puga\n>>\n>>>> Loreon: could you provide the status of this agroement? Thank you\n2085532193\n>for\n> >>your\n>>agsistance,Diane\n>>\n>>>DianeL..Sparks,R.N.\n>>>Associate Director\n>>>>Office of Sponsored Programa\n> > > > Unlversity of Cincinnati\n> > > > One Edwards Centor, Suite 773\n>>>P.O.Box210627\nCincinnati Ohio 45221-0627\n>>>\n>>(513)556-5885\n(513)556-4346FAX\n> > > >diane.sparks@uc.edu <mailo:diane.sparks@uc.edu>\n>>\n>>>>"
+}

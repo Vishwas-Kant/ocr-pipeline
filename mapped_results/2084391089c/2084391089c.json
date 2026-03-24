@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2084391089c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "ernande. Henry L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Carraro",
+      "Tara"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Henry Fernandez informs Tara Carraro that Yuqian Mao will coordinate details for an upcoming EA meeting. The email is brief and logistical. It reflects coordination.",
+    "body_preview": "Subjoct:\nEA moeting\nYuqian will get in touch with you on the date time palce\nThanks",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Yuqian Mao",
+        "Tara Carraro"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "EA Meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "- riginal Message--.\nFrom:\nernande. Henry L.\nSent:\nriday, Novembero. 000 0 PM\nCe:_Mao, Yuqian Y.;Munson, anice\nTo: Carraro, Tara\nSubjoct:\nEA moeting\nYuqian will get in touch with you on the date time palce\nThanks"
+}

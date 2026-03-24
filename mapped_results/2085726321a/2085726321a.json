@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085726321a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cohen, Denise A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Suydam",
+      "Loraine"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: New Date For the Emmy's",
+    "date_sent": "",
+    "summary": "Denise A. Cohen discusses scheduling conflicts involving the Emmy Awards and a potential World Series game. The email reflects casual internal communication.",
+    "body_preview": "RE: New Date For the Emmy's\n1 heard that, but it might coincide with game 7 of the World Series!\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise A. Cohen",
+        "Loraine Suydam"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Emmy Awards",
+        "World Series"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 17, 2001"
+    ]
+  },
+  "raw_text": "Cohen, Denise A.\nFrom:\nCohen, Denise A.\nSent:\nWednesday, October 17, 2001 12:50 PM\nTo:\nSuydam, Loraine\nSubject:\nRE: New Date For the Emmy's\n1 heard that, but it might coincide with game 7 of the World Series!\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

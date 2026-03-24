@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085776242a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hurwitz, Even",
+    "sender_email": "",
+    "recipient_name": [
+      "Parrish",
+      "Steve; Wall",
+      "Chuck; Harris",
+      "Don"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Berlind",
+      "Mark; Greenberg",
+      "David; Davies",
+      "David"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: US WHO Leader Resigns",
+    "date_sent": "",
+    "summary": "Even Hurwitz outlines plans to draft a response addressing FCTC and FDA regulation issues while excluding certain topics unless requested. The message is strategic.",
+    "body_preview": "RE: US WHO Leader Resigns\nMark has agreed to work on a draft. We will circulate something this afternoon. The draft will respond to the FCTC\nissues raised in the op-ed, as well as the FDA and regulation in general. We do not intend to comnent on the Czech\nstudy, Korea, or the fed lawsuit. if you wan",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Even Hurwitz",
+        "Steve Parrish",
+        "Chuck Wall",
+        "Don Harris"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Draft response"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 02, 2001"
+    ]
+  },
+  "raw_text": "---Original Message--.\nFrom:\nHurwitz, Even\nSent\nThursday, August 02, 2001 9:58 AM\nTo:\nParrish, Steve; Wall, Chuck; Harris, Don\nCc\nBerlind, Mark; Greenberg, David; Davies, David\nSubject:\nRE: US WHO Leader Resigns\nMark has agreed to work on a draft. We will circulate something this afternoon. The draft will respond to the FCTC\nissues raised in the op-ed, as well as the FDA and regulation in general. We do not intend to comnent on the Czech\nstudy, Korea, or the fed lawsuit. if you want those points addressed, let use know."
+}

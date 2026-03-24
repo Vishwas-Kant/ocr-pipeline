@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085798696b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Roethig. Hans"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Rick Solana requests expert input on a nicotine study before making a business decision. The message is brief.",
+    "body_preview": "Roethig. Hans\nCe:\nDavies, Bruce D.; Carchman, Loreen; Walk, Roger A.\nSubjeot:RE: Nlcotine Study\nHans,\nAre there any lssues from your area of expertise on this? After I get your input, we can make a business decision.",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana",
+        "Hans Roethig"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Nicotine study"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 13, 2001"
+    ]
+  },
+  "raw_text": "Oriqinel MessageFrom:\nSolana,Rlck P.\nSent:\nWednesday, June 13, 2001 7:50 AM\nTo:\nRoethig. Hans\nCe:\nDavies, Bruce D.; Carchman, Loreen; Walk, Roger A.\nSubjeot:RE: Nlcotine Study\nHans,\nAre there any lssues from your area of expertise on this? After I get your input, we can make a business decision."
+}

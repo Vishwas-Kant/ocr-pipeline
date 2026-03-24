@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2505106911a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Koller, Debbie",
+    "sender_email": "",
+    "recipient_name": [
+      "Viol",
+      "Brigitte"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Koller",
+      "Debbie"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Please forward to T. Mueller",
+    "date_sent": "",
+    "summary": "Debbie Koller seeks insights on genomics and DNA array technology, requesting feedback on experience, strengths, and available equipment. The message is exploratory.",
+    "body_preview": "I have a question regarding your experience and/or opinion regarding\ngenomics and DNA array technology. In a conference call a few weeks\nagO, Dr. Reininghaus mentioned that INBIFO had Iooked into this area\nalittle. I am interested in the potential for this technology and would\nlike to know what work",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Debbie Koller"
+      ],
+      "ORG": [
+        "INBIFO"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "DNA array technology"
+      ]
+    },
+    "action_items": [
+      "forward to T"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "6/20/00"
+    ]
+  },
+  "raw_text": "--Original Message.-\nFrom: Koller, Debbie\nTo: Viol, Brigitte\nCc:Koller,Debbie\nSent: 6/20/00 4:42 PM\nSubject: Please forward to T. Mueller\nI have a question regarding your experience and/or opinion regarding\ngenomics and DNA array technology. In a conference call a few weeks\nagO, Dr. Reininghaus mentioned that INBIFO had Iooked into this area\nalittle. I am interested in the potential for this technology and would\nlike to know what work you all may have done and what you thought about\nstrengths and weaknesses of the technology. Also what, if any.\nequipment do you have? ! look forward to hearing from you.\nDebbie Koller\n.../read.asp?command=open&obj=00000000E3E328F94537D2119DD700805F8B9540028-Jun-2000"
+}

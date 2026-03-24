@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085053724.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "-Original Message",
+    "sender_email": "",
+    "recipient_name": [
+      "Hopkins Hadel",
+      "Linda L; Levy",
+      "Carolyn J."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "LST grant for training teachers",
+    "date_sent": "",
+    "summary": "Henry Fernandez considers a grant proposal to fund teacher training for an LST program in a Bronx school district. He highlights its benefits and requests feedback before proceeding. The email reflects planning.",
+    "body_preview": "LST grant for training teachers\nNYC School District 11 in the Bronx received a non-PM grant to purchase LST. The\nSafe and Drug Free Schools coordinator called asking If PM would be interested in\nreceiving a proposal from the district for a @s1oK training grant. He can implement\nthe program by follow",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Linda Hopkins",
+        "Carolyn Levy"
+      ],
+      "ORG": [
+        "NYC School District 11",
+        "Philip Morris"
+      ],
+      "GPE": [
+        "Bronx",
+        "New York"
+      ],
+      "PRODUCT": [
+        "LST Training Grant"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "From:\n-Original Message\nFemandez, Henry L.\nSent:\nThursday.October 25.2001 9:56 AM\nTo:\nHopkins Hadel, Linda L; Levy, Carolyn J.\nSubject:\nLST grant for training teachers\nNYC School District 11 in the Bronx received a non-PM grant to purchase LST. The\nSafe and Drug Free Schools coordinator called asking If PM would be interested in\nreceiving a proposal from the district for a @s1oK training grant. He can implement\nthe program by following the manual's outline, but would prefer to train his 2o people\nin charge of teaching LST.\nAs this is a one-time grant, the training motivates teachers, and the district is in NYC\n(our community). I am leaning to recommending that we consider this grant proposal.\nLet me know what you think before I move forward.\nThanks\nHenry\n2085053724\nHenry L. Fernandez, Ed.D.\nYouth Smoking Prevention\nPhilip Morris USA\n120 Park Avenue; Suite 100-4\nNewYork, NY 10017\nPh. (917)663-3695\nFax (917)663-0449\n2"
+}

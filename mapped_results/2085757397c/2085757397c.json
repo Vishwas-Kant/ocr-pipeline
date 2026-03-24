@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085757397c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "Mark.Berlind@us.pm.com",
+    "recipient_name": [
+      "Remes",
+      "David"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: NPM bill/CT",
+    "date_sent": "",
+    "summary": "Mark Berlind forwards a message regarding a legislative bill in Connecticut, indicating negative developments. The message is brief and urgent.",
+    "body_preview": "Importance: High\nBad news in CT.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "David Remes"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Connecticut"
+      ],
+      "PRODUCT": [
+        "NPM bill"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 01, 2002"
+    ]
+  },
+  "raw_text": "-----Original Message---.\nFrom: Mark.Berlind@us.pm.com [mailto:Mark.Berlind@us.pm.com]\nSent: Friday, March 01, 2002 8:07 AM\nTo: Remes, David\nSubject: FW: NPM bill/CT\nImportance: High\nBad news in CT."
+}

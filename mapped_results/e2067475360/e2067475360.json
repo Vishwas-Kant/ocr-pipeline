@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/e2067475360.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Elves, RobertG",
+    "sender_email": "",
+    "recipient_name": [
+      "Wednesday",
+      "October 30. 2002 10:26 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Zimmemann",
+      "Mike"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Altermate puff profiles",
+    "date_sent": "",
+    "summary": "This email discusses technical analysis of cigarette smoke under different conditions. It includes references to laboratory testing and data analysis methods. The focus is research and development.",
+    "body_preview": "Robbie - based on the reponse from Pete (see attached) we should be able to work within the range of\nparameters of interest.\nBill\n<< Message: Fwd: RE: Quote Request (Morris- M29) >>\n1\n00747G",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Robert Elves",
+        "Mike Zimmermann"
+      ],
+      "ORG": [
+        "Philip Morris"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [
+      "keep me posted on other data related to this"
+    ],
+    "attachments": [
+      ") we should be able to work within the range of"
+    ],
+    "mentioned_dates": [
+      "October 29, 2002"
+    ]
+  },
+  "raw_text": "From:\nElves, RobertG\nSent:\nTo:\nWednesday, October 30. 2002 10:26 AM\nCc:\nZimmemann, Mike\nPatskan, George J.; Rustemeier, Klaus; Roemer, Ewald\nSubject:\nRE: Altermate puff profiles\nMike - Your group is certainly in the loop. We need to discuss having your folks run the metals analysis of the JLI under\nthe exaggerated conditions as well as the GC/MS Fingerprinting of particulate and GVP from JLI. As a altermate, we\ncould use the whole smoke. puff by puff analysis. I'm not familiar with the puff to puff work, but if you think it will provide\nmore information. we are interested. Bil Gardner did the previous GC/MS Fingerprinting work to determine the semiquantitative differences between the CaCO3 and AMP smokes in the EHCSS. Possibly Bill could compare the\ndifferences in the two phases with puffing conditions. Give me a call.\nBest regards,\nRo6bie Efves\n-----Original MessageFrom: Zimmemann, Mike\nSent: Tuesday, October 29, 2002 4:10 PM\nTo: Elves, Robert G.\nSubject: RE: Alternate puff profiles\nthanks, please keep me posted on other data related to this...and let me know a good time to get together to go over\nwhat we discussed this morning,\nthanks\n--Original Message\nFrom:\nEhes, Robert G\nSent:\nTuescay. October 29, 2002 3:43 PM\nTo:\nPatskan, George J.\nCc:\nRoemer, Ewald; Rustemeier, Klaus; Wrenn, Sue; Zimmermann, Mike\nSubject: FW: Altermate puff profiles\nEveryone - Bill Rickert at Labstat sent this to me with regard to their experience and ability to perform alt puff\nprofiles on their machines. FYI with regard to our efforts on the \"JLl-TOPOGRAPHY\" Study.\nBest regards,\nRo6bieEfves\n-----Original MessageFrom: William Rickert\nSent: Monday. October 28. 2002 12:51 PM\nTo:Robert.G.Elves@pmusa.com\nSubject: Alternate puff profiles\nRobbie - based on the reponse from Pete (see attached) we should be able to work within the range of\nparameters of interest.\nBill\n<< Message: Fwd: RE: Quote Request (Morris- M29) >>\n1\n00747G"
+}

@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085122040a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "ChaikIn, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Hopkins Hadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Levy",
+      "Carolyn J.: Ostern",
+      "Eric"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: employee suggestions",
+    "date_sent": "",
+    "summary": "Karen Chaikin reviews employee suggestions and mentions having questions for the submitter, Ryan. She requests Eric Ostern to provide feedback before she follows up.",
+    "body_preview": "RE: employee suggestions\nI have reviewed and have some questions to ask of Ryan, the SDA who submitted the proposal.\nI have asked Eric to review and provide feedback before I call Ryan.\nKC\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Linda Hopkins Hadel",
+        "Carolyn Levy",
+        "Eric Ostern",
+        "Ryan"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Employee suggestions"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 25, 2001"
+    ]
+  },
+  "raw_text": "-Original Message\nFrom:\nChaikIn, Karen\nSent:\nThursday, October 25, 2001 6:18 PM\nTo:\nHopkins Hadel, Linda L.\nCc:\nLevy, Carolyn J.: Ostern, Eric\nSubject:\nRE: employee suggestions\nI have reviewed and have some questions to ask of Ryan, the SDA who submitted the proposal.\nI have asked Eric to review and provide feedback before I call Ryan.\nKC\nYouth Smoking Prevention"
+}

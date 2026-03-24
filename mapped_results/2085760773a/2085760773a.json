@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085760773a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Glles, Betsy",
+    "sender_email": "",
+    "recipient_name": [
+      "Hoel",
+      "John"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "AR Gray Market bill",
+    "date_sent": "",
+    "summary": "Betsy Giles informs John Hoel that a gray market bill in Arkansas is progressing to the governor. The message is brief and informational.",
+    "body_preview": "AR Gray Market bill\nis on its way to the Governor, FYi.\nTracking:\nRecipient\nRead\nGiles, Betsy\nRead: 4/12/2001 10:52 AM\n9",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Betsy Giles",
+        "John Hoel"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Arkansas"
+      ],
+      "PRODUCT": [
+        "Gray market bill"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "April 12, 2001",
+      "4/12/2001"
+    ]
+  },
+  "raw_text": "-Original Message--.\nFrom:\nGlles, Betsy\nSent:\nThursday, April 12, 2001 10:48 AM\nTo:\nHoel, John\nSubject:\nAR Gray Market bill\nis on its way to the Governor, FYi.\nTracking:\nRecipient\nRead\nGiles, Betsy\nRead: 4/12/2001 10:52 AM\n9"
+}

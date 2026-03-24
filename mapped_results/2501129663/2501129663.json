@@ -1,0 +1,46 @@
+{
+  "file_path": "data/advertisement/2501129663.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "",
+    "product": {
+      "name": "FIERCE"
+    },
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2501129663"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "hesterfiela",
+      "etes",
+      "fiiter",
+      "ette"
+    ],
+    "summary": "A new product for women's fashion.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "ESTEHERFIELLA"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        {
+          "name": "FIERCE"
+        },
+        {
+          "name": "FIERCE SHEER"
+        }
+      ]
+    }
+  },
+  "raw_text": "hesterfiela\nETES\nFIITER\nette\n-\nt\nI\nI\n10S\n2501129663"
+}

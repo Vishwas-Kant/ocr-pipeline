@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085792280c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Zhou Kaiwen'"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: OORESTA Conferenoe 2001",
+    "date_sent": "",
+    "summary": "Jo Allison discusses refund arrangements related to a conference in Beijing and clarifies payment adjustments. The message is transactional.",
+    "body_preview": "Mr. Zhou Kaiwen:\nIn response to your question, it will be easier for our records if you refund out bank account, however, I do not\nhave the information at this time. I will be in touch with you. There is an addition to my request. Michael Watkins\nwas in touch with your office. He will be participati",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jo Allison",
+        "Zhou Kaiwen",
+        "Michael Watkins"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Beijing"
+      ],
+      "PRODUCT": [
+        "Conference refund"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 23, 2001"
+    ]
+  },
+  "raw_text": "----Original MessageFrom:\nAllison, Jo\nSent:\nMonday, July 23, 2001 8:00 PM\nZZOOC\nTo:\nZhou Kaiwen'\nSubject: RE: OORESTA Conferenoe 2001\nMr. Zhou Kaiwen:\nIn response to your question, it will be easier for our records if you refund out bank account, however, I do not\nhave the information at this time. I will be in touch with you. There is an addition to my request. Michael Watkins\nwas in touch with your office. He will be participating in the Post Tour 2, but had already made errangements for\nhis travel to Beijing. He was told to deduct $100.00 irom tour fee. Since we wired you a total of $460.oo, we are\nalso due a refund of $100.00. This brings the total of refund currently to $980.00. I will fonward to you the detailis\nlater.\nRegards,\nJo"
+}

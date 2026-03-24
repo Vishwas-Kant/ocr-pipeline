@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085792099.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Banyasz",
+      "Joseph L.:; Tafur",
+      "Susan S.; Marc Krauss; Szu-Sung Yang"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Keen",
+      "Billy J; Walter Hempffling: Hector Alonso"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Cigarettes made of low TSNA flue-cured tobaoco for PAH analysis",
+    "date_sent": "",
+    "summary": "Jane Lewis asks team members to coordinate research efforts on low TSNA cigarettes to avoid duplication. The message is directive.",
+    "body_preview": "FW: Cigarettes made of low TSNA flue-cured tobaoco for PAH analysis\nPlease let's coordinate our efforts on these studies. Joe, Sue, Marc, and Szu-Sung-please get together and decide who's\ndoing what and let's avoid duplication of effort.\nrhanks,\nJane",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Jane Lewis",
+        "Joseph Banyasz",
+        "Susan Tafur"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "TSNA cigarette study"
+      ]
+    },
+    "action_items": [
+      "let's coordinate our efforts on these studies",
+      "get together and decide who's"
+    ],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "2085792099\nLewis, Jane Y.\nFrom:\nSent:\nThursday, January 11. 2001 9:07 PM\nTo:\nBanyasz, Joseph L.:; Tafur, Susan S.; Marc Krauss; Szu-Sung Yang\nCc:\nKeen, Billy J; Walter Hempffling: Hector Alonso\nSubject:\nFW: Cigarettes made of low TSNA flue-cured tobaoco for PAH analysis\nPlease let's coordinate our efforts on these studies. Joe, Sue, Marc, and Szu-Sung-please get together and decide who's\ndoing what and let's avoid duplication of effort.\nrhanks,\nJane"
+}

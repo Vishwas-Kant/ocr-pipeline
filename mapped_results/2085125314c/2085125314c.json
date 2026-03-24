@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085125314c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Karen Chaikin mentions having comments on revised cover letters and asks for details on where to send them via fax. The email is short and logistical.",
+    "body_preview": ">>-Original Message--\n>>From:Karen.Chaikin@pmusa.com [mailto:Karen.Chaikin@pmusa.com]\n> > Sent: Tuesday. September 25, 2001 4:08 PM\n>>To:ksbarker@triad-com.com\n>>Cc:plombardo@triad-com.com;mmalik@triad-com.com\n>>Subiect: RE: Revised Cover Letters, Sept. 24 Version\n>\n>\n>>I have comments on 3 out of 4",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "K. Barker",
+        "P. Lombardo",
+        "M. Malik"
+      ],
+      "ORG": [
+        "Triad Communications"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Cover letters"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 25, 2001"
+    ]
+  },
+  "raw_text": ">>-Original Message--\n>>From:Karen.Chaikin@pmusa.com [mailto:Karen.Chaikin@pmusa.com]\n> > Sent: Tuesday. September 25, 2001 4:08 PM\n>>To:ksbarker@triad-com.com\n>>Cc:plombardo@triad-com.com;mmalik@triad-com.com\n>>Subiect: RE: Revised Cover Letters, Sept. 24 Version\n>\n>\n>>I have comments on 3 out of 4 of these. To whom shall I fax and what's\n>the\n>>number?\nv\n>>KC\n>>Youth Smoking Prevention"
+}

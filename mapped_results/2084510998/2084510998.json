@@ -1,0 +1,53 @@
+{
+  "file_path": "data/advertisement/2084510998.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "San Diego Raader",
+    "product": "Round 1 Battle of Bands Competition",
+    "tagline": "D00rs:8:00p.m.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "619-696-7272\n2084510998"
+    ],
+    "contact_email": [],
+    "website": [
+      "www.brawnandw"
+    ],
+    "address": "San Diego",
+    "cta": [],
+    "valid_until": [
+      "July 8, 1999"
+    ],
+    "keywords": [
+      "band",
+      "san",
+      "diego",
+      "rockn",
+      "roll",
+      "ombat",
+      "make",
+      "sureyouwashthem",
+      "lucky",
+      "strike"
+    ],
+    "summary": "The band Lucky Strike announces its upcoming Round 1 Battle of Bands competition on 502 4th Ave., San Diego. Attendees can vote for their favorite band to advance to the finals.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Lucky Strike"
+      ],
+      "ORG": [
+        "San Diego Raader"
+      ],
+      "GPE": [
+        "San Diego"
+      ],
+      "PRODUCT": [
+        "Round 1 Battle of Bands Competition"
+      ]
+    }
+  },
+  "raw_text": "F\nTHE\n-\nOE ROCKN'ROLL\n=+\nAND\nOMBAT\nNI SI\nF\nMAKE SUREYOUWASHTHEM\nBAND\nLucky Strike's Band-to-Band\nRound1\nOZD\nCombat Is kicking off. So, come\nCD\ndown, and dish out some democracy\nBANDS\nPAPAIACK'S\nGroW\nby voting foryourfavorite band to\n502 4th Ave.\nPsydecar\nSan Diego\nadvance to the finals.\nSoulcracker\n619-696-7272\n2084510998\nDATE\nFRESH TRACKS\nJuly9,1999\nAdmissionS7\nD00rs:8:00p.m.\n0\nForgtetnew ress\nDacwsNeglpatieolanfanconoetias\nEventTime:9:00o.m\nOeSadawwldetcon\nAN AMERICAN ORIGINAL\nThis is a.21 and overshow.\nSBSWTCo\nSan Diego Raader July 8, 1999 91\nBox151a\nSURGEON GENERAL'S WARNING:Smoking\nCauses Lung Cancer.HeartDisease.\nEmiphysema, And May Complicate Pregnancy.\nwww.brawnandw\namson.com"
+}

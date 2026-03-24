@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/0000128690.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Mercury Products Corporation",
+    "product": "cigarettes",
+    "tagline": "Taste science created it. Research conthe tar!",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "680127259"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "King's",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "tar",
+      "taste",
+      "high",
+      "merit",
+      "leading",
+      "majority",
+      "better",
+      "than",
+      "brands",
+      "low"
+    ],
+    "summary": "The Surgeon General has declared that cigarette snacking is dangerous to your health.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "Kings"
+      ],
+      "ORG": [
+        "Mercury Products Corporation"
+      ],
+      "GPE": [
+        "King's"
+      ],
+      "PRODUCT": [
+        "cigarettes"
+      ]
+    }
+  },
+  "raw_text": "nark\n.\nests\nerit\n,\nI\n-\nL\n-\n-\n-\nSignificant majority rates MERIT taste\nequal to- or better than-leading high tars.\nMoreMERITProof\ntar brands. Even cigarettes having twice\n680127259\nTaste science created it. Research conthe tar!\nficms it. MERIT is the first low tar entry\nSmoker Preference: Among the 95% of\nproven to deliver the taste of leading\nsmokers stating a preference, the\nhigh car brands.\nMERITlow tar/goodtaste comBlind Taste Tests: In\nbination was favored 3 to 1\ntests wherebrand identity\nover high tar leaders\nwas concealed, a sigwhen tar levels were\nnificant majority of\nMERT\nrevealed!\nsmokers rated the\nMERIT is the\ntaste of low tar\nD\nproven alternative\nMERITequal to-or\nto high tar smoking.\nbetter than-leading high\nAnd you can taste it.\nPtis Monia Inc. 1seo\nMERIT\nWaning:The Surgeen General Has Deemmined\nThar Cigarette Sncking Is Dangerous te You Health.\nKings:8mg\"tar\"0.8 gicatine100's 5og:10mgr\"0.7mgnicotine100s Men;11ng\"r\"0.8mgniootiae av.per digaee,FTCReportOec:79\nKings&100s"
+}

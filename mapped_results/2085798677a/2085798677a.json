@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085798677a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Carmines, Edward L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Solana",
+      "Rick P."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Podraza",
+      "Ken F."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: mix paper update",
+    "date_sent": "",
+    "summary": "Edward Carmines explains discrepancies in experimental ratios in cigarette testing and clarifies methodological differences. The message is technical.",
+    "body_preview": "RE: mix paper update\nThe ratio of the low to high in the <1 ppm was still just 3x.\nIthink where the confusion comos in is that some of the materials were testod in both cigarette 1 and 2. As an exarmplo.\nwhen you look at the ratio from the low dose of cigarette 1 to the high level of cigarette 2 the",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Edward Carmines",
+        "Rick Solana"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Cigarette study"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 13, 2001"
+    ]
+  },
+  "raw_text": "--Original Message--.\nFrom:\nCarmines, Edward L.\nSent:\nWednesday, June 13, 2001 8:47 AM\nTo:\nSolana, Rick P.\nCc:\nPodraza, Ken F.\nsubject:\nRE: mix paper update\nThe ratio of the low to high in the <1 ppm was still just 3x.\nIthink where the confusion comos in is that some of the materials were testod in both cigarette 1 and 2. As an exarmplo.\nwhen you look at the ratio from the low dose of cigarette 1 to the high level of cigarette 2 there may be a ratio of up to\n1OOx. The problem is that the use level in cigarette 1 was not at the MUL. The prosence of the ingredient in cigareltte 1\nwas due to it being used at a low level in a compounded flavor. The ingredient was tested in cigarette 2 at the MUL and 3x\nhoMUL."
+}

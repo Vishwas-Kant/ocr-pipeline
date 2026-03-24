@@ -1,0 +1,41 @@
+{
+  "file_path": "data/advertisement/2084427409_7410.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Minnesota Tobacco Document Depository",
+    "product": "",
+    "tagline": "Tobacco Document Depository.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "available",
+      "depository",
+      "image",
+      "not",
+      "online",
+      "material",
+      "referenced",
+      "associated",
+      "index",
+      "listing"
+    ],
+    "summary": "Material referenced in index listing available online, please see homepage for more information.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [],
+      "ORG": [
+        "Minnesota Tobacco Document Depository"
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "IMAGE\nNOT\nAVAILABLE\nONLINE\nThe material referenced in the\nassociated\nindex listing is available in the\nMinnesota\nTobacco Document Depository.\nPlease\nsee this website's home page for additional\ninformation regarding the Depository."
+}

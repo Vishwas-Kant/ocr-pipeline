@@ -1,0 +1,51 @@
+{
+  "file_path": "data/email/2085134699.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cohen, Denise A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Kirschbaum",
+      "Marti N; Aneja",
+      "Ankur"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Suydam",
+      "Loraine"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Group Staff on Sept 28",
+    "date_sent": "",
+    "summary": "Denise Cohen asks team members to prepare their work for an upcoming group meeting and cancels a redundant session. The message is brief and directive.",
+    "body_preview": "FW: Group Staff on Sept 28\nLadies, please have the work ready. As an aside, we now don't need a separate meeting with the Programs\ngroup, so if it was set up. please cancel it. Thanks.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise Cohen",
+        "Marti Kirschbaum",
+        "Ankur Aneja",
+        "Loraine Suydam"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Group meeting preparation"
+      ]
+    },
+    "action_items": [
+      "have the work ready",
+      "cancel it"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 20, 2001"
+    ]
+  },
+  "raw_text": "2085134699\nKirschbaum. MartiN\nFrom:\nCohen, Denise A.\nSent:\nThursday, September 20, 2001 6:54 PM\nTo:\nKirschbaum, Marti N; Aneja, Ankur\nCc:\nSuydam, Loraine\nSubject:\nFW: Group Staff on Sept 28\nLadies, please have the work ready. As an aside, we now don't need a separate meeting with the Programs\ngroup, so if it was set up. please cancel it. Thanks.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

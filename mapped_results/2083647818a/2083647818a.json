@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2083647818a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Terry Hanson agrees with colleagues regarding participation in Virginia\u2019s Future Mentoring Summit. The email is brief and confirms alignment. It reflects coordination.",
+    "body_preview": ">\u2026---OriginalMessage--\n>From: Hanson, Terry D.\n> Sent: Thursday, August 31, 2000 2:34 PM\n>To:\nBeauchemin, Ed; Comes, Cheryl M.: Daragan, Karen M.; Agee,\nCharlie\n>Cc:\nStansel. Robin\n>Subject:RE:Virginia'sFuture--Mentoring Summit 2000, September25th\n>\n> Agree with Ed and Cheryl. Cheryl and I have disc",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Terry Hanson",
+        "Ed Beauchemin",
+        "Cheryl Comes"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Virginia"
+      ],
+      "PRODUCT": [
+        "Mentoring Summit"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 31, 2000"
+    ]
+  },
+  "raw_text": ">\u2026---OriginalMessage--\n>From: Hanson, Terry D.\n> Sent: Thursday, August 31, 2000 2:34 PM\n>To:\nBeauchemin, Ed; Comes, Cheryl M.: Daragan, Karen M.; Agee,\nCharlie\n>Cc:\nStansel. Robin\n>Subject:RE:Virginia'sFuture--Mentoring Summit 2000, September25th\n>\n> Agree with Ed and Cheryl. Cheryl and I have discussed."
+}

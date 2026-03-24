@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2085775936d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Goldman",
+      "Rochelle; McCarthy",
+      "Joanne"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Govermment Affairs Weekly Update - July 30, 2001",
+    "date_sent": "",
+    "summary": "Mark Berlind requests additional information about a Massachusetts bill (SB 518) related to product regulation. The message is brief.",
+    "body_preview": "RE: Govermment Affairs Weekly Update - July 30, 2001\nDo you have any additional information on SB. 518 from Massachusetts (product regulation)? Thanks.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Rochelle Goldman",
+        "Joanne McCarthy"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Massachusetts"
+      ],
+      "PRODUCT": [
+        "SB 518 bill"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 30, 2001",
+      "July 31, 2001"
+    ]
+  },
+  "raw_text": "Original Messag\nFrom:\nBerlind, Mark\nSent:\nTuesday, July 31, 2001 3:59 PM\nTo:\nGoldman, Rochelle; McCarthy, Joanne\nSubject:\nRE: Govermment Affairs Weekly Update - July 30, 2001\nDo you have any additional information on SB. 518 from Massachusetts (product regulation)? Thanks."
+}

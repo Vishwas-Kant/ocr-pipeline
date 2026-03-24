@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085775293b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Murillo, Joe",
+    "sender_email": "",
+    "recipient_name": [
+      "Scully",
+      "Timothy; Reese",
+      "Robert; Hoel",
+      "John; Krausse",
+      "Charlie; Berlind",
+      "Mark"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Fermandez",
+      "David; Angelo",
+      "Patty"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: ATF",
+    "date_sent": "",
+    "summary": "Joe Murillo informs colleagues that he will be unavailable for an ATF meeting scheduled for July 9. The message is brief.",
+    "body_preview": "unfortunately, I am out of the office most of that week, so I cannot rmake 7/9.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joe Murillo",
+        "Timothy Scully",
+        "John Hoel",
+        "Mark Berlind"
+      ],
+      "ORG": [
+        "ATF"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "ATF meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 05, 2001"
+    ]
+  },
+  "raw_text": "-Original Message---\nFrom:\nMurillo, Joe\nSent:\nTuesday, June 05, 2001 12:33 PM\nTo:\nScully, Timothy; Reese, Robert; Hoel, John; Krausse, Charlie; Berlind, Mark\nCc:\nFermandez, David; Angelo, Patty\nSubject: RE: ATF\nunfortunately, I am out of the office most of that week, so I cannot rmake 7/9."
+}

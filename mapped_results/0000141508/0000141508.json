@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/0000141508.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Barclay",
+    "product": "Cigarettes",
+    "tagline": "The pleasure is back.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "521006629"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "King's J00s",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "barclay",
+      "pleasure",
+      "back",
+      "tar",
+      "free",
+      "warting",
+      "swgoen",
+      "oneral",
+      "denenined",
+      "motan"
+    ],
+    "summary": "Barclay offers a 99% tar-free option for cigarettes.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Warting",
+        "Fr Swgoen"
+      ],
+      "ORG": [
+        "Barclay"
+      ],
+      "GPE": [
+        "King's J00s"
+      ],
+      "PRODUCT": [
+        "Cigarettes"
+      ]
+    }
+  },
+  "raw_text": "BARCLAY\nThe pleasure is back.\n521006629\nBARCLAY\n99% tar free.\nWarting:Fr Swgoen Oneral as Denenined\nI MOTAN\nThat Cigerte Sneling is Dngtos toYer mth.\nKings,J00s"
+}

@@ -1,0 +1,51 @@
+{
+  "file_path": "data/email/2083647648a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "TimBird@nyc.bm.com"
+    ],
+    "recipient_email": [
+      "TimBird@nyc.bm.com",
+      "Bird@nvc.bm.com"
+    ],
+    "cc_name": [],
+    "cc_email": [
+      "Jamie_Drogin@nyc.bm.com"
+    ],
+    "reply_to": "",
+    "subject": "RE:PortableYSP booth",
+    "date_sent": "",
+    "summary": "Annemarie Balgley coordinates a meeting with Burson-Marsteller to discuss requirements for a portable YSP booth. She confirms availability and outlines next steps for design and pricing. The email reflects event planning.",
+    "body_preview": "Jamie_Drogin@nyc.bm.com,\"Chaikin,Karen\"\npmusa.com>\n<Karen.Chaikin@pmusa.com>,Siobhan_Burns@nyc.bm.com\nSubject\nRE:PortableYSP booth\n09/15/0004:36PM\nTim:\nI can meet anytime after 2pm on Monday. Let me know if this time works for\nyou and Burson. Thanks,\nAnnemarie Balgley\nYouth Smoking Prevention\n>--Ori",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Annemarie Balgley",
+        "Tim Bird",
+        "Jamie Drogin"
+      ],
+      "ORG": [
+        "Burson-Marsteller",
+        "Landor",
+        "Czarnowski"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Portable YSP Booth"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "s may contain"
+    ],
+    "mentioned_dates": [
+      "09/15/0004"
+    ]
+  },
+  "raw_text": "\"Balgley,\nAnnemarie\"\nTo:\n\"TimBird@nyc.bm.com\"<Tim Bird@nvc.bm.com>\n<Annemarie.Balgley@\nCC:\nJamie_Drogin@nyc.bm.com,\"Chaikin,Karen\"\npmusa.com>\n<Karen.Chaikin@pmusa.com>,Siobhan_Burns@nyc.bm.com\nSubject\nRE:PortableYSP booth\n09/15/0004:36PM\nTim:\nI can meet anytime after 2pm on Monday. Let me know if this time works for\nyou and Burson. Thanks,\nAnnemarie Balgley\nYouth Smoking Prevention\n>--Oriqinal Message--\n>From:Tim_Bird@nyc.bm.com[SMTP:Tim_Bird@nyc.bm.com]\n>Sent Friday. September 15. 2000 12:51 PM\nvTo:\nAnnemarie.Balgley@pmusa.com\n>Cc\nJamie_Drogin@nyc.bm.com;Karen.Chaikin@pmusa.com;\n>SiobhanBurns@nyc.bm.com\n>Subject: Portable YSP booth\nV\n>Annemarie:\nV\n> I would like to schedule a time for you to meet with myself and Jamie\n> Drogin from B-M to get some parameters/details on what you are looking\n> for\n> in the booth. Typically, Landor designs the booths for PM, which are\n> fabricated by a Georgia-based company called Czarnowski which you also\n> use.\n> After we get some parameters/details we will work to get some pricing\n> estimates from Czarnowski, and possibly get Landor involved.\nV\n>How does 1:30 on Monday aftemoon look to you?\n>Thanks.Tim\nV\nV\nV\n>\"The information in this e-mail and in any attachments may contain\n> confidential information and is intended solely for the attention and use\n> of the named addressee(s). It must not be disclosed to any person without\n>authorization. If you are not the intended recipient, you are not\n> authorized to and must not disclose, copy, distribute, or retain this\n>message or any part of it.\"\n100"
+}

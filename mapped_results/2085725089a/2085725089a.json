@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085725089a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cohen, Denise A.",
+    "sender_email": "",
+    "recipient_name": [
+      "Levy",
+      "Caroiyn J."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "MTV Awards",
+    "date_sent": "",
+    "summary": "Denise Cohen alerts Carolyn Levy about upcoming MTV Awards ads that may include controversial messaging about cigarettes. She offers to provide copies if needed.",
+    "body_preview": "MTV Awards\nHeads up that Legacy wil be launching 3 new ads on the MTV Awards show, Thursday night (9/6). I believe\nthey'll be an accusation that the industry uses cyanide in cigarettes. If you don't want to sit through the award\nshow, I'll get us copies of the spots.\nDenise Cohen\nYouth Smoking Preve",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Denise Cohen",
+        "Carolyn Levy"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "MTV Awards ads"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 05, 2001"
+    ]
+  },
+  "raw_text": "Cohen, Denise A.\nFrom:\nCohen, Denise A.\nSont:\nWednesday, September 05, 2001 7:58 PM\nTo:\nLevy, Caroiyn J.\nSubject:\nMTV Awards\nHeads up that Legacy wil be launching 3 new ads on the MTV Awards show, Thursday night (9/6). I believe\nthey'll be an accusation that the industry uses cyanide in cigarettes. If you don't want to sit through the award\nshow, I'll get us copies of the spots.\nDenise Cohen\nYouth Smoking Prevention\n917-663-3415"
+}

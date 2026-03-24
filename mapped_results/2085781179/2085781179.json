@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085781179.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "McNasby. James",
+    "date_sent": "",
+    "summary": "Mark Berlind comments on a New York Times article about smoking, correcting inaccuracies regarding movie placements and referencing compliance with marketing codes.",
+    "body_preview": "McNasby. James\nRE: An Old Enemy. Smoking, Hangs Tough (http://www.nytimes.com/2001/12/11/health/an\nThanks, I hadn't seen it yet. It's sad about George.\n(Now, pulling himself back into work/professional mode, he noted that) the author is wrong about movie placements, which\nare prohibited by the MSA a",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "James McNasby"
+      ],
+      "ORG": [
+        "New York Times"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Smoking article"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 11, 2001",
+      "2001/12/11"
+    ]
+  },
+  "raw_text": "2085781179\nPabst,Joanne\nFrom:\nBerlind, Mark\nSent:\nTuesday, December 11, 2001 8:09 AM\nTo:\nSubject:\nMcNasby. James\nRE: An Old Enemy. Smoking, Hangs Tough (http://www.nytimes.com/2001/12/11/health/an\nThanks, I hadn't seen it yet. It's sad about George.\n(Now, pulling himself back into work/professional mode, he noted that) the author is wrong about movie placements, which\nare prohibited by the MSA and our marketing codes."
+}

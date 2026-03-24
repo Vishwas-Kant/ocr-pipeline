@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085753572.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Goldman, Rochelle; Beauchemin, Ed",
+    "date_sent": "",
+    "summary": "John Hoel outlines agenda topics for a Southern District meeting and suggests alternative participation methods. The message is directive.",
+    "body_preview": "Goldman, Rochelle; Beauchemin, Ed\nSouthern District meeting\nImportance:\nHigh\nRochelle.\nI received your voicemail about the grower issues. I am not inclined to invite Greg Scott to\ncome down for the meeting. I would appreciate it if you, Greg Wilson and Ed came up with an\nacceptable alternative from",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Rochelle Goldman",
+        "Gregory Wilson"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Southern District meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 16, 2001",
+      "10/17/2001"
+    ]
+  },
+  "raw_text": "2085753572\nHoel, John\nFrom:\nHoel, John\nSent:\nTuesday, October 16, 2001 4:07 PM\nTo:\nSubject:\nGoldman, Rochelle; Beauchemin, Ed\nSouthern District meeting\nImportance:\nHigh\nRochelle.\nI received your voicemail about the grower issues. I am not inclined to invite Greg Scott to\ncome down for the meeting. I would appreciate it if you, Greg Wilson and Ed came up with an\nacceptable alternative from the business to at the very least join is by speaker phone. The\nissues which must be covered are: the buyout, contracting, USDA graders & GMO tobacco.\nThanks\nJohn\nrracking:\nReciplent\nRoad\nGoidman, Rochelle\nRead: 10/17/2001 8:54 AM\nBeauchemin, Ed\nRead: 10/17/2001 8:10 AM"
+}

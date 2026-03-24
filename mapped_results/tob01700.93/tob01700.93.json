@@ -1,0 +1,50 @@
+{
+  "file_path": "data/advertisement/tob01700.93.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Family COLRSE",
+    "product": "booklet",
+    "tagline": "Kids face a lot of choices every day.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "1-800-342-9099",
+      "0040335"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "kids",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "free",
+      "they",
+      "kids",
+      "face",
+      "not",
+      "every",
+      "day",
+      "tobacco",
+      "want",
+      "helping"
+    ],
+    "summary": "Kids face a lot of choices every day.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "parent"
+      ],
+      "ORG": [
+        "Family COLRSE"
+      ],
+      "GPE": [
+        "kids"
+      ],
+      "PRODUCT": [
+        "booklet"
+      ]
+    }
+  },
+  "raw_text": "n\n9\nKids face a lot of choices every day.\nThe tobacco industry does not want young\nHere's a parent's guide to helping\npeople to smoke. Together with a group oi\neducators who form the Family COLRSE\nthem make the :ight one about\nConsortium, we are offering a free booklet\nnot smoking.\ndesigned to help parents give their children\nthe tools they need to resist peer pressure.\nKids will tell you that it's tough out there.\nThey face decisions every day, often\nWrite today for your free copy of\"Tobacco:\ncomplicated by peer yressure. Kids need\nHelping Youth Say No,\"or call toll-free.\nsomeone to talk to. scmeone to listen.\n1-800-342-9099.\nSometimes parente have to take the lead in\nSmoking should not\ntalking to their childr:en about the tough issues\nbe a part of growing up.\nthey face growing up. Your voice is the one they\nwant to hear the mosi.\nPact Guire iooooo\nHeping\u00f3uth\nPLEASE SEND ME MY FREE COPY OF\n-TCEACGO: WEUPING YOUTH SAY NO.\nPsGao\nOURSE\nSayNo\nEnglpanish\n7C0NS08T1UM\nNAE\n=8SS\n/\nINSTITUTE\nTIMN0040335\n>\u03c10c1130\nCalo.c.2c018"
+}

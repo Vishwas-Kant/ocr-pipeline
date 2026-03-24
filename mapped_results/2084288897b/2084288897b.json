@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2084288897b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ryan, Thomas M",
+    "sender_email": "",
+    "recipient_name": [
+      "Mero",
+      "Ellen; Cheuvront",
+      "Kad R. (Rusty); Pfoll",
+      "Michael E; Levy. Carolyn J.; Daragan",
+      "Karon M; Camovale",
+      "Mary E"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: ysp-superbowl",
+    "date_sent": "",
+    "summary": "Thomas Ryan shares a revised draft of a Super Bowl-related press release incorporating feedback. He asks recipients to review the updated document. The email reflects coordination.",
+    "body_preview": "RE: ysp-superbowl\nImportance:\nHlgh\nFor your review: Attached is a revised draft of the Superbowl ad press release that incorporates Ellen's\ncomments.\n<<File: Superbowl PR draft 2.doc >>",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Thomas Ryan",
+        "Carolyn Levy",
+        "Karen Daragan",
+        "Mary Carnovale"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Super Bowl Press Release"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "a revised draft of the Superbowl ad press release that incorporates Ellen's"
+    ],
+    "mentioned_dates": [
+      "January 24, 2000"
+    ]
+  },
+  "raw_text": "OriginalMessage\nFrom:\nRyan, Thomas M\nSent:\nMonday, January 24, 2000 11:43 AM\nTo:\nMero, Ellen; Cheuvront, Kad R. (Rusty); Pfoll, Michael E; Levy. Carolyn J.; Daragan, Karon M; Camovale, Mary E\nSubject:\nRE: ysp-superbowl\nImportance:\nHlgh\nFor your review: Attached is a revised draft of the Superbowl ad press release that incorporates Ellen's\ncomments.\n<<File: Superbowl PR draft 2.doc >>"
+}

@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/2084512606_2607.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "VSM",
+    "product": "Job Posting",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "4\n2084512806"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Chicago Reader",
+    "cta": [],
+    "valid_until": [
+      "2/12/99"
+    ],
+    "keywords": [
+      "chicago",
+      "jshm",
+      "vertisengservices",
+      "omo",
+      "reader",
+      "camel"
+    ],
+    "summary": "A job posting for a position as a VSM (Voice Service Manager) at a company in Chicago.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "JSHM"
+      ],
+      "ORG": [
+        "VSM"
+      ],
+      "GPE": [
+        "Chicago Reader"
+      ],
+      "PRODUCT": [
+        "Job Posting"
+      ]
+    }
+  },
+  "raw_text": "jshm\nI\na\nVERTISENGSERVICES(SI6)26S-OMo\nCHICAGO READER\nCAMEL L B/W #2327\nCHICAGO,IL\n2/12/99\nvS\n4\n2084512806"
+}

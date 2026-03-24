@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/okl00130.73_okl00130.74.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "cigarette industry",
+    "product": "cigarettes",
+    "tagline": "Let's set the record straight ...",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "79-50066"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "advertising",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "advertising",
+      "not",
+      "smoking",
+      "brands",
+      "grown",
+      "smoke",
+      "but",
+      "among",
+      "new",
+      "cigarette"
+    ],
+    "summary": "The text discusses the negative effects of cigarette advertising, including its impact on youth smoking behavior.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "cigarettes"
+      ],
+      "ORG": [
+        "cigarette industry"
+      ],
+      "GPE": [
+        "advertising"
+      ],
+      "PRODUCT": [
+        "cigarettes"
+      ]
+    }
+  },
+  "raw_text": "Let's set the record straight ...\nPeer pressure and\nacting \"grown up\"\nthe big reasons\nyoungsters smoke\nSome people think cigarettes should\nnot be advertised. They feel that advertisements for the various brands of cigarettes cause individuals, especially\nyoungsters, to start smoking.\nThat is not the intention of such advertisements. But is it the effect? Recent\nstudies indicate there are many influences on a person's decision.to smoke.\nAmong young persons the most important seem to be a desire to act \"'grown\nup\"and peer pressure.\nA contest among brands\nSomctimes, in the case of a new kind\nof product, advertising can result in new\nusers. An example is computer games.\n86\nAdvertising is telling pcople that the\nnew games are fun and educational as\nwell as urging purchase of specific\nbrands. But cigarettes have been around\nfor more than 100 years and represent 8\nmature and stable market. Their advertising only tries to sell particular brands\nto (or sustain the loyalty of) those who\nwho has snudied cigarette advertising\nalready smoke. The ads are not ad-\n\"As the oigarette industry haa\nthroughout the world, told a congresdressed to nonsmokers.\nsserted, the major action of\nsional committee just that in early 1983.\nCigarette advertising is, then, quite\nclgarette advertieing now seems\nRestricting cigarette advertising does not\nsimply, brand advertising. As with\nto be to shlt brand preferences,\naffect overall cigurette consumpdion, he\nother established types of consumer\nto alter market shares for a\nsaid, but it does deny smokers informaproducts, it is used as a marketing tool,\nparticular brand.\"\ntion about new types of products.\nto divide the existing market by persuading smokers to switchor not to\n\"Smoking Henth: A Report\nof the Surgeon Ceneral, 1g78.\"\nActing \"grown up\"\nswitcbfrom one brand to another.\nCigarette advertising is a contest\nU.S. Department of Health,\nResearch on the initiation of smoking\namong brands for sales to smokers. It is\nEducation and Weltere, DHEW Pub. No.\n(PHS) 79-50066\namong youth indicates a number of\nnot intended to encourage smokers to\ncomplex factors combine to result in the\nsmoke more or persuade nonsmokers to\nuse of tobacco products.\nstart smoking. There is no persuasive\nproviding thar information does not\nSeveral studies have concluded that\nevidence that it does\nforce them to buy products they do not\nthe desire to act\"\"grown up.\" peer\nConsumers want and nced informawant.\ntion about products they wish to buy so\npressure and smoking by parents exert\nMichael J. Waterson, research directhe greatest influences on toenagers' dethey can make informed choices. But\ntor of Britain's Advertising Association,\ncisions to start smoking..\nTIMIN338712"
+}

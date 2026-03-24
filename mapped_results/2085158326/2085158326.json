@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085158326.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Kelley, Loren L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Ross",
+      "Greg; Maier",
+      "Joe (Client Logic)"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Williams",
+      "Carie T.; 'cooke",
+      "hilary"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Press Proofs for Retail Survey",
+    "date_sent": "",
+    "summary": "Loren Kelley informs recipients that press proofs for a retail survey will be sent for approval and that coordination will be handled by Hilary. The email is short and procedural.",
+    "body_preview": "Press Proofs for Retail Survey\nLBCo. will be pulling press proofs to send to you for approval on 10/11. Hilary will be coordinating.\nThanks!\nLoren\n2o ParkAve.\nthFL.\n17-663-2351\nY,NY10017\nAX917-663-5236",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Loren Kelley",
+        "Greg Ross",
+        "Joe Maier",
+        "Carrie Williams",
+        "Hilary Cooke"
+      ],
+      "ORG": [
+        "LBCo"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "Retail survey press proofs"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 10, 2000"
+    ]
+  },
+  "raw_text": "Williams, Carrie T.\n2085158326\nFrom:\nKelley, Loren L.\nSent:\nTuesday. October 10, 2000 11:08 AM\nTo:\nRoss, Greg; Maier, Joe (Client Logic)\nCc:\nWilliams, Carie T.; 'cooke, hilary\nSubject:\nPress Proofs for Retail Survey\nLBCo. will be pulling press proofs to send to you for approval on 10/11. Hilary will be coordinating.\nThanks!\nLoren\n2o ParkAve.\nthFL.\n17-663-2351\nY,NY10017\nAX917-663-5236"
+}

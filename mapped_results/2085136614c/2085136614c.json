@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085136614c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "plombardo@triad-com.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: RFP and Op Plan",
+    "date_sent": "",
+    "summary": "Karen Chaikin asks Phil Lombardo to resend a PDF version of an operational plan due to file compatibility issues. The email is short and focused on document access.",
+    "body_preview": "RE: RFP and Op Plan\nPhil.\nThanks for all of these. Note that I cannot open the marked version of the Op Plan. Can you please\nre-convert to a pdf and resend? Thanks!\nKC\nYouth Smoking Prevention",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Phil Lombardo"
+      ],
+      "ORG": [
+        "Triad"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Operational plan"
+      ]
+    },
+    "action_items": [
+      "please"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 16, 2001"
+    ]
+  },
+  "raw_text": "Chaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nMonday, July 16, 2001 7:24 PM\nTo:\n'plombardo@triad-com.com'\nSubject:\nRE: RFP and Op Plan\nPhil.\nThanks for all of these. Note that I cannot open the marked version of the Op Plan. Can you please\nre-convert to a pdf and resend? Thanks!\nKC\nYouth Smoking Prevention"
+}

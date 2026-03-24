@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085756661.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "McCarthy",
+      "Joanne"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Regs/promulgated 12-21-01",
+    "date_sent": "",
+    "summary": "John Hoel thanks Joanne McCarthy for her message and indicates that Mark will follow up. The email is short and confirmatory.",
+    "body_preview": "RE: Regs/promulgated 12-21-01\nThanks, Joanne. We'll (Mark) will get back to you.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Joanne McCarthy",
+        "Mark Berlind"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 26, 2002",
+      "12-21-01"
+    ]
+  },
+  "raw_text": "2085756661\nHoel, John\nFrom:\nHoel, John\nSent:\nSaturday, January 26, 2002 10:28 PM\nTo:\nMcCarthy, Joanne\nSubject:\nRE: Regs/promulgated 12-21-01\nThanks, Joanne. We'll (Mark) will get back to you."
+}

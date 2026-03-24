@@ -1,0 +1,55 @@
+{
+  "file_path": "data/email/2085724653b_4654.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "Tim_Bird@myc.bm.com",
+    "recipient_name": [],
+    "recipient_email": [
+      "Raeka.Mallikarjun@pmusa.oom",
+      "Eric.D.Osterm@pmusa.com",
+      "Henry.L.Femandez@pmusa.com",
+      "Carolyn.J.Levy@pmusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [
+      "Jeanne.V.Bonhomme@pmusa.com",
+      "Nancy.A.Brostemman@pmusa.com"
+    ],
+    "reply_to": "",
+    "subject": "PORSCHA_WILLIAMS@nyc.bm.com",
+    "date_sent": "",
+    "summary": "Tim Bird invites YSP team members to a holiday event hosted by Burson-Marsteller and asks them to save the date. The email includes event details and location.",
+    "body_preview": "PORSCHA_WILLIAMS@nyc.bm.com\nHold Tne Date: Dec. 11\nTeamYSP:\nOn behalf of everyone at Burson-Marsteller, I invite you to come celebrate\nthe holidays with us on Tuesday, December 11th. You wil be receiving a\nprinted invitation later this week, but I wanted to pass along a \"hold the\ndate\" note so that",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Tim Bird",
+        "Carolyn Levy",
+        "Raeka Mallikarjun",
+        "Eric Ostern",
+        "Henry Fernandez",
+        "Karen Chaikin",
+        "Linda Hopkins Hadel",
+        "Taryn Goodman"
+      ],
+      "ORG": [
+        "Burson-Marsteller"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Holiday event invitation"
+      ]
+    },
+    "action_items": [
+      "join us for drinks and hors d'oeuvres"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 26, 2001"
+    ]
+  },
+  "raw_text": "-Original Message\nFrom:\nTim_Bird@nyc.bm.com [SMTP:Tim_Bird@myc.bm.com]\nSent:\nTo:\nCarolyn.J.Levy@pmusa.com;Raeka.Mallikarjun@pmusa.oom;Eric.D.Osterm@pmusa.com;Henry.L.Femandez@pmusa.com;\nMonday, November 26, 2001 11:38 AM\nKaren.Chaikin@pmusa.com; Linda.LHadel@pmusa.com;Taryn.H.Gocdman@pmusa.com;Denise.A.Cohen@pmusa.com;\nCc:\nJeanne.V.Bonhomme@pmusa.com; Nancy.A.Brostemman@pmusa.com\nSubject:\nPORSCHA_WILLIAMS@nyc.bm.com\nHold Tne Date: Dec. 11\nTeamYSP:\nOn behalf of everyone at Burson-Marsteller, I invite you to come celebrate\nthe holidays with us on Tuesday, December 11th. You wil be receiving a\nprinted invitation later this week, but I wanted to pass along a \"hold the\ndate\" note so that you can put it in your calendar.\nThis year Burson-Marsteller will be hosting one event for our clients at\n120 and 100 Park so expect to see colleagues from other PM departments as\nwell.\nWe hope that you are able to join us!\nTim\nCome Celebrate\nThe Holidays With Burson-Marsteller\nPlease join us for drinks and hors d'oeuvres\nTuesday, December 11th\n6:00 p.m. to 9:00 p.m.\nScopa\n121"
+}

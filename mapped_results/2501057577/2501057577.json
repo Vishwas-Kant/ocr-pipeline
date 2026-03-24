@@ -1,0 +1,40 @@
+{
+  "file_path": "data/advertisement/2501057577.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "breed advertisement",
+    "product": "",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2501057577"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "location",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "battistoni",
+      "breed",
+      "apart"
+    ],
+    "summary": "A new breed of dog is being advertised for sale in a specific location.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Battistoni"
+      ],
+      "ORG": [
+        "breed advertisement"
+      ],
+      "GPE": [
+        "location"
+      ],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "BATTISTONI: A BREED APART\n2501057577"
+}

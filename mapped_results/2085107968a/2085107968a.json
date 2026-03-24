@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085107968a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document outlines tobacco industry legislation and tax proposals across multiple states, including cigarette and smokeless tobacco taxes. It provides a comprehensive policy overview. It reflects regulatory analysis.",
+    "body_preview": "Covington & Burling\nMay 26, 2000\nTOBACCO INDUSTRYJSSUESIN\n2000STATELEGISLATURES\nPROPOSED CIGARETTE EXCISE TAX INCREASES\nNew or increased excise taxes on cigarettes has been infroduced in 13 statcs, remains pending in\nseven:\nl.ouisiana (20)\n40 ccnts; 12 ccnts; 5 ccnis; 4 ccnts\nMassachusclls (76)\nIncr",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [
+        "Covington & Burling"
+      ],
+      "GPE": [
+        "New York",
+        "Pennsylvania",
+        "Louisiana",
+        "Tennessee"
+      ],
+      "PRODUCT": [
+        "Tax Legislation"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "May 26, 2000"
+    ]
+  },
+  "raw_text": "Covington & Burling\nMay 26, 2000\nTOBACCO INDUSTRYJSSUESIN\n2000STATELEGISLATURES\nPROPOSED CIGARETTE EXCISE TAX INCREASES\nNew or increased excise taxes on cigarettes has been infroduced in 13 statcs, remains pending in\nseven:\nl.ouisiana (20)\n40 ccnts; 12 ccnts; 5 ccnis; 4 ccnts\nMassachusclls (76)\nIncrcascs the tax on the wholcsaler from 15% of thc purchasc\nprice to 50% of the purchasc pricc.\nNcw Hampshire (52)\n10 cents\nNew York (1.11)\n$1.00; 50 cents; 44 ccns; one ccnt\nPcnnsylvania (31)\n25 cents\nRhode Island (71)\n5 cents\nTenncssec (13)\n26 cents; 17 ccnts; 13 ccnis; tcn ccnts\nNew or incrcased excise taxes on cigarettes has been defeated in six states:\nHawai(1.00)\nUnspccified\nMaine (74)\n63 cenis\nNcbraska (34)\n66 ccnts\nOklahona (23)\n27 cents (ballol initiative)\nVcrmonl (44)\nten cents; five cents\nWcst Virginia (17)\n50 ccnts\nOTHER TOBACCO PRODUCT (OTP) TAXES\nNew or increased O'TP taxes has becn introduced in eight states, remains pending in three:\nLouisiana\n8%: 24% of he invoice pricc on cigars invoiccd ai $120 pcr\n1.000; 20% : 60% of the invoicc price on cigars at $120 or\nmore; and 33%; 99% of thc invoicc pricc on smokcless\ntobacco\nNew York\n.5 percent\nTenncsscc\n12 pcrcenl\nNew or increased excise taxes on OTP has been defealed in five states:\nldaho\n76 cents per ounce (moist snuf)\nlowa\n22 percent (of the wholcsale price on moist snufl)\nKansas\n10 perccnt (of the wholesale price)\nKentucky\n3 ccnts pcr ouncc\nWcstVirginia\n50 perccnt; 20 pcrcent; 25 pcrccn1\n52930 4974\nLOCAL AUTHORITY TOBACCO TAXES\nLegislation extending authority for local tobacco laxes has passed in one stale:\nALABAMA\nLeeislation extending auihority for local iohacco taxes has bcen introduced in for states: remains"
+}

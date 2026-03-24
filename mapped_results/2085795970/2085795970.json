@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085795970.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Solana, Rick P.",
+    "sender_email": "",
+    "recipient_name": [
+      "Tricker",
+      "Anthony"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: New publication - ATR",
+    "date_sent": "",
+    "summary": "Rick Solana congratulates a colleague on a new publication and acknowledges receipt of panel information. The message is brief and positive.",
+    "body_preview": "RE: New publication - ATR\nCongratulations (aga_n)!\nand thanks for the iarc panel inzorration. I forwarded it.",
+    "intent": "spam",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana",
+        "Anthony Tricker"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Publication"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 13, 2001"
+    ]
+  },
+  "raw_text": "2085795970\nBugg, Joy J.\nFrom:\nSolana, Rick P.\nSent:\nThursday, December 13, 2001 2:55 PM\nTo:\nTricker, Anthony\nSubject:\nRE: New publication - ATR\nCongratulations (aga_n)!\nand thanks for the iarc panel inzorration. I forwarded it."
+}

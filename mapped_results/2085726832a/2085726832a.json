@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085726832a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Cohen",
+      "Denise AL; Kirschbaurm",
+      "MartI N"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "YSP Weekly Meeting 9/18",
+    "date_sent": "",
+    "summary": "James Prince informs Denise Cohen and Marti Kirschbaum that he will miss a YSP weekly meeting due to being out of the office for Rosh Hashanah.",
+    "body_preview": "YSP Weekly Meeting 9/18\nI will not be able to make this meeting since I wil be out of the office for Rosh Hashana.\nJamie",
+    "intent": "spam",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "James Prince",
+        "Denise Cohen",
+        "Marti Kirschbaum"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP weekly meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 04, 2001"
+    ]
+  },
+  "raw_text": "-Oniginaf MessageFrom:\nPrince, James\nSent\nTuesday, September 04, 2001 S:02 PM\nTo:\nCohen, Denise AL; Kirschbaurm, MartI N\nSubject:\nYSP Weekly Meeting 9/18\nI will not be able to make this meeting since I wil be out of the office for Rosh Hashana.\nJamie"
+}

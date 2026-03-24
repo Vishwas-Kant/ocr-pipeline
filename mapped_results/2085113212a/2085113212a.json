@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085113212a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hadel, Linda L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Ostem",
+      "Eric"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Linda Hopkins expresses confusion regarding budget-related information and questions its accuracy. The email is brief and informal. It reflects internal discussion.",
+    "body_preview": "Ostem, Eric\nSubjoct:\nRE: The Budget\nOK, I am just having a small anurism. How can this be?\nLinda Hadel Hopkins\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins",
+        "Eric Ostern"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Budget"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 07, 2001"
+    ]
+  },
+  "raw_text": "Orlglnal Mossage-.\nFrom:\nHadel, Linda L.\nSont:\nThursday, June 07, 2001 5:43 PM\nTo:\nOstem, Eric\nSubjoct:\nRE: The Budget\nOK, I am just having a small anurism. How can this be?\nLinda Hadel Hopkins\nYouth Smoking Prevention"
+}

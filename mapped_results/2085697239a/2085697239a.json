@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085697239a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Kirschbaum",
+      "Marti N; Folie",
+      "Mike"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Eiger",
+      "Randall; Tomb",
+      "Howard"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Progressive Marketing Artiole ITL",
+    "date_sent": "",
+    "summary": "Karen Chaikin discusses messaging and positioning for a brochure related to youth smoking prevention and clarifies its broader scope beyond third-party sales.",
+    "body_preview": "RE: Progressive Marketing Artiole ITL\nMike,\nFirst of all - is this for the March/April issue? We were\nthinking of pitching this story under the YSP banner but I\nguess you're already using it for sales, right?\nSecond, the brochure does not have as its primary\nmessage \"Don't Buy Cigarettes for Kids\" a",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Marti Kirschbaum",
+        "Mike Folle"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSP brochure"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 21, 2001"
+    ]
+  },
+  "raw_text": "Original Message\nFrom:\nChaikin, Karen\nSent:\nWednesday, February 21, 2001 5:50 PM\nTo:\nKirschbaum, Marti N; Folie, Mike\nCc:\nEiger, Randall; Tomb, Howard\nSubject:\nRE: Progressive Marketing Artiole ITL\nMike,\nFirst of all - is this for the March/April issue? We were\nthinking of pitching this story under the YSP banner but I\nguess you're already using it for sales, right?\nSecond, the brochure does not have as its primary\nmessage \"Don't Buy Cigarettes for Kids\" as it's much\nbroader than just 3rd party sales. Although a part of it,\nthe brochure touches on all ways that kids access\ncigarettes.\nHere's the pie chart.\n<<File: Access Chart.ppt >>\nKC\nYouth Smoking Prevention"
+}

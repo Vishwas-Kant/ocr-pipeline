@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085778367b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "stephen@imconsultants.net",
+    "recipient_name": [],
+    "recipient_email": [
+      "Frank.Gomez@us.pm.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RB: Andrew Clark",
+    "date_sent": "",
+    "summary": "Stephen Graham confirms that he will prepare materials related to Andrew Clark. The message is short and confirmatory.",
+    "body_preview": "Okay, I'll get it ready.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Stephen Graham",
+        "Andrew Clark",
+        "Frank Gomez"
+      ],
+      "ORG": [
+        "IM Consultants"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Preparation task"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 04, 2001"
+    ]
+  },
+  "raw_text": "----Original Message---\nFrom: Stephen Graham [mailto:stephen@imconsultants.net]\nSent: Thuraday, October 04, 2001 10:33 AM\nTo: Frank.Gomez@us.pm.com\nSubject: RB: Andrew Clark\nOkay, I'll get it ready."
+}

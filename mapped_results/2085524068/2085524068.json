@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085524068.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Osborne, Kovin (PMMC Legal)",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Alison, Jo",
+    "date_sent": "",
+    "summary": "Kevin Osborne requests Jo Allison to forward copies of letters and mentions additional input requested by Jane. The message is short and procedural.",
+    "body_preview": "Alison, Jo\nRE: TITL\nlettofum\nI\npls. fwd. copies of letters. Jane asked for some other input as well\nJone\nthanks\nlettefesm\nalcJan\nken",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Kevin Osborne",
+        "Jo Allison",
+        "Jane"
+      ],
+      "ORG": [
+        "PMMC Legal"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Letters"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 26, 2001"
+    ]
+  },
+  "raw_text": "2085524068\nAllison, Jo\nFrom:\nOsborne, Kovin (PMMC Legal)\nSont:\nMonday, March 26, 2001 3:16 PM\nTo:\nSubject:\nAlison, Jo\nRE: TITL\nlettofum\nI\npls. fwd. copies of letters. Jane asked for some other input as well\nJone\nthanks\nlettefesm\nalcJan\nken"
+}

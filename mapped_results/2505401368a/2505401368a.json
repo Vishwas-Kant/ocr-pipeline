@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2505401368a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Cash, Rose B.",
+    "sender_email": "",
+    "recipient_name": [
+      "Sanders",
+      "Edward; Walk",
+      "Roger A.: Relninghaus",
+      "Wolf"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Patskan",
+      "George J."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Hamm Reduction Meeting. 9/19-20/00",
+    "date_sent": "",
+    "summary": "Rose Cash provides logistics for a harm reduction meeting, including hotel arrangements and travel details. The message is logistical.",
+    "body_preview": "Hamm Reduction Meeting. 9/19-20/00\nImportance:\nHlgh\nThe Harm Reduction meeting will be held at the Marriott in Richmond,\nVA. Please let me know if you want rooms at this hotel. Also, be sure\nto include your arrival & departure times.\nThanks,\nRose\n/read.asp?command=open&obj=00000000E3E328F94537D2119D",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rose Cash"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Richmond"
+      ],
+      "PRODUCT": [
+        "Meeting arrangement"
+      ]
+    },
+    "action_items": [
+      "let me know if you want rooms at this hotel"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "9/19-20",
+      "September 08, 2000"
+    ]
+  },
+  "raw_text": "Original Message..\nFrom: Cash, Rose B.\nSent: Friday. September 08, 2000 1:45 PM\nTo:\nSanders, Edward; Walk, Roger A.: Relninghaus, Wolf\nCc:\nPatskan, George J.\nSubject:\nHamm Reduction Meeting. 9/19-20/00\nImportance:\nHlgh\nThe Harm Reduction meeting will be held at the Marriott in Richmond,\nVA. Please let me know if you want rooms at this hotel. Also, be sure\nto include your arrival & departure times.\nThanks,\nRose\n/read.asp?command=open&obj=00000000E3E328F94537D2119DD700805F8B9540 11-Sep-2000"
+}

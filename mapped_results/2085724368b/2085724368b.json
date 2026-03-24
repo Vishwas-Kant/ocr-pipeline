@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085724368b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Anthony, Levy C",
+    "sender_email": "",
+    "recipient_name": [
+      "Cchen",
+      "Denise A."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "June Voucher Distribution",
+    "date_sent": "",
+    "summary": "Anthony Levy sends Denise Cohen a file related to June voucher distribution. The message is brief and includes an attachment.",
+    "body_preview": "June Voucher Distribution\n<< File: Cohen, Denise.xls >>",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Anthony Levy",
+        "Denise Cohen"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Voucher distribution file"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 13, 2001"
+    ]
+  },
+  "raw_text": "Original Message.\nFrom:\nAnthony, Levy C\nSont:\nFriday, July 13, 2001 4:58 PM\nTo:\nCchen, Denise A.\nSubject:\nJune Voucher Distribution\n<< File: Cohen, Denise.xls >>"
+}

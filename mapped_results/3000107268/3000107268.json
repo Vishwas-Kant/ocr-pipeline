@@ -1,0 +1,43 @@
+{
+  "file_path": "data/advertisement/3000107268.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "",
+    "product": "",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "3000107268"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "piests",
+      "bpgcios",
+      "cmpre",
+      "ians",
+      "ign",
+      "snse",
+      "uns",
+      "gaias",
+      "rtimno",
+      "dot"
+    ],
+    "summary": "Piests c0igerpiloce no, Bpgcios.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Piests"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "PM3000107268\nPiests\nc0igerpiloce no, Bpgcios.\ncmpre ians ign snse. Pe uns gaias p\nrtimno cn l gi da cn t dot\ngu igq gejndsc slt0q\nBo.OC0A"
+}

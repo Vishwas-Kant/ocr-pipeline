@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2084391792a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "ccavicchio@changingourworfd.com",
+    "recipient_name": [
+      "Mao",
+      "Yucian Y."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Possible speakers for Philadelphia YSP Conference",
+    "date_sent": "",
+    "summary": "Carolyn Cavicchio agrees to provide potential speaker suggestions for a Philadelphia YSP conference. She notes timing constraints and commits to a response by the following week. The email reflects coordination.",
+    "body_preview": "RE: Possible speakers for Philadelphia YSP Conference\nI'd be happy to. Given travel schedules, well get you something by next\nWednesday at the latest. ccc",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Cavicchio",
+        "Yuqian Mao"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Philadelphia"
+      ],
+      "PRODUCT": [
+        "YSP Conference"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 08, 2001"
+    ]
+  },
+  "raw_text": "\u2026OnginalMessag\nFrom:\nCarolym Cavicchio [SMTP:ccavicchio@changingourworfd.com]\nSent:\nThursday, March 08, 2001 11:18 AM\nTo:\nMao, Yucian Y.\nSubject:\nRE: Possible speakers for Philadelphia YSP Conference\nI'd be happy to. Given travel schedules, well get you something by next\nWednesday at the latest. ccc"
+}

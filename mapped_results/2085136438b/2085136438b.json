@@ -1,0 +1,47 @@
+{
+  "file_path": "data/email/2085136438b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [
+      "Munson",
+      "Janice"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [
+      "mskasza@aol.com"
+    ],
+    "reply_to": "",
+    "subject": "RE: YSP speaking opp In Ohio",
+    "date_sent": "",
+    "summary": "Karen Chaikin approves pursuing a YSP speaking opportunity in Ohio, assuming no firm commitment is required. The message is brief and directive.",
+    "body_preview": "RE: YSP speaking opp In Ohio\nYes please. (Assume you can do this without making a commitment.) thanks.\nKC\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Janice Munson",
+        "Theresa Hamilton"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [
+        "Ohio"
+      ],
+      "PRODUCT": [
+        "Speaking opportunity"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 03, 2001"
+    ]
+  },
+  "raw_text": "Chaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nTuesday, July 03, 2001 9:56 AM\nTo:\nMunson, Janice\nCc:\nHamilton, Theresa;'mskasza@aol.com'\nSubject:\nRE: YSP speaking opp In Ohio\nYes please. (Assume you can do this without making a commitment.) thanks.\nKC\nYouth Smoking Prevention"
+}

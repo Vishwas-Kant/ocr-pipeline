@@ -1,0 +1,49 @@
+{
+  "file_path": "data/email/2085108448d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hopkins Hadel, Uinda L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Cc:"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Manning. Michelle P.: Cusato",
+      "Denise"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Veronlca's lunch",
+    "date_sent": "",
+    "summary": "Linda Hopkins coordinates scheduling for Veronica\u2019s lunch and suggests Wednesday to align with a staff meeting. She requests assistance to finalize arrangements. The email reflects coordination.",
+    "body_preview": "I just spoke to Veronica and Wed. Thur. or Fri. works for her. Lets do Wed. since we were planning the staff\nmeeting anyway and I know that my tearn will all be here. Denise*\"*Can you please help? Somy foiks for all of the\nconfusion.\nLinda Hadel Hopkins\nYouth Smoking Prevention",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins",
+        "Carolyn Levy",
+        "Denise Cohen",
+        "Jeanne Bonhomme",
+        "Henry Fernandez",
+        "Eric Ostern",
+        "Karen Chaikin"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Staff Meeting"
+      ]
+    },
+    "action_items": [
+      "please help"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 20, 2001"
+    ]
+  },
+  "raw_text": "OriginalMessage\nFrom:\nHopkins Hadel, Uinda L.\nSent:\nLevy, Carolyn J:; Cohen, Denise A; Bonhomme, Jeanne V.; Fernandez, Henry L; Ostern, Eric; Chaikin, Karen\nFriday, July 20, 2001 5:09 PM\nTo:\nCc:\nManning. Michelle P.: Cusato, Denise\nSubject: RE: Veronlca's lunch\nI just spoke to Veronica and Wed. Thur. or Fri. works for her. Lets do Wed. since we were planning the staff\nmeeting anyway and I know that my tearn will all be here. Denise*\"*Can you please help? Somy foiks for all of the\nconfusion.\nLinda Hadel Hopkins\nYouth Smoking Prevention"
+}

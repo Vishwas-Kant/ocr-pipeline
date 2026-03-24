@@ -1,0 +1,42 @@
+{
+  "file_path": "data/advertisement/2084420497_0498.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "New York",
+    "product": "",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "190\n2084420497"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "New York Village Voice",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "new",
+      "york",
+      "village",
+      "voice",
+      "camel",
+      "turkish",
+      "gold"
+    ],
+    "summary": "New York Village Voice, Camel Turkish Gold B/W #190",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Village Voice"
+      ],
+      "ORG": [],
+      "GPE": [
+        "New York Village Voice"
+      ],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "00/OZ/9\nNEW YORK\nVILLAGE VOICE\nCAMEL TURKISH GOLD B/W #190\n2084420497"
+}

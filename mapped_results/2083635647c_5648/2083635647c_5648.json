@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2083635647c_5648.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Guema",
+      "Valerie A."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: YSP team meeting in San Antonio",
+    "date_sent": "",
+    "summary": "Henry Fernandez clarifies scheduling conflicts for a YSP team meeting in San Antonio and requests adjustment of meeting times. The email reflects coordination.",
+    "body_preview": "Importance:\nHlgh\nHi Valerie\nI received a note from you about the meeting you are setting up..In my note to you on Wednesday (copy below). I\nsuggested 10-11:30AM. The e-mail I received today stated 11:30 start. I scheduled another meeting at noon\nalready...\n10",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez",
+        "Valerie Guema"
+      ],
+      "ORG": [],
+      "GPE": [
+        "San Antonio"
+      ],
+      "PRODUCT": [
+        "Team Meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 02, 2001"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nFemandez, Henry L.\nSent:\nFriday, March 02, 2001 10:00 AM\nTo:\nGuema, Valerie A.\nSubject: FW: YSP team meeting in San Antonio\nImportance:\nHlgh\nHi Valerie\nI received a note from you about the meeting you are setting up..In my note to you on Wednesday (copy below). I\nsuggested 10-11:30AM. The e-mail I received today stated 11:30 start. I scheduled another meeting at noon\nalready...\n10"
+}

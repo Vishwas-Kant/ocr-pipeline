@@ -1,0 +1,45 @@
+{
+  "file_path": "data/advertisement/2084413094_3095.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "KAMEL RED LTS BW",
+    "product": "new product",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "142\n2084413094"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "MTN NEAPOLIS CITY",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "mtnneapolis",
+      "city",
+      "pages",
+      "kamel",
+      "red",
+      "lts"
+    ],
+    "summary": "MTN NEAPOLIS CITY PAGES offers a new product for KAMEL RED LTS BW #142.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "MTN NEAPOLIS CITY"
+      ],
+      "ORG": [
+        "KAMEL RED LTS BW"
+      ],
+      "GPE": [
+        "MTN NEAPOLIS CITY"
+      ],
+      "PRODUCT": [
+        "new product"
+      ]
+    }
+  },
+  "raw_text": "MTNNEAPOLIS CITY PAGES\nKAMEL RED LTS BW #142\n2084413094"
+}

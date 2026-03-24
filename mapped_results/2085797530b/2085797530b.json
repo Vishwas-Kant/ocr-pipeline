@@ -1,0 +1,59 @@
+{
+  "file_path": "data/email/2085797530b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Bugg, Joy J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Roethig",
+      "Hans; Walk",
+      "Roger A.; Patskan",
+      "George J.; Suter",
+      "Norma; LeVan",
+      "Suzanne; Conrad",
+      "Nancy W.; Gargullo",
+      "Thomas M.; Pfeil"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Lund",
+      "Nancy B.; Beran",
+      "Dave R.; Nyffeler",
+      "Urs;Keane",
+      "Denise; Merlo",
+      "Ellen; Mawyer",
+      "Denise T.; Baur",
+      "Elaine; Baird",
+      "Annette M.;"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Product clainns and exposure studfiles",
+    "date_sent": "",
+    "summary": "Joy Bugg requests availability for scheduling a discussion on product claims and exposure studies, proposing multiple time slots. The message is logistical.",
+    "body_preview": "RE: Product clainns and exposure studfiles\nPlease provide availability for new dates (4-hr block) to discuss SCoR and future Accord product claims.\nApril4(9:00-1:00or1:00-5:00)\nApril5 (9:00- 1:00or 1:00 - 5:00)\nApril 8 (9:00 - 1:00)\nDial-in will be communicated as soon as date/time can be establishe",
+    "intent": "request",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joy Bugg",
+        "Hans Roethig",
+        "Roger Walk"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Product claims discussion"
+      ]
+    },
+    "action_items": [
+      "provide availability for new dates (4-hr block) to discuss SCoR and future Accord product claims"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 19, 2002"
+    ]
+  },
+  "raw_text": "---Orlginal Message---\nFrom:\nBugg, Joy J.\nSent:\nTuesday, February 19, 2002 6:13 PM\nTo:\nRoethig, Hans; Walk, Roger A.; Patskan, George J.; Suter, Norma; LeVan, Suzanne; Conrad, Nancy W.; Gargullo, Thomas M.; Pfeil,\nMichael E.; Camovale, Mary E.; Murphy, Virginia; Alonso, Hector; Lauinger, Susan K.; Waldman, Margot L; Yerid, Dana E.\nCc:\nLund, Nancy B.; Beran, Dave R.; Nyffeler, Urs;Keane, Denise; Merlo, Ellen; Mawyer, Denise T.; Baur, Elaine; Baird, Annette M.;\nGalan, Nancy; Miiby, Colleen B.; Coffey, Kathy; Palmer, Rocheile\nSubject:\nRE: Product clainns and exposure studfiles\nPlease provide availability for new dates (4-hr block) to discuss SCoR and future Accord product claims.\nApril4(9:00-1:00or1:00-5:00)\nApril5 (9:00- 1:00or 1:00 - 5:00)\nApril 8 (9:00 - 1:00)\nDial-in will be communicated as soon as date/time can be established."
+}

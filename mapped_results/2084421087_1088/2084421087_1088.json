@@ -1,0 +1,62 @@
+{
+  "file_path": "data/advertisement/2084421087_1088.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Countryfied Inc.",
+    "product": "Music Square South, #173",
+    "tagline": "Pure American fun for the ohole family!",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2084421087"
+    ],
+    "contact_email": [],
+    "website": [
+      "www.countryfied.cons"
+    ],
+    "address": "Countryfied Inc.",
+    "cta": [],
+    "valid_until": [
+      "7/25/00"
+    ],
+    "keywords": [
+      "country",
+      "all",
+      "music",
+      "ine",
+      "order",
+      "countryfied",
+      "billy",
+      "ray",
+      "doral",
+      "cyrus"
+    ],
+    "summary": "The article discusses the challenges faced by country fans in America and encourages them to participate in various activities.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Paul Russell Brown"
+      ],
+      "ORG": [
+        "Countryfied Inc.",
+        "Country Music/Artists",
+        "Rodeo",
+        "Farmin'",
+        "Fishin'",
+        "Motor Sports",
+        "Country Cookin'",
+        "TV/Mooies",
+        "Heritage",
+        "anything and everything Country!"
+      ],
+      "GPE": [
+        "Countryfied Inc."
+      ],
+      "PRODUCT": [
+        "Music Square South, #173"
+      ]
+    }
+  },
+  "raw_text": "Billy Ray\nDORAL W346\nCyrus\nCOUNTRY WEEKLY\n7/25/00\nAlecla\nElllott\n2084421087\nCOUNTRYEIET\nPERFEC\nTHE\nGIF'T!!\nTEE\nALL AMERICANGAME\ncouNRyausp@ challenges the oits and\noisdom of country fans eoeryrohere!\nPure American fun for the ohole family!\nWho you'are and ohat you knoo,\ncould make you the next....\nCOUNTRYFTDDSTARI\nTopics Includer\nCountry Music/Artists, Rodeo, Farmin', Fishin'\nMotor Sports. Country Cookin', TV/Mooies,\nHeritage .. anything and everything Country!\n3000Q08T0N8\nPlease seind ine()games at K29.95ea. plus 85.95 S6e.I am tacludins\nAlso aoailable at:\na Check or Money Order (Payable to Countryfied Ine.) for the full amour\nCountry Mtusie Hall of Fame and Museim\nMt. Mrs Ms,\nCOUNTRYEIEDINC.\nAddeess,\n9 Music Square South, #173\nCity\nZip\nNashville. TN 37203\nOr order online at www.countryfied.cons\nPern all 2eo 6 wela lur dvey\n01993 Paul Russell Brown"
+}

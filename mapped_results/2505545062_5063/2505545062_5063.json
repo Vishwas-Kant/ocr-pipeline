@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2505545062_5063.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "MBOURLAS--VCH0021A",
+    "sender_email": "",
+    "recipient_name": [
+      "SDARRAH --VCH0021A Stephen Darrah"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "THE GCC / TRIP REPORT",
+    "date_sent": "and time",
+    "summary": "Manuel Bourlas reports on a Gulf region trip discussing cigarette standards, regulatory issues, and industry strategies. The message is detailed and strategic.",
+    "body_preview": "On arrival in Bahrain, George Nassif and I met with Torquil Maoleod\nand Natwar Gotecha and discussed our strategy for the trip. Our main\nobjectives were to discuss with various people around the region\nour views ooncerning the Gulf Standards for Cigarettes, The Channel\nVentilated Filter Cigarette is",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Manuel Bourlas",
+        "George Nassif"
+      ],
+      "ORG": [
+        "BAT"
+      ],
+      "GPE": [
+        "Bahrain",
+        "Kuwait",
+        "Saudi Arabia",
+        "London"
+      ],
+      "PRODUCT": [
+        "Trip report"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "88/06/078"
+    ]
+  },
+  "raw_text": "EDC3YRP SCRIPT PRINTED FOR : FLOPES\n88/06/078:24:18\nFrom:MBOURLAS--VCH0021A\nDate and time\n0610/88\nTo: SDARRAH --VCH0021A Stephen Darrah\n11:14:40\nTO\n:steve\n2505545062\nGCC\nFROM\n: Manuel Bourlas\nSUBJECT: THE GCC / TRIP REPORT\nOn arrival in Bahrain, George Nassif and I met with Torquil Maoleod\nand Natwar Gotecha and discussed our strategy for the trip. Our main\nobjectives were to discuss with various people around the region\nour views ooncerning the Gulf Standards for Cigarettes, The Channel\nVentilated Filter Cigarette issue and, in Saudi, the SAso Lab. As we\nalso discovered that BAT was planning a three day Symposium on\nCigarette Design etc. in London June 6, 7, and 8, this also became\none of our target subjeots.\nGULF STANDARDS: This subjeot was discussed with Fadel Abel, Head of\nSpecifications in Kuwait, Mrs. Maarafi in the Cig.\nTesting Labs in Kuwait and with Miss Al-Shami\nat the Ministry of Commerce.\nThese discussions went well. Our comments were well received and most\nwill be incorporated in the comments which will be sent to SAso for\nfinal approval. We further discussed the acceptance of a 15-20% Std.\nDev. about the Mean when evaluating Tar/sN values. This is a very\nimportant topic as acceptance of this principle would allow us to\ntarget deliveries closer to the 12mg limit as opposed to the current\n8-9mg level. Mrs. Maarafi, who has the responsibility of testing and\nevaluating the data, and making recommendations, agrees with the\nprinoiple of a tolerance about the Mean and has already made\nthis proposal in her annual report to the Ministry.\nIn Saudi, the situation is not as olear but sAsO (Husseinan)\nand the Commerce Dept both recognize that there must be a\ntolerance about the Mean value obtained in the laboratory.\nAt any rate, if in Saudi they follow Iso procedures, they must\nalso acoept a 15-20% toleranoe.\nTn both oases (Kuwait and Saudi) I feel comfortable that we can\narget the deliveries higher\nsay 11mg and that we would be\non safe ground. I have disoussed this issue with Ron and have\ngiven him my thoughts.\nCHANNEL VENTILATED ISSUE:\nKuwait will stick to their original recommendation. Barolay must\nprint double numbers as in Switzerland.\nSaudi has not taken a firm stand yet even though they are convinced\nthat Barclay is different than other highly ventilated oigarettes.\nsAso will do a Market survey after their air-conditioning system\nis repaired. We wlll send a delegation to Riyadh the week of the\n18th of June to repair the system and assiet them in starting the\nsurvey. Barclay will be one of the first brands to be tested.\nBAT'S SYMPOSIUM / VISITS TO NEUCHATEL\nBAT is planning to hold a three day seminar in London to discuss\nCig. Construction, Cig. Quality, Maufacturing, and Human Smoking."
+}

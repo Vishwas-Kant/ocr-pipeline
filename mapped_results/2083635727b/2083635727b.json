@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2083635727b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Levy, Carolyn J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Murphy. Virginia; Fernandez",
+      "Henry L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: AWARD letterdraff-for Norm",
+    "date_sent": "",
+    "summary": "Carolyn Levy asks a colleague to review a draft award letter for Norm Hymowitz and emphasizes urgency. The email reflects document preparation.",
+    "body_preview": "FW: AWARD letterdraff-for Norm\nGinny, pls take a look at this draft letter to Norm Hymowitz.\nthanks\nas I mentioned yesterday, we'd like to get this out today\nCarolvn Levy\nYouth Smoking Prevention\n917-663-2253",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Levy",
+        "Norm Hymowitz"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Award Letter"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "March 07, 2001"
+    ]
+  },
+  "raw_text": "-Original Message\nFrom:\nLevy, Carolyn J.\nSont:\nWednesday, March 07, 2001 10:32 AM\nTo:\nMurphy. Virginia; Fernandez, Henry L.\nSubject:\nFW: AWARD letterdraff-for Norm\nGinny, pls take a look at this draft letter to Norm Hymowitz.\nthanks\nas I mentioned yesterday, we'd like to get this out today\nCarolvn Levy\nYouth Smoking Prevention\n917-663-2253"
+}

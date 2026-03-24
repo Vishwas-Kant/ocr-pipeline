@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085697676.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Daragan, Karen M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Fernandez",
+      "Henry L; Comes",
+      "Chery M."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW:Tenn.",
+    "date_sent": "",
+    "summary": "Karen M. Daragan forwards a message regarding Tennessee and assumes colleagues are filing in MIT. The email is short and informal.",
+    "body_preview": "FW:Tenn.\nI assume you guys are filing in Mit.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen M. Daragan",
+        "Henry L. Fernandez",
+        "Chery M. Comes"
+      ],
+      "ORG": [
+        "MIT"
+      ],
+      "GPE": [
+        "Tennessee"
+      ],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 04, 2001"
+    ]
+  },
+  "raw_text": "2085697676\nDaragan, Karen M.\nFrom:\nDaragan, Karen M.\nSent:\nSunday, February 04, 2001 12:49 PM\nTo:\nFernandez, Henry L; Comes, Chery M.\nSubject:\nFW:Tenn.\nI assume you guys are filing in Mit."
+}

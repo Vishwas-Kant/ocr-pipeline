@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/2084512337.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "CAMEL",
+    "product": "cigarettes",
+    "tagline": "Ceuses Lung Cancer, Ranrt Disease.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "20608\n1018",
+      "2\n1008\n1013",
+      "2084512337"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "M. SaPaca0Atx1",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "advrtetmat",
+      "camel",
+      "hadea",
+      "ant",
+      "nles",
+      "droett",
+      "odxa",
+      "cda",
+      "bseeeh",
+      "asi"
+    ],
+    "summary": "A health warning about smoking cigarettes.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "M. SaPaca0Atx1"
+      ],
+      "ORG": [
+        "CAMEL"
+      ],
+      "GPE": [
+        "M. SaPaca0Atx1"
+      ],
+      "PRODUCT": [
+        "cigarettes"
+      ]
+    }
+  },
+  "raw_text": "Advrtetmat\n199\nCAMEL\nS G H E D U LE\nM. SaPaca0Atx1\n$\nhadea\n20\nc2 ta Ba ant\nM\n:t\nnles a F Droett\n5\n45. d\n45.\n10\n8.2016\nOdxa\n1022DT\n42 cda\nBseeeh\n.asi\n4.4531\n02\nM\n41.\nEeuyalSait\n2\nMIN\nA\nS\nvat\nM.EfmCaa\n100p1\nCOn\n21a\n200g1\nCar Vm rad\nm\nAN\n.MHw\n2\n218\n1gn\nWE\n2n\nd\n10pa\nH\nPST\n4nm\nTe Iny li Mheo\n20m\nm\nHE\nC\n31\n168m\n10\nbta\nSamty Met, Beee3\n200\u03bcm\n2\n200ro\noed\nSG\n0\nELMIP\n008\nSa, tes2er 3n Wesits\nSoBar31 Wend\n2ga\nKon Bale aian S, taiat\nS. MaS\n12:00g5\nA\na zaMa ST\n2619\nX2.Cnxa\n1\nm\nD1a\nE\n2\n.Clagt d sos\n16a1m\n2\nCetat\nCe\n10\nN\nECIgI\n20\nSVNUL\n3\n20 e\n1000\nMIND\nTelnr e Baind\nEE. IcevheHCa\n100pa\n20\n3ald\n1eas\nW1Do\n10\n26m\n165pn\ndd\ns EeladMa\n206gn\n20\nPe aiata\n1\n1\n2a\nEEntaPe\n2a\n23603\nSe Rae N Gstn\n2a\n1. Ta Bvatos\naFtCer31\nB:20nt\nR.nuGunlt\n1\n1m\nm\nDeDeBeFenlw aaaDne\nCRR\n20608\n1018\n0\n2m\nI\nB\n26yt\n0\nlist\n2\n1008\n1013\nofna Dnd\n2a\nDce\n\u540c\u7535\n2a1\n122.Cn\n1\n106mn\nFOHI\n1go\nkoeg\nE3ST\nVIEWER DISCRETION ADVISED\n2530\nML\nWE\nWninha\n2\n17.\nE\n1590un\nunmu\nueit mloa\nNT\nL\nWEBE\neFTCmead\n106gs\n206\nRdD\nIMAH\n100yn\n1\n\u5403.\n8.la0xat\n264 gn\n12L. NahhanBca00\nHoyt\nm\n1a\nSURGEON GENERAL'S WARNING: Smoking\nHGt\n\u63d0\u521b30\nN. 2a Baed Diats\n3.06\nCeuses Lung Cancer, Ranrt Disease.\nEmghysema, And May Complicate Pregnancy.\nHSEeSN\nt\nMightg Tasty\n2084512337"
+}

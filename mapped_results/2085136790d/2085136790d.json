@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2085136790d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "hfogelstrom@food-bag.com",
+    "recipient_name": [],
+    "recipient_email": [
+      "Susan.M.Gorney@pmusa.com"
+    ],
+    "cc_name": [],
+    "cc_email": [
+      "Wiliam.F.Finlan@pmusa.com"
+    ],
+    "reply_to": "",
+    "subject": "RE: Training",
+    "date_sent": "",
+    "summary": "Harry Fogelstrom expresses interest in pursuing training opportunities in response to a prior message. The email is brief and affirmative.",
+    "body_preview": "Yes I would be interested in pursuing.\nHarry",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Harry Fogelstrom",
+        "Susan Gorney"
+      ],
+      "ORG": [
+        "Food Bag"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Training"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 20, 2001"
+    ]
+  },
+  "raw_text": "Original Message--\nFrom:Harry Fogelstrom [mailto:hfogelstrom@food-bag.com]\nSent: Friday, July 20, 2001 9:42 AM\nTo:Susan.M.Gorney@pmusa.com\nCc: Beaudoin; george webb; Wiliam.F.Finlan@pmusa.com\nSubject: RE: Training\nYes I would be interested in pursuing.\nHarry"
+}

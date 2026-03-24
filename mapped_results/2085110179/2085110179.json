@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085110179.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hadel, Linda L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Ostern",
+      "Eric"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Matching Gran Next Steps",
+    "date_sent": "",
+    "summary": "Linda Hopkins asks Eric Ostern about next steps following a review of a matching grant presentation. The email is brief and action-oriented. It reflects coordination.",
+    "body_preview": "Matching Gran Next Steps\nHi Eric,\nI reviewed the deck regarding matching grants. What do our next steps need to be?\nLinda Hadel Hopkins\nYouth Smoking Prevention\n75",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins",
+        "Eric Ostern"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Matching Grant Program"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 11, 2001"
+    ]
+  },
+  "raw_text": "2085110179\nHopkins Hadel, Linda L.\nFrom:\nHadel, Linda L.\nSent:\nMonday, June 11, 2001 11:55 AM\nTo:\nOstern, Eric\nSubject:\nMatching Gran Next Steps\nHi Eric,\nI reviewed the deck regarding matching grants. What do our next steps need to be?\nLinda Hadel Hopkins\nYouth Smoking Prevention\n75"
+}

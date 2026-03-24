@@ -1,0 +1,30 @@
+{
+  "file_path": "data/email/2084390927a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document is heavily corrupted and contains no meaningful readable content. No useful information can be extracted. It reflects data loss.",
+    "body_preview": "ca\nSn, and oe wer yust ee phan\n[]\n[\n[]\n2.xChart>\n[]\n[]\n[]\n[]\n[]\n[]\n[\n[\n[\n[]\n[\n[]\n[]\n[]\n[]\n[]\n[]\n[]\n[\n[]\n[",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "ca\nSn, and oe wer yust ee phan\n[]\n[\n[]\n2.xChart>\n[]\n[]\n[]\n[]\n[]\n[]\n[\n[\n[\n[]\n[\n[]\n[]\n[]\n[]\n[]\n[]\n[]\n[\n[]\n["
+}

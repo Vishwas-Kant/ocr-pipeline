@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/2084511342_1343.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "CenteeCharge2T2",
+    "product": "Village Voice",
+    "tagline": "NEWYORK.N.V.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "00\n2084511342"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "New York",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "new",
+      "troenam",
+      "wcdncsday",
+      "rce",
+      "ota",
+      "lincolncntr",
+      "visions",
+      "rpousfatles",
+      "innerative",
+      "stagn"
+    ],
+    "summary": "New York's Village Voice announces new events for the upcoming year.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Steven Cefeecn"
+      ],
+      "ORG": [
+        "CenteeCharge2T2"
+      ],
+      "GPE": [
+        "New York"
+      ],
+      "PRODUCT": [
+        "Village Voice"
+      ]
+    }
+  },
+  "raw_text": "dd\nTROENAM\ne\nWcdncsday\nRCE\nh2\nOTa\nNEW\nLINCOLNCNTR\nVISIONS\nrPousfatles\nInnerative stagn psesentations and ground-breaking cellaboeatioes\n\"They are worth your attention.\"\n1\nIreeti the warlds laeding directnc canoreograpavees wrd classicat perforaters\n\u2212The N 3vd:Ti. Mu18, 29\nFevay 1 Setudo feb0y 20 at 00\n2084511342\nMah\nindertotenlit\nLae\nachondao\ncaxrLCCcTOB C/AkOPe\nRNCABUACNSUASOPANO/PSURS,P\nSeecgt faen ietet and sige ebeia Blasheeshie-ceenerets en a ihagiol\nPreconoet leetarby Steven Cefeecn aigt et Pho Aohn Aey Ceegw Thegter\nTidats S35dabm y Colega Thea2a,10th Aeenae betweea S0a and S9a Sertets\n:\n2\nSingle ticiets Sor alt New Vislons events eoocpt 'Howt Dot Vwet Doe\" avaltahle\nTuy Ha3 Box Ofceor ca CenteeCharge2T2.72l.6SOo\neTRCa\ndue to a serios ness in tlg amiv Leeaino Het\nKOO1,2CB502\n-\nGREAT PEF\nL.INCOLN CENVEM\nNEWYORK.N.V.\nVILLAGE VOICE\n2/2399\nVOKiew Visionn Meda Partn\n1.EA1VNVENSWETEN\u2220WIAI2GA-E4E4"
+}

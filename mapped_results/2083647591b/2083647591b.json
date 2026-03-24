@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2083647591b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Gamman, Christina M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Fernandez",
+      "Henry L."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "YSI Grant Application",
+    "date_sent": "",
+    "summary": "Christina Gamman requests confirmation that a YSI grant application from the Midlothian Youth Soccer League was received. She plans to follow up with participant data. The email reflects coordination.",
+    "body_preview": "Hi Henry:\nCan you confim that your group received the grant application from MYSL (Miclothian Youth Soccer League)?I\nwant to follow up with a listing of PM employees and their children who are actively involved with the League.' The\nnumber is well over 1oo.Thanks.",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Christina Gamman",
+        "Henry Fernandez"
+      ],
+      "ORG": [
+        "Midlothian Youth Soccer League"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "YSI Grant Application"
+      ]
+    },
+    "action_items": [
+      "confim that your group received the grant application from MYSL (Miclothian Youth Soccer League)"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 25, 2000"
+    ]
+  },
+  "raw_text": "Original Message--\nFrom:\nGamman, Christina M.\nSent:\nMonday, September 25, 2000 4:55 PM\nTo:\nFernandez, Henry L.\nSubject:YSI Grant Application\nHi Henry:\nCan you confim that your group received the grant application from MYSL (Miclothian Youth Soccer League)?I\nwant to follow up with a listing of PM employees and their children who are actively involved with the League.' The\nnumber is well over 1oo.Thanks."
+}

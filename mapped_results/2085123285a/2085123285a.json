@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2085123285a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Comes",
+      "Cheryd M.; Hopkins Hiadel",
+      "Linda L."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Lenzi",
+      "Jack"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Carolyn Levy discusses feedback on youth organization data and concludes that the opportunity should be declined based on research suggesting working youth may have higher smoking rates.",
+    "body_preview": "Lenzi, Jack\nSubjoct:\nRE: Youth Organization\nChery, thanks for your input. Actually the info on kids who have jobs after school suggests they may be more likely to\nsmoke. I agree that we should pass on this one.\nCarolym Levy\nYouth Smoking Prevention\n917-663-2253\ncarolym.j.levy@pmusa.com",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Carolyn Levy",
+        "Cheryl Comes",
+        "Linda Hopkins Hadel",
+        "Jack Lenzi"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Youth organization proposal"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 19, 2001"
+    ]
+  },
+  "raw_text": "-Original MessagoEuou\nLevy. Carclyn J.\nSent:\nWednesday. September 19, 2001 10:15 AM\nTo:\nComes, Cheryd M.; Hopkins Hiadel, Linda L.\nCc:\nLenzi, Jack\nSubjoct:\nRE: Youth Organization\nChery, thanks for your input. Actually the info on kids who have jobs after school suggests they may be more likely to\nsmoke. I agree that we should pass on this one.\nCarolym Levy\nYouth Smoking Prevention\n917-663-2253\ncarolym.j.levy@pmusa.com"
+}

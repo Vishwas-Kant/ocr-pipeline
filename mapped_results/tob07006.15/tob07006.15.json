@@ -1,0 +1,51 @@
+{
+  "file_path": "data/advertisement/tob07006.15.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Minnesota Tobacco Company",
+    "product": "tobacco",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "0159089"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Minnesota, Helling Youth",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "camera",
+      "can",
+      "voice",
+      "talk",
+      "about",
+      "smoking",
+      "tobacco",
+      "parent",
+      "father",
+      "there"
+    ],
+    "summary": "A Minnesota tobacco lawsuit against Helling Youth says no",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Minnesota",
+        "Helling Youth"
+      ],
+      "ORG": [
+        "Minnesota Tobacco Company"
+      ],
+      "GPE": [
+        "Minnesota",
+        "Helling Youth"
+      ],
+      "PRODUCT": [
+        "tobacco"
+      ]
+    }
+  },
+  "raw_text": "CONFIDENTIAL:\nMINNESOTA TOBACCO LITIGATION\nTobacco:\nHeling Youth Say No\n\"Parent to Pa cent\" 5o2a\n:30\nvisual:\nvoice:\nScenes of Par:ants\nFather to Camera:\nThere's joy in watching\nkids grow up -- and worry, too.\nyour\nMother to Camera:\nThere's so much peer pressure\ntoday.\nFather to Camera:\nWe know it can be hard to talk\nto teenagers about not smoking\n-- but if you can do that, you\ncan\ntalk\nto\nthem\nabout\ndrinking, AIDs and sex too.\nMother to Camera:\nSometimes it may be difficult\nfor a parent to believe, but\nyou're the voice they want to\nhear the most.\nNarrator (voice-over):\nEverybody needs help talking to\ntheir kids sometimes. Call for\nyour\nfree\nbooklet\n[\non\nhow\nparents\ncan\ntalk\nto\ntheir\nteenagers\nabout\nsmoking and\nother\nissues.\nThe\nFamily\nCOURSE\nConsortium\nbelieves\nsmoking should not be a part of\ngrowing\nup.\nTIMN0159089"
+}

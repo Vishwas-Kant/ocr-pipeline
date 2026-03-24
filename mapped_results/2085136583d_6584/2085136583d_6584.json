@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085136583d_6584.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "MARINA ARAOZY&R InC"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [
+      "tim_bird@nyc.bm.com"
+    ],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Karen Chaikin shares or references an advocacy plan related to the National Urban League with multiple recipients. The email appears to be part of broader coordination.",
+    "body_preview": "tim_bird@nyc.bm.com,\nPORSCHA WILLIAMS@nyc.bm.com\n2J\nSubiect:\nRE: Advocacy Plan-National Urban\nLeague\n27",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Marina Araoz",
+        "Tim Bird",
+        "Porscha Williams"
+      ],
+      "ORG": [
+        "Y&R Inc",
+        "National Urban League"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Advocacy plan"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "06/26/01"
+    ]
+  },
+  "raw_text": "Karen.Chaikin\n@pmusa.com\nTo:\nMARINA ARAOZY&R InC,\nkwideas@changingounworld.com,\n06/26/01\nccavicchio@changingourworld.com\n09:08 PM\nCC:\ntim_bird@nyc.bm.com,\nPORSCHA WILLIAMS@nyc.bm.com\n2J\nSubiect:\nRE: Advocacy Plan-National Urban\nLeague\n27"
+}

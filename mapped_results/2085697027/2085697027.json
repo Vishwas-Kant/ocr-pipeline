@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085697027.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Daragan, Karen M.",
+    "sender_email": "",
+    "recipient_name": [
+      "Ostem",
+      "Eric; Levy",
+      "Carolyn J.; Chaikin",
+      "Karen; Riggle",
+      "Robert A.;'Cavicchio",
+      "Carolyn'; Bird"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Tim (BURSON);'Drogin",
+      "Jamie"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Femandez, Henry L.; Lemperes, Jim; \"Meehan, Mike'",
+    "date_sent": "",
+    "summary": "Karen Daragan praises progress on the Philadelphia Model Community initiative and acknowledges team efforts. The message is brief and positive.",
+    "body_preview": "Femandez, Henry L.; Lemperes, Jim; \"Meehan, Mike'\nRE: Philadelphia Model Community Update\nSounds great. Excellent progress..KD.",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Daragan",
+        "Eric Ostern",
+        "Carolyn Levy",
+        "Karen Chaikin",
+        "Robert Riggle"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Philadelphia"
+      ],
+      "PRODUCT": [
+        "Model Community initiative"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 29, 2001"
+    ]
+  },
+  "raw_text": "2085697027\nDaragan, Karen M.\nFrom:\nDaragan, Karen M.\nSent:\nMonday, January 29, 2001 10:13 AM\nTo:\nOstem, Eric; Levy, Carolyn J.; Chaikin, Karen; Riggle, Robert A.;'Cavicchio, Carolyn'; Bird,\nCc:\nTim (BURSON);'Drogin, Jamie\"\nSubject:\nFemandez, Henry L.; Lemperes, Jim; \"Meehan, Mike'\nRE: Philadelphia Model Community Update\nSounds great. Excellent progress..KD."
+}

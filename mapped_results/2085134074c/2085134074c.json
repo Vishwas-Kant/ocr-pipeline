@@ -1,0 +1,39 @@
+{
+  "file_path": "data/email/2085134074c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Chaikin, Karen",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Tim_Bird@nyc.bm.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Parent Brochure photos",
+    "date_sent": "",
+    "summary": "Karen Chaikin confirms a meeting with Tim Bird regarding Parent Brochure photos. The message is brief and confirms attendance.",
+    "body_preview": "RE: Parent Brochure photos\nsee you then. thanks\nKC\nYouth Smoking Prevention",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Karen Chaikin",
+        "Tim Bird"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Parent Brochure photos"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "November 30, 2001"
+    ]
+  },
+  "raw_text": "Chaikin, Karen\nFrom:\nChaikin, Karen\nSent:\nFriday, November 30, 2001 9:09 AM\nTo:\nTim_Bird@nyc.bm.com'\nSubject:\nRE: Parent Brochure photos\nsee you then. thanks\nKC\nYouth Smoking Prevention"
+}

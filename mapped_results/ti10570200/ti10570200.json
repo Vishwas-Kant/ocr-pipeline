@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/ti10570200.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Acva-Atiantic, Inc.",
+    "product": "air pollution",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "703352.002"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Fairfax VA 22030",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "air",
+      "smoking",
+      "sign",
+      "noseng",
+      "after",
+      "janet",
+      "frank",
+      "went",
+      "home",
+      "sore"
+    ],
+    "summary": "A company advertises for workers who suffer from upper respiratory complaints due to indoor air pollution.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Mr. Thm"
+      ],
+      "ORG": [
+        "Acva-Atiantic, Inc."
+      ],
+      "GPE": [
+        "Fairfax VA 22030"
+      ],
+      "PRODUCT": [
+        "air pollution"
+      ]
+    }
+  },
+  "raw_text": "NOSENG\nAFTER JANET AND FRANK\nWENT HOME WITH SORE THROATS,\nMR.THM W fdhrti ofsspe\nASKED US\na lot of dust, an air flter that hadn't been\nTO CHECX THE AIR\nchanged in two years and one \"No Smoking\"sign.\nON THE\nUp to so percent ofworker absenteeTHRDFLOOR\nism is due to upper respiratory complaints. Ifa \"No Smoking\"sign is your only\ndefense against indoor air pollution. give\nus a call before you take another breath.\nACVA-Atiantic,Incorporated\n10378 B Democracy Lane\nCa1r703352.002\nFairfax VA 22030"
+}

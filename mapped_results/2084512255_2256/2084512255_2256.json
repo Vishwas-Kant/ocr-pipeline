@@ -1,0 +1,38 @@
+{
+  "file_path": "data/advertisement/2084512255_2256.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Phoenix, Az.",
+    "product": "Camel B/W #2610",
+    "tagline": "PHOENIX, AZ.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2610\n2084512255"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "phoenix",
+      "seilaen",
+      "camel"
+    ],
+    "summary": "A Camel B/W #2610 is available for purchase at SEILAEN in Phoenix, Arizona.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "SEILAEN"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Camel B/W #2610"
+      ]
+    }
+  },
+  "raw_text": "66/8216\nPHOENIX, AZ.\nSEILAEN\nCAMEL L B/W #2610\n2084512255"
+}

@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/tob08113.56.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "To Be Co",
+    "product": "To Be Co",
+    "tagline": "YoufhSaNoorcaltol1fee1-800-342-9099.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "1-800-342-9099"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "parent",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "parents",
+      "problem",
+      "about",
+      "want",
+      "tough",
+      "tobacco",
+      "not",
+      "booklet",
+      "thebest",
+      "best"
+    ],
+    "summary": "The book 'To Be Co' by Davy Day, a parent advocate, aims to help parents understand the complexities of tobacco laws and promote responsible parenting.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Davy Day"
+      ],
+      "ORG": [
+        "To Be Co"
+      ],
+      "GPE": [
+        "parent"
+      ],
+      "PRODUCT": [
+        "To Be Co"
+      ]
+    }
+  },
+  "raw_text": "The Best Wav ToSolve A\nProblem Is To Talk About It\nCONFIDENTIAL:\nHere'sa guideihat parentshave\nvoloe they want toleaTheonly problen isthat often the\nfaind useful !clearing the air\ndont hear lt enough onthe tough ssues that confront them\nGroivingupin todaysworld isn't casyJustaskyot\neveryday.\nThat'swhdneabookletpresentedbythetobaooo\ndaverydaytheyoungpeukeofAmerca are confronted\nindtistyandtheFanilyCOURsEConsortlumentitled\nMINNESOTA TOBACCO LITIGATION\nwffhhiundredsofdedslons.xclslonsaffecting every nspectof\nTobacco:HelpingYouth SayNo\"canhelp.Thetobacco\nthirlvesfromn educatioi toalthTheyrepushedand\nnduistrydoos not want young poopleto smoka. And this\npulled fromeverydlrectlon.om parents:Fomteachers.\nbooklet was deslgned tohelp parents and chlldnan discuss\nAind especinlly from thelrpeert.Ufortunatelyit is pressune\ntough issues,Hkehandlng peer pressure and not smoking\nfrom poers that has the grcatempact uponthe mafor\nOverwhelminglypanents agreetnat the booklet serves as a\ndecisfons in the lives of kidsAnd the results are nof always in\nSTE\nusefl fodl n talling wifh theirchildrenBecause\nthebest Interest ofyourchlldnn\nthebest wayto solvea problem is to tallk about it.\nManytlmes tt's up to parents tohelptheir lddsmnke\nWite todayforyourfree copyofTobecco:Helping\ntheriehtchoicesltyouropiliong heyrespect themost,\n5\nYoufhSaNoorcaltol1fee1-800-342-9099.\nD\n.\nCDURSE\n0.0\nL\nOnolld\"alal\nC01801T1\nTOBACCOINSTITUTE\n8h\no cen\n(\nmaersenup h 5\nTIMN190990"
+}

@@ -1,0 +1,46 @@
+{
+  "file_path": "data/email/2085783298b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Swift, Janet I.",
+    "sender_email": "",
+    "recipient_name": [
+      "Munson",
+      "Janice"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:Battle Creek",
+    "date_sent": "",
+    "summary": "Janet Swift shares minor edits to a document following input from Joyce Brown of the Urban League. The message is brief.",
+    "body_preview": "I have attached minor edits per Joyce Brown, Executive Dir at Urban League.\nThanks again for your assistance on this.\nJanet\n1/15/02",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Janet Swift",
+        "Janice Munson",
+        "Joyce Brown"
+      ],
+      "ORG": [
+        "Urban League"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Document edits"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "minor edits per Joyce Brown, Executive Dir at Urban League"
+    ],
+    "mentioned_dates": [
+      "1/15/02",
+      "January 15, 2002"
+    ]
+  },
+  "raw_text": "----Original Message----.\nFrom: Swift, Janet I.\nSent: Tuesday, January 15, 2002 10:42 AM\nTo: Munson,Janice\nSubject: RE:Battle Creek\nI have attached minor edits per Joyce Brown, Executive Dir at Urban League.\nThanks again for your assistance on this.\nJanet\n1/15/02"
+}

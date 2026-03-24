@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2505425093.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "McAIpin, Loreen",
+    "sender_email": "",
+    "recipient_name": [
+      "Viol",
+      "Brigitte"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: SRRC funding for 2000",
+    "date_sent": "",
+    "summary": "Loreen McAlpin forwards SRRC funding information for the year 2000 with an attached spreadsheet. The message is administrative.",
+    "body_preview": "RE: SRRC funding for 2000\nSent:\n11/5/99 4:19 PM\nImportance:\nNormal\nHere it is...-L sRRC2000.xls",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Loreen McAlpin"
+      ],
+      "ORG": [
+        "SRRC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Funding spreadsheet"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "11/5/99"
+    ]
+  },
+  "raw_text": "RE: SRRC funding for 2000\nPage 1 of 1\n2505425093\n6183\n\u00d7?\nFrom:\nMcAIpin, Loreen\nTo:\nViol, Brigitte\nCe:\nSubject:\nRE: SRRC funding for 2000\nSent:\n11/5/99 4:19 PM\nImportance:\nNormal\nHere it is...-L sRRC2000.xls"
+}

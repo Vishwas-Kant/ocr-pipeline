@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2083635570a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Femandez, Henry L.",
+    "sender_email": "",
+    "recipient_name": [
+      "Daragan",
+      "Karen M."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE:FFA",
+    "date_sent": "",
+    "summary": "Henry Fernandez confirms that a 4-H grant will be lower than initially projected. The email is brief and financial in nature. It reflects budgeting.",
+    "body_preview": "RE:FFA\nYes, the 4-H grant wil be less than the projected S2MM.",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Henry Fernandez"
+      ],
+      "ORG": [
+        "4-H"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Grant Funding"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "February 28, 2001"
+    ]
+  },
+  "raw_text": "Fernandez, Henry L.\nFrom:\nFemandez, Henry L.\nSent:\nWednesday, February 28, 2001 4:48 PM\nTo:\nDaragan, Karen M.\nSubject:\nRE:FFA\nYes, the 4-H grant wil be less than the projected S2MM."
+}

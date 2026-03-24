@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/0000127597.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Ogarecte SnaingIs",
+    "product": "",
+    "tagline": "Thet Ogarecte SnaingIs Oarge-aas tYour Heain.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "680124259"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "the Surgeon Gene",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "thet",
+      "ogarecte",
+      "snaingis",
+      "oarge",
+      "aas",
+      "tyour",
+      "heain",
+      "warring",
+      "surgeon",
+      "gene"
+    ],
+    "summary": "The Surgeon Gene has been arrested for murder in the case of the Ogarecte SnaingIs.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "Gene"
+      ],
+      "ORG": [
+        "Ogarecte SnaingIs"
+      ],
+      "GPE": [
+        "the Surgeon Gene"
+      ],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "Thet Ogarecte SnaingIs Oarge-aas tYour Heain.\nWarring: The Surgeon Gene:al Has Deterritad\narere\ndiever\n680124259\n1\u3011\n\u65e5\n1"
+}

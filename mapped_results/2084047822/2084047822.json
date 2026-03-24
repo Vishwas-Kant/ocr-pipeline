@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2084047822.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Vandenbroek, Ken",
+    "sender_email": "",
+    "recipient_name": [
+      "Cummings",
+      "Lewis M."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Potential Records Management Manual Revision",
+    "date_sent": "Tuesday, August 13, 1996 9:31AM",
+    "summary": "Ken Vandenbroek responds briefly confirming agreement on a potential records management manual revision. The email is minimal and acknowledges the proposal. It reflects communication.",
+    "body_preview": "Tuesday, August 13, 1996 9:31AM\ngood. ken",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Ken Vandenbroek",
+        "Lewis Cummings"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Records Manual Revision"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 13, 1996"
+    ]
+  },
+  "raw_text": "2084047822\nCummings, Lewis M.\nFrom:\nVandenbroek, Ken\nTo:\nCummings, Lewis M.\nSubject:\nRE: Potential Records Management Manual Revision\nDate:\nTuesday, August 13, 1996 9:31AM\ngood. ken"
+}

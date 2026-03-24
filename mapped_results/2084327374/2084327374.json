@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2084327374.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Jennifer RiatPhilipMorris/Bravo@Bravo"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Re;Jlim Morgan",
+    "date_sent": "",
+    "summary": "Alan Howard provides updates on deposition schedules across different cases, including Memphis and Iron Workers. The email includes legal context and disclaimers. It reflects coordination.",
+    "body_preview": "\u56fe\nThe deposition is going forward on the 24th In the Memphis case, but not MOAG. Morgan is also being\ndeposed in Iron Workers on Nov. 25th.\nAlan\nCONFIDENTIAL ATTORNEY-CLIENT COMMUNICATIONS CONTAINING OPINION WORK",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Alan Howard",
+        "Jim Morgan"
+      ],
+      "ORG": [],
+      "GPE": [
+        "Memphis"
+      ],
+      "PRODUCT": [
+        "Depositions"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "11/20/98"
+    ]
+  },
+  "raw_text": "2084327374\nCONFIDENTIAL ATTORNEY-CLIENT COMMUNICATIONS CONTAINING OPINION WORK\nPRODUCT OF RETAINED OUTSIDE COUNSEL\nAlan Howard\n11/20/98 04:48 PM\nTo:\nJennifer RiatPhilipMorris/Bravo@Bravo\nOC:\nSubject: Re;Jlim Morgan\n\u56fe\nThe deposition is going forward on the 24th In the Memphis case, but not MOAG. Morgan is also being\ndeposed in Iron Workers on Nov. 25th.\nAlan\nCONFIDENTIAL ATTORNEY-CLIENT COMMUNICATIONS CONTAINING OPINION WORK"
+}

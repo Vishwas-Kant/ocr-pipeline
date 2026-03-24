@@ -1,0 +1,50 @@
+{
+  "file_path": "data/email/2085125438d_5439.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Sent:",
+    "sender_email": "",
+    "recipient_name": [
+      "Thursday",
+      "September 06",
+      "2001 8:02 AM"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Levy",
+      "Carolyn J.; Hayes",
+      "KGim"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Today-9e Floor Deliveries",
+    "date_sent": "",
+    "summary": "Linda Hopkins informs Denise Cusato about deliveries of Youth Smoking Prevention materials, including a final parent brochure requiring approval. The message coordinates logistics.",
+    "body_preview": "Denise,\nFYl-You should expect that Carolyn will receive YSP programs \"stuff\" two times today from me. This a.m. (as\nsoon as Michelle arrives), I am sending over the following:\nFinal Parent Brochure-Need CLJ final approval (Karen and I both approve)\n24",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Linda Hopkins Hadel",
+        "Denise Cusato",
+        "Michelle Manning",
+        "Carolyn Levy",
+        "Kim Hayes"
+      ],
+      "ORG": [
+        "Youth Smoking Prevention"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Parent Brochure"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "September 06, 2001"
+    ]
+  },
+  "raw_text": "Original Message\nFrom:\nSent:\nHopkins Hadel, Linda L.\nTo:\nThursday, September 06, 2001 8:02 AM\nCusato, Denise; Manning, Michelle P.\nCc:\nLevy, Carolyn J.; Hayes, KGim\nSubject: Today-9e Floor Deliveries\nDenise,\nFYl-You should expect that Carolyn will receive YSP programs \"stuff\" two times today from me. This a.m. (as\nsoon as Michelle arrives), I am sending over the following:\nFinal Parent Brochure-Need CLJ final approval (Karen and I both approve)\n24"
+}

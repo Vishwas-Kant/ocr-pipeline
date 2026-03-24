@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2505944199.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [
+      "Hans-Juergen.Roethig@pmusa.com"
+    ],
+    "cc_name": [
+      "Robert Ear/ADM/US/PILS@MDS"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Study # 720/008 (Lincoln#26586)-Daily Test List for Ames",
+    "date_sent": "",
+    "summary": "Hans-Juergen Roethig reviews a study approach and approves continuation while suggesting additional data tracking. The message is evaluative.",
+    "body_preview": "RE: Study # 720/008 (Lincoln#26586)-Daily Test List for Ames\ntesting\nDear Michel, this looks good to me. This approach should avoid any major bias, in particular as\nyou do the 2 samples from one subject on the same day. Please proceed, so we can see the\nresults asap. In order for me to see the impor",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Hans-Juergen Roethig"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Ames test study"
+      ]
+    },
+    "action_items": [
+      "proceed, so we can see the"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "10/05/2002"
+    ]
+  },
+  "raw_text": "Hans-Juergen.Roethia/@pmusa.com on 10/05/2002 22:09:47\nTo:\nMichel AujoulatLyon/MDSPS@MDS. Hans-Juergen.Roethig@pmusa.com,\nFranz.Tewes@ppmintl.com\nCC:\nRobert Ear/ADM/US/PILS@MDS\nSubject:\nRE: Study # 720/008 (Lincoln#26586)-Daily Test List for Ames\ntesting\nDear Michel, this looks good to me. This approach should avoid any major bias, in particular as\nyou do the 2 samples from one subject on the same day. Please proceed, so we can see the\nresults asap. In order for me to see the importance of the Ames investigations for other trials it\nwould be fine if you could extend the table with the 2 values you have detemmined for each\nsubject. It would be great if 1 could see the results from the first 5 days and the later 5 days as\nthey come in.\nBest regards\nHans"
+}

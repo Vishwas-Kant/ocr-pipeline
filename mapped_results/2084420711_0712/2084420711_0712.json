@@ -1,0 +1,66 @@
+{
+  "file_path": "data/advertisement/2084420711_0712.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Shure",
+    "product": "bulbs",
+    "tagline": "MAIL ORDER PRICES!",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "2084420711",
+      "713-529-1151"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Houston Press, H0UST0N, H0UST0N 713-529-1151",
+    "cta": [],
+    "valid_until": [
+      "5/18/00"
+    ],
+    "keywords": [
+      "intelligent",
+      "effects",
+      "bulbs",
+      "gels",
+      "hiaher",
+      "foggers",
+      "hazers",
+      "lasers",
+      "sos",
+      "pafixture"
+    ],
+    "summary": "Offers to buy bulbs, gels, foggers, lasers, speakers, mics, and other audio equipment at low prices.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Hazor",
+        "Martin"
+      ],
+      "ORG": [
+        "Shure",
+        "COMMUNITY NA77E",
+        "LYTE",
+        "B-52",
+        "Martin"
+      ],
+      "GPE": [
+        "Houston Press",
+        "H0UST0N",
+        "H0UST0N 713-529-1151",
+        "H0UST0N 800-324"
+      ],
+      "PRODUCT": [
+        "bulbs",
+        "gels",
+        "foggers",
+        "laudios",
+        "speakers",
+        "mics",
+        "audio equipment"
+      ]
+    }
+  },
+  "raw_text": "Intelligent\nEffects\nBulbs/Gels\nHiahEr\nFoggers\n;\nHazers\nLasers\nSos\nPaFixture\nMiniDiscPlayers\nsppes\nMics\n8morel\n1\ngrundorf\nMAIL ORDER PRICES!\nOCEEIAL\nMOBOLAZER\nponeer\nSHURE\ncrown\nToptone\nQUAL\nCommunty\nNA77E\ngemini\nBRANDS\nPAOFESSIONAL LOVDSPEAKERS\nB-52\nMartin\nNADE\n2084420711\nLyte\n-\nBn\nSHOWPRO\nDE\nCAMEL TURKISH GOLD B/W #114\nSe Hat\nHOUSTONPRESS\nTX.\nH0UST0N 713-529-1151\n5/18/00\nDutside H0UST0N 800-324\nHOURS 9am.-G pm.M-E"
+}

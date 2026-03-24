@@ -1,0 +1,44 @@
+{
+  "file_path": "data/email/2085774360.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Berlind, Mark",
+    "sender_email": "",
+    "recipient_name": [
+      "Subject:"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Perlman, Abigail; McKittrick, Beverly",
+    "date_sent": "",
+    "summary": "Mark Berlind shares a modified response letter to ENACT signatories with colleagues and tracks recipient acknowledgment.",
+    "body_preview": "Perlman, Abigail; McKittrick, Beverly\nLetter to ENACT Slgnatories\nhis is modified from the \"Dear Colleague\"response to ENACT.\n\u56fd\nLetter to Enact\nSignatorles.do...\nracking:\nReciplent\nRead\nPeriman, Abigall\nRead: 7/24/2001 4:45 PM\nMcKitrick, Beverly\nRead: 7/25/2001 10:03 AM",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Mark Berlind",
+        "Abigail Perlman",
+        "Beverly McKittrick"
+      ],
+      "ORG": [
+        "ENACT"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Response letter"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 24, 2001",
+      "7/24/2001",
+      "7/25/2001"
+    ]
+  },
+  "raw_text": "2085774360\nBerlind, Mark\nFrom:\nBerlind, Mark\nSent:\nTuesday, July 24, 2001 4:44 PM\nTo:\nSubject:\nPerlman, Abigail; McKittrick, Beverly\nLetter to ENACT Slgnatories\nhis is modified from the \"Dear Colleague\"response to ENACT.\n\u56fd\nLetter to Enact\nSignatorles.do...\nracking:\nReciplent\nRead\nPeriman, Abigall\nRead: 7/24/2001 4:45 PM\nMcKitrick, Beverly\nRead: 7/25/2001 10:03 AM"
+}

@@ -1,0 +1,48 @@
+{
+  "file_path": "data/email/2505448551a_8552.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Lambing.",
+    "sender_email": "",
+    "recipient_name": [
+      "Delbos. Dettmar; Tricker",
+      "Anthony;Firestone",
+      "Merc; Schmidt",
+      "Karsten; Schmidn",
+      "KOaus; Miler."
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "VdC-WPA-Working Group / Scientific Statement to the ASH-Report / Final Version"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Klaus Lambing shares a finalized scientific statement and raises concerns about its use and authorship in external publications. The message is analytical and confidential.",
+    "body_preview": "VdC-WPA-Working Group / Scientific Statement to the ASH-Report / Final Version\nAnnelte; Durner, Gebherd\nSubjoct:\nImportance:\nHigh\nSenaitivity:\nConfidentiel\nEven, Jeff,\nenclosed the final version of the VdC-Statement, that has been discussed and approved by\nthe WPA-committee today\n(PMG-representative",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Klaus Lambing",
+        "Lutz M\u00fcller"
+      ],
+      "ORG": [
+        "WPA",
+        "VdC"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Scientific statement"
+      ]
+    },
+    "action_items": [],
+    "attachments": [
+      "the final version of the VdC-Statement, that has been discussed and approved by"
+    ],
+    "mentioned_dates": []
+  },
+  "raw_text": "Original Message\nFrom:\nLambing.\nKlaus\nSent:\nFriday. Novembor 12. 1999 12:11 PM\nTo:\nDelbos. Dettmar; Tricker, Anthony;Firestone, Merc; Schmidt, Karsten; Schmidn, KOaus; Miler.\nHurwitz, Even; Seoman, Jeffrey I\nCc:\nVdC-WPA-Working Group / Scientific Statement to the ASH-Report / Final Version\nAnnelte; Durner, Gebherd\nSubjoct:\nImportance:\nHigh\nSenaitivity:\nConfidentiel\nEven, Jeff,\nenclosed the final version of the VdC-Statement, that has been discussed and approved by\nthe WPA-committee today\n(PMG-representative has been Mr. U. Beecken, CA-Dpt.).\nAs you might remember, the task of the working group was the\n\"establishment of a scientific paper for industry-INTERNAL people Hike lawyers etc.\"\nAs Ive been told by Mr. Beecken (he called me during the meeting), the VdC-WPAcommittee also discussed several intended\npurposes of this statement.\nFor example,\nit might be placed in the Internet\nit might be published in the scientific journal \"Contributions to Tobacco Research', which\nis published by the VdC.\nThe author should be Mr. Lutz M\u00fcller from RJRI (who has been the chaiman of the\nworking group), mentioning and\nthanking the members of the group\nit might be used at the courts (german litigations)\nIn my opinion (1 also gave Mr. Beecken this opinion). these ideas are not acceptabie,\nbecause it has not been the scope of the\nworking group, and most important, because the paper is not \"good enough\" to be a scientific\npublication.\nNot to mention alternative number 3.\nAt present, we have 2 possibilities:\n1)' Insisting on the deletion of my name on the list of authors\n(4 ne)\n2) Accepting the above mentioned proposals.\nI prefer to decide for option 1."
+}

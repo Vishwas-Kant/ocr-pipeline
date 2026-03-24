@@ -1,0 +1,52 @@
+{
+  "file_path": "data/advertisement/2085022968.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Phillips Medical Group",
+    "product": "Cigarettes",
+    "tagline": "OR BROTHER?",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "3\n2085022968"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "Cigarettes, Cigarette",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "cigarettes",
+      "how",
+      "would",
+      "feel",
+      "think",
+      "someone",
+      "bought",
+      "don",
+      "buy",
+      "little"
+    ],
+    "summary": "The article discusses how to prevent children from smoking Cigars, especially for little sisters.",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Morris",
+        "Genes"
+      ],
+      "ORG": [
+        "Phillips Medical Group",
+        "Phillips Medical Group"
+      ],
+      "GPE": [
+        "Cigarettes",
+        "Cigarette"
+      ],
+      "PRODUCT": [
+        "Cigarettes"
+      ]
+    }
+  },
+  "raw_text": "How would you feel\nTHINK.\nif someone bought\nCIGARETTES\nDON'T BUY\nFOR YOUR\nCIGARETTES\nLITTLE SISTER\nFOR KIDS\nOR BROTHER?\nYooth Smoking Provention\nPhllip Morris USA\nSURGEON GENS\nCauses\nancer,\nHeart\nvsPnieneade_20s_OW-p-Veraion3\n2085022968"
+}

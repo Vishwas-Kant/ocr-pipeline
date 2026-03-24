@@ -1,0 +1,52 @@
+{
+  "file_path": "data/advertisement/2500147111.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "GENERC",
+    "product": "OFF-2O CARTON DISPLAY",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [
+      "$2.",
+      "$6.00"
+    ],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "carton display",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "display",
+      "tkodociw",
+      "upen",
+      "generc",
+      "feeo",
+      "cigar",
+      "forwom",
+      "off",
+      "carton",
+      "payment"
+    ],
+    "summary": "A promotional offer for a carton display at $6.00 per box, with options to pay off the balance in 2 months.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "TKODOCIW"
+      ],
+      "ORG": [
+        "GENERC",
+        "FEEO",
+        "CIGAR"
+      ],
+      "GPE": [
+        "carton display"
+      ],
+      "PRODUCT": [
+        "OFF-2O CARTON DISPLAY"
+      ]
+    }
+  },
+  "raw_text": "TKODOCIW\nupen\nGENERC\nW-CN\nFEEO\nCIGAR\nFORWOM\n-\n8E\n-\n1\n1O\n*\n-\n2\n$2.OO OFF-2O CARTON DISPLAY\nPAYMENT\n$6.00\nNUMBEROF DISPLAYSX\n\u4e00\nTOTAL DISPLAY\nALOWANCE\nHEIGHT6O\nWDTH17*\nDEPTH 11*"
+}

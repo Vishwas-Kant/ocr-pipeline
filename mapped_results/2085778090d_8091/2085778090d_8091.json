@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085778090d_8091.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "Diane_Moulton@oag.state",
+    "recipient_name": [],
+    "recipient_email": [
+      "ktucker@bsfllp.com"
+    ],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "Hotel Information",
+    "date_sent": "",
+    "summary": "Diane Moulton shares hotel information, including details for Embassy Suites on SE 17th Street. The message is brief and logistical.",
+    "body_preview": "Embassy Suites\nSE 17th Street\n318",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Diane Moulton"
+      ],
+      "ORG": [
+        "Embassy Suites"
+      ],
+      "GPE": [
+        "Florida"
+      ],
+      "PRODUCT": [
+        "Hotel information"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "October 08, 2001"
+    ]
+  },
+  "raw_text": "---Oxiginal Message----\nFrom: Diane_Moulton@oag.state.\u00a3l.us\n[mailto:Diane Moulton@oag.state.fl.us]\nSent: Monday,October 08, 2001 12:05 PM\nTo:ktucker@bsfllp.com\nSubject: Hotel Information\nEmbassy Suites\nSE 17th Street\n318"
+}

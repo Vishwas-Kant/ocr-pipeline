@@ -1,0 +1,45 @@
+{
+  "file_path": "data/email/2505592403a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Bugg, Joy J.",
+    "sender_email": "",
+    "recipient_name": [
+      "Solana",
+      "Rick P.; Patskan",
+      "George J.; Walk",
+      "Roger A.; Sanders",
+      "Edward; Davies",
+      "Bruce D.; McAlpin",
+      "Loreen;"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "King",
+      "Valerie A."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Updated OBT Matrix",
+    "date_sent": "",
+    "summary": "Joy Bugg forwards an updated OBT matrix to colleagues for review. The message is brief.",
+    "body_preview": "",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joy Bugg"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "OBT matrix"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "-----Original Message.-\nFrom:Bugg, Joy J.\nSent:\n14 avril 2000 21:02\nTo:\nSolana, Rick P.; Patskan, George J.; Walk, Roger A.; Sanders, Edward; Davies, Bruce D.; McAlpin, Loreen;\nCc:\nKing, Valerie A.\nCash, Rose B.; Putney. Rebecca M.; Gygax, Jill; Mawyer, Denise T.\nSubject: FW: Updated OBT Matrix"
+}

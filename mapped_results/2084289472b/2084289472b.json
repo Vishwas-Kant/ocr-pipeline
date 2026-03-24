@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2084289472b.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Angela M.: Cusato",
+      "Denise; Gross",
+      "Maureen A.; McKernan",
+      "Leslie"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "oBusiness Executive Intervlews",
+    "date_sent": "",
+    "summary": "Margaret Bozard requests scheduling time with senior team members for eBusiness interviews ahead of a March session. She outlines timing requirements and logistics. The email reflects planning.",
+    "body_preview": "oBusiness Executive Intervlews\nIn preparation for the Senior Team Session that includes an eBusiness immersion on March 1st & 2nd, we'd like to\nTZB\nhave 45 min. of each Senior Team Member's time to discuss expectations, internet interest, etc.\nPlease advise when the Senior Team member you support ca",
+    "intent": "acknowledgment",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Margaret Bozard"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "eBusiness Interviews"
+      ]
+    },
+    "action_items": [
+      "advise when the Senior Team member you support can fit this into their schedule"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "January 25, 2000"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nBozard, Margaret T.\nSent:\nWinker, Karen F; Scarpa, Michele; Baldaino, Martene M; Klculen, Karen A.(PMU); Casella, Judy; Shade, Charlene R; Gallo,\nTuesday, January 25, 2000 3:41 PM\nTo:\nAngela M.: Cusato, Denise; Gross, Maureen A.; McKernan, Leslie\nSubject:\noBusiness Executive Intervlews\nIn preparation for the Senior Team Session that includes an eBusiness immersion on March 1st & 2nd, we'd like to\nTZB\nhave 45 min. of each Senior Team Member's time to discuss expectations, internet interest, etc.\nPlease advise when the Senior Team member you support can fit this into their schedule. This conversation needs to\noccur between Thursday, Jan. 27th and Tuesday, February 15th. It will take place in their office.\nThank you.\nMargaret Bozard\nPhone (804) 274-2987\nPager 888-348-1090\n27"
+}

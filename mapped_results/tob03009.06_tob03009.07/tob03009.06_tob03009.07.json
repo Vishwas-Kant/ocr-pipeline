@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/tob03009.06_tob03009.07.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "AHEALTHFULREMINDEF",
+    "product": "Healthier Discount",
+    "tagline": "Let's clear the air.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Life Insurance Plans",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "life",
+      "smokers",
+      "than",
+      "more",
+      "insurance",
+      "have",
+      "non",
+      "healthy",
+      "plan",
+      "going"
+    ],
+    "summary": "AHEALTHFULREMINDEF tells us that non-smokers get a healthier discount on their life insurance plans.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "AHEALTHFULREMINDEF"
+      ],
+      "ORG": [
+        "AHEALTHFULREMINDEF"
+      ],
+      "GPE": [
+        "Life Insurance Plans"
+      ],
+      "PRODUCT": [
+        "Healthier Discount"
+      ]
+    }
+  },
+  "raw_text": "Stop srnoking\n(AHEALTHFULREMINDEF\nWe're Occidental Life,\nnon-smokers a healthy discount on two\none of America's\nof our popular life insurance plans.\nleading life insurOn Graded Premium Protection:A\nance companies.\nplan that features rates lower than most\nAnd protecting\nterm policies. And on our Mortgage Pro\nlife is our business.\ntection Plan\"* A policy designed for\nThat's why we're going to\ntell you plainly what we've\nlearned about the effects\nof smoking.\nLet's clear the air.\nPeople who smoke\nhave a higher death rate at\nall ages than those who\ndon't. Even moderate smokers are l2 times more likely\nto die of lung cancer than\nnon-smokers. And cigarette\nsmokers have 70% more\nheart attacks.\nWe could go on. But if\nyou're a smoker and these\nfacts aren't reason enough\nto consider quitting, then\nmaybe life insurance is all\nwe can help you with.\nBut we'd like to do more.\nHealthy discounts.\nAs a life insurance\ncompany, we have a vested\ninterest in seeing you live\nto a ripe old age. And we're\ngoing to do more than talk\nabout it. We're offering\nT061053"
+}

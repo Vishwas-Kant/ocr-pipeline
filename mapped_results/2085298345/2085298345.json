@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085298345.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Levine. Lamy(MAD)",
+    "sender_email": "",
+    "recipient_name": [
+      "Donovan-Kenney. Kelly A."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Meeting W/Suzanne",
+    "date_sent": "",
+    "summary": "Lamy Levine points out a scheduling issue in meeting dates sent by Kelly Donovan-Kenney, noting that weekend dates were mistakenly included. The message is brief and corrective.",
+    "body_preview": "RE: Meeting W/Suzanne\nKellyrm guessing that this was a mistake, but you have August - weekend dates listed below",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Lamy Levine",
+        "Kelly Donovan-Kenney",
+        "Suzanne"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Meeting schedule"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "July 23, 2001"
+    ]
+  },
+  "raw_text": "2085298345\nDonovan-Kenney, Kelly A.\nFrom:\nLevine. Lamy(MAD)\nSent:\nMonday, July 23, 2001 11:57 AM\nTo:\nDonovan-Kenney. Kelly A.\nSubject:\nRE: Meeting W/Suzanne\nKellyrm guessing that this was a mistake, but you have August - weekend dates listed below"
+}

@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2084194378a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "McCartney, Zelda on Fri, Sep 11, 1998 11:44 AM",
+    "sender_email": "",
+    "recipient_name": [
+      "Lee",
+      "Doris"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "Zelda McCartney asks Doris Lee to call regarding an approval issue related to a specific offer. The email is brief and directive. It reflects coordination.",
+    "body_preview": "She needs you to un-sales approve offer 2579.",
+    "intent": "promotion",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Zelda McCartney",
+        "Doris Lee"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Offer 2579"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "Sep 11, 1998"
+    ]
+  },
+  "raw_text": "From: McCartney, Zelda on Fri, Sep 11, 1998 11:44 AM\nName:Mela\n\u2022Please call\nTo:Lee,Doris\nShe needs you to un-sales approve offer 2579."
+}

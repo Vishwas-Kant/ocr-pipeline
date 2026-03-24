@@ -1,0 +1,42 @@
+{
+  "file_path": "data/email/2085113271a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Ostem, Eric",
+    "sender_email": "",
+    "recipient_name": [
+      "Rush",
+      "Amy B."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: YSP $250 REWARD TEXT UPDATED",
+    "date_sent": "",
+    "summary": "Eric Ostern requests a minor formatting adjustment to reward text and indicates upcoming information delivery. The email is brief and task-oriented. It reflects coordination.",
+    "body_preview": "RE: YSP $250 REWARD TEXT UPDATED\nAmyCan you please just center the 2nd line under $250 Award-it looks good.\nAnd FYl...you should have the info. by 4:00pm today---Ill keep you posted-",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "key_entities": {
+      "PERSON": [
+        "Eric Ostern",
+        "Amy Rush"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "$250 Reward Text"
+      ]
+    },
+    "action_items": [
+      "please just center the 2nd line under $250 Award-it looks good"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "June 04, 2001"
+    ]
+  },
+  "raw_text": "-Original Message---\nFrom:\nOstem, Eric\nSent:\nMonday, June 04, 2001 2:01 PM\nTo:\nRush,Amy B.\nSubject:\nRE: YSP $250 REWARD TEXT UPDATED\nAmyCan you please just center the 2nd line under $250 Award-it looks good.\nAnd FYl...you should have the info. by 4:00pm today---Ill keep you posted-"
+}

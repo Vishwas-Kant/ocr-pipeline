@@ -1,0 +1,43 @@
+{
+  "file_path": "data/advertisement/tob11215.76.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "A. A. A. Inc.",
+    "product": "",
+    "tagline": "Look at all the countries who've banned clgarette advertisements.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "cigarette",
+      "rate",
+      "smoking",
+      "look",
+      "all",
+      "countries",
+      "advertisements",
+      "these",
+      "ban",
+      "some"
+    ],
+    "summary": "A report on bans on cigarette advertisements in various countries",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "American Association of Advertising Agencies"
+      ],
+      "ORG": [
+        "A. A. A. Inc."
+      ],
+      "GPE": [],
+      "PRODUCT": []
+    }
+  },
+  "raw_text": "Massaroni\nConv Sheet for \"Consumption Rate\" Print Advertisement\nLook at all the countries who've banned clgarette advertisements.\nNow, look at all these countries, where the ban on cigarette advertlsements\nhas reduced smoking.\nSome people think that placing a ban on cigarette advertisements will\nreduce the smoking rate. This just isn't true.\nIn fact, in some of these countrles, the smoking rate actually increased.\nCigarette advertising encourages competition, introduces new products,\nand helps smokers choose between brands, but as you can see, it doesn't\nmake people smoke more.\nLet's filter out the myths about cigarette advertlsing.\nAmerican Assoclation of Advertising Agencies\nFor further 1nformation write A.A.A.A., 666 Third Avenue, New York, N.Y. 1Oo17\nCONFIDENTIAL:\nTIMN278307"
+}

@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/0000136298.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "CHOIce",
+    "product": "CHOIce",
+    "tagline": "Flavor-aging makes.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "660046156"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "CHOIce",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "taste",
+      "aging",
+      "choice",
+      "flavor",
+      "full",
+      "tar",
+      "satisfaction",
+      "low",
+      "cigarette",
+      "aged"
+    ],
+    "summary": "Introducing CHOICE, a low-tar, tobacco product with full flavor-satisfying taste.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "CHOIce"
+      ],
+      "ORG": [
+        "CHOIce"
+      ],
+      "GPE": [
+        "CHOIce"
+      ],
+      "PRODUCT": [
+        "CHOIce"
+      ]
+    }
+  },
+  "raw_text": "7:CLSA\nCt2=:s\nCHOICE\nFIITER KINGS\nIntroducing CHOICE. Flavor-aging\ngives you full taste satisfaction\nin this low'tar'cigarette.\n660046156\nCHOiCE is the new low'tar\ntobacco to smoke rich and smooth,\ncigarette that offcrs full, satisfying\nnot dry and stalc.Full-bodied\ntaste because the iobaccois aged two\ntobaccos aged to perfection deliver\nfull years.\nsuperior taste.\nAs aging improves the taste of\nGet CHOiCE. and qet more taste\nbourbon or wine, aging improves the\nsatisfaction with only 9 mg. 'tar'.\nflavor of lhe tobaccos in CHOlCE.\nCHOlCE. Taste the difference\nThis Flavor-aging procoss aliows the\nFlavor-aging makes."
+}

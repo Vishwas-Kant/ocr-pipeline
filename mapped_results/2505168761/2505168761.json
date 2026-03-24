@@ -1,0 +1,43 @@
+{
+  "file_path": "data/email/2505168761.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Solana, Rick P.",
+    "sender_email": "",
+    "recipient_name": [
+      "Viol",
+      "Brigitte"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Comparison of the smoke chemistry and biological activity of a BETA prototype with",
+    "date_sent": "",
+    "summary": "Rick Solana reports issues opening Word and Excel attachments and requests that the files be resent. The message is technical.",
+    "body_preview": "RE: Comparison of the smoke chemistry and biological activity of a BETA prototype with\nSent:\n5/13/99 4:26 PM\nImportance:\nNormal\nI can't open the Word and Excel files. Is it because we have Word for Windows 7.0 and Excel for\nWindows 7.0? If not, could you resend these?\nthanks\nl.",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Rick Solana",
+        "Brigitte Viol"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Word files",
+        "Excel files"
+      ]
+    },
+    "action_items": [
+      "resend these"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "5/13/99"
+    ]
+  },
+  "raw_text": ".: Comparison of the smoke chemistry and biological activity of a BETA prototype wit Page 1 of 1\n\u00d7?\nCoPy\nFrom:\nSolana, Rick P.\nTo:\nViol, Brigitte\n2505168761\nCe:\nSubject:\nRE: Comparison of the smoke chemistry and biological activity of a BETA prototype with\nSent:\n5/13/99 4:26 PM\nImportance:\nNormal\nI can't open the Word and Excel files. Is it because we have Word for Windows 7.0 and Excel for\nWindows 7.0? If not, could you resend these?\nthanks\nl."
+}

@@ -1,0 +1,40 @@
+{
+  "file_path": "data/email/2085801623.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Merlo, Ellen",
+    "sender_email": "",
+    "recipient_name": [
+      "Pfell",
+      "Mlichael E."
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Grower lssues",
+    "date_sent": "",
+    "summary": "Ellen Merlo discusses grower-related issues and notes that further discussion will occur in a senior team meeting. The message is brief.",
+    "body_preview": "RE: Grower lssues\nthere isn't much to discuss, except that yes, we will allow john to continue to discuss. beyond that, i don't know if mes wil\nparticipate. will discuss at tomorrow's sr. team meeting.",
+    "intent": "complaint",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Ellen Merlo",
+        "Michael Pfeil"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Grower issues"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 10, 2001"
+    ]
+  },
+  "raw_text": "2085801623\nMerlo, Elien\nFrom:\nMerlo, Ellen\nSent:\nMonday. December 10, 2001 4:57 PM\nTo:\nPfell, Mlichael E.\nSubject:\nRE: Grower lssues\nthere isn't much to discuss, except that yes, we will allow john to continue to discuss. beyond that, i don't know if mes wil\nparticipate. will discuss at tomorrow's sr. team meeting."
+}

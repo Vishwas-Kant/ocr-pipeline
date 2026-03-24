@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2086076393.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Carchman, Loreen",
+    "sender_email": "",
+    "recipient_name": [
+      "Cummings",
+      "Greg A.; Alonso",
+      "Hector; Lily",
+      "A. Cliff; Lewis",
+      "Jane Y.; Nyffeler",
+      "Urs"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Solana",
+      "Rick P."
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: Industry Interactions as of 11-13-00",
+    "date_sent": "",
+    "summary": "Loreen Carchman forwards a compilation of industry interactions to RD&E staff for review and feedback. The message is informational.",
+    "body_preview": "FW: Industry Interactions as of 11-13-00\n2086076393\nHello everyone,\nRick asked that I forward everyone on RD&E staff our compilation of Indiustry Interactions for\nyour review.\nIf there is anything else needed, please let me know.\nLoreen\nIndustry\nteractions 11-13 Re",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Loreen Carchman",
+        "Rick Solana"
+      ],
+      "ORG": [
+        "RD&E"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "Industry interactions report"
+      ]
+    },
+    "action_items": [
+      "let me know"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "11-13-00",
+      "February 05, 2002"
+    ]
+  },
+  "raw_text": "Dierkes, Jo S.\nFrom:\nCarchman, Loreen\nSent:\nTuesday, February 05, 2002 12:36 PM\nTo:\nCummings, Greg A.; Alonso, Hector; Lily, A. Cliff; Lewis, Jane Y.; Nyffeler, Urs\nCc:\nSolana, Rick P.\nSubject:\nFW: Industry Interactions as of 11-13-00\n2086076393\nHello everyone,\nRick asked that I forward everyone on RD&E staff our compilation of Indiustry Interactions for\nyour review.\nIf there is anything else needed, please let me know.\nLoreen\nIndustry\nteractions 11-13 Re"
+}

@@ -1,0 +1,41 @@
+{
+  "file_path": "data/email/2085763709.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Hoel, John",
+    "sender_email": "",
+    "recipient_name": [
+      "Abriles",
+      "Belen"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "FW: 2000 National Political Conventions",
+    "date_sent": "",
+    "summary": "John Hoel informs Belen Abriles that he was left off a distribution list for the Democratic Convention and clarifies attendance details.",
+    "body_preview": "FW: 2000 National Political Conventions\nBelen,\nI know you are swamped, but somehow I was left off this email distribution and I'm attending the\nDemocratic Convention. Also, Beverly McKittrick is not attending. Thanks.\nJohn",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "John Hoel",
+        "Belen Abriles",
+        "Beverly McKittrick"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Democratic Convention"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "August 03, 2000"
+    ]
+  },
+  "raw_text": "2085763709\nHoel, John\nFrom:\nHoel, John\nSent:\nThursday, August 03, 2000 10:34 AM\nTo:\nAbriles, Belen\nSubject:\nFW: 2000 National Political Conventions\nBelen,\nI know you are swamped, but somehow I was left off this email distribution and I'm attending the\nDemocratic Convention. Also, Beverly McKittrick is not attending. Thanks.\nJohn"
+}

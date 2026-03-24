@@ -1,0 +1,35 @@
+{
+  "file_path": "data/email/2085542130c.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "To:Solana,R",
+    "sender_email": "",
+    "recipient_name": [
+      "Solana",
+      "R"
+    ],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains insufficient information for meaningful interpretation.",
+    "body_preview": "",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Colleen Milby"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": []
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "Milb\nlleenB.\nFrom:\nTo:Solana,R"
+}

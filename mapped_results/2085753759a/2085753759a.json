@@ -1,0 +1,52 @@
+{
+  "file_path": "data/email/2085753759a.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "Gimbel, Tod",
+    "sender_email": "",
+    "recipient_name": [
+      "Hoel",
+      "Joln; Fisher",
+      "Scott; Smith",
+      "Dan (DC)"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Inmann",
+      "Pam"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "2002 Calendar",
+    "date_sent": "",
+    "summary": "Tod Gimbel requests information about 2002 meeting schedules from team members to compile a calendar. The message is administrative.",
+    "body_preview": "2002 Calendar\nImportance: High\nCan you all get to Pam information on 2002 meetings (places times etc) on your organizations of primary\nresponsibility? We need this by the end of the week if possible.\nScott-ALEC\nHoel-NGA(DGA,RGA)andNAAG\nSmith- Other groups\nTod Gimbel\nDistrict Director - East\nState Go",
+    "intent": "inquiry",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Tod Gimbel",
+        "John Hoel",
+        "Scott Fisher",
+        "Dan Smith"
+      ],
+      "ORG": [
+        "State Government Affairs"
+      ],
+      "GPE": [],
+      "PRODUCT": [
+        "2002 meeting calendar"
+      ]
+    },
+    "action_items": [
+      "all get to Pam information on 2002 meetings (places times etc) on your organizations of primary"
+    ],
+    "attachments": [],
+    "mentioned_dates": [
+      "10/31/2001",
+      "11/1/2001"
+    ]
+  },
+  "raw_text": "-Original Message\nFrom:\nGimbel, Tod\nSent:\nTuesday, October30, 2001 8:49 AM\nTo:\nHoel, Joln; Fisher, Scott; Smith, Dan (DC)\nCc:\nInmann, Pam\nSubject:\n2002 Calendar\nImportance: High\nCan you all get to Pam information on 2002 meetings (places times etc) on your organizations of primary\nresponsibility? We need this by the end of the week if possible.\nScott-ALEC\nHoel-NGA(DGA,RGA)andNAAG\nSmith- Other groups\nTod Gimbel\nDistrict Director - East\nState Government Affairs\n(202) 637-1558\nTracking:\nReciplent\nRead\nGimbel, Tod\nRead: 10/31/2001 2:03 PM\nFlsher, Scolt\nRead: 11/1/2001 3:19 PM\nSmith, Dan (DC)\nRead: 11/1/2001 8:56 AM\nInmann, Pam\nRead: 10/31/2001 4:26 PM\n13"
+}

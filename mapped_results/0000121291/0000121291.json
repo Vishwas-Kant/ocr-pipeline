@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/0000121291.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Viceroy",
+    "product": "Viceroy Filter Power",
+    "tagline": "Viceroys 20,00) 6lterc.",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [
+      "660028908"
+    ],
+    "contact_email": [],
+    "website": [],
+    "address": "filter power",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "viceroy",
+      "filter",
+      "get",
+      "only",
+      "power",
+      "tip",
+      "twice",
+      "many",
+      "other",
+      "two"
+    ],
+    "summary": "The Viceroy Filter Power is described as having fewer fillers and coarser filters compared to other brands. It offers a smoother taste and is suitable for smokers who prefer a higher-quality cigarette.",
+    "sentiment": "positive",
+    "raw_entities": {
+      "PERSON": [
+        "Viceroy"
+      ],
+      "ORG": [
+        "Viceroy"
+      ],
+      "GPE": [
+        "filter power"
+      ],
+      "PRODUCT": [
+        "Viceroy Filter Power"
+      ]
+    }
+  },
+  "raw_text": "MA419S~OCT:1SS7\nOnly Viceroy Gives You\nFILTER-POWER\nOF 2O.OOO FLTERS\nTHE VICEROY FILTER\nAN ORDINARY FILTER\nYee can see the diference in the\nFewer fillers,coarsor filers in am\nViceroy tip! 20,ux0mers! Thut's twice\nertinary filter tip! The sinple drawss many icrs as yo get in the other\nings above drarmatize tine difference\ntwo larpest-selting fitrer brands, for Elie\nsenonthest Iaste of ali\n. . . oaly Viceroy gnes you the flterpower of 20,oo,filiers.\n..FOR THE SMOOTHEST TASTE OF ALL!\nYes, twice as many filters as the\nA\nother two largest-seiling filter brands!\nNow gct the 1ilter-power of\nViceroys 20,00) 6lterc.\nNow getthe tobacco you\nwant in a cigarclle. Get the\nrich, fine-gualiy leaf toVICEROY\nbacco that Viceroy dccpcures for extra snkothness.\niltr 7ip\nGet Vicerey for the\nCIOAVLTTES\nsrnootbest taste of all.\nAnd...only eollen brorn suhauco,\nNING SIII\nPfe.\nDeep\u00b7Curd fur exln smodiness!\n660028908\nJab Na.V-S496\nCoronet\nOetober, 1057\nTVGuide\n4\nOctober5,1957\n4 5-16 x6 1-2 inches (T) Final Proof.July 25.1957"
+}

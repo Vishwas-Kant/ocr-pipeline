@@ -1,0 +1,35 @@
+{
+  "file_path": "data/email/2085787456c_7457.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [],
+    "recipient_email": [],
+    "cc_name": [],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "",
+    "date_sent": "",
+    "summary": "The document contains fragmented scheduling information with limited context.",
+    "body_preview": "",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Marlene Baldaino",
+        "Ka Winkler"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Schedule"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": []
+  },
+  "raw_text": "20857874560\nMoncay, January21,2002 9:46 AM\nBaldaino, Marlene M.\nWinkler,Ka\nSent:\nTo:"
+}

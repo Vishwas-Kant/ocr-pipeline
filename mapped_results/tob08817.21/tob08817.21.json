@@ -1,0 +1,47 @@
+{
+  "file_path": "data/advertisement/tob08817.21.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Tobacco Institute",
+    "product": "Toxicity",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Minnesota Tobacco Institute",
+    "cta": [],
+    "valid_until": [],
+    "keywords": [
+      "los",
+      "que",
+      "sobre",
+      "decisiones",
+      "para",
+      "ayudarlos",
+      "tomar",
+      "fumar",
+      "grupo",
+      "amigos"
+    ],
+    "summary": "Los j\u00f3venes enfrentan dificultades en tomar decisiones sobre fumar debido a factores como el impacto social y las relaciones familiares.",
+    "sentiment": "negative",
+    "raw_entities": {
+      "PERSON": [
+        "Dr. Roccoio"
+      ],
+      "ORG": [
+        "Tobacco Institute"
+      ],
+      "GPE": [
+        "Minnesota Tobacco Institute"
+      ],
+      "PRODUCT": [
+        "Toxicity"
+      ]
+    }
+  },
+  "raw_text": "14:2\nLos J\u00f3venes Toman\nDecisiones Dificiles\nCada Dia\nUna Guia para gue los Padres Puedan\nAyudarlos a Tomar la Decisi\u00f3n Correcta\nde No Fumar\nA medida quc crocen, los jvenes enfrentan muchas decisiones dicies\nSeg\u00fan ks estudios realizados, a influenciadel grupo decompaneros esuno de\nlosfactores de mayor importancia en laselecciones de ios jovenes.La presjon\nde amigos y companeros de clase puede empujarlos hacia decisioncs\neguivocadas.\nUsted puede ayudarlos a tomar buenas docisioncs hablindolcs abiers y\nsinccrancntc sobre los diiciles asuns que encaran, mostrando inles enus\nactividadcs y cscuchando con respeto sus puntos devista\nHable consusadokescentes sobre eifemar yotrostemas e impurtanca\nDebido a que landustria del tabaco no quicre que ba juvcntufume, hareiaido\na un grupo de educadores para fomar d PamilyCOCRSE Consorium,c oj\nprovee orientacion sobre los distintos programas que facilran'a cocunicacisr.\nentepadcs chios.El Consoriumylaindustradel talacoex\u00e1nofreciendua\nfolleto gral's qie ayudard a los padrcs en la prcparaciop de sus hios. pera que\netospuedan manejar mejor la presion de companerosy amigos. Escriay\nsolkite hoymismo su copiagratis deTabaco:Ayudando aa Juventuda\nDecirNo.\"\nCONFIDENTIAL:\nMINNESOTA TOBACCO LITIGATION\nEl fumar no debe ser parte del crecimienta\nCOURSE\n7UD\nPo tevorue lea tlan feimrut\n10I1II\nNOMBPS\nDRRCOIO\nTOBACCOINSTITUTE\nCUDAD\n00\nTIMIN206437"
+}

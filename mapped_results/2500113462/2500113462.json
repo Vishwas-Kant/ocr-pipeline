@@ -1,0 +1,49 @@
+{
+  "file_path": "data/advertisement/2500113462.tif",
+  "document_type": "advertisement",
+  "entities": {
+    "brand": "Gold Leaf",
+    "product": "Gold Leaf",
+    "tagline": "",
+    "offer": "",
+    "discount": [],
+    "price": [],
+    "contact_phone": [],
+    "contact_email": [],
+    "website": [],
+    "address": "Benson & Hedges, Gold Leaf",
+    "cta": [
+      "discover"
+    ],
+    "valid_until": [],
+    "keywords": [
+      "gold",
+      "leaf",
+      "discover",
+      "gok",
+      "benson",
+      "hedges",
+      "tem",
+      "yrecial",
+      "hiler"
+    ],
+    "summary": "Discover Gold Leaf Bensen & Hedges Y S Tem I B3 Gold Leaf Y recial hiler, 111*",
+    "sentiment": "neutral",
+    "raw_entities": {
+      "PERSON": [
+        "Benson & Hedges"
+      ],
+      "ORG": [
+        "Gold Leaf"
+      ],
+      "GPE": [
+        "Benson & Hedges",
+        "Gold Leaf"
+      ],
+      "PRODUCT": [
+        "Gold Leaf"
+      ]
+    }
+  },
+  "raw_text": "Discover gok\n\u65e5\nGOLD LEAF\nBENSON& HEDGES\nY S TEM I\nB3\nGOLD LEAF\nYrecial hiler\n,:\nK\n111*"
+}

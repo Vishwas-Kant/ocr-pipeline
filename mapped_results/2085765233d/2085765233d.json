@@ -1,0 +1,57 @@
+{
+  "file_path": "data/email/2085765233d.tif",
+  "document_type": "email",
+  "entities": {
+    "sender_name": "",
+    "sender_email": "",
+    "recipient_name": [
+      "Barington",
+      "Marty; Desel",
+      "Paula; Fawlk",
+      "Michael; Handal",
+      "Kenneth; Keane",
+      "Denise; Martz",
+      "Daniel; Prelil",
+      "Michael E.; Reese",
+      "Robert;"
+    ],
+    "recipient_email": [],
+    "cc_name": [
+      "Grege",
+      "Jessica W.; McKernan",
+      "Leslie; Johns",
+      "Sharleen; Gunn",
+      "Betsy; Coton De Vega",
+      "Elsa; Wilkinson",
+      "Carole; Sutton",
+      "Joann (FGA);"
+    ],
+    "cc_email": [],
+    "reply_to": "",
+    "subject": "RE: Smuggling Legislation",
+    "date_sent": "",
+    "summary": "Joanne Pabst schedules a meeting regarding smuggling legislation and provides time and location details. The message is logistical.",
+    "body_preview": "A meeting has been scheduled for Wednesday. December 20th from 3:00 pm - 4:30 pm in Conference Room\n23A\nMany thanks - Jo",
+    "intent": "notification",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "key_entities": {
+      "PERSON": [
+        "Joanne Pabst",
+        "Mark Berlind",
+        "John Scruggs"
+      ],
+      "ORG": [],
+      "GPE": [],
+      "PRODUCT": [
+        "Smuggling legislation meeting"
+      ]
+    },
+    "action_items": [],
+    "attachments": [],
+    "mentioned_dates": [
+      "December 06, 2000"
+    ]
+  },
+  "raw_text": "-Original MessageFrom:\nPabst, Joanne\nSent:\nWednesday, December 06, 2000 9:09 AM\nTo:\nBarington, Marty; Desel, Paula; Fawlk, Michael; Handal, Kenneth; Keane, Denise; Martz, Daniel; Prelil, Michael E.; Reese, Robert;\nScruggs, John; Berind, Mark\nCc:\nGrege, Jessica W.; McKernan, Leslie; Johns, Sharleen; Gunn, Betsy; Coton De Vega, Elsa; Wilkinson, Carole; Sutton, Joann (FGA);\nPhillips, Tommi; Garbarino, Mindy\nSubject: RE: Smuggling Legislation\nA meeting has been scheduled for Wednesday. December 20th from 3:00 pm - 4:30 pm in Conference Room\n23A\nMany thanks - Jo"
+}
