@@ -2,7 +2,7 @@
 
 > **Production-grade end-to-end OCR pipeline for extracting structured data from scanned advertisement and email documents.**
 
-[![Python 3.11](https://img.shields.io/badge/Python-3.11-blue)](https://python.org)
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-blue)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110-green)](https://fastapi.tiangolo.com)
 [![PaddleOCR](https://img.shields.io/badge/PaddleOCR-2.7-orange)](https://github.com/PaddlePaddle/PaddleOCR)
 [![Celery](https://img.shields.io/badge/Celery-5.x-brightgreen)](https://docs.celeryq.dev)
